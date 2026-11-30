@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T10:46:37+00:00",
+  "generated_at_utc": "2026-11-30T14:57:41+00:00",
   "series": {
     "gst": {
       "labels": [
@@ -6417,31 +6417,31 @@
         2,
         2,
         5,
-        8,
-        18,
+        7,
+        17,
         1,
         22,
-        56,
-        37,
+        54,
+        36,
         48,
-        50,
-        53,
-        50,
-        97,
         49,
-        103,
-        81,
-        57,
+        51,
+        50,
+        95,
+        48,
+        98,
+        78,
+        56,
+        55,
+        48,
         58,
-        49,
         62,
-        64,
-        61,
+        60,
         43,
-        64,
-        79,
-        113,
-        81
+        62,
+        78,
+        110,
+        91
       ],
       "source": "Pew Research Center India public report catalog"
     },
@@ -118805,37 +118805,37 @@
         2.0,
         2.0,
         5.0,
-        8.0,
-        18.0,
+        7.0,
+        17.0,
         1.0,
         22.0,
-        56.0,
-        37.0,
+        54.0,
+        36.0,
         48.0,
-        50.0,
-        53.0,
-        50.0,
-        97.0,
         49.0,
-        103.0,
-        81.0,
-        57.0,
+        51.0,
+        50.0,
+        95.0,
+        48.0,
+        98.0,
+        78.0,
+        56.0,
+        55.0,
+        48.0,
         58.0,
-        49.0,
         62.0,
-        64.0,
-        61.0,
+        60.0,
         43.0,
-        64.0,
-        79.0,
-        113.0,
-        81.0
+        62.0,
+        78.0,
+        110.0,
+        91.0
       ],
       "chartType": "bar",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Pew India Reports Published per Year",
         "subtitle": "Dated catalogue entries by publication year",
@@ -118888,37 +118888,37 @@
         3.0,
         5.0,
         10.0,
-        18.0,
-        36.0,
-        37.0,
-        59.0,
-        115.0,
-        152.0,
-        200.0,
-        250.0,
-        303.0,
-        353.0,
-        450.0,
-        499.0,
-        602.0,
-        683.0,
-        740.0,
-        798.0,
-        847.0,
-        909.0,
-        973.0,
-        1034.0,
-        1077.0,
-        1141.0,
-        1220.0,
-        1333.0,
-        1414.0
+        17.0,
+        34.0,
+        35.0,
+        57.0,
+        111.0,
+        147.0,
+        195.0,
+        244.0,
+        295.0,
+        345.0,
+        440.0,
+        488.0,
+        586.0,
+        664.0,
+        720.0,
+        775.0,
+        823.0,
+        881.0,
+        943.0,
+        1003.0,
+        1046.0,
+        1108.0,
+        1186.0,
+        1296.0,
+        1387.0
       ],
       "chartType": "bar",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Cumulative Pew India Reports in Catalogue",
         "subtitle": "Dated catalogue entries accumulated over time",
@@ -118942,16 +118942,16 @@
         "Q4"
       ],
       "values": [
-        283.0,
-        361.0,
-        425.0,
-        345.0
+        273.0,
+        345.0,
+        416.0,
+        353.0
       ],
       "chartType": "doughnut",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Pew India Reports by Publication Quarter",
         "subtitle": "Catalogue dates grouped by calendar quarter",
@@ -118978,19 +118978,19 @@
         "Sunday"
       ],
       "values": [
-        220.0,
-        377.0,
-        320.0,
-        401.0,
-        83.0,
-        4.0,
+        217.0,
+        369.0,
+        322.0,
+        390.0,
+        77.0,
+        3.0,
         9.0
       ],
       "chartType": "doughnut",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Pew India Reports by Publication Weekday",
         "subtitle": "Catalogue dates grouped by weekday",
@@ -119022,24 +119022,24 @@
         "Dec"
       ],
       "values": [
-        79.0,
-        86.0,
-        118.0,
-        89.0,
-        55.0,
-        217.0,
-        170.0,
-        109.0,
-        146.0,
-        104.0,
-        108.0,
-        133.0
+        74.0,
+        84.0,
+        115.0,
+        83.0,
+        52.0,
+        210.0,
+        169.0,
+        107.0,
+        140.0,
+        103.0,
+        119.0,
+        131.0
       ],
       "chartType": "bar",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Pew India Reports by Publication Month",
         "subtitle": "Catalogue dates grouped by calendar month",
@@ -119064,15 +119064,15 @@
       ],
       "values": [
         5.0,
-        245.0,
-        659.0,
-        505.0
+        239.0,
+        637.0,
+        506.0
       ],
       "chartType": "bar",
       "scope": "category",
       "source": "Pew Research Center India report catalogue (data/pew-india-reports.json)",
       "unit": "reports",
-      "note": "Counts the 1414 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
+      "note": "Counts the 1387 catalogue entries with parseable publication dates. The search-result catalogue may not include every Pew India publication.",
       "meta": {
         "title": "Pew India Reports by Publication Decade",
         "subtitle": "Catalogue entries grouped into calendar decades",
@@ -119135,20 +119135,20 @@
         2.0,
         2.0,
         2.0,
-        4.0,
+        3.0,
         5.0,
         6.0,
-        4.0,
+        3.0,
         3.0,
         4.0,
         5.0,
-        3.0,
+        2.0,
         3.0,
         3.0,
         0.0,
         3.0,
         6.0,
-        10.0,
+        9.0,
         6.0
       ],
       "chartType": "bar",
@@ -119215,7 +119215,7 @@
         7.0,
         4.0,
         7.0,
-        8.0,
+        7.0,
         7.0,
         13.0,
         22.0,
@@ -119223,16 +119223,16 @@
         5.0,
         15.0,
         8.0,
-        12.0,
-        8.0,
+        11.0,
         8.0,
         7.0,
+        6.0,
         26.0,
         9.0,
         8.0,
         13.0,
         21.0,
-        7.0
+        13.0
       ],
       "chartType": "bar",
       "scope": "category",
@@ -119296,26 +119296,26 @@
         0.0,
         2.0,
         2.0,
-        2.0,
+        1.0,
         3.0,
         5.0,
         2.0,
         2.0,
         1.0,
         2.0,
-        19.0,
+        17.0,
         4.0,
         6.0,
-        11.0,
-        7.0,
+        10.0,
+        6.0,
         10.0,
         8.0,
         4.0,
         2.0,
-        3.0,
+        2.0,
         16.0,
-        5.0,
-        7.0
+        4.0,
+        6.0
       ],
       "chartType": "bar",
       "scope": "category",
@@ -119378,27 +119378,27 @@
         11.0,
         0.0,
         10.0,
-        12.0,
+        11.0,
         16.0,
         18.0,
-        18.0,
-        22.0,
+        17.0,
+        21.0,
         15.0,
         26.0,
         24.0,
-        29.0,
         27.0,
-        23.0,
-        32.0,
+        26.0,
+        22.0,
+        30.0,
         20.0,
-        23.0,
+        21.0,
         31.0,
-        11.0,
+        10.0,
         17.0,
-        28.0,
-        31.0,
-        37.0,
-        30.0
+        27.0,
+        30.0,
+        36.0,
+        36.0
       ],
       "chartType": "bar",
       "scope": "category",
@@ -119470,18 +119470,18 @@
         1.0,
         3.0,
         7.0,
-        3.0,
+        2.0,
         2.0,
         1.0,
         5.0,
-        12.0,
+        10.0,
         2.0,
         0.0,
         2.0,
         0.0,
         3.0,
-        7.0,
-        10.0
+        6.0,
+        11.0
       ],
       "chartType": "bar",
       "scope": "category",
@@ -119638,7 +119638,7 @@
         4.0,
         6.0,
         6.0,
-        5.0,
+        4.0,
         4.0,
         4.0,
         3.0,
@@ -119647,7 +119647,7 @@
         2.0,
         2.0,
         9.0,
-        4.0
+        9.0
       ],
       "chartType": "bar",
       "scope": "category",
@@ -174473,12 +174473,12 @@
       ],
       "values": [
         5.0,
-        32.0,
-        213.0,
-        352.0,
-        307.0,
-        311.0,
-        194.0
+        30.0,
+        209.0,
+        342.0,
+        295.0,
+        305.0,
+        201.0
       ],
       "chartType": "doughnut",
       "scope": "category",
@@ -175025,6 +175025,71 @@
   ],
   "pew_reports": [
     {
+      "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+      "link": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Methodology",
+      "link": "https://www.pewresearch.org/global/2026/11/23/americans-increasingly-see-strains-in-us-germany-ties-methodology/",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "Americans Increasingly See Strains in U.S.-Germany Ties as Germans Remain Pessimistic",
+      "link": "https://www.pewresearch.org/global/2026/11/23/americans-increasingly-see-strains-in-us-germany-ties/",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "The Future of the Religiously Unaffiliated Population Around the World",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-religiously-unaffiliated-population-around-the-world/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of the Global Population of Other Religions",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-population-of-other-religions/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of the Global Muslim Population",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-muslim-population-2/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of the Global Hindu Population",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-hindu-population/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of World Religions: Population Growth Projections, 2020-2070",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of Religion in the Asia-Pacific Region",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-religion-in-the-asia-pacific-region/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "The Future of Religion in Sub-Saharan Africa",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-religion-in-sub-saharan-africa/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Q&amp;A: How Pew Research Center Projects Religious Groups\u2019 Future Growth or Decline",
+      "link": "https://www.pewresearch.org/short-reads/2026/11/18/qa-how-pew-research-center-projects-religious-groups-future-growth-or-decline/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Methodology",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Key Factors Shaping the Global Future of Religions",
+      "link": "https://www.pewresearch.org/religion/2026/11/18/key-factors-shaping-the-global-future-of-religions/",
+      "date": "2026-11-18"
+    },
+    {
       "title": "Methodology",
       "link": "https://www.pewresearch.org/race-and-ethnicity/2026/11/12/single-black-adults-methodology/",
       "date": "2026-11-12"
@@ -175165,24 +175230,9 @@
       "date": "2026-09-17"
     },
     {
-      "title": "3 ways to correct a poll\u2019s political balance: Party affiliation, past vote and voter file information",
-      "link": "https://www.pewresearch.org/methods/2026/09/16/3-ways-to-correct-a-polls-political-balance-party-affiliation-past-vote-and-voter-file-information/",
-      "date": "2026-09-16"
-    },
-    {
-      "title": "Appendix B: Coding methodology",
-      "link": "https://www.pewresearch.org/global/2026/09/15/appendix-b-coding-methodology-coexistence/",
-      "date": "2026-09-15"
-    },
-    {
       "title": "Appendix A: Survey methodology",
       "link": "https://www.pewresearch.org/global/2026/09/15/appendix-a-survey-methodology-coexistence/",
       "date": "2026-09-15"
-    },
-    {
-      "title": "6 facts about grandparents in the U.S.",
-      "link": "https://www.pewresearch.org/short-reads/2026/09/09/6-facts-about-grandparents-in-the-us/",
-      "date": "2026-09-09"
     },
     {
       "title": "Many across 37 countries view the UN favorably, but opinions have become more negative in some places",
@@ -175221,12 +175271,12 @@
     },
     {
       "title": "Methodology",
-      "link": "https://www.pewresearch.org/global/2026/07/15/methodology-balance-china/",
+      "link": "https://www.pewresearch.org/global/2026/07/15/methodology-global-views-china-2026/",
       "date": "2026-07-15"
     },
     {
       "title": "Methodology",
-      "link": "https://www.pewresearch.org/global/2026/07/15/methodology-global-views-china-2026/",
+      "link": "https://www.pewresearch.org/global/2026/07/15/methodology-balance-china/",
       "date": "2026-07-15"
     },
     {
@@ -175522,11 +175572,6 @@
     {
       "title": "Methodology",
       "link": "https://www.pewresearch.org/global/2025/09/15/methodology-democracy/",
-      "date": "2025-09-15"
-    },
-    {
-      "title": "How people in 24 countries feel about their political parties",
-      "link": "https://www.pewresearch.org/short-reads/2025/09/15/how-people-in-24-countries-feel-about-their-political-parties/",
       "date": "2025-09-15"
     },
     {
@@ -175865,11 +175910,6 @@
       "date": "2025-04-24"
     },
     {
-      "title": "2. Importance of press freedom, free speech and freedom on the internet",
-      "link": "https://www.pewresearch.org/global/2025/04/24/importance-of-press-freedom-free-speech-and-freedom-on-the-internet/",
-      "date": "2025-04-24"
-    },
-    {
       "title": "Under Pope Francis, the College of Cardinals became less European",
       "link": "https://www.pewresearch.org/short-reads/2025/04/21/under-pope-francis-the-college-of-cardinals-became-less-european/",
       "date": "2025-04-21"
@@ -175967,11 +176007,6 @@
     {
       "title": "En todo el mundo, la desigualdad econ\u00f3mica se considera un desaf\u00edo importante",
       "link": "https://www.pewresearch.org/2025/01/09/global-economic-inequality-press-release-spanish/",
-      "date": "2025-01-09"
-    },
-    {
-      "title": "Economic Inequality Seen as Major Challenge Around the World",
-      "link": "https://www.pewresearch.org/global/2025/01/09/economic-inequality-seen-as-major-challenge-around-the-world/",
       "date": "2025-01-09"
     },
     {
@@ -176235,11 +176270,6 @@
       "date": "2024-06-11"
     },
     {
-      "title": "5. How well is Biden handling international issues?",
-      "link": "https://www.pewresearch.org/global/2024/06/11/how-well-is-biden-handling-international-issues/",
-      "date": "2024-06-11"
-    },
-    {
       "title": "1. Views of the U.S.",
       "link": "https://www.pewresearch.org/global/2024/06/11/views-of-the-u-s/",
       "date": "2024-06-11"
@@ -176415,11 +176445,6 @@
       "date": "2023-12-06"
     },
     {
-      "title": "1. Connectedness to community, country and the world",
-      "link": "https://www.pewresearch.org/global/2023/12/06/connectedness-to-community-country-and-the-world/",
-      "date": "2023-12-06"
-    },
-    {
       "title": "3. Asian Americans and the \u2018model minority\u2019 stereotype",
       "link": "https://www.pewresearch.org/race-and-ethnicity/2023/11/30/asian-americans-and-the-model-minority-stereotype/",
       "date": "2023-11-30"
@@ -176512,11 +176537,6 @@
     {
       "title": "3. Indians\u2019 views of India",
       "link": "https://www.pewresearch.org/global/2023/08/29/indians-views-of-india/",
-      "date": "2023-08-29"
-    },
-    {
-      "title": "2. Indians\u2019 views of Modi and other national leaders",
-      "link": "https://www.pewresearch.org/global/2023/08/29/indians-views-of-modi-and-other-national-leaders/",
       "date": "2023-08-29"
     },
     {
@@ -177180,11 +177200,6 @@
       "date": "2021-05-14"
     },
     {
-      "title": "Key facts about Asian origin groups in the U.S.",
-      "link": "https://www.pewresearch.org/short-reads/2021/04/29/key-facts-about-asian-origin-groups-in-the-u-s/",
-      "date": "2021-04-29"
-    },
-    {
       "title": "Americans\u2019 views of Asia-Pacific nations have not changed since 2018 \u2013 with the exception of China",
       "link": "https://www.pewresearch.org/short-reads/2021/04/12/americans-views-of-asia-pacific-nations-have-not-changed-since-2018-with-the-exception-of-china/",
       "date": "2021-04-12"
@@ -177370,11 +177385,6 @@
       "date": "2020-06-30"
     },
     {
-      "title": "1. The innovations these experts predict by 2030",
-      "link": "https://www.pewresearch.org/internet/2020/06/30/innovations-these-experts-predict-by-2030/",
-      "date": "2020-06-30"
-    },
-    {
       "title": "The Global Divide on Homosexuality Persists",
       "link": "https://www.pewresearch.org/global/2020/06/25/global-divide-on-homosexuality-persists/",
       "date": "2020-06-25"
@@ -177503,11 +177513,6 @@
       "title": "Russia and Putin receive low ratings globally",
       "link": "https://www.pewresearch.org/short-reads/2020/02/07/russia-and-putin-receive-low-ratings-globally/",
       "date": "2020-02-07"
-    },
-    {
-      "title": "Among Democrats, Christians lean toward Biden, while \u2018nones\u2019 prefer Sanders",
-      "link": "https://www.pewresearch.org/short-reads/2020/01/31/among-democrats-christians-lean-toward-biden-while-nones-prefer-sanders/",
-      "date": "2020-01-31"
     },
     {
       "title": "Around the world, more see the U.S. positively than China, but little confidence in Trump or Xi",
@@ -177670,11 +177675,6 @@
       "date": "2019-07-16"
     },
     {
-      "title": "A Closer Look at How Religious Restrictions Have Risen Around the World",
-      "link": "https://www.pewresearch.org/religion/2019/07/15/a-closer-look-at-how-religious-restrictions-have-risen-around-the-world/",
-      "date": "2019-07-15"
-    },
-    {
       "title": "4. Among the 25 most populous countries, Egypt, India, Russia, Pakistan and Indonesia had the highest overall restrictions on religion in 2017",
       "link": "https://www.pewresearch.org/religion/2019/07/15/among-the-25-most-populous-countries-egypt-india-russia-pakistan-and-indonesia-had-the-highest-overall-restrictions-on-religion-in-2017/",
       "date": "2019-07-15"
@@ -177703,11 +177703,6 @@
       "title": "The countries where people are most dissatisfied with how democracy is working",
       "link": "https://www.pewresearch.org/short-reads/2019/05/31/the-countries-where-people-are-most-dissatisfied-with-how-democracy-is-working/",
       "date": "2019-05-31"
-    },
-    {
-      "title": "Key facts about U.S. immigration policies and Trump\u2019s proposed changes",
-      "link": "https://www.pewresearch.org/short-reads/2019/05/17/key-facts-about-u-s-immigration-policies-and-proposed-changes/",
-      "date": "2019-05-17"
     },
     {
       "title": "Publics in Emerging Economies Worry Social Media Sow Division, Even as They Offer New Chances for Political Engagement",
@@ -177810,11 +177805,6 @@
       "date": "2019-03-07"
     },
     {
-      "title": "3. People say the internet brings economic and educational benefits \u2013 but some are concerned about the societal impact of social media",
-      "link": "https://www.pewresearch.org/internet/2019/03/07/people-say-the-internet-brings-economic-and-educational-benefits-but-some-are-concerned-about-the-societal-impact-of-social-media/",
-      "date": "2019-03-07"
-    },
-    {
       "title": "2. Majorities say mobile phones are good for society, even amid concerns about their impact on children",
       "link": "https://www.pewresearch.org/internet/2019/03/07/majorities-say-mobile-phones-are-good-for-society-even-amid-concerns-about-their-impact-on-children/",
       "date": "2019-03-07"
@@ -177832,11 +177822,6 @@
     {
       "title": "Smartphone Ownership Is Growing Rapidly Around the World, but Not Always Equally",
       "link": "https://www.pewresearch.org/global/2019/02/05/smartphone-ownership-is-growing-rapidly-around-the-world-but-not-always-equally/",
-      "date": "2019-02-05"
-    },
-    {
-      "title": "2. In emerging economies, smartphone adoption has grown more quickly among younger generations",
-      "link": "https://www.pewresearch.org/global/2019/02/05/in-emerging-economies-smartphone-adoption-has-grown-more-quickly-among-younger-generations/",
       "date": "2019-02-05"
     },
     {
@@ -178090,11 +178075,6 @@
       "date": "2018-01-18"
     },
     {
-      "title": "Appendix B: Political categorization",
-      "link": "https://www.pewresearch.org/global/2018/01/11/political-categorization-global-media-habits/",
-      "date": "2018-01-11"
-    },
-    {
       "title": "2. Publics around the world follow national and local news more closely than international",
       "link": "https://www.pewresearch.org/global/2018/01/11/publics-around-the-world-follow-national-and-local-news-more-closely-than-international/",
       "date": "2018-01-11"
@@ -178172,11 +178152,6 @@
     {
       "title": "Globally, Broad Support for Representative and Direct Democracy",
       "link": "https://www.pewresearch.org/global/2017/10/16/globally-broad-support-for-representative-and-direct-democracy/",
-      "date": "2017-10-16"
-    },
-    {
-      "title": "Appendix: Political categorization",
-      "link": "https://www.pewresearch.org/global/2017/10/16/appendix-political-categorization-global-democracy/",
       "date": "2017-10-16"
     },
     {
@@ -178325,11 +178300,6 @@
       "date": "2017-04-27"
     },
     {
-      "title": "Religious restrictions vary significantly in the world\u2019s most populous countries",
-      "link": "https://www.pewresearch.org/short-reads/2017/04/13/religious-restrictions-vary-significantly-in-the-worlds-most-populous-countries/",
-      "date": "2017-04-13"
-    },
-    {
       "title": "Global Restrictions on Religion Rise Modestly in 2015, Reversing Downward Trend",
       "link": "https://www.pewresearch.org/religion/2017/04/11/global-restrictions-on-religion-rise-modestly-in-2015-reversing-downward-trend/",
       "date": "2017-04-11"
@@ -178382,11 +178352,6 @@
     {
       "title": "World\u2019s Muslim population more widespread than you might think",
       "link": "https://www.pewresearch.org/short-reads/2017/01/31/worlds-muslim-population-more-widespread-than-you-might-think/",
-      "date": "2017-01-31"
-    },
-    {
-      "title": "Women may never make up half of the U.S. workforce",
-      "link": "https://www.pewresearch.org/short-reads/2017/01/31/women-may-never-make-up-half-of-the-u-s-workforce/",
       "date": "2017-01-31"
     },
     {
@@ -178613,11 +178578,6 @@
       "title": "1. Number of countries with very high restrictions and hostilities went down in 2014",
       "link": "https://www.pewresearch.org/religion/2016/06/23/number-of-countries-with-very-high-restrictions-and-hostilities-went-down-in-2014/",
       "date": "2016-06-23"
-    },
-    {
-      "title": "About four-in-ten of the world\u2019s migrants live in the U.S. or Europe",
-      "link": "https://www.pewresearch.org/short-reads/2016/06/22/about-four-in-ten-of-the-worlds-migrants-live-in-the-u-s-or-europe/",
-      "date": "2016-06-22"
     },
     {
       "title": "5 facts about migration and the United Kingdom",
@@ -178970,11 +178930,6 @@
       "date": "2015-04-02"
     },
     {
-      "title": "Adherents of Folk Religions",
-      "link": "https://www.pewresearch.org/religion/2015/04/02/adherents-of-folk-religions/",
-      "date": "2015-04-02"
-    },
-    {
       "title": "7 key changes in the global religious landscape",
       "link": "https://www.pewresearch.org/short-reads/2015/04/02/7-key-changes-in-the-global-religious-landscape/",
       "date": "2015-04-02"
@@ -178988,11 +178943,6 @@
       "title": "How the U.S. compares with the rest of the world on religious restrictions",
       "link": "https://www.pewresearch.org/short-reads/2015/03/25/how-the-u-s-compares-with-the-rest-of-the-world-on-religious-restrictions/",
       "date": "2015-03-25"
-    },
-    {
-      "title": "10 facts about technology use in the emerging world",
-      "link": "https://www.pewresearch.org/short-reads/2015/03/20/10-facts-about-technology-use-emerging-world/",
-      "date": "2015-03-20"
     },
     {
       "title": "Methods in Detail",
@@ -179018,11 +178968,6 @@
       "title": "1. Communications Technology in Emerging and Developing Nations",
       "link": "https://www.pewresearch.org/global/2015/03/19/1-communications-technology-in-emerging-and-developing-nations/",
       "date": "2015-03-19"
-    },
-    {
-      "title": "Jobs situation looks brighter as employers seek to fill more positions",
-      "link": "https://www.pewresearch.org/short-reads/2015/03/11/jobs-situation-looks-brighter-as-employers-seek-to-fill-more-positions/",
-      "date": "2015-03-11"
     },
     {
       "title": "Asian youth feel happy and helpless",
@@ -179123,11 +179068,6 @@
       "title": "Chapter 2: Birthplaces of U.S. Unauthorized Immigrants",
       "link": "https://www.pewresearch.org/race-and-ethnicity/2014/11/18/chapter-2-birthplaces-of-u-s-unauthorized-immigrants/",
       "date": "2014-11-18"
-    },
-    {
-      "title": "Indians Are Now More Supportive of Trade and Foreign Investment",
-      "link": "https://www.pewresearch.org/global/2014/11/15/indians-are-now-more-supportive-of-trade-and-foreign-investment/",
-      "date": "2014-11-15"
     },
     {
       "title": "Methods in Detail",
@@ -179295,19 +179235,9 @@
       "date": "2014-06-11"
     },
     {
-      "title": "Survey Research and International Affairs",
-      "link": "https://www.pewresearch.org/global/2014/05/30/survey-research-and-international-affairs/",
-      "date": "2014-05-30"
-    },
-    {
       "title": "Chart of the Week: What top tech execs have in common besides money",
       "link": "https://www.pewresearch.org/short-reads/2014/05/30/chart-of-the-week-what-top-tech-execs-have-in-common-besides-money/",
       "date": "2014-05-30"
-    },
-    {
-      "title": "Midterm Election Indicators Daunting for Democrats",
-      "link": "https://www.pewresearch.org/politics/2014/05/05/midterm-election-indicators-daunting-for-democrats/",
-      "date": "2014-05-05"
     },
     {
       "title": "Politics in India: Still a Man\u2019s Game",
@@ -179323,11 +179253,6 @@
       "title": "Indians See Rape as a Major National Problem",
       "link": "https://www.pewresearch.org/global/2014/04/22/indians-see-rape-as-major-national-problem/",
       "date": "2014-04-22"
-    },
-    {
-      "title": "Turnout High as Indians Vote for Change",
-      "link": "https://www.pewresearch.org/global/2014/04/18/turnout-high-as-indians-vote-for-change/",
-      "date": "2014-04-18"
     },
     {
       "title": "Data Feed: Google\u2019s campaign donations, tax day facts, world military spending",
@@ -179502,11 +179427,6 @@
     {
       "title": "India\u2019s Opposition BJP Will Storm the Next Election",
       "link": "https://www.pewresearch.org/global/2014/02/27/indias-opposition-bjp-will-storm-the-next-election/",
-      "date": "2014-02-27"
-    },
-    {
-      "title": "Indians\u2019 support for Modi, BJP shows an itch for change",
-      "link": "https://www.pewresearch.org/short-reads/2014/02/27/indians-support-for-modi-bjp-shows-an-itch-for-change/",
       "date": "2014-02-27"
     },
     {
@@ -179698,11 +179618,6 @@
       "title": "The falling price of a smartphone",
       "link": "https://www.pewresearch.org/short-reads/2013/09/10/the-average-selling-price-of-a-smartphone/",
       "date": "2013-09-10"
-    },
-    {
-      "title": "Chart of the Week: Big drop in birth rate may be leveling off",
-      "link": "https://www.pewresearch.org/short-reads/2013/09/06/chart-of-the-week-big-drop-in-birth-rate-may-be-levelling-off/",
-      "date": "2013-09-06"
     },
     {
       "title": "Global Opinion of Russia Mixed",
@@ -179968,11 +179883,6 @@
       "title": "Majorities in India and Pakistan want better ties",
       "link": "https://www.pewresearch.org/global/2012/09/12/majorities-in-india-and-pakistan-want-better-ties/",
       "date": "2012-09-12"
-    },
-    {
-      "title": "Survey: Indians disappointed with economy, gov\u2019t",
-      "link": "https://www.pewresearch.org/global/2012/09/10/survey-indians-disappointed-with-economy-govt/",
-      "date": "2012-09-10"
     },
     {
       "title": "Survey Methods",
@@ -180320,11 +180230,6 @@
       "date": "2012-02-13"
     },
     {
-      "title": "Social Networking Popular Worldwide, with Israel in the Lead",
-      "link": "https://www.pewresearch.org/short-reads/2012/01/17/social-networking-popular-worldwide-with-israel-in-the-lead/",
-      "date": "2012-01-17"
-    },
-    {
       "title": "Social Media Users Focus on Ron Paul",
       "link": "https://www.pewresearch.org/journalism/2012/01/12/social-media-users-focus-ron-paul/",
       "date": "2012-01-12"
@@ -180655,11 +180560,6 @@
       "date": "2010-11-02"
     },
     {
-      "title": "Most Indians Want Better Relations with Pakistan",
-      "link": "https://www.pewresearch.org/short-reads/2010/11/02/most-indians-want-better-relations-with-pakistan/",
-      "date": "2010-11-02"
-    },
-    {
       "title": "Obama, U.S., popular in India: Poll",
       "link": "https://www.pewresearch.org/global/2010/10/21/obama-u-s-popular-in-india-poll/",
       "date": "2010-10-21"
@@ -180775,11 +180675,6 @@
       "date": "2010-06-17"
     },
     {
-      "title": "Chapter 6. Opinions About European Leaders and Nations",
-      "link": "https://www.pewresearch.org/global/2010/06/17/chapter-6-opinions-about-european-leaders-and-nations/",
-      "date": "2010-06-17"
-    },
-    {
       "title": "Chapter 5. Views of China",
       "link": "https://www.pewresearch.org/global/2010/06/17/chapter-5-views-of-china/",
       "date": "2010-06-17"
@@ -180877,11 +180772,6 @@
     {
       "title": "Global Restrictions on Religion",
       "link": "https://www.pewresearch.org/religion/2009/12/17/global-restrictions-on-religion/",
-      "date": "2009-12-17"
-    },
-    {
-      "title": "Event Transcript: Global Restrictions on Religion",
-      "link": "https://www.pewresearch.org/religion/2009/12/17/global-restrictions-on-religion-roundtable-event/",
       "date": "2009-12-17"
     },
     {
@@ -181475,11 +181365,6 @@
       "date": "2007-06-27"
     },
     {
-      "title": "Chapter 4. Views of Iran, Its Leader, and the Nuclear Question",
-      "link": "https://www.pewresearch.org/global/2007/06/27/chapter-4-views-of-iran-its-leader-and-the-nuclear-question/",
-      "date": "2007-06-27"
-    },
-    {
       "title": "Chapter 3. Views of China and Its Increasing Influence",
       "link": "https://www.pewresearch.org/global/2007/06/27/chapter-3-views-of-china-and-its-increasing-influence/",
       "date": "2007-06-27"
@@ -181645,11 +181530,6 @@
       "date": "2006-08-24"
     },
     {
-      "title": "\u201cRemedy\u201d Ads May be Hazardous to Your Health",
-      "link": "https://www.pewresearch.org/2006/08/23/remedy-ads-may-be-hazardous-to-your-health/",
-      "date": "2006-08-23"
-    },
-    {
       "title": "What\u2019s Next for the Ethnic Media?",
       "link": "https://www.pewresearch.org/journalism/2006/08/21/whats-next-for-the-ethnic-media/",
       "date": "2006-08-21"
@@ -181671,12 +181551,12 @@
     },
     {
       "title": "G8 Summiteers Inspire Little Confidence Around the Globe",
-      "link": "https://www.pewresearch.org/global/2006/07/13/g8-summiteers-inspire-little-confidence-around-the-globe-2/",
+      "link": "https://www.pewresearch.org/global/2006/07/13/g8-summiteers-inspire-little-confidence-around-the-globe/",
       "date": "2006-07-13"
     },
     {
       "title": "G8 Summiteers Inspire Little Confidence Around the Globe",
-      "link": "https://www.pewresearch.org/global/2006/07/13/g8-summiteers-inspire-little-confidence-around-the-globe/",
+      "link": "https://www.pewresearch.org/global/2006/07/13/g8-summiteers-inspire-little-confidence-around-the-globe-2/",
       "date": "2006-07-13"
     },
     {
@@ -181737,11 +181617,6 @@
     {
       "title": "I. America\u2019s Image and U.S. Foreign Policy",
       "link": "https://www.pewresearch.org/global/2006/06/13/i-americas-image-and-u-s-foreign-policy/",
-      "date": "2006-06-13"
-    },
-    {
-      "title": "America\u2019s Image Slips, But Allies Share U.S. Concerns Over Iran, Hamas",
-      "link": "https://www.pewresearch.org/global/2006/06/13/americas-image-slips-but-allies-share-us-concerns-over-iran-hamas/",
       "date": "2006-06-13"
     },
     {
@@ -181985,11 +181860,6 @@
       "date": "2003-06-03"
     },
     {
-      "title": "Quality and the Bottom Line",
-      "link": "https://www.pewresearch.org/journalism/2003/04/09/quality-and-the-bottom-line/",
-      "date": "2003-04-09"
-    },
-    {
       "title": "Bush Targets Top Global Problem \u2013 AIDS",
       "link": "https://www.pewresearch.org/politics/2003/01/31/bush-targets-top-global-problem-aids-2/",
       "date": "2003-01-31"
@@ -182023,11 +181893,6 @@
       "title": "Chapter 1. Global Publics View Their Lives",
       "link": "https://www.pewresearch.org/global/2002/12/04/chapter-1-global-publics-view-their-lives/",
       "date": "2002-12-04"
-    },
-    {
-      "title": "Other Important Findings and Analysis",
-      "link": "https://www.pewresearch.org/politics/2002/06/27/other-important-findings-and-analysis-2/",
-      "date": "2002-06-27"
     },
     {
       "title": "The Face of Evening News",
