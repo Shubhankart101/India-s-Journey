@@ -218,7 +218,7 @@ class LlmClientTests(TestCase):
             result = llm.chat([{'role': 'user', 'content': 'hi'}], tools=tools.TOOL_SPECS)
         request = opened.call_args.args[0]
         self.assertEqual(request.get_header('Api-key'), 'test-key')
-        self.assertIn('/deployments/gpt-4o-mini/chat/completions', request.full_url)
+        self.assertIn('/deployments/gpt-4.1-mini/chat/completions', request.full_url)
         self.assertEqual(json.loads(request.data)['tool_choice'], 'auto')
         self.assertEqual((result['prompt_tokens'], result['completion_tokens']), (11, 3))
         self.assertEqual(result['message']['content'], 'hello')

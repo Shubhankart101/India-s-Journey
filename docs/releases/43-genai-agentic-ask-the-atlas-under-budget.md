@@ -14,7 +14,7 @@ The AI in release 42 was embedding search plus fixed statistical text; it used n
 ## 2. What's New
 
 ### A. "Ask the Atlas" agent
-- `POST /api/ai/ask/` runs a bounded loop (4 model calls at most) against Azure OpenAI `gpt-4o-mini`.
+- `POST /api/ai/ask/` runs a bounded loop (4 model calls at most) against Azure OpenAI `gpt-4.1-mini`.
 - The model reaches data only through four read-only tools: `search_indicators`, `get_series`, `series_stats` and `correlate`. Figures in an answer come from these tools, not from the model.
 - Each answer includes the cited indicators with their publishers and the list of tools that were called.
 - `GET /api/ai/status/` reports whether the feature is enabled and how many questions the user has left today.
@@ -33,9 +33,10 @@ The AI in release 42 was embedding search plus fixed statistical text; it used n
 - The feature is off until an Azure OpenAI endpoint and key are configured.
 
 ### D. Terraform
-- The Azure OpenAI deployment changes from `text-embedding-3-small` to `gpt-4o-mini` with a throughput cap (`azure_openai_capacity_k_tpm`, default 10 thousand tokens per minute).
+- The Azure OpenAI deployment changes from `text-embedding-3-small` to `gpt-4.1-mini` with a throughput cap (`azure_openai_capacity_k_tpm`, default 10 thousand tokens per minute).
 - New variables: `ai_monthly_budget_inr`, `ai_user_daily_limit`. `terraform plan` fails if the AI cap would leave less than Rs 4,000 of the Rs 12,500 ceiling for hosting.
 - Applying this change recreates the OpenAI deployment.
+- The first choice, `gpt-4o-mini`, is deprecated and Azure refused to deploy it. `gpt-4.1-mini` has no regional Standard quota on this subscription, so it is deployed with the `GlobalStandard` SKU (Azure may process prompts in any region). Token prices in settings are updated to match: Rs 36 in and Rs 144 out per 1M tokens, so Rs 500 covers about 540 worst-case questions.
 
 ### E. Removed
 - `/api/ai/search/`, `/api/ai/recommend/`, `/api/ai/insights/` and `/api/ai/compare-insights/`.

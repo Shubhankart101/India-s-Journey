@@ -117,7 +117,7 @@ variable "external_redis_url" {
 
 variable "enable_azure_openai" {
   type        = bool
-  description = "Provision an Azure OpenAI account with a gpt-4o-mini chat deployment for Ask the Atlas. Default false (the feature stays disabled and costs nothing)."
+  description = "Provision an Azure OpenAI account with a gpt-4.1-mini chat deployment for Ask the Atlas. Default false (the feature stays disabled and costs nothing)."
   default     = false
 }
 

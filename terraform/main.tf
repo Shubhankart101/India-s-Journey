@@ -52,7 +52,7 @@ locals {
   effective_openai_deployment = (
     var.enable_azure_openai && length(module.azure_openai) > 0
     ? module.azure_openai[0].deployment_name
-    : "gpt-4o-mini"
+    : "gpt-4.1-mini"
   )
 
   effective_storage_connection_string = (
@@ -123,7 +123,7 @@ module "azure_openai" {
   name                = "oai-${var.app_name_prefix}-${random_string.app_suffix.result}"
   resource_group_name = module.resource_group.name
   location            = var.azure_openai_location
-  deployment_name     = "gpt-4o-mini"
+  deployment_name     = "gpt-4.1-mini"
   capacity_k_tpm      = var.azure_openai_capacity_k_tpm
   tags                = local.common_tags
 }

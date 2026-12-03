@@ -23,7 +23,7 @@ flowchart LR
   UI -->|POST /api/ai/ask/| G{Spend guards}
   G -->|refused| E[429 or 503 with a reason]
   G -->|allowed| A[Agent loop, at most 4 steps]
-  A <-->|chat + tool calls| M[Azure OpenAI gpt-4o-mini]
+  A <-->|chat + tool calls| M[Azure OpenAI gpt-4.1-mini]
   A -->|search_indicators, get_series, series_stats, correlate| D[(Catalogue database)]
   A --> R[Answer + cited indicators + tool trace]
   G -.->|records tokens and cost| L[(AiUsage table)]
@@ -64,7 +64,7 @@ The monthly ceiling stays at Rs 12,500 (`monthly_budget_inr`, enforced by the Az
 
 With everything enabled that is about Rs 3,700 against the Rs 12,500 ceiling. `terraform plan` fails if `ai_monthly_budget_inr` is set above `monthly_budget_inr - 4000`.
 
-Cost per question is estimated from `gpt-4o-mini` list prices ($0.15 in, $0.60 out per 1M tokens, taken as Rs 13.5 and Rs 54 per 1M). A typical three-step question is about Rs 0.13 and the worst case at four steps is about Rs 0.35, so Rs 500 covers roughly 1,400 worst-case or 3,800 typical questions per month. These are estimates, not measurements. Check real spend under **AI usage** in the Django admin and adjust `AI_INPUT_INR_PER_1M` and `AI_OUTPUT_INR_PER_1M` if prices or the exchange rate change.
+Cost per question is estimated from `gpt-4.1-mini` list prices ($0.40 in, $1.60 out per 1M tokens, taken as Rs 36 and Rs 144 per 1M). A typical three-step question is about Rs 0.35 and the worst case at four steps is about Rs 0.93, so Rs 500 covers roughly 540 worst-case or 1,400 typical questions per month. `gpt-4o-mini` was the first choice, but Azure now rejects new deployments of it as deprecated. It is deployed with the `GlobalStandard` SKU because the subscription has no regional Standard quota for it, which means Azure may process prompts in any region (questions and indicator data only, no personal data). These are estimates, not measurements. Check real spend under **AI usage** in the Django admin and adjust `AI_INPUT_INR_PER_1M` and `AI_OUTPUT_INR_PER_1M` if prices or the exchange rate change.
 
 Spend is limited in layers, all enforced on the server before a model call:
 
@@ -84,7 +84,7 @@ Limitation: the cap is checked before each call, so concurrent requests can over
 | Setting | Default | Purpose |
 | --- | --- | --- |
 | `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY` | empty | Enables the feature |
-| `AZURE_OPENAI_CHAT_DEPLOYMENT` | `gpt-4o-mini` | Deployment name |
+| `AZURE_OPENAI_CHAT_DEPLOYMENT` | `gpt-4.1-mini` | Deployment name |
 | `AI_MONTHLY_BUDGET_INR` | 500 | Hard monthly cap |
 | `AI_USER_DAILY_LIMIT` | 15 | Questions per user per day |
 | `AI_MAX_STEPS` | 4 | Model calls per question |

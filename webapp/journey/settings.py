@@ -316,7 +316,7 @@ LOGGING = {
 # GenAI "Ask the Atlas" agent (Azure OpenAI chat). Disabled until the endpoint and key are set.
 AZURE_OPENAI_ENDPOINT = os.environ.get('AZURE_OPENAI_ENDPOINT', '').strip()
 AZURE_OPENAI_API_KEY = os.environ.get('AZURE_OPENAI_API_KEY', '').strip()
-AZURE_OPENAI_CHAT_DEPLOYMENT = os.environ.get('AZURE_OPENAI_CHAT_DEPLOYMENT', 'gpt-4o-mini').strip()
+AZURE_OPENAI_CHAT_DEPLOYMENT = os.environ.get('AZURE_OPENAI_CHAT_DEPLOYMENT', 'gpt-4.1-mini').strip()
 AZURE_OPENAI_API_VERSION = os.environ.get('AZURE_OPENAI_API_VERSION', '2024-06-01').strip()
 # Spend guards, enforced server-side before every model call.
 AI_MONTHLY_BUDGET_INR = float(os.environ.get('AI_MONTHLY_BUDGET_INR', 500))
@@ -325,6 +325,6 @@ AI_MAX_STEPS = int(os.environ.get('AI_MAX_STEPS', 4))
 AI_MAX_OUTPUT_TOKENS = int(os.environ.get('AI_MAX_OUTPUT_TOKENS', 600))
 AI_QUESTION_MAX_CHARS = int(os.environ.get('AI_QUESTION_MAX_CHARS', 400))
 AI_CACHE_SECONDS = int(os.environ.get('AI_CACHE_SECONDS', 86400))
-# gpt-4o-mini list price: $0.15 in / $0.60 out per 1M tokens at about Rs 90 per dollar.
-AI_INPUT_INR_PER_1M = float(os.environ.get('AI_INPUT_INR_PER_1M', 13.5))
-AI_OUTPUT_INR_PER_1M = float(os.environ.get('AI_OUTPUT_INR_PER_1M', 54))
+# gpt-4.1-mini list price: $0.40 in / $1.60 out per 1M tokens at about Rs 90 per dollar.
+AI_INPUT_INR_PER_1M = float(os.environ.get('AI_INPUT_INR_PER_1M', 36))
+AI_OUTPUT_INR_PER_1M = float(os.environ.get('AI_OUTPUT_INR_PER_1M', 144))

@@ -16,13 +16,14 @@ resource "azurerm_cognitive_deployment" "chat" {
 
   model {
     format  = "OpenAI"
-    name    = "gpt-4o-mini"
-    version = "2024-07-18"
+    name    = "gpt-4.1-mini"
+    version = "2025-04-14"
   }
 
   # Hard throughput ceiling (thousands of tokens per minute) so a traffic spike cannot run up the bill.
+  # GlobalStandard because this subscription has no regional Standard quota for gpt-4.1-mini.
   scale {
-    type     = "Standard"
+    type     = "GlobalStandard"
     capacity = var.capacity_k_tpm
   }
 }

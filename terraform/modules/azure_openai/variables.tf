@@ -17,7 +17,7 @@ variable "location" {
 variable "deployment_name" {
   type        = string
   description = "Deployment name for the chat model."
-  default     = "gpt-4o-mini"
+  default     = "gpt-4.1-mini"
 }
 
 variable "capacity_k_tpm" {
