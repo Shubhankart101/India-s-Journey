@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-15T11:44:53+00:00",
+  "generated_at_utc": "2026-12-03T03:23:32+00:00",
   "series": {
     "gst": {
       "labels": [
@@ -2403,7 +2403,7 @@
       "source": "Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition"
     },
     "wpi": {
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     "fiscal_deficit": {
       "labels": [
