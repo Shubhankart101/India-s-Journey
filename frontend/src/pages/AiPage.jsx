@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { api, STATIC_MODE } from '../api.js';
 import { WEB_APP_URL } from '../config.js';
 import { useAsync, useDocumentTitle } from '../hooks.js';
-import { AiAnswer, aiErrorMessage } from '../components/AiAnswer.jsx';
+import { AiAnswer, AiError } from '../components/AiAnswer.jsx';
 import { Loading } from '../components/States.jsx';
 import '../components/AiAnswer.css';
 
@@ -89,7 +89,7 @@ export default function AiPage() {
           </ul>
         )}
 
-        {state.phase === 'error' && <p role="alert" className="ai-error">{aiErrorMessage(state.error)}</p>}
+        {state.phase === 'error' && <AiError error={state.error} />}
         {state.phase === 'done' && <AiAnswer result={state.result} />}
       </section>
     </>

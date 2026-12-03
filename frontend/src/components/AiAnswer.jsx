@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, STATIC_MODE } from '../api.js';
 import { WEB_APP_URL } from '../config.js';
@@ -76,9 +76,36 @@ export function AiAnswer({ result }) {
   );
 }
 
-export function aiErrorMessage(error) {
-  if (error?.status === 401 || error?.status === 403) return 'Your session has expired. Sign in again to use AI answers.';
-  return error?.message || 'Something went wrong. Try again.';
+const PROVIDERS = [
+  { id: 'google', name: 'Google' },
+  { id: 'microsoft', name: 'Microsoft' },
+];
+
+// The site's own sign-in is browser-only, so AI calls need a real server session from Google or Microsoft.
+export function AiError({ error }) {
+  const needsSignIn = error?.status === 401 || error?.status === 403;
+  const [token, setToken] = useState(() => api.csrfToken());
+  useEffect(() => {
+    if (needsSignIn && !token) api.csrf().then(() => setToken(api.csrfToken()));
+  }, [needsSignIn, token]);
+  if (!needsSignIn) {
+    return <p role="alert" className="ai-error">{error?.message || 'Something went wrong. Try again.'}</p>;
+  }
+  const next = typeof window === 'undefined' ? '/ai' : window.location.pathname + window.location.search;
+  return (
+    <div role="alert" className="ai-error">
+      <p>Ask the Atlas needs a verified sign-in so usage can be limited per person. Sign in with your Google or Microsoft account to continue.</p>
+      <div className="ai-signin">
+        {PROVIDERS.map(provider => (
+          <form key={provider.id} method="post" action={`/accounts/${provider.id}/login/`}>
+            <input type="hidden" name="csrfmiddlewaretoken" value={token} />
+            <input type="hidden" name="next" value={next} />
+            <button type="submit" className="btn btn-ghost">Continue with {provider.name}</button>
+          </form>
+        ))}
+      </div>
+    </div>
+  );
 }
 
 export function AiAskButton({ question, keys, label = 'Explain with AI' }) {
@@ -99,7 +126,7 @@ export function AiAskButton({ question, keys, label = 'Explain with AI' }) {
       <button type="button" className="btn btn-ghost" onClick={run} disabled={state.phase === 'loading'}>
         <span aria-hidden="true">✨ </span>{state.phase === 'loading' ? 'Thinking…' : label}
       </button>
-      {state.phase === 'error' && <p role="alert" className="ai-error">{aiErrorMessage(state.error)}</p>}
+      {state.phase === 'error' && <AiError error={state.error} />}
       {state.phase === 'done' && <AiAnswer result={state.result} />}
     </div>
   );

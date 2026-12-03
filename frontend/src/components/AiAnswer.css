@@ -8,6 +8,9 @@
 .ai-steps summary { cursor: pointer; color: var(--muted); }
 .ai-steps code { overflow-wrap: anywhere; }
 .ai-error { margin: 10px 0 0; color: var(--danger, #ff453a); }
+.ai-error p { margin: 0 0 10px; }
+.ai-signin { display: flex; flex-wrap: wrap; gap: 10px; }
+.ai-signin form { margin: 0; }
 
 .ai-page-form { display: grid; gap: 10px; margin-top: 18px; }
 .ai-page-form textarea { width: 100%; min-height: 96px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; resize: vertical; }
