@@ -116,6 +116,24 @@ class SavedChart(models.Model):
         return f'{self.user} saved {self.indicator.key}'
 
 
+class AiUsage(models.Model):
+    """One row per "Ask the Atlas" request; the monthly and daily spend guards sum these."""
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, related_name='ai_usage', on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    steps = models.PositiveSmallIntegerField(default=0)
+    prompt_tokens = models.PositiveIntegerField(default=0)
+    completion_tokens = models.PositiveIntegerField(default=0)
+    cost_inr = models.FloatField(default=0)
+
+    class Meta:
+        ordering = ['-created_at']
+        verbose_name_plural = 'AI usage'
+
+    def __str__(self):
+        return f'{self.user} {self.created_at:%Y-%m-%d %H:%M} Rs {self.cost_inr:.3f}'
+
+
 class DataRefresh(models.Model):
     STATUS_CHOICES = [('running', 'Running'), ('success', 'Success'), ('failed', 'Failed')]
 

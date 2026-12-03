@@ -1,5 +1,4 @@
-"""AI and Semantic Search Module for India's Journey.
+"""GenAI "Ask the Atlas": a bounded tool-using agent over the indicator catalogue.
 
-Designed for Azure App Service (containerized B1 Linux) with Azure OpenAI / Gemini
-and zero-dependency offline fallbacks.
+Every model call is gated by `budget`, so total spend cannot exceed AI_MONTHLY_BUDGET_INR.
 """

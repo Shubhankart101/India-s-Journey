@@ -77,7 +77,7 @@ The scheduled [Monthly Data Refresh](../.github/workflows/data-refresh.yml) work
 | [Infrastructure & Renewable Energy Update](../.github/workflows/infrastructure-energy-update.yml) | `30 3 1,15 * *` | Solar, wind and highway expansion updates bi-monthly | `data/infrastructure_energy_snapshot.json` |
 | [Digital Public Infrastructure & Payments Update](../.github/workflows/dpi-payments-update.yml) | `45 3 2 * *` | Monthly NPCI UPI, FASTag, and RBI-DPI index updates | `data/dpi_payments_snapshot.json` |
 | [Market & Commodity Benchmark Update](../.github/workflows/market-indices-update.yml) | `15 2 * * 1-5` | SENSEX, Nifty, crude oil, and USD/INR exchange rates updated weekdays | `data/market_indices_snapshot.json` |
-| [Azure Storage Dataset Sync](../.github/workflows/azure-data-sync.yml) | `0 5 * * 0` | Syncs all catalog data snapshots and AI vector embeddings to Azure Blob Storage under budget | Azure Blob Container `datasets/` |
+| [Azure Storage Dataset Sync](../.github/workflows/azure-data-sync.yml) | `0 5 * * 0` | Syncs all catalog data snapshots to Azure Blob Storage under budget | Azure Blob Container `datasets/` |
 
 Every workflow that changes chart data also runs `node scripts/export_catalog.mjs` and commits `data/catalog.json`. The Django container imports that catalogue when it starts (`manage.py import_catalog`), so the web app shows the same data as the static site after its next deploy.
 

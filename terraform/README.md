@@ -7,6 +7,7 @@ This directory contains the production-ready Terraform Infrastructure-as-Code fo
 - **Monthly Cost**: **~₹1,100 / month (~$13 USD)**
 - **Monthly Budget**: **₹12,500 / month** (Leaves > ₹11,400 / month in savings)
 - **Built-in Budget Alert**: Automatically alerts your email when spend hits 80% (₹10,000) and 100% (₹12,500).
+- **Optional AI (`enable_azure_openai`)**: a `gpt-4o-mini` deployment for Ask the Atlas. The app caps its spend at `ai_monthly_budget_inr` (default ₹500), and `terraform plan` fails if that cap leaves less than ₹4,000 of the ceiling for hosting. See [docs/AI-ROADMAP.md](../docs/AI-ROADMAP.md).
 
 ---
 

@@ -20,7 +20,6 @@ logger = logging.getLogger("azure_storage_sync")
 
 CORE_DATASETS = [
     "data/catalog.json",
-    "data/catalog_embeddings.json",
     "data/infrastructure_energy_snapshot.json",
     "data/dpi_payments_snapshot.json",
     "data/market_indices_snapshot.json",

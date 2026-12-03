@@ -16,8 +16,14 @@ variable "location" {
 
 variable "deployment_name" {
   type        = string
-  description = "Deployment name for the embedding model."
-  default     = "text-embedding-3-small"
+  description = "Deployment name for the chat model."
+  default     = "gpt-4o-mini"
+}
+
+variable "capacity_k_tpm" {
+  type        = number
+  description = "Throughput cap in thousands of tokens per minute."
+  default     = 10
 }
 
 variable "tags" {

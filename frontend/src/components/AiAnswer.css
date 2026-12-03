@@ -1,0 +1,17 @@
+.ai-panel { margin-top: 20px; }
+.ai-answer { margin-top: 14px; padding: 18px 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent, #2997ff); border-radius: 12px; background: var(--surface); }
+.ai-answer p { margin: 0 0 10px; line-height: 1.6; }
+.ai-answer ul, .ai-answer ol { margin: 0 0 10px; padding-left: 20px; line-height: 1.6; }
+.ai-sources h4 { margin: 14px 0 6px; font-size: 0.86rem; color: var(--muted); }
+.ai-sources ul { margin: 0; }
+.ai-steps { margin: 10px 0; font-size: 0.86rem; }
+.ai-steps summary { cursor: pointer; color: var(--muted); }
+.ai-steps code { overflow-wrap: anywhere; }
+.ai-error { margin: 10px 0 0; color: var(--danger, #ff453a); }
+
+.ai-page-form { display: grid; gap: 10px; margin-top: 18px; }
+.ai-page-form textarea { width: 100%; min-height: 96px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; resize: vertical; }
+.ai-page-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.ai-page-count { margin-left: auto; }
+.ai-prompts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding: 0; list-style: none; }
+.ai-notice { margin-top: 18px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }

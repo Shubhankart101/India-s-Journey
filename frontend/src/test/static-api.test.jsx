@@ -54,14 +54,10 @@ describe('static API mode', () => {
     await expect(api.articles({ kind: 'pew', q: 'weekly', page_size: 1 }))
       .resolves.toMatchObject({ count: 1, results: [{ title: 'Weekly report', published_at: '2026-11-02T12:05:30Z', is_featured: false }] });
 
-    // Test static AI capabilities
-    await expect(api.aiInsights('gdp_growth'))
-      .resolves.toMatchObject({ key: 'gdp_growth', takeaways: expect.any(Array) });
-    await expect(api.aiRecommend('gdp_growth'))
-      .resolves.toMatchObject({ key: 'gdp_growth', count: 1, recommendations: [{ key: 'cpi_inflation' }] });
-    await expect(api.aiSearch('GDP'))
-      .resolves.toMatchObject({ query: 'gdp', results: [{ key: 'gdp_growth' }] });
-    await expect(api.aiCompareInsights(['gdp_growth', 'cpi_inflation']))
-      .resolves.toMatchObject({ count: 2, takeaways: expect.any(Array) });
+    // GenAI needs the web app: the static mirror reports it as unavailable and never calls the network for it.
+    const fetchedBefore = globalThis.fetch.mock.calls.length;
+    await expect(api.aiStatus()).resolves.toMatchObject({ enabled: false });
+    await expect(api.aiAsk('What changed?')).rejects.toMatchObject({ status: 503 });
+    expect(globalThis.fetch.mock.calls.length).toBe(fetchedBefore);
   });
 });

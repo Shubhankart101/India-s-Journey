@@ -10,17 +10,19 @@ resource "azurerm_cognitive_account" "openai" {
   tags = var.tags
 }
 
-resource "azurerm_cognitive_deployment" "embedding" {
+resource "azurerm_cognitive_deployment" "chat" {
   name                 = var.deployment_name
   cognitive_account_id = azurerm_cognitive_account.openai.id
 
   model {
     format  = "OpenAI"
-    name    = "text-embedding-3-small"
-    version = "1"
+    name    = "gpt-4o-mini"
+    version = "2024-07-18"
   }
 
+  # Hard throughput ceiling (thousands of tokens per minute) so a traffic spike cannot run up the bill.
   scale {
-    type = "Standard"
+    type     = "Standard"
+    capacity = var.capacity_k_tpm
   }
 }

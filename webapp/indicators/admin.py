@@ -1,6 +1,13 @@
 from django.contrib import admin
 
-from .models import Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
+from .models import AiUsage, Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
+
+
+@admin.register(AiUsage)
+class AiUsageAdmin(admin.ModelAdmin):
+    list_display = ['created_at', 'user', 'steps', 'prompt_tokens', 'completion_tokens', 'cost_inr']
+    list_filter = ['created_at']
+    readonly_fields = [field.name for field in AiUsage._meta.fields]
 
 
 class SubgroupInline(admin.TabularInline):

@@ -117,8 +117,31 @@ variable "external_redis_url" {
 
 variable "enable_azure_openai" {
   type        = bool
-  description = "Provision an Azure OpenAI Cognitive Account with text-embedding-3-small deployment. Default false (uses zero-cost in-memory vectorizer)."
+  description = "Provision an Azure OpenAI account with a gpt-4o-mini chat deployment for Ask the Atlas. Default false (the feature stays disabled and costs nothing)."
   default     = false
+}
+
+variable "azure_openai_capacity_k_tpm" {
+  type        = number
+  description = "Throughput cap for the chat deployment, in thousands of tokens per minute."
+  default     = 10
+}
+
+variable "ai_monthly_budget_inr" {
+  type        = number
+  description = "Hard monthly spend cap for Ask the Atlas in INR, enforced by the app before every model call."
+  default     = 500
+
+  validation {
+    condition     = var.ai_monthly_budget_inr > 0
+    error_message = "ai_monthly_budget_inr must be greater than zero."
+  }
+}
+
+variable "ai_user_daily_limit" {
+  type        = number
+  description = "Maximum Ask the Atlas questions per signed-in user per rolling 24 hours."
+  default     = 15
 }
 
 variable "azure_openai_location" {

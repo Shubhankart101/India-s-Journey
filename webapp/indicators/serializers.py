@@ -129,6 +129,39 @@ class CompareSerializer(serializers.Serializer):
     missing = serializers.ListField(child=serializers.CharField())
 
 
+class AiAskSerializer(serializers.Serializer):
+    question = serializers.CharField(max_length=2000, trim_whitespace=True)
+    keys = serializers.ListField(child=serializers.SlugField(max_length=160), required=False, max_length=4)
+
+    def validate_question(self, value):
+        from django.conf import settings
+        if len(value) > settings.AI_QUESTION_MAX_CHARS:
+            raise serializers.ValidationError(f'Keep questions under {settings.AI_QUESTION_MAX_CHARS} characters.')
+        return value
+
+
+class AiCitationSerializer(serializers.Serializer):
+    key = serializers.CharField()
+    title = serializers.CharField()
+    source = serializers.CharField(allow_blank=True)
+    source_url = serializers.CharField(allow_blank=True)
+
+
+class AiAnswerSerializer(serializers.Serializer):
+    answer = serializers.CharField()
+    citations = AiCitationSerializer(many=True)
+    steps = serializers.ListField(child=serializers.DictField(), help_text='Tools the agent called, in order.')
+    cached = serializers.BooleanField()
+    remaining_today = serializers.IntegerField()
+
+
+class AiStatusSerializer(serializers.Serializer):
+    enabled = serializers.BooleanField()
+    available = serializers.BooleanField(help_text='False when the monthly budget is used up.')
+    daily_limit = serializers.IntegerField()
+    remaining_today = serializers.IntegerField(allow_null=True)
+
+
 class StatsSerializer(serializers.Serializer):
     indicators = serializers.IntegerField()
     live_indicators = serializers.IntegerField()

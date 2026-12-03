@@ -313,11 +313,18 @@ LOGGING = {
     'root': {'handlers': ['console'], 'level': os.environ.get('DJANGO_LOG_LEVEL', 'INFO')},
 }
 
-# AI & Semantic Search Configuration (Azure OpenAI / Gemini / Fallback)
+# GenAI "Ask the Atlas" agent (Azure OpenAI chat). Disabled until the endpoint and key are set.
 AZURE_OPENAI_ENDPOINT = os.environ.get('AZURE_OPENAI_ENDPOINT', '').strip()
 AZURE_OPENAI_API_KEY = os.environ.get('AZURE_OPENAI_API_KEY', '').strip()
-AZURE_OPENAI_EMBEDDING_DEPLOYMENT = os.environ.get('AZURE_OPENAI_EMBEDDING_DEPLOYMENT', 'text-embedding-3-small').strip()
-AZURE_OPENAI_API_VERSION = os.environ.get('AZURE_OPENAI_API_VERSION', '2024-02-01').strip()
-OPENAI_API_KEY = os.environ.get('OPENAI_API_KEY', '').strip()
-GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '').strip()
-CATALOG_EMBEDDINGS_PATH = Path(os.environ.get('CATALOG_EMBEDDINGS_PATH', REPO_ROOT / 'data' / 'catalog_embeddings.json'))
+AZURE_OPENAI_CHAT_DEPLOYMENT = os.environ.get('AZURE_OPENAI_CHAT_DEPLOYMENT', 'gpt-4o-mini').strip()
+AZURE_OPENAI_API_VERSION = os.environ.get('AZURE_OPENAI_API_VERSION', '2024-06-01').strip()
+# Spend guards, enforced server-side before every model call.
+AI_MONTHLY_BUDGET_INR = float(os.environ.get('AI_MONTHLY_BUDGET_INR', 500))
+AI_USER_DAILY_LIMIT = int(os.environ.get('AI_USER_DAILY_LIMIT', 15))
+AI_MAX_STEPS = int(os.environ.get('AI_MAX_STEPS', 4))
+AI_MAX_OUTPUT_TOKENS = int(os.environ.get('AI_MAX_OUTPUT_TOKENS', 600))
+AI_QUESTION_MAX_CHARS = int(os.environ.get('AI_QUESTION_MAX_CHARS', 400))
+AI_CACHE_SECONDS = int(os.environ.get('AI_CACHE_SECONDS', 86400))
+# gpt-4o-mini list price: $0.15 in / $0.60 out per 1M tokens at about Rs 90 per dollar.
+AI_INPUT_INR_PER_1M = float(os.environ.get('AI_INPUT_INR_PER_1M', 13.5))
+AI_OUTPUT_INR_PER_1M = float(os.environ.get('AI_OUTPUT_INR_PER_1M', 54))

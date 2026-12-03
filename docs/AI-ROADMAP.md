@@ -1,216 +1,120 @@
-# 🇮🇳 India's Journey — Application-Specific AI & Intelligent Analytics Roadmap
+# AI roadmap: GenAI and agentic analytics
 
-**A Technical Blueprint for Integrating Generative, Predictive, and Epigraphic AI Exclusively into the India's Journey Public-Data Atlas.**
+Plan for adding generative AI to India's Journey without leaving the monthly budget. Phase 1 is implemented; later phases are planned and not started.
 
----
+## Goal
 
-## 1. Executive Vision & Scope
+Let a signed-in user ask a question about India's public data in plain language and get a short, sourced answer. Every number in the answer must come from the catalogue, never from the model's memory.
 
-*India's Journey* is an interactive public-data and cartographic observatory curating **3,082 verified indicators** across **11 core groups**, spanning:
-- **Macroeconomics & State Finances**: 75+ years of GDP, inflation, trade, reserves, fiscal deficit, and GST collections from MoSPI, RBI, and the Ministry of Finance.
-- **Judicial Data (NJDG)**: 764 court pendency and disposal indicators across the Supreme Court of India, 25 High Courts, and District/Taluka courts.
-- **Elections & Voter Roll Atlases**: Lok Sabha and State Assembly general elections (1951–2024), Delimitation boundaries, and SSR/SIR voter roll scenarios.
-- **Urban Transit & Infrastructure**: 15+ Indian metro networks (Delhi Metro Safar, ridership, route lengths, rolling stock), power generation, renewable capacity.
-- **Archaeological & Epigraphic Atlases**: Indus Valley Civilisation (IVC seal sign translator, Lothal, Harappa, Rakhigarhi) and Ancient Indian Empires (Ashokan rock edicts, Macedonian campaigns, Tapas Banerjee cartography).
+## What changed
 
-The purpose of this AI Roadmap is to embed intelligent, verified analytics **strictly into this application's user flows and endpoints** while maintaining a **₹0 / $0 required cloud budget** (running on local in-memory embeddings and deterministic algorithms, with opt-in Azure OpenAI serverless acceleration within the existing ₹12,500/month Azure budget ceiling).
+The previous AI was embedding search plus fixed statistical text. It used no generative model. It has been removed:
 
----
+- the `/api/ai/search/`, `/api/ai/recommend/`, `/api/ai/insights/` and `/api/ai/compare-insights/` endpoints
+- the embeddings index, the `build_catalog_embeddings` command and `data/catalog_embeddings.json`
+- the in-browser copies of that logic in the static client, and the old AI studio page
+- automatic AI calls on every indicator and compare page view
 
-## 2. Architectural Guardrails & Cost Principles
-
-1. **Strictly Grounded in Official Provenance**: AI outputs must never hallucinate or invent statistical data points. Every analytical observation must cite the underlying indicator `key`, official publisher (RBI, MoSPI, ECI, NJDG, World Bank), and survey cadence.
-2. **Zero-Cost / Under-Budget Core Architecture**:
-   - Primary AI inferences run locally inside the existing container using the pre-computed **256-dimensional embeddings matrix** (`data/catalog_embeddings.json`, 3MB RAM footprint) and deterministic statistical algorithms.
-   - Cloud AI calls (Azure OpenAI `text-embedding-3-small`, Gemini API, Government of India Bhashini API) are completely opt-in and serverless, maintaining the low-cost Azure App Service Linux B1 baseline (~₹1,100/mo).
-3. **Non-Partisan Analytical Neutrality**: All narratives remain strictly empirical, objective, and contextualized with official base-year revisions and caveats.
-
----
-
-## 3. Application-Specific Use Cases & Implementation Status
+## Design: a bounded agent
 
 ```mermaid
-flowchart TD
-  subgraph Implemented["✓ Phase 1, 2A & 2B (Active in Codebase)"]
-    P1A["/api/ai/search/<br/>Semantic Indicator Discovery"]
-    P1B["/api/ai/recommend/{key}/<br/>Cross-Domain Vector Recommender"]
-    P2A["/api/ai/insights/{key}/<br/>Macroeconomic Inflection Synthesis"]
-    P2B["/api/ai/compare-insights/<br/>Cross-Series Correlation & Decoupling"]
-  end
-
-  subgraph Upcoming["Phase 3 to Phase 5 (Roadmap)"]
-    P3A["/elections & /voter-list-sir-ssr<br/>Constituency & Turnout Synthesizer"]
-    P3B["/explore/judiciary<br/>NJDG Court Vacation & Pendency Auditor"]
-    P4A["/metro-in-maps & /explore/infrastructure<br/>Lightweight 3-Year Projection Models"]
-    P4B["Bhasha AI (/api/ai/translate/)<br/>Bhashini Vernacular Voice & Search"]
-    P5["/ivc-translator<br/>Indus Script Concordance Matcher"]
-  end
-
-  P1A --> P2B
-  P1B --> P2B
-  P2A --> P3A
-  P2A --> P3B
-  P2B --> P4A
-  P3A --> P4B
-  P4A --> P5
+flowchart LR
+  U[Signed-in user] --> UI[React: Ask the Atlas, Explain, Analyse]
+  UI -->|POST /api/ai/ask/| G{Spend guards}
+  G -->|refused| E[429 or 503 with a reason]
+  G -->|allowed| A[Agent loop, at most 4 steps]
+  A <-->|chat + tool calls| M[Azure OpenAI gpt-4o-mini]
+  A -->|search_indicators, get_series, series_stats, correlate| D[(Catalogue database)]
+  A --> R[Answer + cited indicators + tool trace]
+  G -.->|records tokens and cost| L[(AiUsage table)]
 ```
 
----
+The model never reads the database directly. It can only call four read-only tools implemented in `webapp/indicators/ai/tools.py`:
 
-### Use Case 1: Semantic Indicator Search & "Ask the Atlas"
-* **Status**: **Fully Implemented & Active** (`webapp/indicators/ai/`, `/api/ai/search/`).
-* **Target Application Flow**: [Explore.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Explore.jsx) search bar and global discovery.
-* **Functionality**:
-  - Citizens and researchers type natural questions (*"How much did solar capacity grow in the last decade?"*, *"High court pendency vs disposal rates"*, *"Fertility rates in southern states"*).
-  - Maps natural language directly to exact indicator keys across the 3,082 catalog items.
-* **Under-Budget Engine**:
-  - Uses Azure OpenAI `text-embedding-3-small` when credentials exist; seamlessly falls back to a deterministic offline token-vectorizer at ₹0 cost.
-  - Sub-5ms cosine similarity lookup against `data/catalog_embeddings.json`.
+| Tool | Purpose |
+| --- | --- |
+| `search_indicators` | Find indicator keys by keywords |
+| `get_series` | Fetch data points, unit, source and notes for one indicator |
+| `series_stats` | First, latest, peak, trough, change and compound growth, computed in code |
+| `correlate` | Pearson correlation of two indicators, on levels and on period changes |
 
----
+The loop runs at most `AI_MAX_STEPS` model calls (default 4). The last call is made with no tools, which forces a final answer.
 
-### Use Case 2: Cross-Domain Vector Indicator Recommender
-* **Status**: **Fully Implemented & Active** (`/api/ai/recommend/<slug:key>/`).
-* **Target Application Flow**: [Indicator.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Indicator.jsx#L245-L290) indicator workbench.
-* **Functionality**:
-  - While examining an indicator (e.g. `gdp_growth`), the engine extracts its pre-computed embedding vector and finds the top 4–5 contextually related indicators across different categories.
-  - E.g. For `gdp_growth` -> recommends *Services Value-Added Growth* (69% match), *GDP Deflator Inflation* (66% match), *Broad Money Growth* (62% match).
-* **Under-Budget Engine**:
-  - **₹0 / $0 Cost**. Evaluates in-memory cosine dot-products across RAM in <15ms without invoking any external LLM or cloud API.
+## Guardrails
 
----
+- **Grounding.** The system prompt requires answers from tool results only, with units, periods and `[indicator_key]` citations. The page links only indicators the agent actually fetched, and lists their publishers.
+- **Transparency.** Each answer includes the list of tools that were called.
+- **Prompt injection.** Tool output and the question are treated as data. Tools are read-only, capped in output size, and take no free-form queries.
+- **Scope.** The prompt tells the model to decline questions that are not about India's public data.
+- **Neutrality.** Answers are descriptive. The tools flag that correlation is not causation.
 
-### Use Case 3: Macroeconomic Inflection & Policy Synthesis
-* **Status**: **Fully Implemented & Active** (`/api/ai/insights/<slug:key>/`).
-* **Target Application Flow**: [Indicator.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Indicator.jsx#L245-L290) AI Takeaways panel.
-* **Functionality**:
-  - Generates 3 crisp executive takeaways:
-    1. **Growth Trajectory**: Compound Annual Growth Rate (CAGR), baseline change, all-time peak, and all-time trough.
-    2. **Historical Inflection Matching**: Correlates major trend inflections against verified milestones in Indian history:
-       - 1991 Economic Liberalization and Industrial Policy Reforms
-       - 1998 Pokhran-II sanctions & Asian Financial Crisis ripple effects
-       - 2008 Global Financial Crisis & domestic stimulus expansion
-       - 2014 Jan Dhan financial inclusion & Make in India rollout
-       - 2016 Demonetization & IBC framework enactment
-       - 2017 Nationwide GST implementation
-       - 2020 COVID-19 nationwide lockdown shock
-       - 2021 Post-lockdown reopening rebound
-       - 2022 Global energy supply disruption & inflation cycle
-    3. **Methodological Caveat**: Explicitly flags MoSPI base-year revisions (e.g., 2004–05 to 2011–12), Delimitation orders, or court vacation patterns.
-* **Under-Budget Engine**:
-  - **₹0 / $0 Cost**. Runs deterministically in Python using time-series peak/trough algorithms and curated milestone dictionaries.
+These reduce risk but do not remove it. Answers can still be wrong or incomplete, and the interface says so.
 
----
+## Budget
 
-### Use Case 4: Compare Workbench AI Cross-Correlation & Decoupling Engine
-* **Status**: **Fully Implemented & Active** (`/api/ai/compare-insights/`, [Compare.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Compare.jsx)).
-* **Target Application Flow**: [Compare.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Compare.jsx) (when comparing 2 to 4 indicators).
-* **Functionality**:
-  - Users select up to 4 series (e.g., `crude_oil_import_bill` vs `current_account_deficit` vs `usd_inr_exchange_rate`).
-  - The AI engine computes the pairwise Pearson correlation coefficient ($r$) on aligned time series.
-  - Automatically identifies **synchronous periods** (where series moved in tandem) versus **decoupling shocks** (e.g., 2020 lockdown divergence, 2022 global supply shock).
-  - Produces an executive comparison memo summarizing the cross-elasticity and trade-offs.
-* **Under-Budget Engine**:
-  - Pure mathematical Python logic in Django. **₹0 cloud cost**.
+The monthly ceiling stays at Rs 12,500 (`monthly_budget_inr`, enforced by the Azure consumption budget alert). Estimated monthly cost by component:
 
----
+| Component | Estimate |
+| --- | --- |
+| App Service B1 | about Rs 1,100 |
+| Optional PostgreSQL B1ms | about Rs 800 |
+| Optional Redis C0 | about Rs 1,200 |
+| Optional storage | about Rs 60 |
+| **Ask the Atlas (hard cap)** | **Rs 500 by default** |
 
-### Use Case 5: NJDG Court Pendency Anomaly & Vacation Adjustment Auditor
-* **Target Application Flow**: `/explore/judiciary` and High Court / Supreme Court indicators.
-* **Functionality**:
-  - Operates across the **764 NJDG indicators** (Supreme Court, 25 High Courts, and District Courts).
-  - Automatically detects seasonal reporting troughs caused by scheduled summer and winter court vacations, preventing users from misinterpreting vacation dips as operational delays.
-  - Calculates moving-average case clearance rates (Cases Disposed / Cases Filed) and flags institutions maintaining clearance ratios $>100\%$.
-* **Under-Budget Engine**:
-  - Zero-token statistical time-series moving averages calculated on the SQLite database tables.
+With everything enabled that is about Rs 3,700 against the Rs 12,500 ceiling. `terraform plan` fails if `ai_monthly_budget_inr` is set above `monthly_budget_inr - 4000`.
 
----
+Cost per question is estimated from `gpt-4o-mini` list prices ($0.15 in, $0.60 out per 1M tokens, taken as Rs 13.5 and Rs 54 per 1M). A typical three-step question is about Rs 0.13 and the worst case at four steps is about Rs 0.35, so Rs 500 covers roughly 1,400 worst-case or 3,800 typical questions per month. These are estimates, not measurements. Check real spend under **AI usage** in the Django admin and adjust `AI_INPUT_INR_PER_1M` and `AI_OUTPUT_INR_PER_1M` if prices or the exchange rate change.
 
-### Use Case 6: Electoral Constituency Atlas & Turnout Synthesizer
-* **Target Application Flow**: [Elections.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Elections.jsx) and [VoterRollPage.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/VoterRollPage.jsx).
-* **Functionality**:
-  - For Lok Sabha (1951–2024) and State Assembly elections, generates state-level political landscape summaries:
-    - Vote-share to seat-share conversion ratios (effective seat premium / disproportionality index).
-    - Longitudinal voter turnout trends (e.g. rising female voter participation crossing male turnout in state elections).
-    - Automated explanation of the 2008 Delimitation impact on reserved SC/ST seats.
-* **Under-Budget Engine**:
-  - Deterministic electoral calculation algorithms based on official ECI statistical volumes.
+Spend is limited in layers, all enforced on the server before a model call:
 
----
+1. **Monthly cap.** `AI_MONTHLY_BUDGET_INR` is summed from the `AiUsage` table. The cap is rechecked before every step inside a request. Setting it to `0` is a kill switch.
+2. **Per-user limit.** `AI_USER_DAILY_LIMIT` questions per rolling 24 hours (default 15).
+3. **Sign-in required.** Anonymous visitors cannot spend anything.
+4. **On demand only.** Nothing calls the model on page load.
+5. **Caching.** A repeated question is answered from cache for `AI_CACHE_SECONDS` (default one day) at no cost and without using the user's quota.
+6. **Small requests.** Questions are limited to 400 characters, answers to `AI_MAX_OUTPUT_TOKENS` (default 600) per step, and at most 3 tool calls per step.
+7. **Throughput cap.** The Azure deployment is limited to `azure_openai_capacity_k_tpm` thousand tokens per minute (default 10).
+8. **Off by default.** Without an endpoint and key the feature is disabled and costs nothing.
 
-### Use Case 7: Bhasha AI — Vernacular Voice & Indic Querying
-* **Target Application Flow**: Header language switcher and search microphone button.
-* **Functionality**:
-  - Enables citizens and vernacular researchers to query the 3,082 indicators in major Eighth Schedule Indian languages (Hindi, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Odia, Punjabi).
-  - Speech-to-text allowing users to ask questions verbally (*"उत्तर प्रदेश में पिछले 10 वर्षों में बिजली उत्पादन कैसे बढ़ा?"*).
-* **Under-Budget Engine**:
-  - Integration with the **Government of India Bhashini Open Data API** (free public tier for Indian civic platforms) and cached multilingual title dictionaries in Redis/SQLite.
+Limitation: the cap is checked before each call, so concurrent requests can overshoot it slightly. The overshoot is bounded by the cost of a few in-flight requests. The Azure budget alert is the second line of defence.
 
----
+## Configuration
 
-### Use Case 8: Indus Valley Script Concordance & Epigraphic Matcher
-* **Target Application Flow**: [IndusScriptTranslator.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/IndusScriptTranslator.jsx) and the Ancient Empires Atlas.
-* **Functionality**:
-  - Users select or sketch Indus Valley seal signs or Brahmi epigraphs.
-  - Matches the sign against the **Iravatham Mahadevan (1977)** and **Asko Parpola (1994)** concordance catalogs.
-  - Automatically returns sign frequencies, positional tendencies (initial, medial, terminal), associated archaeological find-spots (Mohenjo-daro, Harappa, Lothal, Rakhigarhi, Dholavira), and co-occurring sign clusters.
-* **Under-Budget Engine**:
-  - Pre-indexed JSON graph concordance running client-side in the browser or via lightweight Django lookup at ₹0 cost.
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY` | empty | Enables the feature |
+| `AZURE_OPENAI_CHAT_DEPLOYMENT` | `gpt-4o-mini` | Deployment name |
+| `AI_MONTHLY_BUDGET_INR` | 500 | Hard monthly cap |
+| `AI_USER_DAILY_LIMIT` | 15 | Questions per user per day |
+| `AI_MAX_STEPS` | 4 | Model calls per question |
+| `AI_MAX_OUTPUT_TOKENS` | 600 | Output tokens per call |
+| `AI_QUESTION_MAX_CHARS` | 400 | Question length |
+| `AI_CACHE_SECONDS` | 86400 | Answer cache lifetime |
 
----
+Terraform sets these from `enable_azure_openai`, `ai_monthly_budget_inr`, `ai_user_daily_limit` and `azure_openai_capacity_k_tpm`. The chat model replaces the earlier embedding deployment, so applying the change recreates the deployment.
 
-### Use Case 9: Metro Rail Safar Forward Trajectory Modeling
-* **Target Application Flow**: `/metro-in-maps` and `/explore/infrastructure`.
-* **Functionality**:
-  - For Delhi Metro and 15+ operational Indian metro rail networks, forecasts 3-year ridership and network expansion scenarios based on historical compounding rates and upcoming phase operational dates.
-  - Displays clearly demarcated 50% and 90% shaded confidence bands to distinguish statistical projections from official past ridership numbers.
-* **Under-Budget Engine**:
-  - Lightweight Holt-Winters / ARIMA models computed on the fly in Python, requiring zero paid external forecasting APIs.
+## Where it appears
 
----
+- **Ask the Atlas** (`/ai`): free-form questions with example prompts and the remaining daily quota.
+- **Indicator page:** an *Explain with AI* button for that indicator.
+- **Compare page:** an *Analyse with AI* button for the selected indicators.
+- **Static mirror:** the AI needs the web app, so the mirror shows a link to it instead.
 
-## 4. Phase-by-Phase Roadmap Timeline
+## Phases
 
-| Phase | Application Module | Key Deliverable | Cloud Budget Impact |
-| :--- | :--- | :--- | :--- |
-| **Phase 1 (Complete)** | `/api/ai/search/` | Semantic indicator vector search across 3,082 indicators. | ₹0 (Offline vectorizer fallback) |
-| **Phase 2A (Complete)** | `/api/ai/recommend/` & `/api/ai/insights/` | In-memory vector recommender & macroeconomic inflection synthesis on [Indicator.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Indicator.jsx). | ₹0 (In-memory matrix & deterministic rules) |
-| **Phase 2B (Complete)** | `/compare` | Cross-indicator correlation ($r$), synchronous growth, and decoupling memo on [Compare.jsx](file:///c:/Users/Dell/OneDrive/Desktop/Assignment/India-s-Journey/frontend/src/pages/Compare.jsx). | ₹0 (Pure Python mathematical engine) |
-| **Phase 3 (Next)** | `/explore/judiciary` & `/elections` | NJDG court vacation/clearance auditor & election turnout/seat-share synthesizers. | ₹0 (Database queries & electoral formulas) |
-| **Phase 4** | Global Chrome & Search | Bhasha AI Indic language search and speech querying via Bhashini API. | ₹0 (Bhashini free tier + Redis caching) |
-| **Phase 5** | `/ivc-translator` & `/metro-in-maps` | Indus script sign concordance matcher & Metro Safar ridership trajectory projections. | ₹0 (Static JSON graph & lightweight ARIMA) |
+| Phase | Scope | Status |
+| --- | --- | --- |
+| 1 | Agent with four catalogue tools, spend guards, usage tracking, the three entry points | Implemented |
+| 2 | More tools: election results by state and year, court pendency series, state fiscal tables | Planned |
+| 3 | Evaluation: a fixed question set, a check that every figure in an answer appears in a tool result, run in CI against a fake model | Planned |
+| 4 | Streaming answers, thumbs up and down feedback, a spend and usage summary in the admin | Planned |
+| 5 | Indian-language questions, using the model's multilingual ability first and evaluating a speech service only if needed | Planned |
 
----
+Each later phase adds tools or checks, not new infrastructure, so the cost model above should hold. Re-estimate the cost per question after phase 2, because more tools mean a longer prompt.
 
-## 5. Technical Stack & Infrastructure Mapping
+## Operating notes
 
-```
- [Citizen / Researcher]
-          │
-          ├──► Search Query / Voice ("Ask the Atlas")
-          ▼
- [React 19 Frontend SPA]
-   ├── Explore Page Search (Natural Language Semantic Match)
-   ├── Indicator Page (AI Synthesis & Related Indicator Pills)
-   ├── Compare Workbench (Cross-Series Correlation Takeaways)
-   ├── IVC Translator (Mahadevan/Parpola Concordance Lookup)
-   └── Bhasha AI Pill (Hindi, Tamil, Telugu, etc.)
-          │
-          ├──► REST API (/api/ai/*)
-          ▼
- [Django 5.2 Application Layer on Azure Linux B1]
-   ├── indicators.ai.index (CatalogVectorIndex, 256-dim embeddings in RAM)
-   ├── indicators.ai.service (Search, Recommender, Inflection Synthesizer)
-   ├── indicators.ai.azure_client (Azure OpenAI / Gemini / Offline Vectorizer)
-   └── indicators.caching (RedisCache with TLS / LocMemCache Fallback)
-          │
-          ├──► In-Memory Embeddings (data/catalog_embeddings.json, 3MB RAM)
-          ├──► Relational Data (SQLite WAL / Azure PostgreSQL Flexible B1ms)
-          └──► High-Speed Cache (Upstash Redis Free Tier / Azure Cache C0)
-```
-
----
-
-*Target Repository*: [Shubhankart101/India-s-Journey](https://github.com/Shubhankart101/India-s-Journey)  
-*Azure Production Deployment*: [indias-journey-m5ag64.azurewebsites.net](https://indias-journey-m5ag64.azurewebsites.net/)  
-*Monthly Budget Ceiling*: **Rs. 12,500 INR** (enforced via `azurerm_consumption_budget_resource_group`)
+- Turn off immediately: set `AI_MONTHLY_BUDGET_INR=0`, or remove the endpoint or key.
+- Rotate the Azure OpenAI key if it was ever printed or committed. Terraform state contains it, so keep state out of source control (it is gitignored here).
+- The prompts and tools live in `webapp/indicators/ai/`. Tests are in `webapp/indicators/tests/test_ai_agent.py` and use a fake model, so they cost nothing to run.

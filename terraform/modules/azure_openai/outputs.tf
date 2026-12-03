@@ -15,6 +15,6 @@ output "primary_access_key" {
 }
 
 output "deployment_name" {
-  description = "The name of the embedding deployment."
-  value       = azurerm_cognitive_deployment.embedding.name
+  description = "The name of the chat deployment."
+  value       = azurerm_cognitive_deployment.chat.name
 }

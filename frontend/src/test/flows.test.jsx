@@ -61,43 +61,26 @@ describe('Compare', () => {
     expect(await screen.findByTestId('chart')).toBeInTheDocument();
   });
 
-  it('renders AI correlation and decoupling synthesis when comparing indicators', async () => {
-    mockApi({
+  it('asks the AI agent only on demand and shows a cited answer', async () => {
+    const { calls } = mockApi({
       '/api/compare/': comparePayload,
-      '/api/ai/compare-insights/': {
-        keys: ['gdp_growth', 'exports_usd'],
-        count: 2,
-        summary: 'Comparing 2 indicators: Real GDP growth and Exports exhibit strong correlation.',
-        correlations: [
-          {
-            pair: ['gdp_growth', 'exports_usd'],
-            titles: ['Real GDP growth', 'Exports'],
-            r: 0.82,
-            strength: 'Strong positive co-movement',
-            sample_size: 15,
-            start_year: '2010',
-            end_year: '2024',
-          },
-        ],
-        decouplings: [
-          {
-            year: '2020',
-            label: '2020',
-            event: 'COVID-19 pandemic nationwide lockdown shock',
-            observation: 'Real GDP growth shifted by -5.8% while Exports moved by -1.2%.',
-          },
-        ],
-        takeaways: [
-          'Strong synchrony: Real GDP growth and Exports exhibit tight co-movement (r = +0.82).',
-          'Key structural decoupling observed in 2020 (COVID-19 shock).',
-        ],
+      'POST /api/ai/ask/': {
+        answer: 'They move together [gdp_growth].',
+        citations: [{ key: 'gdp_growth', title: 'Real GDP growth', source: 'World Bank', source_url: 'https://example.com/gdp' }],
+        steps: [{ tool: 'correlate', args: { key_a: 'gdp_growth', key_b: 'exports_usd' } }],
+        cached: false,
+        remaining_today: 14,
       },
     });
     renderApp('/compare?keys=gdp_growth,exports_usd');
-    expect(await screen.findByText('AI Cross-Series Correlation & Decoupling Synthesis')).toBeInTheDocument();
-    expect(screen.getByText('r = +0.82')).toBeInTheDocument();
-    expect(screen.getByText(/Strong synchrony: Real GDP growth and Exports/)).toBeInTheDocument();
-    expect(screen.getByText(/2020: COVID-19 pandemic nationwide lockdown shock/)).toBeInTheDocument();
+    await screen.findByTestId('chart');
+    expect(calls.some(call => call.path === '/api/ai/ask/')).toBe(false);
+    await userEvent.click(screen.getByRole('button', { name: /Analyse with AI/ }));
+    expect(await screen.findByText(/They move together/)).toBeInTheDocument();
+    const request = calls.find(call => call.path === '/api/ai/ask/');
+    expect(JSON.parse(request.init.body)).toMatchObject({ keys: ['gdp_growth', 'exports_usd'] });
+    expect(screen.getByText(/14 questions left today/)).toBeInTheDocument();
+    expect(screen.getByText('How this answer was produced')).toBeInTheDocument();
   });
 });
 
@@ -142,53 +125,51 @@ describe('Account features', () => {
     expect(screen.getByText(/Sign in with your/i)).toBeInTheDocument();
   });
 
-  it('renders dedicated AI Intelligence Hub with vector search and correlation lab', async () => {
-    mockApi({
-      '/api/auth/me/': { authenticated: true, user: { username: 'asha', first_name: 'Asha', email: 'asha@example.com' } },
-      '/api/indicators/gdp_growth/': {
-        key: 'gdp_growth',
-        title: 'Real GDP Growth',
-        category: 'Economy & Markets',
-        subgroup: 'Growth',
-        suffix: '%',
-        color: '#ff9933',
-        labels: ['2020', '2021', '2022', '2023'],
-        datasets: [{ label: 'Real GDP Growth', values: [-5.8, 9.1, 7.2, 7.6] }],
-      },
-      '/api/compare/': {
-        labels: ['2020', '2021', '2022', '2023'],
-        series: [
-          { key: 'gdp_growth', title: 'Real GDP Growth', suffix: '%', values: [-5.8, 9.1, 7.2, 7.6] },
-          { key: 'capital_formation_gdp', title: 'Gross Capital Formation', suffix: '%', values: [27.3, 31.2, 31.8, 32.1] },
-        ],
-      },
-      '/api/ai/compare-insights/': {
-        keys: ['gdp_growth', 'capital_formation_gdp'],
-        count: 2,
-        summary: 'Synchronized trajectory.',
-        correlations: [{ pair: ['gdp_growth', 'capital_formation_gdp'], titles: ['Real GDP Growth', 'Gross Capital Formation'], r: 0.88, strength: 'Strong co-movement', sample_size: 15 }],
-        decouplings: [{ year: '2020', note: 'Lockdown shock' }],
-        takeaways: ['Co-movement is strong across economic cycles.'],
-      },
-      '/api/ai/insights/gdp_growth/': {
-        key: 'gdp_growth',
-        title: 'Real GDP Growth',
-        summary: 'Macro synthesis summary.',
-        metrics: {
-          peak: { label: '2021', value: 9.1 },
-          trough: { label: '2020', value: -5.8 },
-          latest: { label: '2023', value: 7.6 },
-          delta: 13.4,
-          unit: '%',
-        },
-        takeaways: ['Annual growth averaged 6.8% over the decade.'],
+  it('Ask the Atlas answers a question with sources and shows the remaining quota', async () => {
+    const { calls } = mockApi({
+      '/api/ai/status/': { enabled: true, available: true, daily_limit: 15, remaining_today: 15 },
+      'POST /api/ai/ask/': {
+        answer: 'GDP growth averaged 6.8% [gdp_growth].\n- Peak: 9.1% in 2021',
+        citations: [{ key: 'gdp_growth', title: 'Real GDP growth', source: 'World Bank', source_url: '' }],
+        steps: [{ tool: 'series_stats', args: { key: 'gdp_growth' } }],
+        cached: false,
+        remaining_today: 14,
       },
     });
     renderApp('/ai');
-    expect(await screen.findByRole('heading', { name: /AI Intelligence Hub/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /Ask India's Journey AI/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /AI Correlation & Decoupling Laboratory/i })).toBeInTheDocument();
-    expect(await screen.findByText(/All-Time Peak/i)).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Ask the Atlas' })).toBeInTheDocument();
+    expect(await screen.findByText(/15 questions left today/)).toBeInTheDocument();
+    await userEvent.type(screen.getByRole('textbox', { name: 'Your question' }), 'How did GDP change?');
+    await userEvent.click(screen.getByRole('button', { name: 'Ask' }));
+    expect(await screen.findByText(/GDP growth averaged 6.8%/)).toBeInTheDocument();
+    expect(screen.getAllByRole('link', { name: 'Real GDP growth' })[0]).toHaveAttribute('href', '/indicator/gdp_growth');
+    expect(screen.getByText('Peak: 9.1% in 2021').tagName).toBe('LI');
+    expect(screen.getAllByText(/14 questions left today/).length).toBeGreaterThan(0);
+    expect(JSON.parse(calls.find(call => call.path === '/api/ai/ask/').init.body).question).toBe('How did GDP change?');
+  });
+
+  it('Ask the Atlas explains when AI is disabled or the monthly budget is used', async () => {
+    mockApi({ '/api/ai/status/': { enabled: false, available: true, daily_limit: 15, remaining_today: 15 } });
+    const { unmount } = renderApp('/ai');
+    expect(await screen.findByText(/not enabled on this deployment/)).toBeInTheDocument();
+    expect(screen.getByRole('textbox', { name: 'Your question' })).toBeDisabled();
+    unmount();
+
+    mockApi({ '/api/ai/status/': { enabled: true, available: false, daily_limit: 15, remaining_today: 15 } });
+    renderApp('/ai');
+    expect(await screen.findByText(/monthly AI budget|month's AI budget/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Ask' })).toBeDisabled();
+  });
+
+  it('Ask the Atlas surfaces server limit errors', async () => {
+    mockApi({
+      '/api/ai/status/': { enabled: true, available: true, daily_limit: 15, remaining_today: 1 },
+      'POST /api/ai/ask/': () => ({ ok: false, status: 429, json: async () => ({ detail: 'Daily limit of 15 questions reached. Try again tomorrow.' }) }),
+    });
+    renderApp('/ai');
+    await userEvent.type(await screen.findByRole('textbox', { name: 'Your question' }), 'One more');
+    await userEvent.click(screen.getByRole('button', { name: 'Ask' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('Daily limit of 15 questions reached');
   });
 });
 

@@ -33,7 +33,7 @@
 | **Production Web App (Azure)** | [Open Azure App](https://indias-journey-m5ag64.azurewebsites.net) | Full containerized web app with dynamic indicator charts, state atlases and transit maps |
 | **API Health & Metrics** | [Check /api/health/](https://indias-journey-m5ag64.azurewebsites.net/api/health/) | Real-time health probe verifying 3,082 loaded indicators and Gunicorn worker health |
 | **Interactive API Explorer** | [Open API Docs](https://indias-journey-m5ag64.azurewebsites.net/api/docs/) | OpenAPI Swagger interactive API explorer and schemas |
-| **AI Roadmap** | [Read AI Blueprint](docs/AI-ROADMAP.md) | 6-phase roadmap for conversational search, policy synthesis, Bhasha voice, and epigraphy AI |
+| **AI Roadmap** | [Read AI Blueprint](docs/AI-ROADMAP.md) | GenAI and agentic plan for Ask the Atlas, with a hard monthly spend cap |
 | Static Dashboard (Netlify) | [Explore the catalogue](https://indiasjourney.netlify.app/#/explore) | Static browser fallback always available even when backend is offline |
 | India in Maps | [Open the map atlas](https://indias-journey-m5ag64.azurewebsites.net/#/explore?category=india-in-maps) | Interactive state choropleth and geographic maps |
 | Lok Sabha elections | [Open election history](https://indias-journey-m5ag64.azurewebsites.net/#/elections) | 1952–2024 national election results and party seat distributions |

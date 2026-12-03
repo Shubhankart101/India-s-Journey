@@ -52,7 +52,7 @@ locals {
   effective_openai_deployment = (
     var.enable_azure_openai && length(module.azure_openai) > 0
     ? module.azure_openai[0].deployment_name
-    : "text-embedding-3-small"
+    : "gpt-4o-mini"
   )
 
   effective_storage_connection_string = (
@@ -123,8 +123,19 @@ module "azure_openai" {
   name                = "oai-${var.app_name_prefix}-${random_string.app_suffix.result}"
   resource_group_name = module.resource_group.name
   location            = var.azure_openai_location
-  deployment_name     = "text-embedding-3-small"
+  deployment_name     = "gpt-4o-mini"
+  capacity_k_tpm      = var.azure_openai_capacity_k_tpm
   tags                = local.common_tags
+}
+
+# Fails the plan if the AI spend cap would crowd out hosting, database, cache and storage costs.
+resource "terraform_data" "ai_budget_guard" {
+  lifecycle {
+    precondition {
+      condition     = var.ai_monthly_budget_inr <= var.monthly_budget_inr - 4000
+      error_message = "ai_monthly_budget_inr must leave at least Rs. 4,000 of monthly_budget_inr for hosting, database, cache and storage."
+    }
+  }
 }
 
 # Optional Module 3D: Azure Storage Account (Standard LRS Cool tier for dataset archival)
@@ -173,9 +184,11 @@ module "web_app" {
       MICROSOFT_TENANT        = var.microsoft_tenant
     } : {},
     local.effective_openai_endpoint != "" ? {
-      AZURE_OPENAI_ENDPOINT             = local.effective_openai_endpoint
-      AZURE_OPENAI_API_KEY              = local.effective_openai_key
-      AZURE_OPENAI_EMBEDDING_DEPLOYMENT = local.effective_openai_deployment
+      AZURE_OPENAI_ENDPOINT        = local.effective_openai_endpoint
+      AZURE_OPENAI_API_KEY         = local.effective_openai_key
+      AZURE_OPENAI_CHAT_DEPLOYMENT = local.effective_openai_deployment
+      AI_MONTHLY_BUDGET_INR        = tostring(var.ai_monthly_budget_inr)
+      AI_USER_DAILY_LIMIT          = tostring(var.ai_user_daily_limit)
     } : {},
     local.effective_storage_connection_string != "" ? {
       AZURE_STORAGE_CONNECTION_STRING = local.effective_storage_connection_string
