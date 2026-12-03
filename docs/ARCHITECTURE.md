@@ -16,7 +16,7 @@ Editable draw.io diagrams live in [`docs/diagrams/architecture.drawio`](diagrams
    +------------- Local (or any Docker host) --------------------------+
    |  gunicorn + Django 5 + DRF          whitenoise (static + SPA)     |
    |   /api/*       JSON API (drf-spectacular -> /api/docs/ Swagger)   |
-   |   /accounts/*  django-allauth: Google, Microsoft (Outlook) only   |
+   |   /accounts/*  django-allauth: Microsoft (Outlook) only   |
    |   /admin/      Django admin (staff password login)                |
    |   /*           React + Vite SPA (frontend/dist)                   |
    |  SQLite (DJANGO_SQLITE_PATH, optional persistent disk)            |

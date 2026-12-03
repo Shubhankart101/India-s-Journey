@@ -27,16 +27,16 @@ Swagger UI has *Try it out* enabled for every operation, and its UI assets are s
 | GET | `/api/indicators/{key}/download/?format=csv\|json` | public | File download |
 | GET | `/api/compare/?keys=a,b,c` | public | Up to four aligned series |
 | GET | `/api/articles/` | public | Articles and reports (`kind`, `q`) |
-| GET | `/api/auth/providers/` | public | Configured sign-in providers (Google, Microsoft) with their login URLs |
+| GET | `/api/auth/providers/` | public | Configured sign-in providers (Microsoft) with their login URLs |
 | GET | `/api/auth/csrf/` | public | Sets the `csrftoken` cookie |
 | GET | `/api/auth/me/` | public | The current user, or `null` |
 | POST | `/api/auth/logout/` | session + CSRF | Sign out |
 | GET, POST | `/api/saved/` | session (+ CSRF for POST) | List or save charts |
 | DELETE | `/api/saved/{key}/` | session + CSRF | Remove a saved chart |
-| GET | `/api/ai/status/` | public | Whether Ask the Atlas is enabled, and the caller's remaining daily questions |
-| POST | `/api/ai/ask/` | session + CSRF | GenAI agent: `{"question": "...", "keys": ["optional", "indicator_keys"]}`. Returns the answer, cited indicators and the tools used. Returns 429 when the daily limit or monthly budget is used, 503 when disabled. See [AI-ROADMAP.md](AI-ROADMAP.md) |
+| GET | `/api/ai/status/` | public (bearer optional) | Whether Ask the Atlas is enabled, and the caller's remaining daily questions |
+| POST | `/api/ai/ask/` | session + CSRF, or `Authorization: Bearer <Microsoft ID token>` | GenAI agent: `{"question": "...", "keys": ["optional", "indicator_keys"]}`. Returns the answer, cited indicators and the tools used. Returns 429 when the daily limit or monthly budget is used, 503 when disabled. See [AI-ROADMAP.md](AI-ROADMAP.md) |
 
-Sign-in itself happens outside the JSON API: a POST to `/accounts/{google,microsoft}/login/` starts the OAuth redirect. See [AUTHENTICATION.md](AUTHENTICATION.md).
+Sign-in itself happens outside the JSON API: a POST to `/accounts/microsoft/login/` starts the OAuth redirect. See [AUTHENTICATION.md](AUTHENTICATION.md).
 
 Errors are always JSON under `/api/`, including unknown paths:
 `{"detail": "Not found.", "backup_url": "https://indiasjourney.netlify.app/"}`.

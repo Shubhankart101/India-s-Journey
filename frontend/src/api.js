@@ -1,4 +1,5 @@
-import { assetUrl } from './config.js';
+import { assetUrl, WEB_APP_URL } from './config.js';
+import { getStaticIdToken, getStaticUser, signOutStatic } from './staticAuth.js';
 
 const cookie = name => document.cookie.split('; ').find(row => row.startsWith(`${name}=`))?.split('=')[1] || '';
 
@@ -112,6 +113,27 @@ const cached = (path, signal) => {
 export const clearApiCache = () => cache.clear();
 
 export const STATIC_MODE = import.meta.env?.VITE_STATIC === '1';
+
+// Cross-origin call from the static mirror to the web app, authenticated with the stored Microsoft ID token (no cookies).
+async function remoteAi(path, { method = 'GET', body, signal, optionalAuth = false } = {}) {
+  const token = getStaticIdToken();
+  if (!token && !optionalAuth) throw new ApiError(401, { detail: 'Sign in with Microsoft to use Ask the Atlas.' });
+  const headers = { Accept: 'application/json' };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  if (body !== undefined) headers['Content-Type'] = 'application/json';
+  let response;
+  try {
+    response = await fetch(`${WEB_APP_URL}${path.replace(/^\/+/, '')}`, {
+      method, headers, signal, body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch (error) {
+    if (error.name === 'AbortError') throw error;
+    throw new ApiError(0, null);
+  }
+  const data = await response.json().catch(() => null);
+  if (!response.ok) throw new ApiError(response.status, data);
+  return data;
+}
 let staticCatalogPromise;
 let preparedStaticCatalog;
 const staticDownloads = new Map();
@@ -334,31 +356,16 @@ async function staticRequest(path, { signal } = {}) {
     return { labels, series, missing };
   }
   if (url.pathname.includes('/auth/me/')) {
-    const stored = typeof localStorage !== 'undefined' ? localStorage.getItem('ij_auth_user') : null;
-    if (stored) {
-      try {
-        return { authenticated: true, user: JSON.parse(stored) };
-      } catch {}
-    }
-    return { authenticated: false, user: null };
+    const user = getStaticUser();
+    return user ? { authenticated: true, user } : { authenticated: false, user: null };
   }
   if (url.pathname.includes('/auth/csrf/')) {
     return { detail: 'CSRF cookie set' };
   }
   if (url.pathname.includes('/auth/providers/')) {
-    return [
-      { id: 'google', name: 'Google', login_url: '/accounts/google/login/' },
-      { id: 'microsoft', name: 'Microsoft (Outlook)', login_url: '/accounts/microsoft/login/' },
-    ];
+    return [{ id: 'microsoft', name: 'Microsoft (Outlook)', login_url: '#' }];
   }
-  if (url.pathname.includes('/auth/logout/')) {
-    if (typeof localStorage !== 'undefined') {
-      try {
-        localStorage.removeItem('ij_auth_user');
-      } catch {}
-    }
-    return { authenticated: false, user: null };
-  }
+  if (url.pathname.includes('/auth/logout/')) return signOutStatic();
   if (url.pathname.includes('/saved/')) {
     if (typeof localStorage !== 'undefined') {
       try {
@@ -403,7 +410,7 @@ export const api = {
   csrf: () => fetch('/api/auth/csrf/', { credentials: 'same-origin' }).then(r => r.json()).catch(() => ({ detail: 'ok' })),
   csrfToken: () => decodeURIComponent(cookie('csrftoken')),
   providers: signal => request('/api/auth/providers/', { signal }),
-  logout: () => request('/api/auth/logout/', { method: 'POST' }),
+  logout: () => (STATIC_MODE ? Promise.resolve(signOutStatic()) : request('/api/auth/logout/', { method: 'POST' })),
   saved: signal => request('/api/saved/', { signal }),
   saveChart: (key, note = '') => {
     if (STATIC_MODE) {
@@ -434,9 +441,9 @@ export const api = {
     }
     return request(`/api/saved/${encodeURIComponent(key)}/`, { method: 'DELETE' });
   },
-  // Ask the Atlas (GenAI agent): needs the web app, so the static mirror never calls it.
-  aiStatus: signal => (STATIC_MODE ? Promise.resolve({ enabled: false, available: false }) : request('/api/ai/status/', { signal })),
+  // Ask the Atlas (GenAI agent). The static mirror has no server, so it calls the web app with its Microsoft ID token.
+  aiStatus: signal => (STATIC_MODE ? remoteAi('/api/ai/status/', { signal, optionalAuth: true }) : request('/api/ai/status/', { signal })),
   aiAsk: (question, keys = []) => (STATIC_MODE
-    ? Promise.reject(new ApiError(503, { detail: 'Ask the Atlas runs on the web app, not the static mirror.' }))
+    ? remoteAi('/api/ai/ask/', { method: 'POST', body: { question, keys } })
     : request('/api/ai/ask/', { method: 'POST', body: { question, keys } })),
 };

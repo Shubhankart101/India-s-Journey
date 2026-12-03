@@ -15,6 +15,7 @@ from drf_spectacular.types import OpenApiTypes
 from drf_spectacular.utils import OpenApiParameter, extend_schema, extend_schema_view
 from drf_spectacular.views import SpectacularAPIView
 from rest_framework import generics, permissions, status
+from rest_framework.authentication import SessionAuthentication
 from rest_framework.decorators import api_view
 from rest_framework.exceptions import ValidationError
 from rest_framework.negotiation import BaseContentNegotiation
@@ -23,6 +24,7 @@ from rest_framework.views import APIView
 
 from .auth import configured_providers
 from .caching import CachedAPIViewMixin
+from .ms_auth import MicrosoftBearerAuthentication
 from .models import Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
 from .serializers import (
     AiAnswerSerializer, AiAskSerializer, AiStatusSerializer,
@@ -280,7 +282,7 @@ class MeView(APIView):
 
 
 class ProvidersView(APIView):
-    """Sign-in is only through Google or Microsoft (Outlook/Live/Microsoft 365) accounts."""
+    """Sign-in is only through Microsoft (Outlook/Live/Microsoft 365) accounts."""
 
     @extend_schema(summary='Configured sign-in providers', responses=ProviderSerializer(many=True))
     def get(self, request):
@@ -342,6 +344,8 @@ class HealthView(APIView):
 
 class AiStatusView(APIView):
     """Whether Ask the Atlas is enabled and how many questions the caller has left today."""
+    # Session first so unauthenticated callers still get 403, then the static dashboards' Microsoft token.
+    authentication_classes = [SessionAuthentication, MicrosoftBearerAuthentication]
     permission_classes = [permissions.AllowAny]
 
     @extend_schema(summary='Ask the Atlas availability', responses=AiStatusSerializer)
@@ -363,6 +367,7 @@ class AiAskView(APIView):
 
     Requires sign-in. Limited per user per day and by a monthly spend cap.
     """
+    authentication_classes = [SessionAuthentication, MicrosoftBearerAuthentication]
     permission_classes = [permissions.IsAuthenticated]
 
     @extend_schema(

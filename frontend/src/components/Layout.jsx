@@ -107,7 +107,7 @@ export default function Layout() {
             <Link
               to="/login"
               className="btn btn-ghost header-auth-btn"
-              aria-label="Sign in with Google or Microsoft"
+              aria-label="Sign in with Microsoft"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.84rem', padding: '6px 12px' }}
             >
               <span aria-hidden="true">🔑</span>

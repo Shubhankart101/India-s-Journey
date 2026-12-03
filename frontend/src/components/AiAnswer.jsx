@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, STATIC_MODE } from '../api.js';
-import { WEB_APP_URL } from '../config.js';
 import OAuthButtons from './OAuthButtons.jsx';
 import './AiAnswer.css';
 
@@ -77,15 +76,15 @@ export function AiAnswer({ result }) {
   );
 }
 
-// The server session comes only from real Google or Microsoft sign-in, so a rejected request sends the user there.
+// The server session comes only from real Microsoft sign-in, so a rejected request sends the user there.
 export function AiError({ error }) {
   if (error?.status !== 401 && error?.status !== 403) {
     return <p role="alert" className="ai-error">{error?.message || 'Something went wrong. Try again.'}</p>;
   }
-  const next = typeof window === 'undefined' ? '/ai' : window.location.pathname + window.location.search;
+  const next = typeof window === 'undefined' ? '/ai' : STATIC_MODE ? window.location.hash.slice(1) || '/ai' : window.location.pathname + window.location.search;
   return (
     <div role="alert" className="ai-error">
-      <p>Ask the Atlas needs a verified sign-in so usage can be limited per person. Sign in with your Google or Microsoft account to continue.</p>
+      <p>Ask the Atlas needs a verified sign-in so usage can be limited per person. Sign in with your Microsoft account to continue.</p>
       <OAuthButtons next={next} compact />
     </div>
   );
@@ -93,9 +92,6 @@ export function AiError({ error }) {
 
 export function AiAskButton({ question, keys, label = 'Explain with AI' }) {
   const [state, setState] = useState({ phase: 'idle' });
-  if (STATIC_MODE) {
-    return <p className="muted small">AI answers are available on the <a href={WEB_APP_URL}>web app</a>.</p>;
-  }
   const run = async () => {
     setState({ phase: 'loading' });
     try {

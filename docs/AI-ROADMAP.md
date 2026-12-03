@@ -99,7 +99,7 @@ Terraform sets these from `enable_azure_openai`, `ai_monthly_budget_inr`, `ai_us
 - **Ask the Atlas** (`/ai`): free-form questions with example prompts and the remaining daily quota.
 - **Indicator page:** an *Explain with AI* button for that indicator.
 - **Compare page:** an *Analyse with AI* button for the selected indicators.
-- **Static mirror:** the AI needs the web app, so the mirror shows a link to it instead.
+- **Static mirror:** the static pages call the web app's AI endpoints cross-origin with the user's Microsoft ID token as a bearer token, which the server verifies (see [AUTHENTICATION.md](AUTHENTICATION.md)). The same sign-in, daily limit and monthly budget apply.
 
 ## Phases
 

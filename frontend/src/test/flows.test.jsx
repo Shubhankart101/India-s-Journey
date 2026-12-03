@@ -85,18 +85,18 @@ describe('Compare', () => {
 });
 
 describe('Account features', () => {
-  it('renders sign-in page with Google and Microsoft OAuth options', async () => {
+  it('renders sign-in page with only the Microsoft OAuth option', async () => {
     localStorage.clear();
     mockApi({
       '/api/auth/me/': { authenticated: false, user: null },
       '/api/auth/providers/': [
-        { id: 'google', name: 'Google', login_url: '/accounts/google/login/' },
         { id: 'microsoft', name: 'Microsoft (Outlook)', login_url: '/accounts/microsoft/login/' },
       ],
     });
     renderApp('/login', { unauthenticated: true });
     expect(await screen.findByRole('heading', { name: 'Sign in' })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Continue with Google/i })).toBeInTheDocument();
+    expect(await screen.findByRole('button', { name: /Continue with Microsoft/i })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Google/i })).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Continue with Microsoft/i })).toBeInTheDocument();
   });
 
@@ -116,7 +116,6 @@ describe('Account features', () => {
     mockApi({
       '/api/auth/me/': { authenticated: false, user: null },
       '/api/auth/providers/': [
-        { id: 'google', name: 'Google', login_url: '/accounts/google/login/' },
         { id: 'microsoft', name: 'Microsoft (Outlook)', login_url: '/accounts/microsoft/login/' },
       ],
     });

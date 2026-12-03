@@ -99,10 +99,10 @@ export default function AuthPage() {
           <h1 style={{ margin: 0, fontSize: '1.5rem' }}>Sign in</h1>
         </div>
         <p className="muted" style={{ fontSize: '0.93rem', lineHeight: '1.45', margin: '0 0 20px' }}>
-          Sign in with your <strong>Google</strong> or <strong>Microsoft</strong> (Outlook, Hotmail, Microsoft 365) account to access 3,082 verified public indicators, AI correlation engine, and state atlases.
+          Sign in with your <strong>Microsoft</strong> account (Outlook, Hotmail, Live or Microsoft 365) to access 3,082 verified public indicators, AI correlation engine, and state atlases.
         </p>
 
-        {failed && <p role="alert" className="ai-error" style={{ margin: '0 0 12px' }}>Sign-in did not complete. Try again, or use the other provider.</p>}
+        {failed && <p role="alert" className="ai-error" style={{ margin: '0 0 12px' }}>Sign-in did not complete. Please try again.</p>}
         <OAuthButtons next={next} />
 
         <div style={{ borderTop: '1px solid var(--line, rgba(255,255,255,0.1))', paddingTop: '16px', marginTop: '18px' }}>

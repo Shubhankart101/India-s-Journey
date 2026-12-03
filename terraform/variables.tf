@@ -163,20 +163,7 @@ variable "external_azure_openai_api_key" {
   sensitive   = true
 }
 
-# --- OAuth Authentication Credentials (Google & Microsoft) ---
-
-variable "google_client_id" {
-  type        = string
-  description = "Google OAuth 2.0 Web Application Client ID."
-  default     = ""
-}
-
-variable "google_client_secret" {
-  type        = string
-  description = "Google OAuth 2.0 Web Application Client Secret."
-  default     = ""
-  sensitive   = true
-}
+# --- Microsoft OAuth Sign-In Credentials ---
 
 variable "microsoft_client_id" {
   type        = string

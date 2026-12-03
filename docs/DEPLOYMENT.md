@@ -12,7 +12,7 @@ See [BACKUP.md](BACKUP.md) for how the app and the two static copies point to ea
 
 ## Hosting the web app
 
-The app is a single Docker image that listens on `$PORT`, so it runs on any container host. Set `DJANGO_SECRET_KEY`, `DJANGO_ALLOWED_HOSTS=<your-host>` and `DJANGO_CSRF_TRUSTED_ORIGINS=https://<your-host>`, plus the OAuth variables, and register `https://<your-host>/accounts/{google,microsoft}/login/callback/` with each provider (see [AUTHENTICATION.md](AUTHENTICATION.md)).
+The app is a single Docker image that listens on `$PORT`, so it runs on any container host. Set `DJANGO_SECRET_KEY`, `DJANGO_ALLOWED_HOSTS=<your-host>` and `DJANGO_CSRF_TRUSTED_ORIGINS=https://<your-host>`, plus the OAuth variables, and register `https://<your-host>/accounts/microsoft/login/callback/` with Microsoft (see [AUTHENTICATION.md](AUTHENTICATION.md)).
 
 | Option | What you host | Tier | Trade-offs |
 | --- | --- | --- | --- |
@@ -69,7 +69,6 @@ gcloud run deploy indias-journey --source . --region asia-south1 --allow-unauthe
 | `WEB_CONCURRENCY` | no (`2` in the image) | Gunicorn workers; use `1` on 512 MB plans |
 | `DJANGO_SQLITE_PATH` | with a disk | e.g. `/var/data/db.sqlite3`, so accounts survive redeploys |
 | `DJANGO_SECURE_COOKIES` | no (default on when not DEBUG) | Secure session and CSRF cookies |
-| `GOOGLE_CLIENT_ID` / `_SECRET` | to enable Google | |
 | `MICROSOFT_CLIENT_ID` / `_SECRET`, `MICROSOFT_TENANT` | to enable Microsoft | The tenant defaults to `common` |
 | `BACKUP_SITE_URL`, `BACKUP_MIRROR_URL` | no | Netlify backup and GitHub Pages mirror links on the error pages |
 | `DJANGO_LOG_LEVEL` | no | Default `INFO` |

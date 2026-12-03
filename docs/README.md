@@ -34,7 +34,7 @@ Start with the [project overview](../README.md), browse the guides below, or ope
 - [Pipelines](PIPELINES.md): collection schedules, file flow, CI jobs and monitoring.
 - [Deployment](DEPLOYMENT.md): static and web-app deployment instructions.
 - [Static site and backup](BACKUP.md): Netlify, GitHub Pages and uptime monitoring.
-- [Authentication](AUTHENTICATION.md): Google and Microsoft sign-in setup.
+- [Authentication](AUTHENTICATION.md): Microsoft sign-in setup for the web app and the static mirror.
 - [AI Roadmap](AI-ROADMAP.md): GenAI and agentic plan for "Ask the Atlas", the budget guards, and the phases.
 - [Testing](TESTING.md): Django, Vitest, Playwright and static-site suites.
 - [Contributing](../CONTRIBUTING.md) and [Security](../SECURITY.md).

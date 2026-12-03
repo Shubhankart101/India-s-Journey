@@ -54,10 +54,40 @@ describe('static API mode', () => {
     await expect(api.articles({ kind: 'pew', q: 'weekly', page_size: 1 }))
       .resolves.toMatchObject({ count: 1, results: [{ title: 'Weekly report', published_at: '2026-11-02T12:05:30Z', is_featured: false }] });
 
-    // GenAI needs the web app: the static mirror reports it as unavailable and never calls the network for it.
-    const fetchedBefore = globalThis.fetch.mock.calls.length;
-    await expect(api.aiStatus()).resolves.toMatchObject({ enabled: false });
-    await expect(api.aiAsk('What changed?')).rejects.toMatchObject({ status: 503 });
-    expect(globalThis.fetch.mock.calls.length).toBe(fetchedBefore);
+    // Ask the Atlas needs the web app, so the static mirror calls it cross-origin with the user's Microsoft ID token.
+    localStorage.clear();
+    globalThis.fetch.mockClear();
+    await expect(api.aiAsk('What changed?')).rejects.toMatchObject({ status: 401 });
+    expect(globalThis.fetch).not.toHaveBeenCalled();
+
+    globalThis.fetch.mockImplementation(async (url, init) => ({
+      ok: true,
+      status: 200,
+      json: async () => (String(url).endsWith('/api/ai/ask/')
+        ? { answer: 'ok', citations: [], steps: [], cached: false, remaining_today: 14 }
+        : { enabled: true, available: true, daily_limit: 15, remaining_today: init.headers.Authorization ? 15 : null }),
+    }));
+    await expect(api.aiStatus()).resolves.toMatchObject({ enabled: true, remaining_today: null });
+    expect(globalThis.fetch.mock.calls[0][0]).toBe('https://indias-journey-m5ag64.azurewebsites.net/api/ai/status/');
+    expect(globalThis.fetch.mock.calls[0][1].headers.Authorization).toBeUndefined();
+
+    localStorage.setItem('ij_ms_session', JSON.stringify({
+      user: { email: 'a@b.c' }, expires: Date.now() + 60000, idToken: 'id.token.value', idExpires: Date.now() + 600000,
+    }));
+    await expect(api.aiAsk('What changed?', ['gdp_growth'])).resolves.toMatchObject({ remaining_today: 14 });
+    const [url, init] = globalThis.fetch.mock.calls.at(-1);
+    expect(url).toBe('https://indias-journey-m5ag64.azurewebsites.net/api/ai/ask/');
+    expect(init.method).toBe('POST');
+    expect(init.headers.Authorization).toBe('Bearer id.token.value');
+    expect(init.credentials).toBeUndefined();
+    expect(JSON.parse(init.body)).toEqual({ question: 'What changed?', keys: ['gdp_growth'] });
+
+    // An expired ID token is never sent; the user is asked to sign in again.
+    localStorage.setItem('ij_ms_session', JSON.stringify({
+      user: { email: 'a@b.c' }, expires: Date.now() + 60000, idToken: 'old.token', idExpires: Date.now() - 1000,
+    }));
+    globalThis.fetch.mockClear();
+    await expect(api.aiAsk('What changed?')).rejects.toMatchObject({ status: 401 });
+    expect(globalThis.fetch).not.toHaveBeenCalled();
   });
 });

@@ -36,9 +36,7 @@ budget_alert_emails = [
 # external_azure_openai_endpoint = "https://my-resource.openai.azure.com/"
 # external_azure_openai_api_key  = "your-azure-openai-key"
 
-# --- Google & Microsoft OAuth Sign-In ---
-# google_client_id         = "your-google-client-id.apps.googleusercontent.com"
-# google_client_secret     = "your-google-client-secret"
+# --- Microsoft OAuth Sign-In ---
 # microsoft_client_id      = "your-microsoft-app-id"
 # microsoft_client_secret  = "your-microsoft-app-secret"
 # microsoft_tenant         = "common"

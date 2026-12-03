@@ -1,78 +1,87 @@
-# Authentication integration (temporarily disabled)
+# Authentication
 
-The React app currently exposes no account, sign-in or saved-chart UI. The Django authentication integration and session-backed API remain in place for a future release. The following notes describe that dormant integration for maintainers; the only active password login is the staff-only Django admin at `/admin/`.
+Sign-in is **Microsoft only** (personal Outlook, Hotmail and Live accounts, and work or school Microsoft 365 accounts). There are no local usernames or passwords for site users. The only password login is the staff-only Django admin at `/admin/`.
+
+Both deployments use the same Microsoft Entra app registration, each with its own OAuth flow:
+
+| Deployment | Flow | Session |
+| --- | --- | --- |
+| Web app (Azure) | Server-side: django-allauth, authorization code with PKCE and a client secret | Django session cookie. Required by the AI endpoint and saved charts |
+| Static mirror (Netlify, GitHub Pages) | Browser-side: authorization code with PKCE, no secret, in [`frontend/src/staticAuth.js`](../frontend/src/staticAuth.js) | Identity kept in `localStorage` for 7 days; the ID token is sent as a bearer token to the AI API |
 
 | Piece | Where |
 | --- | --- |
 | Provider config | `SOCIALACCOUNT_PROVIDERS` in [`webapp/journey/settings.py`](../webapp/journey/settings.py) |
 | Provider allow-list and adapters | [`webapp/indicators/auth.py`](../webapp/indicators/auth.py) |
-| Sign-in UI | Removed from the React app; restore `frontend/src/auth.jsx`, `pages/AuthPage.jsx` and `pages/Saved.jsx` from git history when accounts return |
-| Tests | [`webapp/indicators/tests/test_oauth.py`](../webapp/indicators/tests/test_oauth.py), [`frontend/e2e/auth.spec.js`](../frontend/e2e/auth.spec.js) |
+| Sign-in UI | [`frontend/src/pages/AuthPage.jsx`](../frontend/src/pages/AuthPage.jsx), [`components/OAuthButtons.jsx`](../frontend/src/components/OAuthButtons.jsx) |
+| Tests | [`webapp/indicators/tests/test_oauth.py`](../webapp/indicators/tests/test_oauth.py), [`frontend/src/test/static-auth.test.jsx`](../frontend/src/test/static-auth.test.jsx) |
 
-## Sign-in flow when re-enabled
+## Web app flow
 
-1. `/login` calls `GET /api/auth/providers/`, which returns only the providers that have a client ID configured.
-2. Each provider button is a **POST** form (CSRF-protected) to `/accounts/<provider>/login/`. A plain GET does not start a login (`SOCIALACCOUNT_LOGIN_ON_GET = False`), so other sites cannot trigger one.
-3. django-allauth redirects to Google or Microsoft using the authorization-code flow with **PKCE**, `prompt=select_account` and minimal scopes:
-   - Google: `openid profile email`;
-   - Microsoft: `User.Read`.
-4. The provider redirects back to `/accounts/<provider>/login/callback/`. allauth creates or updates the user, starts a Django session, and redirects to `next`. `next` must be a same-site path; anything else is ignored.
+1. The React app calls `GET /api/auth/providers/`, which lists Microsoft only when a client ID is configured.
+2. The button is a **POST** form (CSRF-protected) to `/accounts/microsoft/login/`. A plain GET does not start a login (`SOCIALACCOUNT_LOGIN_ON_GET = False`), so other sites cannot trigger one.
+3. django-allauth redirects to Microsoft with PKCE, `prompt=select_account` and the `User.Read` scope.
+4. Microsoft redirects back to `/accounts/microsoft/login/callback/`. allauth creates or updates the user, starts a session and redirects to `next`. `next` must be a same-site path.
 5. The React app reads `GET /api/auth/me/`. `POST /api/auth/logout/` ends the session.
 
-When the UI is re-enabled, errors on the way back render a page with HTTP 401 and links to try again or to use the backup site. If a provider is not configured, its route redirects to `/login?error=unavailable` rather than returning a 500.
-
-The `/login`, `/register` and `/saved` React routes are not mounted while account UI is disabled. The legacy `/accounts/login/` and `/accounts/signup/` aliases redirect to the dashboard. Local signup remains closed in `AccountAdapter.is_open_for_signup`.
+Errors on the way back render a page with HTTP 401 and links to try again or use the backup site. If Microsoft is not configured, the route redirects to `/login?error=unavailable` rather than returning a 500. While **no** provider is configured, the React route gate stays open so visitors are not locked out; as soon as credentials exist, sign-in is required.
 
 ### Account linking
 
-`SOCIALACCOUNT_EMAIL_AUTHENTICATION` links a new social login to an existing user with the same email **only if the provider reports that email as verified**. allauth treats Microsoft email addresses as unverified, so a Microsoft sign-in never takes over an account that was created through Google. This protects against nOAuth-style account takeover.
+`SOCIALACCOUNT_EMAIL_AUTHENTICATION` links a new social login to an existing user with the same email **only if the provider reports that email as verified**. allauth treats Microsoft email addresses as unverified, so a Microsoft sign-in never takes over an existing account. This protects against nOAuth-style account takeover. Provider access tokens are not stored (`SOCIALACCOUNT_STORE_TOKENS = False`).
 
-Provider access tokens are not stored (`SOCIALACCOUNT_STORE_TOKENS = False`).
+## Static mirror flow
 
-## Configuring the providers
+The static sites have no server, so the browser runs the flow itself:
 
-Each provider takes its credentials from environment variables. You can instead add a *Social application* in the Django admin, attached to the current Site. If a provider has no credentials, it is hidden from the sign-in page.
+1. The button generates a PKCE verifier, `state` and `nonce`, keeps them in `sessionStorage`, and redirects to Microsoft with scope `openid profile email`.
+2. Microsoft redirects back to the site root with `?code=`. `completeLoginFromUrl()` runs before the first render, checks `state`, posts the code and verifier to Microsoft's token endpoint, and checks the returned ID token's audience and `nonce`.
+3. The user's name and email are stored in `localStorage` for 7 days and the URL is returned to the requested hash route.
+
+Limits worth knowing: the static sign-in itself is an identity gate for a read-only public dataset, not a security boundary, because anyone can edit their own `localStorage`. Saved charts stay in the browser on the static mirror.
+
+### Ask the Atlas on the static mirror
+
+The AI agent runs only on the web app, so the static pages call it cross-origin:
+
+1. The browser sends the Microsoft **ID token** from the sign-in as `Authorization: Bearer <token>` to `/api/ai/ask/` and `/api/ai/status/` on the web app. No cookies are used.
+2. [`indicators/ms_auth.py`](../webapp/indicators/ms_auth.py) verifies the token's RS256 signature against Microsoft's published keys, and checks its audience (`MICROSOFT_CLIENT_ID`), expiry and that the issuer matches the token's own tenant.
+3. The identity maps to a server user named `ms-<tenant>-<object id>`, created on first use. It is never linked to another account by email, so email claims cannot be used to take over an account. The per-person daily limit and the monthly budget apply to it as they do for web app users.
+4. [`indicators/cors.py`](../webapp/indicators/cors.py) allows only `AI_CORS_ORIGINS` (default: the Netlify site, GitHub Pages and `http://localhost:5173`), and only on `/api/ai/`.
+
+ID tokens last about an hour. When it expires the page asks the user to sign in again, which is quick because Microsoft remembers the session. A person using both the web app and a static page has two separate daily quotas, but the monthly budget cap is shared.
+
+## Configuration
 
 | Variable | Notes |
 | --- | --- |
-| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google OAuth 2.0 web client |
-| `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET` | Microsoft Entra ID app registration |
-| `MICROSOFT_TENANT` | `common` (default: personal and work accounts), `consumers` (Outlook.com only), `organizations`, or a tenant ID |
+| `MICROSOFT_CLIENT_ID` | Application (client) ID of the app registration |
+| `MICROSOFT_CLIENT_SECRET` | Client secret **Value** (web app only) |
+| `MICROSOFT_TENANT` | `common` (default: personal and work accounts), `consumers`, `organizations`, or a tenant ID |
+| `AI_CORS_ORIGINS` | Comma-separated static origins allowed to call `/api/ai/` |
+| `VITE_MS_CLIENT_ID` | Optional build override of the client ID the static mirror uses (it defaults to the public ID in `config.js`) |
 
-### Google
+You can instead add a *Social application* in the Django admin, attached to the current Site. With Terraform, set `microsoft_client_id`, `microsoft_client_secret` and `microsoft_tenant`.
 
-Set up the Google OAuth client in the Google Cloud console:
-
-1. Open Google Cloud console, go to **APIs & Services**, then **OAuth consent screen**:
-   - choose the *External* user type;
-   - add the app name, support email and the `openid`, `email` and `profile` scopes;
-   - publish the app.
-2. Go to **Credentials**, then **Create credentials**, then **OAuth client ID**, and choose **Web application**.
-3. Add an **Authorized redirect URI** for every host:
-   - `https://<your-host>/accounts/google/login/callback/` (if you host the app)
-   - `http://localhost:8000/accounts/google/login/callback/` (local development; see below)
-4. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in your host's environment settings, or in `.env` for local development.
-
-### Microsoft (Outlook)
+### App registration
 
 1. In the Entra admin center, go to **App registrations**, then **New registration**.
 2. For *Supported account types*, choose **Accounts in any organizational directory and personal Microsoft accounts**.
-3. Under *Redirect URI*, choose **Web** and enter `https://<host>/accounts/microsoft/login/callback/`.
-4. Under **Certificates & secrets**, create a new client secret. Copy its **Value**, not its ID.
-5. Under **API permissions**, keep only Microsoft Graph `User.Read` (delegated).
-6. Set `MICROSOFT_CLIENT_ID` (the *Application (client) ID*), `MICROSOFT_CLIENT_SECRET` and `MICROSOFT_TENANT=common`.
+3. Add a **Web** redirect URI for the web app: `https://<host>/accounts/microsoft/login/callback/`.
+4. Add **Single-page application** redirect URIs for the static sites, each exactly as served and with the trailing slash:
+   - `https://indiasjourney.netlify.app/`
+   - `https://shubhankart101.github.io/India-s-Journey/`
+   - `http://localhost:5173/` (local development)
+5. Under **Certificates & secrets**, create a client secret and copy its **Value**, not its ID. Secrets expire; rotate before the expiry date.
+6. Under **API permissions**, keep only Microsoft Graph `User.Read` (delegated).
 
 ## Local development
 
-To turn on real Google and Microsoft sign-in locally after restoring the UI routes:
+1. Copy [`.env.example`](../.env.example) to `.env` in the repository root and fill in the client ID and secret. `.env` is gitignored and excluded from the Docker image. Django reads it on start; real environment variables take precedence, and `manage.py test` ignores the file. Set `DJANGO_ENV_FILE` to read a different file.
+2. Register `http://localhost:8000/accounts/microsoft/login/callback/` as a **Web** redirect URI (Microsoft only allows plain `http` for `localhost`).
+3. Build the frontend (`cd frontend; npm run build`), start Django (`cd webapp; python manage.py runserver 8000`), and open **http://localhost:8000/login**. Use `localhost`, not `127.0.0.1`, so the callback matches the registered URI.
 
-1. Create the Google OAuth client and the Microsoft app registration as described above, with these redirect URIs (use the port you run Django on):
-   - `http://localhost:8000/accounts/google/login/callback/`
-   - `http://localhost:8000/accounts/microsoft/login/callback/` (platform **Web**; Microsoft only accepts plain `http` for `localhost`)
-2. Copy [`.env.example`](../.env.example) to `.env` in the repository root and fill in the client IDs and secrets. `.env` is gitignored and excluded from the Docker image. Django reads it on start (`load_env_file` in `settings.py`). Real environment variables take precedence, and `manage.py test` ignores the file. Set `DJANGO_ENV_FILE` to read a different file.
-3. Restore the account routes, build the frontend (`cd frontend; npm run build`), start Django (`cd webapp; python manage.py runserver 8000`), and open **http://localhost:8000/login**. Use `localhost`, not `127.0.0.1`, so the callback matches the registered URI. The Vite dev server on 5173 also proxies `/accounts`.
-
-Check what is configured with `curl http://localhost:8000/api/auth/providers/`. Each provider with credentials is listed.
+Check what is configured with `curl http://localhost:8000/api/auth/providers/`.
 
 ## Admin
 

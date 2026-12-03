@@ -85,13 +85,13 @@ INSTALLED_APPS = [
     'allauth',
     'allauth.account',
     'allauth.socialaccount',
-    'allauth.socialaccount.providers.google',
     'allauth.socialaccount.providers.microsoft',
     'indicators',
 ]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'indicators.cors.AiCorsMiddleware',
     'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.middleware.gzip.GZipMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -231,7 +231,7 @@ SPECTACULAR_SETTINGS = {
     'TITLE': "India's Journey API",
     'DESCRIPTION': (
         'Read-only indicator catalogue (groups, indicators, compare, downloads, articles) plus session-authenticated '
-        'saved charts. Sign in with Google or Microsoft from the web app; Swagger "Try it out" then reuses that session '
+        'saved charts. Sign in with Microsoft from the web app; Swagger "Try it out" then reuses that session '
         'and sends the CSRF token automatically.'
     ),
     'VERSION': '2.0.0',
@@ -247,7 +247,7 @@ SPECTACULAR_SETTINGS = {
 BACKUP_SITE_URL = os.environ.get('BACKUP_SITE_URL', 'https://indiasjourney.netlify.app/')
 BACKUP_MIRROR_URL = os.environ.get('BACKUP_MIRROR_URL', 'https://shubhankart101.github.io/India-s-Journey/')
 
-# Sign-in: Google and Microsoft (Outlook.com / Live / Microsoft 365) only. No local passwords for site users;
+# Sign-in: Microsoft (Outlook.com / Live / Microsoft 365) only. No local passwords for site users;
 # Django admin keeps its own staff login for superusers created with `createsuperuser`.
 SITE_ID = 1
 AUTHENTICATION_BACKENDS = [
@@ -271,6 +271,10 @@ SOCIALACCOUNT_LOGIN_ON_GET = False
 SOCIALACCOUNT_STORE_TOKENS = False
 SOCIALACCOUNT_QUERY_EMAIL = True
 
+# The static dashboards sign in with Microsoft in the browser and call the AI endpoints with that ID token.
+MICROSOFT_CLIENT_ID = os.environ.get('MICROSOFT_CLIENT_ID', '').strip()
+AI_CORS_ORIGINS = env_list('AI_CORS_ORIGINS', 'https://indiasjourney.netlify.app,https://shubhankart101.github.io,http://localhost:5173')
+
 
 def _oauth_app(prefix, **extra):
     client_id = os.environ.get(f'{prefix}_CLIENT_ID', '').strip()
@@ -279,12 +283,6 @@ def _oauth_app(prefix, **extra):
 
 
 SOCIALACCOUNT_PROVIDERS = {
-    'google': {
-        'APPS': _oauth_app('GOOGLE'),
-        'SCOPE': ['openid', 'profile', 'email'],
-        'AUTH_PARAMS': {'prompt': 'select_account'},
-        'OAUTH_PKCE_ENABLED': True,
-    },
     'microsoft': {
         # "common" accepts personal Outlook.com/Hotmail/Live accounts and work/school accounts.
         'APPS': _oauth_app('MICROSOFT', settings={'tenant': os.environ.get('MICROSOFT_TENANT', 'common')}),

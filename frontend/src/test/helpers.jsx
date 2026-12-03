@@ -15,7 +15,7 @@ export const json = (body, status = 200) => ({
 // routes: { 'GET /api/stats/': body | (url, init) => body | json(body, status) }
 export function mockApi(routes = {}) {
   const calls = [];
-  const defaultUser = { username: 'asha', first_name: 'Asha', email: 'asha@example.com', provider: 'google' };
+  const defaultUser = { username: 'asha', first_name: 'Asha', email: 'asha@example.com', provider: 'microsoft' };
   const fetchMock = vi.fn(async (input, init = {}) => {
     const url = new URL(String(input), 'http://localhost');
     const method = (init.method || 'GET').toUpperCase();
@@ -40,7 +40,7 @@ function LocationProbe() {
 }
 
 export function renderApp(path = '/', options = {}) {
-  const defaultUser = { username: 'asha', first_name: 'Asha', email: 'asha@example.com', provider: 'google' };
+  const defaultUser = { username: 'asha', first_name: 'Asha', email: 'asha@example.com', provider: 'microsoft' };
   return render(
     <MemoryRouter initialEntries={[path]}>
       <AuthProvider initialUser={options.unauthenticated ? null : defaultUser}>

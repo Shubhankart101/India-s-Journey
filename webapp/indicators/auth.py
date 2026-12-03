@@ -1,4 +1,4 @@
-"""Google + Microsoft (Outlook) sign-in. There are no local usernames/passwords for site users."""
+"""Microsoft (Outlook) sign-in. There are no local usernames/passwords for site users."""
 from urllib.parse import urlencode
 
 from allauth.account.adapter import DefaultAccountAdapter
@@ -7,7 +7,7 @@ from allauth.socialaccount.models import SocialApp
 from django.shortcuts import redirect
 from django.urls import NoReverseMatch, reverse
 
-ALLOWED_PROVIDERS = {'google': 'Google', 'microsoft': 'Microsoft (Outlook)'}
+ALLOWED_PROVIDERS = {'microsoft': 'Microsoft (Outlook)'}
 
 
 def configured_providers(request):

@@ -19,12 +19,12 @@ CI runs all of these. See [Pipelines](PIPELINES.md#continuous-integration).
   - saved charts (requires sign-in, per-user isolation, CSRF);
   - the SPA fallback.
 - **`test_oauth.py`**:
-  - only Google and Microsoft are offered, and only when configured, either through the environment or an admin `SocialApp`;
+  - only Microsoft is offered, and only when configured, either through the environment or an admin `SocialApp`;
   - an unconfigured provider redirects to `/login`;
   - a POST with CSRF is required, a GET does not start a login, and every attempt gets a fresh `state`;
   - the authorize URLs use PKCE and `select_account`; the Microsoft tenant is configurable;
-  - Google and Microsoft callbacks are simulated end to end (token exchange, profile), creating a user and returning to `next`; an off-site `next` is ignored;
-  - returning users get the same account; a verified Google email links an existing account; an unverified Microsoft email **never** takes one over;
+  - the Microsoft callback is simulated end to end (token exchange, profile), creating a user and returning to `next`; an off-site `next` is ignored;
+  - returning users get the same account; an unverified Microsoft email **never** takes one over;
   - state mismatch, token-exchange failure, profile failure and user cancellation each show the error page;
   - password signup, password login and password reset are impossible, and the allauth login and signup pages redirect to the SPA.
 - **`test_docs_and_errors.py`**:

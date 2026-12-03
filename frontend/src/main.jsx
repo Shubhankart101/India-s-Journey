@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, HashRouter } from 'react-router-dom';
 import App from './App.jsx';
+import { completeLoginFromUrl } from './staticAuth.js';
 import { applyTheme } from './theme.js';
 import './styles.css';
 import './themes.css';
@@ -41,10 +42,14 @@ applyTheme();
 
 const Router = STATIC_MODE ? HashRouter : BrowserRouter;
 
-createRoot(document.getElementById('root')).render(
+const render = () => createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Router>
       <App />
     </Router>
   </StrictMode>,
 );
+
+// Finish a Microsoft redirect (static mirror) before the first render so the session is already in place.
+if (STATIC_MODE) completeLoginFromUrl().finally(render);
+else render();

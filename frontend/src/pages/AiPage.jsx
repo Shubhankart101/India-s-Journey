@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { api, STATIC_MODE } from '../api.js';
-import { WEB_APP_URL } from '../config.js';
+import { api } from '../api.js';
 import { useAsync, useDocumentTitle } from '../hooks.js';
 import { AiAnswer, AiError } from '../components/AiAnswer.jsx';
 import { Loading } from '../components/States.jsx';
@@ -51,15 +50,14 @@ export default function AiPage() {
       </section>
 
       <section className="section">
-        {STATIC_MODE && <p className="ai-notice">Ask the Atlas runs on the <a href={WEB_APP_URL}>web app</a>, not the static mirror.</p>}
-        {!STATIC_MODE && status.loading && <Loading label="Checking availability…" />}
-        {!STATIC_MODE && status.data && !enabled && <p className="ai-notice">Ask the Atlas is not enabled on this deployment.</p>}
-        {!STATIC_MODE && status.data && enabled && !available && (
+        {status.loading && <Loading label="Checking availability…" />}
+        {status.error && <p className="ai-notice">Ask the Atlas could not be reached. Try again in a moment.</p>}
+        {status.data && !enabled && <p className="ai-notice">Ask the Atlas is not enabled on this deployment.</p>}
+        {status.data && enabled && !available && (
           <p className="ai-notice">This month&apos;s AI budget has been used. Ask the Atlas returns next month.</p>
         )}
 
-        {!STATIC_MODE && (
-          <form className="ai-page-form" onSubmit={event => { event.preventDefault(); ask(question); }}>
+        <form className="ai-page-form" onSubmit={event => { event.preventDefault(); ask(question); }}>
             <label htmlFor="ai-question" className="sr-only">Your question</label>
             <textarea
               id="ai-question"
@@ -77,9 +75,8 @@ export default function AiPage() {
               {typeof left === 'number' && <span className="muted small ai-page-count">{left} question{left === 1 ? '' : 's'} left today</span>}
             </div>
           </form>
-        )}
 
-        {!STATIC_MODE && !blocked && state.phase === 'idle' && (
+        {!blocked && state.phase === 'idle' && (
           <ul className="ai-prompts" aria-label="Example questions">
             {EXAMPLES.map(example => (
               <li key={example}>

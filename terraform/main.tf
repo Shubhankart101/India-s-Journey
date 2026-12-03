@@ -174,10 +174,6 @@ module "web_app" {
     },
     local.effective_database_url != "" ? { DATABASE_URL = local.effective_database_url } : {},
     local.effective_redis_url != "" ? { REDIS_URL = local.effective_redis_url } : {},
-    var.google_client_id != "" ? {
-      GOOGLE_CLIENT_ID     = var.google_client_id
-      GOOGLE_CLIENT_SECRET = var.google_client_secret
-    } : {},
     var.microsoft_client_id != "" ? {
       MICROSOFT_CLIENT_ID     = var.microsoft_client_id
       MICROSOFT_CLIENT_SECRET = var.microsoft_client_secret

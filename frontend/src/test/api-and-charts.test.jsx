@@ -31,7 +31,7 @@ describe('api client', () => {
     await expect(request('/api/saved/', { method: 'POST', body: { key: 'gdp_growth' } })).rejects.toMatchObject({ status: 403, message: 'Authentication credentials were not provided.' });
   });
 
-  it('exposes account and OAuth methods for Google and Microsoft authentication', () => {
+  it('exposes account and OAuth methods for Microsoft authentication', () => {
     for (const name of ['me', 'csrf', 'csrfToken', 'providers', 'logout', 'saved', 'saveChart', 'deleteSavedChart']) {
       expect(typeof api[name]).toBe('function');
     }
