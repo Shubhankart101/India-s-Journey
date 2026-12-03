@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, STATIC_MODE } from '../api.js';
 import { WEB_APP_URL } from '../config.js';
+import OAuthButtons from './OAuthButtons.jsx';
 import './AiAnswer.css';
 
 const CITATION = /\[([a-z0-9_]+)\]/g;
@@ -76,34 +77,16 @@ export function AiAnswer({ result }) {
   );
 }
 
-const PROVIDERS = [
-  { id: 'google', name: 'Google' },
-  { id: 'microsoft', name: 'Microsoft' },
-];
-
-// The site's own sign-in is browser-only, so AI calls need a real server session from Google or Microsoft.
+// The server session comes only from real Google or Microsoft sign-in, so a rejected request sends the user there.
 export function AiError({ error }) {
-  const needsSignIn = error?.status === 401 || error?.status === 403;
-  const [token, setToken] = useState(() => api.csrfToken());
-  useEffect(() => {
-    if (needsSignIn && !token) api.csrf().then(() => setToken(api.csrfToken()));
-  }, [needsSignIn, token]);
-  if (!needsSignIn) {
+  if (error?.status !== 401 && error?.status !== 403) {
     return <p role="alert" className="ai-error">{error?.message || 'Something went wrong. Try again.'}</p>;
   }
   const next = typeof window === 'undefined' ? '/ai' : window.location.pathname + window.location.search;
   return (
     <div role="alert" className="ai-error">
       <p>Ask the Atlas needs a verified sign-in so usage can be limited per person. Sign in with your Google or Microsoft account to continue.</p>
-      <div className="ai-signin">
-        {PROVIDERS.map(provider => (
-          <form key={provider.id} method="post" action={`/accounts/${provider.id}/login/`}>
-            <input type="hidden" name="csrfmiddlewaretoken" value={token} />
-            <input type="hidden" name="next" value={next} />
-            <button type="submit" className="btn btn-ghost">Continue with {provider.name}</button>
-          </form>
-        ))}
-      </div>
+      <OAuthButtons next={next} compact />
     </div>
   );
 }

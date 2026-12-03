@@ -125,6 +125,19 @@ describe('Account features', () => {
     expect(screen.getByText(/Sign in with your/i)).toBeInTheDocument();
   });
 
+  it('does not lock visitors out when no sign-in provider is configured', async () => {
+    localStorage.clear();
+    mockApi({
+      '/api/auth/me/': { authenticated: false, user: null },
+      '/api/auth/providers/': [],
+      '/api/categories/': [],
+      '/api/stats/': { indicators: 1, subgroups: 1, last_refresh: '2026-05-01T00:00:00Z' },
+    });
+    renderApp('/explore', { unauthenticated: true });
+    await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent('/explore'));
+    expect(screen.queryByRole('heading', { name: 'Sign in' })).not.toBeInTheDocument();
+  });
+
   it('Ask the Atlas answers a question with sources and shows the remaining quota', async () => {
     const { calls } = mockApi({
       '/api/ai/status/': { enabled: true, available: true, daily_limit: 15, remaining_today: 15 },

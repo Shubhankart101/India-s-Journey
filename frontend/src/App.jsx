@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { STATIC_MODE } from './api.js';
 import { AuthProvider, useAuth } from './auth.jsx';
 import { CompareProvider } from './compare.jsx';
 import Layout from './components/Layout.jsx';
@@ -23,8 +24,11 @@ const Api = lazy(() => import('./pages/Api.jsx'));
 const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 export function ProtectedRoute({ children }) {
-  const { user, ready } = useAuth();
+  const { user, ready, signInConfigured } = useAuth();
   const location = useLocation();
+
+  // The static mirror has no server to sign in to, and a server with no OAuth providers configured cannot offer sign-in.
+  if (STATIC_MODE || (ready && !user && !signInConfigured)) return children;
 
   if (!ready) {
     return <Loading label="Verifying access…" />;

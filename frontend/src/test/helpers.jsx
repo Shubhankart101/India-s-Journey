@@ -41,14 +41,9 @@ function LocationProbe() {
 
 export function renderApp(path = '/', options = {}) {
   const defaultUser = { username: 'asha', first_name: 'Asha', email: 'asha@example.com', provider: 'google' };
-  if (!options.unauthenticated && typeof localStorage !== 'undefined') {
-    try {
-      localStorage.setItem('ij_auth_user', JSON.stringify(defaultUser));
-    } catch {}
-  }
   return render(
     <MemoryRouter initialEntries={[path]}>
-      <AuthProvider>
+      <AuthProvider initialUser={options.unauthenticated ? null : defaultUser}>
         <CompareProvider>
           <AppRoutes />
           <LocationProbe />
