@@ -75,3 +75,20 @@
   .faith-mandala svg { animation: none; }
   .faith-tab, .pillar, .viksit-stop .dot, .viksit-rail span { transition: none; }
 }
+
+/* Culture art: tiled backdrop, floating emblem and verse viewer */
+.faith-panel { position: relative; overflow: hidden; }
+.faith-panel > :not(.faith-backdrop) { position: relative; z-index: 1; }
+.faith-backdrop { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; fill: var(--faith); stroke: var(--faith); stroke-width: .8; opacity: .07; pointer-events: none; animation: faith-drift 40s linear infinite; }
+.faith-emblem { fill: color-mix(in srgb, var(--faith) 18%, transparent); stroke: var(--faith); stroke-width: 1.4; stroke-linecap: round; }
+.faiths { overflow: hidden; }
+.faiths > :not(.faith-float) { position: relative; z-index: 1; }
+.faith-float { position: absolute; right: -60px; top: -40px; width: 340px; height: 340px; opacity: .1; pointer-events: none; animation: heritage-spin 120s linear infinite; }
+@keyframes faith-drift { from { background-position: 0 0; transform: translate(0, 0); } to { transform: translate(-40px, -40px); } }
+.faith-verses { margin-top: 22px; }
+.faith-verses-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.faith-verses-head h4 { margin: 0; color: var(--faith); }
+.faith-verse-nav { display: inline-flex; gap: 6px; }
+.faith-verse { font-size: .98rem; animation: heritage-rise .35s ease both; }
+.faith-verse blockquote { font-size: 1.15rem; }
+@media (prefers-reduced-motion: reduce) { .faith-backdrop, .faith-float, .faith-verse { animation: none; } }

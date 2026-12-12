@@ -1071,6 +1071,266 @@
     "justice",
     "ancient-india"
    ]
+  },
+  {
+   "id": "taittiriya-3-2-1",
+   "tradition": "Hindu",
+   "language": "Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "अन्नं ब्रह्मेति व्यजानात्",
+   "source": "Taittiriya Upanishad 3.2.1",
+   "english": "He realised that food is Brahman.",
+   "themes": [
+    "food",
+    "agriculture",
+    "economy"
+   ]
+  },
+  {
+   "id": "rv-10-117-6",
+   "tradition": "Hindu",
+   "language": "Vedic Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "केवलाघो भवति केवलादी",
+   "source": "Rigveda 10.117.6",
+   "english": "One who eats alone, sharing with none, eats only sin.",
+   "themes": [
+    "food",
+    "social",
+    "fiscal"
+   ]
+  },
+  {
+   "id": "av-3-30-1",
+   "tradition": "Hindu",
+   "language": "Vedic Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "सहृदयं सांमनस्यमविद्वेषं कृणोमि वः",
+   "source": "Atharvaveda 3.30.1",
+   "english": "I bring you hearts united, minds in harmony, and freedom from hatred.",
+   "themes": [
+    "unity",
+    "peace",
+    "social"
+   ]
+  },
+  {
+   "id": "chandogya-6-8-7",
+   "tradition": "Hindu",
+   "language": "Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "तत्त्वमसि",
+   "source": "Chandogya Upanishad 6.8.7",
+   "english": "That thou art.",
+   "themes": [
+    "research",
+    "data",
+    "heritage"
+   ]
+  },
+  {
+   "id": "gita-12-13",
+   "tradition": "Hindu",
+   "language": "Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च",
+   "source": "Bhagavad Gita 12.13",
+   "english": "Hating no being, friendly and compassionate to all.",
+   "themes": [
+    "peace",
+    "tolerance",
+    "health"
+   ]
+  },
+  {
+   "id": "gita-18-78",
+   "tradition": "Hindu",
+   "language": "Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः । तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥",
+   "source": "Bhagavad Gita 18.78",
+   "english": "Where there is wisdom joined to skilled effort, there are prosperity, victory, well-being and sound policy.",
+   "themes": [
+    "governance",
+    "economy",
+    "effort",
+    "innovation"
+   ]
+  },
+  {
+   "id": "dhp-25",
+   "tradition": "Buddhist",
+   "language": "Pali",
+   "script": "Latin (IAST)",
+   "lang": "pi",
+   "text": "Uṭṭhānenappamādena saṃyamena damena ca, dīpaṃ kayirātha medhāvī yaṃ ogho nābhikīrati.",
+   "source": "Dhammapada 25",
+   "english": "Through effort, vigilance, restraint and self-mastery, the wise make an island that no flood can overwhelm.",
+   "themes": [
+    "effort",
+    "water",
+    "environment",
+    "innovation"
+   ]
+  },
+  {
+   "id": "dhp-98",
+   "tradition": "Buddhist",
+   "language": "Pali",
+   "script": "Latin (IAST)",
+   "lang": "pi",
+   "text": "Gāme vā yadi vāraññe, ninne vā yadi vā thale; yattha arahanto viharanti, taṃ bhūmiṃ rāmaṇeyyakaṃ.",
+   "source": "Dhammapada 98",
+   "english": "In village or forest, valley or hill, wherever the worthy dwell, that place is delightful.",
+   "themes": [
+    "tourism",
+    "geography",
+    "heritage",
+    "peace"
+   ]
+  },
+  {
+   "id": "dhp-197",
+   "tradition": "Buddhist",
+   "language": "Pali",
+   "script": "Latin (IAST)",
+   "lang": "pi",
+   "text": "Susukhaṃ vata jīvāma, verinesu averino; verinesu manussesu, viharāma averino.",
+   "source": "Dhammapada 197",
+   "english": "How happily we live, free from hatred among those who hate.",
+   "themes": [
+    "peace",
+    "security",
+    "tolerance"
+   ]
+  },
+  {
+   "id": "dhp-276",
+   "tradition": "Buddhist",
+   "language": "Pali",
+   "script": "Latin (IAST)",
+   "lang": "pi",
+   "text": "Tumhehi kiccaṃ ātappaṃ, akkhātāro tathāgatā.",
+   "source": "Dhammapada 276",
+   "english": "You yourselves must strive; the Buddhas only point the way.",
+   "themes": [
+    "effort",
+    "education",
+    "research"
+   ]
+  },
+  {
+   "id": "dhp-354",
+   "tradition": "Buddhist",
+   "language": "Pali",
+   "script": "Latin (IAST)",
+   "lang": "pi",
+   "text": "Sabbadānaṃ dhammadānaṃ jināti, sabbarasaṃ dhammaraso jināti.",
+   "source": "Dhammapada 354",
+   "english": "The gift of the Dhamma surpasses all gifts; the taste of the Dhamma surpasses all tastes.",
+   "themes": [
+    "education",
+    "social",
+    "data"
+   ]
+  },
+  {
+   "id": "namokar",
+   "tradition": "Jain",
+   "language": "Ardhamagadhi Prakrit",
+   "script": "Devanagari",
+   "lang": "pra",
+   "text": "णमो अरिहंताणं । णमो सिद्धाणं । णमो आयरियाणं । णमो उवज्झायाणं । णमो लोए सव्वसाहूणं ॥",
+   "source": "Namokāra Mantra (Pañca-Namaskāra)",
+   "english": "I bow to the awakened, to the liberated, to the teachers, to the preceptors and to all the sages in the world.",
+   "themes": [
+    "peace",
+    "heritage",
+    "tolerance",
+    "tourism"
+   ]
+  },
+  {
+   "id": "tattvartha-2-8",
+   "tradition": "Jain",
+   "language": "Sanskrit",
+   "script": "Devanagari",
+   "lang": "sa",
+   "text": "उपयोगो लक्षणम्",
+   "source": "Tattvārtha Sūtra 2.8",
+   "english": "Consciousness is the defining mark of the soul.",
+   "themes": [
+    "research",
+    "education",
+    "health"
+   ]
+  },
+  {
+   "id": "ggs-1-sochai",
+   "tradition": "Sikh",
+   "language": "Punjabi (Gurmukhi)",
+   "script": "Gurmukhi",
+   "lang": "pa",
+   "text": "ਸੋਚੈ ਸੋਚਿ ਨ ਹੋਵਈ ਜੇ ਸੋਚੀ ਲਖ ਵਾਰ ॥",
+   "source": "Guru Granth Sahib, Ang 1 (Japji Sahib, Pauri 1, Guru Nanak)",
+   "english": "Ritual purity cannot be reached by thinking, even if one thinks a hundred thousand times.",
+   "themes": [
+    "research",
+    "opinion",
+    "dharma"
+   ]
+  },
+  {
+   "id": "ggs-49",
+   "tradition": "Sikh",
+   "language": "Punjabi (Gurmukhi)",
+   "script": "Gurmukhi",
+   "lang": "pa",
+   "text": "ਸਭੁ ਕੋ ਊਚਾ ਆਖੀਐ ਨੀਚੁ ਨ ਦੀਸੈ ਕੋਇ ॥",
+   "source": "Guru Granth Sahib, Ang 49 (Sri Rag, Guru Arjan)",
+   "english": "Call everyone exalted; no one appears low.",
+   "themes": [
+    "social",
+    "unity",
+    "tolerance",
+    "labour"
+   ]
+  },
+  {
+   "id": "ggs-661",
+   "tradition": "Sikh",
+   "language": "Punjabi (Gurmukhi)",
+   "script": "Gurmukhi",
+   "lang": "pa",
+   "text": "ਜਬ ਲਗੁ ਦੁਨੀਆ ਰਹੀਐ ਨਾਨਕ ਕਿਛੁ ਸੁਣੀਐ ਕਿਛੁ ਕਹੀਐ ॥",
+   "source": "Guru Granth Sahib, Ang 661 (Dhanasari, Guru Nanak)",
+   "english": "As long as we live in this world, we should listen a little and speak a little.",
+   "themes": [
+    "governance",
+    "opinion",
+    "elections"
+   ]
+  },
+  {
+   "id": "ggs-728",
+   "tradition": "Sikh",
+   "language": "Punjabi (Gurmukhi)",
+   "script": "Gurmukhi",
+   "lang": "pa",
+   "text": "ਹਮ ਨਹੀ ਚੰਗੇ ਬੁਰਾ ਨਹੀ ਕੋਇ ॥",
+   "source": "Guru Granth Sahib, Ang 728 (Suhi, Guru Nanak)",
+   "english": "I am not good, and no one is bad.",
+   "themes": [
+    "tolerance",
+    "justice",
+    "crime"
+   ]
   }
  ],
  "GROUP_THEMES": {

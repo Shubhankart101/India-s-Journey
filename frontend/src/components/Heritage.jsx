@@ -1,7 +1,30 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { MILESTONES, PILLARS, TRADITIONS } from '../data/heritage.js';
+import { VERSES } from '../scripture.js';
+import { FaithBackdrop, FaithEmblem } from './CultureArt.jsx';
+import ScriptureVerse from './ScriptureVerse.jsx';
 import './Heritage.css';
+
+function FaithVerses({ tradition }) {
+  const verses = VERSES.filter(verse => verse.tradition === tradition);
+  const [index, setIndex] = useState(0);
+  if (!verses.length) return null;
+  const step = delta => setIndex((index + delta + verses.length) % verses.length);
+  return (
+    <div className="faith-verses">
+      <div className="faith-verses-head">
+        <h4>Verses in the original <span className="muted small">{index + 1} of {verses.length}</span></h4>
+        <span className="faith-verse-nav">
+          <button type="button" className="btn btn-ghost" onClick={() => step(-1)} aria-label="Previous verse">‹</button>
+          <button type="button" className="btn btn-ghost" onClick={() => setIndex(Math.floor(Math.random() * verses.length))}>Surprise me</button>
+          <button type="button" className="btn btn-ghost" onClick={() => step(1)} aria-label="Next verse">›</button>
+        </span>
+      </div>
+      <ScriptureVerse key={verses[index].id} verse={verses[index]} className="faith-verse" />
+    </div>
+  );
+}
 
 export function FaithsShowcase() {
   const [active, setActive] = useState(0);
@@ -22,6 +45,7 @@ export function FaithsShowcase() {
 
   return (
     <section className="section faiths" aria-labelledby="faiths-title" style={{ '--faith': tradition.accent }}>
+      <FaithEmblem id={tradition.id} className="faith-float" />
       <div className="section-head">
         <h2 id="faiths-title">Four faiths, one civilisation</h2>
         <Link to="/explore/epics-faiths-journeys">Epics, faiths & journeys →</Link>
@@ -51,15 +75,10 @@ export function FaithsShowcase() {
       </div>
 
       <div className="faith-panel" id="faith-panel" role="tabpanel" aria-labelledby={`faith-tab-${tradition.id}`} key={tradition.id}>
+        <FaithBackdrop id={tradition.id} />
         <div className="faith-hero">
           <div className="faith-mandala" aria-hidden="true">
-            <svg viewBox="0 0 120 120">
-              {Array.from({ length: 12 }, (_, i) => (
-                <ellipse key={i} cx="60" cy="30" rx="9" ry="26" transform={`rotate(${i * 30} 60 60)`} />
-              ))}
-              <circle cx="60" cy="60" r="12" />
-            </svg>
-            <span lang="sa">{tradition.symbol}</span>
+            <FaithEmblem id={tradition.id} />
           </div>
           <div>
             <h3>{tradition.name} <small lang="hi">{tradition.native}</small></h3>
@@ -95,6 +114,7 @@ export function FaithsShowcase() {
             </ul>
           </div>
         </div>
+        <FaithVerses tradition={tradition.name} />
         <p className="faith-links">
           {tradition.links.map(link => <Link key={link.to} className="btn btn-ghost" to={link.to}>{link.label} ›</Link>)}
         </p>
