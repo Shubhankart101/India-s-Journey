@@ -1,0 +1,43 @@
+.stories-lead { max-width: 62ch; margin: 0 0 20px; }
+.stories-switch { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.stories-pick {
+  --story: var(--saffron);
+  padding: 10px 20px; border-radius: 999px; border: 1px solid var(--line); background: var(--fill); color: var(--ink);
+  font: inherit; font-weight: 600; cursor: pointer; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.stories-pick:hover { transform: translateY(-2px); border-color: var(--story); }
+.stories-pick.active { background: color-mix(in srgb, var(--story) 22%, transparent); border-color: var(--story); box-shadow: 0 0 24px color-mix(in srgb, var(--story) 35%, transparent); }
+
+.stories-card {
+  border: 1px solid color-mix(in srgb, var(--story) 45%, var(--line)); border-radius: var(--radius); padding: 24px;
+  background: radial-gradient(circle at 90% 0%, color-mix(in srgb, var(--story) 20%, transparent), transparent 55%), var(--surface);
+  animation: heritage-rise .45s ease both;
+}
+.stories-card h3 { margin: 0 0 6px; font-size: 1.5rem; }
+.stories-card h3 small { color: var(--story); font-weight: 500; margin-left: 8px; }
+.stories-card header p { margin: 0 0 18px; max-width: 64ch; }
+.stories-columns { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.stories-columns h4 { margin: 0 0 10px; color: var(--story); }
+.stories-tales, .stories-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.stories-tales li { display: grid; gap: 2px; padding: 10px 14px; border-radius: 12px; border-left: 3px solid var(--story); background: var(--fill); }
+.stories-tales span { color: var(--muted); font-size: .92rem; }
+.stories-facts li { color: var(--muted); padding-left: 14px; position: relative; }
+.stories-facts li::before { content: ''; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--story); }
+
+.stories-journey { margin-top: 28px; }
+.stories-rail { height: 4px; border-radius: 4px; background: var(--line); margin: 14px 0; overflow: hidden; }
+.stories-rail span { display: block; height: 100%; background: linear-gradient(90deg, #ff9933, #138808); transition: width .4s ease; }
+.stories-journey ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.stories-journey li button {
+  width: 100%; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; text-align: left; padding: 10px 14px;
+  border-radius: 12px; border: 1px solid var(--line); background: var(--fill); color: var(--muted); font: inherit; cursor: pointer;
+}
+.stories-journey li.reached button { color: var(--ink); border-color: color-mix(in srgb, var(--saffron) 50%, var(--line)); }
+.stories-journey li[aria-current='step'] button { background: var(--fill-hover); }
+.stories-era { font-size: .85rem; color: var(--muted); }
+.stories-journey li p { margin: 8px 4px 4px; animation: heritage-rise .25s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .stories-card, .stories-journey li p { animation: none; }
+  .stories-rail span, .stories-pick { transition: none; }
+}

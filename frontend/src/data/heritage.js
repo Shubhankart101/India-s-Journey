@@ -125,3 +125,4 @@ export const PILLARS = [
   { icon: '🌐', name: 'Digital India', text: 'Connectivity and digital payments.', to: '/indicator/wb_internet_users', cta: 'Internet users' },
   { icon: '🌳', name: 'Green cover', text: 'Forests and protected land.', to: '/indicator/wb_forest_area_share', cta: 'Forest cover share' },
 ];
+

@@ -8,6 +8,7 @@ import ArtBackdrop from '../components/ArtBackdrop.jsx';
 import MiniIndices from '../components/MiniIndices.jsx';
 import PulseDashboard from '../components/PulseDashboard.jsx';
 import { FaithsShowcase, ViksitJourney } from '../components/Heritage.jsx';
+import { StoriesShowcase } from '../components/Stories.jsx';
 import IndependenceClock from '../components/IndependenceClock.jsx';
 import { ANALYSIS_KICKER, HOME_KICKER, MOTTO } from '../sanskrit.js';
 import { CountUp, Typewriter } from '../components/Motion.jsx';
@@ -97,6 +98,7 @@ export default function Home() {
       <PulseDashboard />
 
       <FaithsShowcase />
+      <StoriesShowcase />
       <ViksitJourney />
       <section className="section">
         <div className="section-head">
