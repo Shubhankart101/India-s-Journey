@@ -35,6 +35,8 @@ Swagger UI has *Try it out* enabled for every operation, and its UI assets are s
 | DELETE | `/api/saved/{key}/` | session + CSRF | Remove a saved chart |
 | GET | `/api/ai/status/` | public (bearer optional) | Whether Ask the Atlas is enabled, and the caller's remaining daily questions |
 | POST | `/api/ai/ask/` | session + CSRF, or `Authorization: Bearer <Microsoft ID token>` | GenAI agent: `{"question": "...", "keys": ["optional", "indicator_keys"]}`. Returns the answer, cited indicators and the tools used. Returns 429 when the daily limit or monthly budget is used, 503 when disabled. See [AI-ROADMAP.md](AI-ROADMAP.md) |
+| POST | `/api/ai/feedback/` | same as `/api/ai/ask/` | `{"question": "...", "helpful": true, "comment": "optional"}`. Stores a thumbs up or down for review in the admin |
+| GET | `/api/ai/brief/?group=Economic&subgroup=optional` | none | Model-free brief: latest values and sources for a group's indicators. Uses no AI budget |
 
 Sign-in itself happens outside the JSON API: a POST to `/accounts/microsoft/login/` starts the OAuth redirect. See [AUTHENTICATION.md](AUTHENTICATION.md).
 

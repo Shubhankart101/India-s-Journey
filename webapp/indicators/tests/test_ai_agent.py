@@ -7,8 +7,8 @@ from django.core.cache import cache
 from django.test import TestCase, override_settings
 from rest_framework.test import APIClient
 
-from indicators.ai import agent, budget, llm, tools
-from indicators.models import AiUsage
+from indicators.ai import agent, budget, grounding, llm, tools
+from indicators.models import AiFeedback, AiUsage
 
 from .fixtures import load_sample
 
@@ -75,6 +75,34 @@ class ToolTests(TestCase):
     def test_tool_output_is_size_capped(self):
         self.assertLessEqual(len(tools.serialize({'x': 'y' * 20000})), tools.MAX_TOOL_CHARS)
 
+    def test_browse_group_lists_indicators_and_hints_when_nothing_matches(self):
+        listing = tools.browse_group('Econ')
+        self.assertGreaterEqual(listing['total'], 1)
+        self.assertIn('gdp_growth', [row['key'] for row in listing['results']])
+        empty = tools.browse_group('zzz-no-such-group')
+        self.assertEqual((empty['total'], empty['results']), (0, []))
+        self.assertTrue(empty['groups'])
+        self.assertIn('error', tools.browse_group(''))
+
+    def test_compare_latest_validates_and_reports_unknown_keys(self):
+        result = tools.compare_latest(['gdp_growth', 'exports_usd', 'gdp_growth', 'missing'])
+        self.assertEqual([item['key'] for item in result['items']], ['gdp_growth', 'exports_usd'])
+        self.assertEqual(result['unknown'], ['missing'])
+        self.assertIn('error', tools.compare_latest(['gdp_growth']))
+        self.assertIn('error', tools.compare_latest('gdp_growth'))
+        _, used = tools.run_tool('compare_latest', json.dumps({'keys': ['gdp_growth', 'exports_usd']}))
+        self.assertEqual(used, ['gdp_growth', 'exports_usd'])
+
+
+class GroundingTests(TestCase):
+    def test_flags_only_figures_missing_from_tool_output(self):
+        tool = json.dumps({'latest': {'period': '2024', 'value': 7.9632}, 'points': [['2023', 1234567.0]]})
+        answer = 'Growth was 8.0% in 2024 [gdp_growth], versus 1,234,567 earlier and 42.5 elsewhere across three states.'
+        self.assertEqual(grounding.unverified_figures(answer, [tool]), ['42.5'])
+
+    def test_no_figures_means_nothing_to_flag(self):
+        self.assertEqual(grounding.unverified_figures('The data is not available.', []), [])
+
 
 @override_settings(**ENABLED)
 class AgentTests(TestCase):
@@ -99,6 +127,34 @@ class AgentTests(TestCase):
         self.assertEqual((usage.steps, usage.prompt_tokens, usage.completion_tokens), (2, 2200, 130))
         self.assertAlmostEqual(usage.cost_inr, budget.cost_inr(2200, 130))
         self.assertEqual(result['remaining_today'], 14)
+
+    def test_verify_pass_rewrites_answer_when_figures_are_unsupported(self):
+        replies = [tool_reply('series_stats', {'key': 'exports_usd'}),
+                   text_reply('Exports fell 4.22% [exports_usd], to 9999.5.'),
+                   text_reply('Exports fell 4.22% [exports_usd].')]
+        with patch.object(llm, 'chat', side_effect=replies) as chat:
+            result = agent.ask(self.user, 'Exports?')
+        self.assertEqual(chat.call_count, 3)
+        self.assertIn('9999.5', chat.call_args_list[2].args[0][-1]['content'])
+        self.assertIsNone(chat.call_args_list[2].kwargs.get('tools'))
+        self.assertEqual((result['answer'], result['unverified_figures'], result['revised']),
+                         ('Exports fell 4.22% [exports_usd].', [], True))
+        self.assertEqual(AiUsage.objects.get().steps, 3)
+
+    def test_verify_pass_keeps_original_when_revision_is_no_better(self):
+        draft = 'Exports fell 4.22% [exports_usd], to 9999.5.'
+        replies = [tool_reply('series_stats', {'key': 'exports_usd'}), text_reply(draft), text_reply(draft)]
+        with patch.object(llm, 'chat', side_effect=replies):
+            result = agent.ask(self.user, 'Exports?')
+        self.assertEqual((result['answer'], result['revised']), (draft, False))
+
+    def test_answer_reports_figures_not_found_in_tool_results(self):
+        replies = [tool_reply('series_stats', {'key': 'exports_usd'}), text_reply('Exports fell 4.22% [exports_usd], to 9999.5.'),
+                   text_reply('Exports fell 4.22% [exports_usd], to 9999.5.')]
+        with patch.object(llm, 'chat', side_effect=replies):
+            result = agent.ask(self.user, 'Exports?')
+        self.assertEqual(result['unverified_figures'], ['9999.5'])
+        self.assertNotIn('exports_usd', [item['key'] for item in result['related']])
 
     def test_tool_results_are_sent_back_to_the_model(self):
         replies = [tool_reply('series_stats', {'key': 'gdp_growth'}), text_reply('Done.')]
@@ -288,4 +344,21 @@ class AiApiTests(TestCase):
         self.assertIn('Daily limit', response.json()['detail'])
 
     def test_api_index_lists_ai_endpoints(self):
-        self.assertEqual(self.client.get('/api/').json()['endpoints']['ai'], ['/api/ai/status/', '/api/ai/ask/'])
+        self.assertEqual(self.client.get('/api/').json()['endpoints']['ai'],
+                         ['/api/ai/status/', '/api/ai/ask/', '/api/ai/feedback/', '/api/ai/brief/'])
+
+    def test_feedback_requires_sign_in_and_is_stored(self):
+        payload = {'question': 'GDP?', 'helpful': False, 'comment': 'Too vague'}
+        self.assertIn(self.client.post('/api/ai/feedback/', payload, format='json').status_code, (401, 403))
+        self.client.force_login(self.user)
+        self.assertEqual(self.client.post('/api/ai/feedback/', {'question': 'GDP?'}, format='json').status_code, 400)
+        self.assertEqual(self.client.post('/api/ai/feedback/', payload, format='json').status_code, 201)
+        row = AiFeedback.objects.get()
+        self.assertEqual((row.user, row.helpful, row.comment), (self.user, False, 'Too vague'))
+
+    def test_brief_is_public_free_and_includes_sources(self):
+        data = self.client.get('/api/ai/brief/', {'group': 'Econ'}).json()
+        self.assertIn('gdp_growth', [row['key'] for row in data['results']])
+        self.assertIn('source', data['results'][0])
+        self.assertEqual(self.client.get('/api/ai/brief/').status_code, 400)
+        self.assertEqual(AiUsage.objects.count(), 0)

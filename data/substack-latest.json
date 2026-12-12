@@ -1,10 +1,31 @@
 {
-  "generated_at_utc": "2026-11-04T13:49:04+00:00",
+  "generated_at_utc": "2026-12-12T21:25:00+00:00",
   "feed_url": "https://politypolicy.substack.com/feed",
   "feed_title": "Polity and Policy by Tushar Gupta",
-  "feed_last_build_date": "Wed, 04 Nov 2026 13:49:04 GMT",
+  "feed_last_build_date": "Sat, 12 Dec 2026 21:25:00 GMT",
   "article_count": 20,
   "articles": [
+    {
+      "title": "How Delimitation Will Change India\u2019s Politics",
+      "link": "https://politypolicy.substack.com/p/how-delimitation-will-change-indias",
+      "published": "Fri, 04 Dec 2026 09:01:16 GMT",
+      "description": "The 132nd Amendment has Received the Blessings of Both Houses. What\u2019s Next?",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/10cbe5f9-cbd0-4fb7-bdfa-e015eae62d1a_1728x1152.jpeg"
+    },
+    {
+      "title": "The Mother of All Political Twists: Delimitation",
+      "link": "https://politypolicy.substack.com/p/the-mother-of-all-political-twists",
+      "published": "Sun, 29 Nov 2026 13:19:18 GMT",
+      "description": "Decoding Modi\u2019s biggest parliamentary breakthrough ever. Literally, ever.",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/5878f8aa-593d-4dd4-8ecd-22cac616c192_1728x1152.jpeg"
+    },
+    {
+      "title": "Who Will Save India\u2019s Farming Sector?",
+      "link": "https://politypolicy.substack.com/p/who-will-save-indias-farming-sector",
+      "published": "Mon, 16 Nov 2026 11:06:09 GMT",
+      "description": "Prime Minister Narendra Modi\u2019s \u2018Told You So\u2019 moment is upon us",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/ce60d8e9-c0de-4ff4-9358-0195cbaa57ce_1712x1152.jpeg"
+    },
     {
       "title": "What\u2019s Next for Modi After the Midterms?",
       "link": "https://politypolicy.substack.com/p/whats-next-for-modi-after-the-midterms",
@@ -123,27 +144,6 @@
       "published": "Mon, 29 Jun 2026 08:00:18 GMT",
       "description": "When we compared Gujarat's fiscal with that of every other state in India.",
       "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/9a9beaaa-5c1a-40cf-bc4e-e67fbfb76484_1152x709.png"
-    },
-    {
-      "title": "State Governments Are Borrowing, Not to Build, But to Breathe",
-      "link": "https://politypolicy.substack.com/p/state-governments-are-borrowing-not",
-      "published": "Fri, 26 Jun 2026 07:39:36 GMT",
-      "description": "Fiscally, many state governments are on a ventilator, making ends meet through borrowings",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/1156bd06-ddb1-4a94-aa66-ff9521f66330_1152x768.jpeg"
-    },
-    {
-      "title": "Why Should Politicians and Bureaucrats Have All the Fun?",
-      "link": "https://politypolicy.substack.com/p/why-should-politicians-and-bureaucrats",
-      "published": "Thu, 25 Jun 2026 07:35:35 GMT",
-      "description": "Time for a new law for the declaration of real estate and stock market holdings?",
-      "image_url": "https://api.substack.com/feed/podcast/203518227/d6106c11858a149dbabafb0a2385920a.mp3"
-    },
-    {
-      "title": "Why State Governments Have No Money For Asset Creation?",
-      "link": "https://politypolicy.substack.com/p/why-state-governments-cash-transfers",
-      "published": "Wed, 24 Jun 2026 13:51:58 GMT",
-      "description": "Strip away the cash-transfer noise, and four heads quietly run India's state budgets",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/02273884-9930-4f2b-8e0a-d9b93f806bea_1152x768.jpeg"
     }
   ]
 }

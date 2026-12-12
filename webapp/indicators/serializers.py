@@ -140,6 +140,12 @@ class AiAskSerializer(serializers.Serializer):
         return value
 
 
+class AiFeedbackSerializer(serializers.Serializer):
+    question = serializers.CharField(max_length=2000, trim_whitespace=True)
+    helpful = serializers.BooleanField()
+    comment = serializers.CharField(max_length=500, required=False, allow_blank=True, trim_whitespace=True)
+
+
 class AiCitationSerializer(serializers.Serializer):
     key = serializers.CharField()
     title = serializers.CharField()
@@ -153,6 +159,9 @@ class AiAnswerSerializer(serializers.Serializer):
     steps = serializers.ListField(child=serializers.DictField(), help_text='Tools the agent called, in order.')
     cached = serializers.BooleanField()
     remaining_today = serializers.IntegerField()
+    related = serializers.ListField(child=serializers.DictField(), required=False)
+    unverified_figures = serializers.ListField(child=serializers.CharField(), required=False)
+    revised = serializers.BooleanField(required=False, help_text='True when a verify pass rewrote the first draft.')
 
 
 class AiStatusSerializer(serializers.Serializer):

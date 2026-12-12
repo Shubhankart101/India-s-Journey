@@ -29,14 +29,18 @@ flowchart LR
   G -.->|records tokens and cost| L[(AiUsage table)]
 ```
 
-The model never reads the database directly. It can only call four read-only tools implemented in `webapp/indicators/ai/tools.py`:
+The model never reads the database directly. It can only call six read-only tools implemented in `webapp/indicators/ai/tools.py`:
 
 | Tool | Purpose |
 | --- | --- |
 | `search_indicators` | Find indicator keys by keywords |
+| `browse_group` | List live indicators in an atlas group or subgroup (elections, courts, public finance and so on) |
 | `get_series` | Fetch data points, unit, source and notes for one indicator |
 | `series_stats` | First, latest, peak, trough, change and compound growth, computed in code |
 | `correlate` | Pearson correlation of two indicators, on levels and on period changes |
+| `compare_latest` | Latest value, period, unit and source of two to five indicators side by side |
+
+After the answer is written, `webapp/indicators/ai/grounding.py` checks every figure in it against the tool results (no extra model call, no cost). Figures that no tool returned come back as `unverified_figures` and the page lists them under the answer.
 
 The loop runs at most `AI_MAX_STEPS` model calls (default 4). The last call is made with no tools, which forces a final answer.
 
@@ -106,10 +110,17 @@ Terraform sets these from `enable_azure_openai`, `ai_monthly_budget_inr`, `ai_us
 | Phase | Scope | Status |
 | --- | --- | --- |
 | 1 | Agent with four catalogue tools, spend guards, usage tracking, the three entry points | Implemented |
-| 2 | More tools: election results by state and year, court pendency series, state fiscal tables | Planned |
-| 3 | Evaluation: a fixed question set, a check that every figure in an answer appears in a tool result, run in CI against a fake model | Planned |
-| 4 | Streaming answers, thumbs up and down feedback, a spend and usage summary in the admin | Planned |
+| 2 | Discovery and comparison tools: `browse_group` (any group, so elections, courts and state fiscal tables are reachable without exact keywords) and `compare_latest`. The 86 new World Bank series from the second indicator wave are searchable through the same tools | Implemented |
+| 3 | Grounding: every figure in an answer is checked against tool results and unverified figures are shown. A fixed question set run in CI against a fake model | Check implemented; question set planned |
+| 4 | Thumbs up and down feedback (`POST /api/ai/feedback/`, reviewable in the admin), related-indicator follow-ups. Streaming answers remain planned | Feedback implemented; streaming planned |
 | 5 | Indian-language questions, using the model's multilingual ability first and evaluating a speech service only if needed | Planned |
+| 6 | Agentic patterns: a plan-then-verify step (one tool-free rewrite, only when `unverified_figures` is non-empty and budget remains; kept only if it leaves fewer unverified figures), model-free sector briefs (`GET /api/ai/brief/?group=`), and tools over structured election, court and fiscal snapshots | Verify pass and briefs implemented; snapshot tools planned |
+
+## How the work is split
+
+- **Agent runtime (this repository, no extra services).** New capabilities are new read-only functions in `tools.py`, a spec entry in `TOOL_SPECS`, a branch in `run_tool` and a fake-model test. The budget guards in `budget.py` apply unchanged.
+- **Coding-agent workflow (development time).** A coding agent adds indicators by appending verified rows to a layer in `scripts/` (for example `WAVE_TWO_INDICATORS` in `official_indicator_layer.py`), probing each source code first, regenerating through `python scripts/update_all_data.py --only generate-public-charts export-catalog`, then running the webapp and frontend tests. It never invents values: a series that the source API does not return is not added.
+- **Evaluation.** Any new tool or prompt change must keep `test_ai_agent.py` green and should add one case with a fake model that shows the figure check catching a wrong number.
 
 Each later phase adds tools or checks, not new infrastructure, so the cost model above should hold. Re-estimate the cost per question after phase 2, because more tools mean a longer prompt.
 

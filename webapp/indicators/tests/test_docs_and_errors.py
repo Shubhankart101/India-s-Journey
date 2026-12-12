@@ -35,7 +35,7 @@ class SchemaTests(DocsTestCase):
         self.assertEqual(set(schema['paths']), {
             '/api/', '/api/health/', '/api/categories/', '/api/indicators/', '/api/indicators/{key}/',
             '/api/indicators/{key}/download/', '/api/compare/', '/api/articles/', '/api/stats/',
-            '/api/ai/status/', '/api/ai/ask/',
+            '/api/ai/status/', '/api/ai/ask/', '/api/ai/feedback/', '/api/ai/brief/',
             '/api/auth/csrf/', '/api/auth/me/', '/api/auth/providers/', '/api/auth/logout/',
             '/api/saved/', '/api/saved/{key}/',
         })
@@ -122,6 +122,8 @@ class SchemaTests(DocsTestCase):
                 url = url.replace(token, value)
             if path == '/api/compare/':
                 url += '?keys=gdp_growth,seat_share'
+            if path == '/api/ai/brief/':
+                url += '?group=Econ'
             response = self.client.get(url)
             self.assertLess(response.status_code, 400, f'{url} -> {response.status_code}')
 

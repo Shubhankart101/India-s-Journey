@@ -1,6 +1,14 @@
 from django.contrib import admin
 
-from .models import AiUsage, Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
+from .models import AiFeedback, AiUsage, Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
+
+
+@admin.register(AiFeedback)
+class AiFeedbackAdmin(admin.ModelAdmin):
+    list_display = ['created_at', 'user', 'helpful', 'question']
+    list_filter = ['helpful', 'created_at']
+    search_fields = ['question', 'comment']
+    readonly_fields = [field.name for field in AiFeedback._meta.fields]
 
 
 @admin.register(AiUsage)

@@ -71,6 +71,107 @@ LINE_INDICATORS = (
 )
 
 ENV, AGRI, SOCIAL, HEALTH = "Environment & Climate", "Agriculture & Food", "Social", "Public Health & Epidemiology"
+ECON, IND, MINE = "Economic", "Industry Trends & Performance", "Mining & Natural Resources"
+DIGI, TOUR = "Payments & Digital Banking", "Tourism & Heritage"
+
+# Second wave of World Bank series (each code verified to return 8+ India observations).
+# key, World Bank code, title, subtitle, category, subgroup, color, suffix
+WAVE_TWO_INDICATORS = (
+    # Economy, trade and public finance
+    ("wb_gdp_per_capita_ppp", "NY.GDP.PCAP.PP.KD", "GDP per Capita (PPP)", "GDP per person in constant 2021 international dollars", ECON, "Macroeconomics", "#ff9933", " intl $"),
+    ("wb_exports_gdp", "NE.EXP.GNFS.ZS", "Exports of Goods & Services", "Exports as a share of GDP", ECON, "Trade & External", "#3fb950", "% GDP"),
+    ("wb_imports_gdp", "NE.IMP.GNFS.ZS", "Imports of Goods & Services", "Imports as a share of GDP", ECON, "Trade & External", "#ff7b72", "% GDP"),
+    ("wb_merchandise_trade_gdp", "TG.VAL.TOTL.GD.ZS", "Merchandise Trade Openness", "Merchandise exports plus imports as a share of GDP", ECON, "Trade & External", "#58a6ff", "% GDP"),
+    ("wb_merchandise_imports_usd", "TM.VAL.MRCH.CD.WT", "Merchandise Imports", "Merchandise imports in current US dollars", ECON, "Trade & External", "#ffa657", " USD"),
+    ("wb_current_account_usd", "BN.CAB.XOKA.CD", "Current Account Balance", "Balance-of-payments current account in current US dollars", ECON, "Trade & External", "#bc8cff", " USD"),
+    ("wb_exports_bop_usd", "BX.GSR.GNFS.CD", "Exports of Goods & Services (BoP)", "Balance-of-payments exports in current US dollars", ECON, "Trade & External", "#3fb950", " USD"),
+    ("wb_imports_bop_usd", "BM.GSR.GNFS.CD", "Imports of Goods & Services (BoP)", "Balance-of-payments imports in current US dollars", ECON, "Trade & External", "#ff7b72", " USD"),
+    ("wb_remittances_gdp", "BX.TRF.PWKR.DT.GD.ZS", "Remittances Received", "Personal remittances received as a share of GDP", ECON, "Trade & External", "#79c0ff", "% GDP"),
+    ("wb_tariff_rate", "TM.TAX.MRCH.SM.AR.ZS", "Applied Tariff Rate", "Simple mean applied tariff on all products", ECON, "Trade & External", "#e3b341", "%"),
+    ("wb_export_value_index", "TX.VAL.MRCH.XD.WD", "Export Value Index", "Index of export value, 2015 = 100", ECON, "Trade & External", "#a371f7", ""),
+    ("wb_market_cap_usd", "CM.MKT.LCAP.CD", "Stock Market Capitalisation", "Listed domestic companies, current US dollars", ECON, "Macroeconomics", "#58a6ff", " USD"),
+    ("wb_industry_share_gdp", "NV.IND.TOTL.ZS", "Industry Share of GDP", "Industry including construction, value added as a share of GDP", ECON, "Production & Commodities", "#ff9933", "% GDP"),
+    ("wb_services_share_gdp", "NV.SRV.TOTL.ZS", "Services Share of GDP", "Services value added as a share of GDP", ECON, "Production & Commodities", "#58a6ff", "% GDP"),
+    ("wb_industry_growth", "NV.IND.TOTL.KD.ZG", "Industry Value-Added Growth", "Real annual growth of industry including construction", IND, "Manufacturing & Industrial Growth", "#ff9933", "%"),
+    ("wb_central_govt_debt", "GC.DOD.TOTL.GD.ZS", "Central Government Debt", "Total central government debt as a share of GDP", ECON, "Fiscal & Union Budget", "#ff7b72", "% GDP"),
+    ("wb_govt_expense_gdp", "GC.XPN.TOTL.GD.ZS", "Central Government Expense", "Central government expense as a share of GDP", ECON, "Fiscal & Union Budget", "#ffa657", "% GDP"),
+    ("wb_net_lending_gdp", "GC.NLD.TOTL.GD.ZS", "Central Government Net Lending / Borrowing", "Fiscal balance as a share of GDP (negative is a deficit)", ECON, "Fiscal & Union Budget", "#bc8cff", "% GDP"),
+    ("wb_bank_claims_on_govt", "FS.AST.CGOV.GD.ZS", "Bank Claims on Central Government", "Banking-system claims on government as a share of GDP", ECON, "Fiscal & Union Budget", "#79c0ff", "% GDP"),
+    # Energy and resources
+    ("wb_energy_use_per_capita", "EG.USE.PCAP.KG.OE", "Energy Use per Person", "Kilograms of oil equivalent per capita", MINE, "Energy Minerals & Fuel", "#ff9933", " kg oe"),
+    ("wb_electricity_use_per_capita", "EG.USE.ELEC.KH.PC", "Electric Power Consumption per Person", "Kilowatt-hours per capita", MINE, "Energy Minerals & Fuel", "#f6c344", " kWh"),
+    ("wb_energy_intensity", "EG.EGY.PRIM.PP.KD", "Energy Intensity of the Economy", "Primary energy per unit of PPP GDP (MJ per 2021 PPP dollar)", MINE, "Energy Minerals & Fuel", "#8b949e", " MJ/$"),
+    ("wb_grid_losses", "EG.ELC.LOSS.ZS", "Transmission & Distribution Losses", "Electric power losses as a share of output", MINE, "Energy Minerals & Fuel", "#ff7b72", "%"),
+    ("wb_renewable_electricity", "EG.ELC.RNEW.ZS", "Renewable Electricity Output", "Renewables as a share of total electricity output", MINE, "Energy Minerals & Fuel", "#56d364", "%"),
+    # Environment and agriculture
+    ("wb_forest_area_km2", "AG.LND.FRST.K2", "Forest Area", "Forest area in square kilometres", ENV, "Forests & Land", "#3fb950", " sq km"),
+    ("wb_forest_area_share", "AG.LND.FRST.ZS", "Forest Cover Share", "Forest area as a share of land area", ENV, "Forests & Land", "#2ea043", "%"),
+    ("wb_marine_protected", "ER.MRN.PTMR.ZS", "Marine Protected Areas", "Protected share of territorial waters", ENV, "Forests & Land", "#58a6ff", "%"),
+    ("wb_fisheries_total", "ER.FSH.PROD.MT", "Total Fisheries Production", "Capture plus aquaculture, metric tons", AGRI, "Crop Production", "#39c5bb", " t"),
+    ("wb_fisheries_capture", "ER.FSH.CAPT.MT", "Capture Fisheries", "Wild-catch production, metric tons", AGRI, "Crop Production", "#58a6ff", " t"),
+    ("wb_aquaculture", "ER.FSH.AQUA.MT", "Aquaculture Production", "Farmed fish output, metric tons", AGRI, "Crop Production", "#79c0ff", " t"),
+    ("wb_livestock_index", "AG.PRD.LVSK.XD", "Livestock Production Index", "Index of livestock output, 2014-2016 = 100", AGRI, "Crop Production", "#ffa657", ""),
+    ("wb_permanent_cropland", "AG.LND.CROP.ZS", "Permanent Cropland", "Permanent crops as a share of land area", AGRI, "Farm Inputs", "#e3b341", "%"),
+    # People, health and demography
+    ("wb_population_growth", "SP.POP.GROW", "Population Growth", "Annual population growth", SOCIAL, "Demographics", "#79c0ff", "%"),
+    ("wb_fertility_rate", "SP.DYN.TFRT.IN", "Total Fertility Rate", "Births per woman", SOCIAL, "Demographics", "#f778ba", " births"),
+    ("wb_rural_population", "SP.RUR.TOTL", "Rural Population", "People living in rural areas", SOCIAL, "Demographics", "#3fb950", " people"),
+    ("wb_dependency_young", "SP.POP.DPND.YG", "Young-Age Dependency Ratio", "People under 15 per 100 working-age people", SOCIAL, "Demographics", "#58a6ff", ""),
+    ("wb_dependency_old", "SP.POP.DPND.OL", "Old-Age Dependency Ratio", "People 65+ per 100 working-age people", SOCIAL, "Demographics", "#bc8cff", ""),
+    ("wb_migrant_stock", "SM.POP.TOTL.ZS", "International Migrant Stock", "Foreign-born people as a share of the population", SOCIAL, "Demographics", "#ffa657", "%"),
+    ("wb_life_expectancy_male", "SP.DYN.LE00.MA.IN", "Life Expectancy (Male)", "Years of life expected at birth", HEALTH, "Mortality & Lifespan Milestones", "#58a6ff", " years"),
+    ("wb_adult_mortality_female", "SP.DYN.AMRT.FE", "Adult Mortality (Female)", "Deaths per 1,000 women aged 15-60", HEALTH, "Mortality & Lifespan Milestones", "#f778ba", " per 1,000"),
+    ("wb_adult_mortality_male", "SP.DYN.AMRT.MA", "Adult Mortality (Male)", "Deaths per 1,000 men aged 15-60", HEALTH, "Mortality & Lifespan Milestones", "#79c0ff", " per 1,000"),
+    ("wb_under5_mortality", "SH.DYN.MORT", "Under-5 Mortality Rate", "Deaths before age five per 1,000 live births", HEALTH, "Mortality & Lifespan Milestones", "#ff7b72", " per 1,000"),
+    ("wb_under5_mortality_female", "SH.DYN.MORT.FE", "Under-5 Mortality Rate (Girls)", "Girls' deaths before age five per 1,000 live births", HEALTH, "Mortality & Lifespan Milestones", "#f778ba", " per 1,000"),
+    ("wb_neonatal_deaths", "SH.DTH.NMRT", "Neonatal Deaths", "Number of deaths in the first 28 days", HEALTH, "Mortality & Lifespan Milestones", "#d2a8ff", " deaths"),
+    ("wb_maternal_mortality_national", "SH.STA.MMRT.NE", "Maternal Mortality (National Estimate)", "Official national estimate per 100,000 live births", HEALTH, "Mortality & Lifespan Milestones", "#bc8cff", " per 100k births"),
+    ("wb_physicians", "SH.MED.PHYS.ZS", "Physicians", "Doctors per 1,000 people", HEALTH, "Health Infrastructure & Spending", "#79c0ff", " per 1,000"),
+    ("wb_health_spend_gdp", "SH.XPD.CHEX.GD.ZS", "Current Health Expenditure", "Health spending as a share of GDP", HEALTH, "Health Infrastructure & Spending", "#3fb950", "% GDP"),
+    ("wb_health_spend_per_capita", "SH.XPD.CHEX.PC.CD", "Health Spending per Person", "Current health expenditure per capita, US dollars", HEALTH, "Health Infrastructure & Spending", "#58a6ff", " USD"),
+    ("wb_govt_health_gdp", "SH.XPD.GHED.GD.ZS", "Government Health Expenditure", "Domestic general government health spending as a share of GDP", HEALTH, "Health Infrastructure & Spending", "#56d364", "% GDP"),
+    ("wb_skilled_birth_attendance", "SH.STA.BRTC.ZS", "Births Attended by Skilled Staff", "Share of births attended by skilled health personnel", HEALTH, "Health Infrastructure & Spending", "#3fb950", "%"),
+    ("wb_handwashing", "SH.STA.HYGN.ZS", "Basic Handwashing Facilities", "Population with soap and water at home", HEALTH, "Disease Burden & Epidemiology", "#39c5bb", "%"),
+    ("wb_tobacco_female", "SH.PRV.SMOK.FE", "Tobacco Use (Women)", "Current tobacco use among adult women", HEALTH, "Disease Burden & Epidemiology", "#f778ba", "%"),
+    ("wb_tobacco_male", "SH.PRV.SMOK.MA", "Tobacco Use (Men)", "Current tobacco use among adult men", HEALTH, "Disease Burden & Epidemiology", "#79c0ff", "%"),
+    ("wb_alcohol_per_capita", "SH.ALC.PCAP.LI", "Alcohol Consumption", "Litres of pure alcohol per adult per year", HEALTH, "Disease Burden & Epidemiology", "#e3b341", " litres"),
+    ("wb_contraceptive_any", "SP.DYN.CONU.ZS", "Contraceptive Prevalence (Any Method)", "Married women aged 15-49", SOCIAL, "Gender & Population", "#bc8cff", "%"),
+    ("wb_contraceptive_modern", "SP.DYN.CONM.ZS", "Contraceptive Prevalence (Modern Methods)", "Married women aged 15-49", SOCIAL, "Gender & Population", "#d2a8ff", "%"),
+    # Education
+    ("wb_education_spend_gdp", "SE.XPD.TOTL.GD.ZS", "Government Education Spending", "Share of GDP", SOCIAL, "Higher Education", "#58a6ff", "% GDP"),
+    ("wb_education_spend_govt", "SE.XPD.TOTL.GB.ZS", "Education in Government Spending", "Share of total government expenditure", SOCIAL, "Higher Education", "#3fb950", "%"),
+    ("wb_primary_enrolment", "SE.PRM.ENRR", "Primary Enrolment (Gross)", "Gross enrolment ratio, primary school", SOCIAL, "Higher Education", "#3fb950", "%"),
+    ("wb_secondary_enrolment", "SE.SEC.ENRR", "Secondary Enrolment (Gross)", "Gross enrolment ratio, secondary school", SOCIAL, "Higher Education", "#58a6ff", "%"),
+    ("wb_adult_literacy", "SE.ADT.LITR.ZS", "Adult Literacy", "Share of people aged 15 and over who can read and write", SOCIAL, "Higher Education", "#ff9933", "%"),
+    ("wb_youth_literacy", "SE.ADT.1524.LT.ZS", "Youth Literacy", "Share of people aged 15-24 who can read and write", SOCIAL, "Higher Education", "#e3b341", "%"),
+    ("wb_adult_literacy_female", "SE.ADT.LITR.FE.ZS", "Adult Literacy (Women)", "Female literacy, ages 15 and over", SOCIAL, "Higher Education", "#f778ba", "%"),
+    ("wb_out_of_school_primary", "SE.PRM.UNER", "Children Out of School", "Primary-school-age children not enrolled", SOCIAL, "Higher Education", "#ff7b72", " children"),
+    ("wb_lower_secondary_completion", "SE.SEC.CMPT.LO.ZS", "Lower-Secondary Completion", "Completion rate of the relevant age group", SOCIAL, "Higher Education", "#39c5bb", "%"),
+    ("wb_school_gender_parity", "SE.ENR.PRSC.FM.ZS", "School Enrolment Gender Parity", "Gender parity index, primary and secondary gross enrolment", SOCIAL, "Gender & Population", "#bc8cff", ""),
+    ("wb_pupil_teacher_secondary", "SE.SEC.ENRL.TC.ZS", "Pupil-Teacher Ratio (Secondary)", "Pupils per teacher", SOCIAL, "Higher Education", "#79c0ff", ""),
+    # Jobs, poverty and inequality
+    ("wb_labour_participation", "SL.TLF.CACT.ZS", "Labour Force Participation", "Share of population aged 15+ (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#58a6ff", "%"),
+    ("wb_labour_participation_female", "SL.TLF.CACT.FE.ZS", "Labour Force Participation (Women)", "Share of women aged 15+ (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#f778ba", "%"),
+    ("wb_labour_participation_male", "SL.TLF.CACT.MA.ZS", "Labour Force Participation (Men)", "Share of men aged 15+ (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#79c0ff", "%"),
+    ("wb_unemployment_female", "SL.UEM.TOTL.FE.ZS", "Unemployment (Women)", "Share of the female labour force (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#f778ba", "%"),
+    ("wb_unemployment_male", "SL.UEM.TOTL.MA.ZS", "Unemployment (Men)", "Share of the male labour force (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#79c0ff", "%"),
+    ("wb_vulnerable_employment", "SL.EMP.VULN.ZS", "Vulnerable Employment", "Own-account and family workers as a share of employment", SOCIAL, "Employment & Poverty", "#ff7b72", "%"),
+    ("wb_family_workers", "SL.FAM.WORK.ZS", "Contributing Family Workers", "Share of total employment (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#ffa657", "%"),
+    ("wb_employment_ratio", "SL.EMP.TOTL.SP.ZS", "Employment-to-Population Ratio", "Employed share of people aged 15+ (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#3fb950", "%"),
+    ("wb_youth_employment_ratio", "SL.EMP.1524.SP.ZS", "Youth Employment-to-Population Ratio", "Employed share of people aged 15-24 (modelled ILO estimate)", SOCIAL, "Employment & Poverty", "#e3b341", "%"),
+    ("wb_labour_force_total", "SL.TLF.TOTL.IN", "Total Labour Force", "People employed or seeking work", SOCIAL, "Employment & Poverty", "#58a6ff", " people"),
+    ("wb_poverty_gap", "SI.POV.GAPS", "Poverty Gap", "Average shortfall below the $3.00-a-day (2021 PPP) line", SOCIAL, "Welfare", "#ff7b72", "%"),
+    ("wb_income_share_top10", "SI.DST.10TH.10", "Income Share of the Richest 10%", "Share of national income or consumption", SOCIAL, "Welfare", "#bc8cff", "%"),
+    ("wb_income_share_bottom10", "SI.DST.FRST.10", "Income Share of the Poorest 10%", "Share of national income or consumption", SOCIAL, "Welfare", "#3fb950", "%"),
+    # Digital and connectivity
+    ("wb_mobile_subscriptions", "IT.CEL.SETS", "Mobile Cellular Subscriptions", "Total mobile subscriptions", DIGI, "Digital Financial Index", "#58a6ff", " subscriptions"),
+    ("wb_fixed_broadband", "IT.NET.BBND", "Fixed Broadband Subscriptions", "Total fixed broadband subscriptions", DIGI, "Digital Financial Index", "#3fb950", " subscriptions"),
+    ("wb_fixed_telephone", "IT.MLT.MAIN.P2", "Fixed Telephone Lines", "Fixed telephone subscriptions per 100 people", DIGI, "Digital Financial Index", "#8b949e", " per 100"),
+    ("wb_secure_servers_total", "IT.NET.SECR", "Secure Internet Servers (Total)", "Count of secure internet servers", DIGI, "Digital Financial Index", "#79c0ff", " servers"),
+    # Governance
+    ("wb_cpia_transparency", "IQ.CPA.TRAN.XQ", "CPIA Transparency & Corruption Rating", "World Bank CPIA rating, 1 (low) to 6 (high); series ended 2013", SOCIAL, "Welfare", "#bc8cff", ""),
+    ("wb_cpia_property_rights", "IQ.CPA.PROP.XQ", "CPIA Property Rights & Rule-Based Governance", "World Bank CPIA rating, 1 (low) to 6 (high); series ended 2013", SOCIAL, "Welfare", "#58a6ff", ""),
+)
 
 # Indicators that carry a plain-language explainer: (what it shows, how to read it, why it matters).
 EXPLAINED_INDICATORS = (
@@ -251,7 +352,7 @@ def build_official_layer(get_json: Callable[[str], object], previous: dict[str, 
         return cache[code]
 
     series: dict[str, dict] = {}
-    lines = [(*item, None) for item in LINE_INDICATORS] + list(EXPLAINED_INDICATORS)
+    lines = [(*item, None) for item in LINE_INDICATORS + WAVE_TWO_INDICATORS] + list(EXPLAINED_INDICATORS)
     for key, code, title, subtitle, category, subgroup, color, suffix, explain in lines:
         try:
             observed = fetch(code)

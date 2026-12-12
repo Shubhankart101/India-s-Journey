@@ -100,6 +100,7 @@ export default function IndusValleyAtlas() {
   const themeId = useTheme();
   const isDarkMap = DARK_THEME_IDS.has(themeId);
   const [mapPaths, setMapPaths] = useState([]);
+  const [mapError, setMapError] = useState('');
   const [selectedSiteId, setSelectedSiteId] = useState('rakhigarhi');
   const [selectedPeriodId, setSelectedPeriodId] = useState('all');
   const [dossierTab, setDossierTab] = useState('site'); // 'site' | 'periods' | 'metrics'
@@ -121,16 +122,23 @@ export default function IndusValleyAtlas() {
   const [activeRegion, setActiveRegion] = useState('full');
 
   useEffect(() => {
+    let active = true;
     fetch(assetUrl('maps/world-asia.json'))
-      .then(res => res.json())
-      .then(data => {
-        if (data && data.paths) {
-          const targetIsos = new Set(['IND', 'PAK', 'AFG', 'IRQ', 'IRN', 'OMN', 'KWT', 'ARE', 'SAU', 'QAT', 'BHR', 'TKM', 'UZB', 'TJK', 'SYR']);
-          const relevant = data.paths.filter(p => targetIsos.has(p.i));
-          setMapPaths(relevant);
-        }
+      .then(res => {
+        if (!res.ok) throw new Error(`Basemap unavailable (HTTP ${res.status})`);
+        return res.json();
       })
-      .catch(() => {});
+      .then(data => {
+        if (!Array.isArray(data?.paths)) throw new Error('Basemap has no paths');
+        const targetIsos = new Set(['IND', 'PAK', 'AFG', 'IRQ', 'IRN', 'OMN', 'KWT', 'ARE', 'SAU', 'QAT', 'BHR', 'TKM', 'UZB', 'TJK', 'SYR']);
+        const relevant = data.paths.filter(path => targetIsos.has(path.i) && typeof path.d === 'string');
+        if (!relevant.length) throw new Error('Basemap has no regional outlines');
+        if (active) setMapPaths(relevant);
+      })
+      .catch(() => {
+        if (active) setMapError('Country outlines could not be loaded. Site pins and historical overlays remain available.');
+      });
+    return () => { active = false; };
   }, []);
 
   const sites = sitesData.sites || [];
@@ -144,7 +152,7 @@ export default function IndusValleyAtlas() {
   const filteredSites = useMemo(() => {
     return sites.filter(site => {
       if (selectedPeriodId !== 'all' && site.period_era && site.period_era !== selectedPeriodId) {
-        if (!searchQuery.trim()) return false;
+        return false;
       }
       if (tierFilter !== 'all' && site.category !== tierFilter) return false;
       if (countryFilter !== 'all' && site.country !== countryFilter) return false;
@@ -166,6 +174,12 @@ export default function IndusValleyAtlas() {
     return sites.find(s => s.id === selectedSiteId) || sites[0];
   }, [sites, selectedSiteId]);
 
+  useEffect(() => {
+    if (filteredSites.length && !filteredSites.some(site => site.id === selectedSiteId)) {
+      setSelectedSiteId(filteredSites[0].id);
+    }
+  }, [filteredSites, selectedSiteId]);
+
   const countries = useMemo(() => {
     const set = new Set(sites.map(s => s.country));
     return ['all', ...Array.from(set).sort()];
@@ -179,6 +193,7 @@ export default function IndusValleyAtlas() {
   const focusSite = (site) => {
     if (!site) return;
     setSelectedSiteId(site.id);
+    setActiveRegion(null);
     const sx = site.x !== undefined ? site.x : (site.lon * 10);
     const sy = site.y !== undefined ? site.y : (-site.lat * 10);
     setViewBox(curr => {
@@ -194,6 +209,7 @@ export default function IndusValleyAtlas() {
   };
 
   const handleZoom = (factor) => {
+    setActiveRegion(null);
     setViewBox(curr => {
       const nw = Math.max(40, Math.min(500, curr.w * factor));
       const nh = Math.max(30, Math.min(380, curr.h * factor));
@@ -204,6 +220,7 @@ export default function IndusValleyAtlas() {
   };
 
   const handleSvgPointerDown = (e) => {
+    dragRef.current.moved = false;
     if (e.button !== 0 || e.target.closest('.indus-site-pin, .indus-route-group')) return;
     dragRef.current = { active: true, moved: false, startX: e.clientX, startY: e.clientY, startVb: viewBox };
   };
@@ -213,7 +230,10 @@ export default function IndusValleyAtlas() {
     const rect = mapStageRef.current.getBoundingClientRect();
     const dxPx = e.clientX - dragRef.current.startX;
     const dyPx = e.clientY - dragRef.current.startY;
-    if (Math.hypot(dxPx, dyPx) > 4) dragRef.current.moved = true;
+    if (Math.hypot(dxPx, dyPx) > 4) {
+      dragRef.current.moved = true;
+      setActiveRegion(null);
+    }
     const scaleX = dragRef.current.startVb.w / Math.max(1, rect.width);
     const scaleY = dragRef.current.startVb.h / Math.max(1, rect.height);
     setViewBox({
@@ -340,6 +360,7 @@ export default function IndusValleyAtlas() {
               type="button"
               className={`preset-btn ${activeRegion === r.id ? 'active' : ''}`}
               onClick={() => handleRegionChange(r)}
+              aria-pressed={activeRegion === r.id}
             >
               {r.label}
             </button>
@@ -456,6 +477,7 @@ export default function IndusValleyAtlas() {
               </div>
             ) : (
               <>
+                {mapError && <p className="indus-map-basemap-status" role="status">{mapError}</p>}
                 <div className="indus-map-toolbar">
                   <div className="indus-map-toolbar-meta">
                     <span className="showing-sites-count">

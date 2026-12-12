@@ -67,6 +67,35 @@ TOOL_SPECS = [
             },
         },
     },
+    {
+        'type': 'function',
+        'function': {
+            'name': 'browse_group',
+            'description': 'List live indicators in one atlas group (and optionally one subgroup), e.g. "Elections" or "courts". '
+                           'Use it to discover what exists before searching by keyword.',
+            'parameters': {
+                'type': 'object',
+                'properties': {
+                    'group': {'type': 'string', 'description': 'Part of a group name, such as "Public Finance" or "Security".'},
+                    'subgroup': {'type': 'string', 'description': 'Optional part of a subgroup name.'},
+                    'limit': {'type': 'integer', 'description': 'Maximum results, 1 to 12.'},
+                },
+                'required': ['group'],
+            },
+        },
+    },
+    {
+        'type': 'function',
+        'function': {
+            'name': 'compare_latest',
+            'description': 'Compare the latest value, period, unit and source of two to five indicators side by side.',
+            'parameters': {
+                'type': 'object',
+                'properties': {'keys': {'type': 'array', 'items': {'type': 'string'}, 'description': 'Two to five indicator keys.'}},
+                'required': ['keys'],
+            },
+        },
+    },
 ]
 
 
@@ -203,6 +232,45 @@ def correlate(key_a: str, key_b: str) -> dict[str, Any]:
     }
 
 
+def browse_group(group: str, subgroup: str = '', limit: int = 8) -> dict[str, Any]:
+    group, subgroup = str(group or '').strip(), str(subgroup or '').strip()
+    if not group:
+        return {'error': 'A group name is required.'}
+    rows = Indicator.objects.filter(is_live=True, category__name__icontains=group)
+    if subgroup:
+        rows = rows.filter(subgroup__name__icontains=subgroup)
+    rows = rows.select_related('category', 'subgroup').order_by('category__name', 'subgroup__name', 'position')
+    total = rows.count()
+    if not total:
+        names = sorted(set(Indicator.objects.filter(is_live=True).values_list('category__name', flat=True)))
+        return {'results': [], 'total': 0, 'groups': names[:20]}
+    shown = rows[:max(1, min(int(limit or 8), 12))]
+    return {'total': total, 'results': [
+        {'key': row.key, 'title': row.title, 'group': row.category.name, 'subgroup': row.subgroup.name,
+         'latest': {'period': row.latest_label, 'value': row.latest_value}, 'unit': row.suffix.strip()}
+        for row in shown
+    ]}
+
+
+def compare_latest(keys: Any) -> dict[str, Any]:
+    if not isinstance(keys, list):
+        return {'error': 'keys must be a list of indicator keys.'}
+    unique = list(dict.fromkeys(key.strip() for key in keys if isinstance(key, str) and key.strip()))[:5]
+    if len(unique) < 2:
+        return {'error': 'Provide at least two distinct indicator keys.'}
+    found = {row.key: row for row in Indicator.objects.filter(key__in=unique)}
+    return {
+        'items': [
+            {'key': key, 'title': found[key].title, 'unit': found[key].suffix.strip() or found[key].unit,
+             'period': found[key].latest_label, 'value': found[key].latest_value,
+             'source': found[key].source, 'frequency': found[key].frequency}
+            for key in unique if key in found
+        ],
+        'unknown': [key for key in unique if key not in found],
+        'caution': 'Latest periods and units may differ; do not compare values with different units directly.',
+    }
+
+
 def run_tool(name: str, raw_arguments: str) -> tuple[dict[str, Any], list[str]]:
     """Execute one tool call; returns (result, indicator keys that the result is based on)."""
     try:
@@ -222,6 +290,12 @@ def run_tool(name: str, raw_arguments: str) -> tuple[dict[str, Any], list[str]]:
     if name == 'correlate':
         result = correlate(args.get('key_a'), args.get('key_b'))
         return result, result.get('keys', [])
+    if name == 'browse_group':
+        result = browse_group(args.get('group'), args.get('subgroup', ''), args.get('limit', 8))
+        return result, []
+    if name == 'compare_latest':
+        result = compare_latest(args.get('keys'))
+        return result, [item['key'] for item in result.get('items', [])]
     return {'error': f'Unknown tool: {name}'}, []
 
 

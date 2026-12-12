@@ -134,6 +134,23 @@ class AiUsage(models.Model):
         return f'{self.user} {self.created_at:%Y-%m-%d %H:%M} Rs {self.cost_inr:.3f}'
 
 
+class AiFeedback(models.Model):
+    """Thumbs up/down on an answer, so weak answers can be reviewed."""
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, related_name='ai_feedback', on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    question = models.CharField(max_length=2000)
+    helpful = models.BooleanField()
+    comment = models.CharField(max_length=500, blank=True)
+
+    class Meta:
+        ordering = ['-created_at']
+        verbose_name_plural = 'AI feedback'
+
+    def __str__(self):
+        return f'{self.user} {"helpful" if self.helpful else "not helpful"}: {self.question[:60]}'
+
+
 class DataRefresh(models.Model):
     STATUS_CHOICES = [('running', 'Running'), ('success', 'Success'), ('failed', 'Failed')]
 

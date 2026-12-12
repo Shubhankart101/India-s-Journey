@@ -446,4 +446,7 @@ export const api = {
   aiAsk: (question, keys = []) => (STATIC_MODE
     ? remoteAi('/api/ai/ask/', { method: 'POST', body: { question, keys } })
     : request('/api/ai/ask/', { method: 'POST', body: { question, keys } })),
+  aiFeedback: (question, helpful) => (STATIC_MODE
+    ? remoteAi('/api/ai/feedback/', { method: 'POST', body: { question, helpful } })
+    : request('/api/ai/feedback/', { method: 'POST', body: { question, helpful } })),
 };

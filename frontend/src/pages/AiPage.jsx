@@ -27,7 +27,7 @@ export default function AiPage() {
     try {
       const result = await api.aiAsk(trimmed);
       setRemaining(result.remaining_today);
-      setState({ phase: 'done', result });
+      setState({ phase: 'done', result, asked: trimmed });
     } catch (error) {
       setState({ phase: 'error', error });
     }
@@ -87,7 +87,7 @@ export default function AiPage() {
         )}
 
         {state.phase === 'error' && <AiError error={state.error} />}
-        {state.phase === 'done' && <AiAnswer result={state.result} />}
+        {state.phase === 'done' && <AiAnswer key={state.asked} result={state.result} question={state.asked} />}
       </section>
     </>
   );

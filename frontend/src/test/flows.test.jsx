@@ -70,7 +70,10 @@ describe('Compare', () => {
         steps: [{ tool: 'correlate', args: { key_a: 'gdp_growth', key_b: 'exports_usd' } }],
         cached: false,
         remaining_today: 14,
+        unverified_figures: ['42.5'],
+        related: [{ key: 'exports_usd', title: 'Exports' }],
       },
+      'POST /api/ai/feedback/': { detail: 'Thanks for the feedback.' },
     });
     renderApp('/compare?keys=gdp_growth,exports_usd');
     await screen.findByTestId('chart');
@@ -81,6 +84,12 @@ describe('Compare', () => {
     expect(JSON.parse(request.init.body)).toMatchObject({ keys: ['gdp_growth', 'exports_usd'] });
     expect(screen.getByText(/14 questions left today/)).toBeInTheDocument();
     expect(screen.getByText('How this answer was produced')).toBeInTheDocument();
+    expect(screen.getByRole('note')).toHaveTextContent('Could not verify against the data: 42.5');
+    expect(screen.getByText(/Related:/)).toHaveTextContent('Exports');
+    await userEvent.click(screen.getByRole('button', { name: 'Not helpful' }));
+    expect(await screen.findByText('Thanks for the feedback.')).toBeInTheDocument();
+    const feedback = calls.find(call => call.path === '/api/ai/feedback/');
+    expect(JSON.parse(feedback.init.body)).toMatchObject({ helpful: false });
   });
 });
 

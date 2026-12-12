@@ -1,7 +1,7 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import IndiaMap, { mapPoints, stateKey } from '../components/IndiaMap.jsx';
+import IndiaMap, { loadGeometry, mapPoints, stateKey } from '../components/IndiaMap.jsx';
 import ThemeSelect, { ContactLinks, GITHUB_URL, LINKEDIN_URL } from '../components/ThemeSelect.jsx';
 import { chartModes } from '../format.js';
 import { getTheme, setTheme } from '../theme.js';
@@ -14,6 +14,18 @@ const geometry = {
 };
 
 describe('India in Maps', () => {
+  it('caches map outlines independently for each requested URL', async () => {
+    const fetchMock = vi.spyOn(globalThis, 'fetch').mockResolvedValue({ ok: true, json: async () => geometry });
+
+    await expect(loadGeometry('/maps/first.json')).resolves.toEqual(geometry);
+    await expect(loadGeometry('/maps/second.json')).resolves.toEqual(geometry);
+    await expect(loadGeometry('/maps/first.json')).resolves.toEqual(geometry);
+
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock).toHaveBeenNthCalledWith(1, '/maps/first.json');
+    expect(fetchMock).toHaveBeenNthCalledWith(2, '/maps/second.json');
+  });
+
   it('matches State/UT spellings to the outline names', () => {
     expect(stateKey('1. Orissa (P)')).toBe('orissa');
     const points = mapPoints(['Kerala', 'Orissa', 'Jammu and Kashmir', 'Goa', 'All India'], [3, 1, 2, null, 9], Object.keys(geometry.states));

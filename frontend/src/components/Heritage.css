@@ -1,0 +1,77 @@
+.faiths, .viksit { position: relative; }
+.faiths-lead { max-width: 62ch; margin: 0 0 20px; }
+
+.faith-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.faith-tab {
+  --faith: var(--saffron);
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--fill); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.faith-tab:hover { transform: translateY(-2px); border-color: var(--faith); }
+.faith-tab.active { background: color-mix(in srgb, var(--faith) 22%, transparent); border-color: var(--faith); box-shadow: 0 0 24px color-mix(in srgb, var(--faith) 35%, transparent); }
+.faith-glyph { font-size: 1.25rem; color: var(--faith); line-height: 1; }
+
+.faith-panel {
+  border: 1px solid color-mix(in srgb, var(--faith) 45%, var(--line)); border-radius: var(--radius); padding: 24px;
+  background: radial-gradient(circle at 12% 0%, color-mix(in srgb, var(--faith) 20%, transparent), transparent 55%), var(--surface);
+  animation: heritage-rise .45s ease both;
+}
+.faith-hero { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; margin-bottom: 20px; }
+.faith-hero h3 { margin: 0 0 6px; font-size: 1.6rem; }
+.faith-hero h3 small { color: var(--faith); font-weight: 500; margin-left: 8px; }
+.faith-hero p { margin: 0 0 6px; max-width: 56ch; }
+.faith-mandala { position: relative; width: 120px; height: 120px; flex: none; display: grid; place-items: center; }
+.faith-mandala svg { position: absolute; inset: 0; fill: color-mix(in srgb, var(--faith) 18%, transparent); stroke: var(--faith); stroke-width: .8; animation: heritage-spin 60s linear infinite; }
+.faith-mandala span { position: relative; font-size: 1.6rem; color: var(--faith); font-weight: 700; }
+
+.faith-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.faith-grid h4 { margin: 0 0 10px; color: var(--faith); }
+.faith-principles, .faith-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.faith-principles button {
+  width: 100%; display: flex; justify-content: space-between; gap: 8px; text-align: left; padding: 10px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--fill); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer;
+}
+.faith-principles button:hover, .faith-principles button[aria-expanded='true'] { border-color: var(--faith); background: var(--fill-hover); }
+.faith-principles p { margin: 8px 4px 0; color: var(--muted); animation: heritage-rise .25s ease both; }
+.faith-list li { display: grid; gap: 2px; padding: 10px 14px; border-radius: 12px; border-left: 3px solid var(--faith); background: var(--fill); }
+.faith-list span { color: var(--muted); font-size: .92rem; }
+.faith-links { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0 0; }
+
+.viksit-track { position: relative; padding: 18px 8px 6px; overflow-x: auto; }
+.viksit-rail { position: absolute; left: 24px; right: 24px; top: 31px; height: 4px; border-radius: 4px; background: var(--line); }
+.viksit-rail span { display: block; height: 100%; width: var(--progress); border-radius: 4px; background: linear-gradient(90deg, var(--saffron), #fff, var(--green)); transition: width .5s ease; }
+.viksit-stops { list-style: none; margin: 0; padding: 0; display: flex; justify-content: space-between; gap: 8px; min-width: 560px; position: relative; }
+.viksit-stop { display: grid; justify-items: center; gap: 8px; background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 0 6px; }
+.viksit-stop .dot { width: 28px; height: 28px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line); transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.viksit-stop.passed .dot { border-color: var(--saffron); }
+.viksit-stop.active .dot { border-color: var(--green); background: var(--green); transform: scale(1.25); box-shadow: 0 0 0 6px rgba(63, 185, 80, .2); }
+.viksit-stop:hover .dot { transform: scale(1.2); }
+.viksit-stop.active, .viksit-stop:hover { color: var(--ink); }
+.viksit-stop .year { font-weight: 700; font-size: .9rem; }
+
+.viksit-card {
+  margin: 16px 0 28px; padding: 22px 24px; border-radius: var(--radius); border: 1px solid var(--line);
+  background: linear-gradient(120deg, rgba(255, 153, 51, .14), transparent 45%, rgba(63, 185, 80, .14)), var(--surface);
+  animation: heritage-rise .4s ease both;
+}
+.viksit-card h3 { margin: 0 0 8px; font-size: 1.5rem; }
+.viksit-card p:not(.eyebrow) { max-width: 64ch; margin: 0 0 14px; }
+.viksit-sub { margin: 0 0 14px; }
+.pillar-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.pillar {
+  display: grid; gap: 6px; padding: 18px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink); text-decoration: none; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.pillar:hover, .pillar:focus-visible { transform: translateY(-4px); border-color: var(--saffron); box-shadow: 0 12px 30px rgba(0, 0, 0, .35); }
+.pillar-icon { font-size: 1.8rem; }
+.pillar span:not(.pillar-icon) { color: var(--muted); font-size: .92rem; }
+.pillar em { font-style: normal; color: var(--saffron); font-weight: 600; font-size: .9rem; }
+
+@keyframes heritage-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes heritage-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .faith-panel, .faith-principles p, .viksit-card { animation: none; }
+  .faith-mandala svg { animation: none; }
+  .faith-tab, .pillar, .viksit-stop .dot, .viksit-rail span { transition: none; }
+}

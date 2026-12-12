@@ -5,17 +5,20 @@ import ScriptureVerse from './ScriptureVerse.jsx';
 import './IndiaMap.css';
 
 export const MAP_URL = assetUrl('maps/india-states.json');
-let geometryPromise = null;
+const geometryPromises = new Map();
 
 export function loadGeometry(url = MAP_URL) {
-  geometryPromise = geometryPromise || fetch(url).then(response => {
-    if (!response.ok) throw new Error(`Map outline unavailable (HTTP ${response.status})`);
-    return response.json();
-  }).catch(error => {
-    geometryPromise = null;
-    throw error;
-  });
-  return geometryPromise;
+  if (!geometryPromises.has(url)) {
+    const promise = fetch(url).then(response => {
+      if (!response.ok) throw new Error(`Map outline unavailable (HTTP ${response.status})`);
+      return response.json();
+    }).catch(error => {
+      geometryPromises.delete(url);
+      throw error;
+    });
+    geometryPromises.set(url, promise);
+  }
+  return geometryPromises.get(url);
 }
 
 // Matches the static site's State/UT spellings (docs/india-maps.js and scripts/rbi_state_layer.py).

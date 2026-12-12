@@ -185,6 +185,7 @@ export default function AncientEmpiresAtlas({
   const themeId = useTheme();
   const isDarkMap = DARK_THEME_IDS.has(themeId);
   const [mapPaths, setMapPaths] = useState([]);
+  const [mapError, setMapError] = useState('');
   const [internalEmpireId, setInternalEmpireId] = useState(initialEmpireId || empiresData.empires[3].id); // default to Maurya
   const selectedEmpireId = controlledEmpireId !== undefined ? controlledEmpireId : internalEmpireId;
   const [selectedPhaseIndex, setSelectedPhaseIndex] = useState(0);
@@ -259,16 +260,23 @@ export default function AncientEmpiresAtlas({
 
   // Load vector basemap using assetUrl
   useEffect(() => {
+    let active = true;
     fetch(assetUrl('maps/world-asia.json'))
-      .then(res => res.json())
-      .then(data => {
-        if (data && data.paths) {
-          const targetIsos = new Set(['IND', 'PAK', 'AFG', 'IRQ', 'IRN', 'OMN', 'KWT', 'ARE', 'SAU', 'QAT', 'BHR', 'TKM', 'UZB', 'TJK', 'SYR', 'NPL', 'BTN', 'BGD', 'LKA', 'MMR', 'GRC', 'TUR', 'EGY']);
-          const relevant = data.paths.filter(p => targetIsos.has(p.i));
-          setMapPaths(relevant);
-        }
+      .then(res => {
+        if (!res.ok) throw new Error(`Basemap unavailable (HTTP ${res.status})`);
+        return res.json();
       })
-      .catch(() => {});
+      .then(data => {
+        if (!Array.isArray(data?.paths)) throw new Error('Basemap has no paths');
+        const targetIsos = new Set(['IND', 'PAK', 'AFG', 'IRQ', 'IRN', 'OMN', 'KWT', 'ARE', 'SAU', 'QAT', 'BHR', 'TKM', 'UZB', 'TJK', 'SYR', 'NPL', 'BTN', 'BGD', 'LKA', 'MMR', 'GRC', 'TUR', 'EGY']);
+        const relevant = data.paths.filter(path => targetIsos.has(path.i) && typeof path.d === 'string');
+        if (!relevant.length) throw new Error('Basemap has no regional outlines');
+        if (active) setMapPaths(relevant);
+      })
+      .catch(() => {
+        if (active) setMapError('Country outlines could not be loaded. Historical boundaries and map markers remain available.');
+      });
+    return () => { active = false; };
   }, []);
 
   const handleEmpireSelect = (id) => {
@@ -316,6 +324,7 @@ export default function AncientEmpiresAtlas({
   };
 
   const handleSvgPointerDown = (e) => {
+    dragRef.current.moved = false;
     if (e.button !== 0 || e.target.closest('.location-pin, .battle-pin, .event-pin')) return;
     dragRef.current = { active: true, moved: false, startX: e.clientX, startY: e.clientY, startVb: viewBox };
   };
@@ -462,6 +471,7 @@ export default function AncientEmpiresAtlas({
             </div>
           ) : (
             <>
+              {mapError && <p className="empires-map-basemap-status" role="status">{mapError}</p>}
               <div className="empires-map-toolbar">
                 {/* Phase Selector for changing boundaries */}
                 {currentEmpire.boundary_phases.length > 1 && (

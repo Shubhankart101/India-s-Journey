@@ -1,9 +1,14 @@
 {
-  "generated_at_utc": "2026-12-07T14:44:46+00:00",
+  "generated_at_utc": "2026-12-12T21:30:52+00:00",
   "source": "Pew Research Center public India search results",
   "search_url": "https://www.pewresearch.org/search/india/",
-  "report_count": 1404,
+  "report_count": 1410,
   "reports": [
+    {
+      "title": "Americans Like Other Countries\u2019 Food, Athletes and Music More Than Their Politics",
+      "link": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
+      "date": "2026-12-07"
+    },
     {
       "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
       "link": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
@@ -130,19 +135,9 @@
       "date": "2026-09-30"
     },
     {
-      "title": "Can AI Stand In for Human Survey-Takers? Not Really",
-      "link": "https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/",
-      "date": "2026-09-30"
-    },
-    {
       "title": "Appendix C: Full list of variables in profile information",
       "link": "https://www.pewresearch.org/data-labs/2026/09/30/appendix-c-full-list-of-variables-in-profile-information/",
       "date": "2026-09-30"
-    },
-    {
-      "title": "Tradition and Change Among Latter-day Saints in the U.S.",
-      "link": "https://www.pewresearch.org/religion/2026/09/22/tradition-and-change-among-latter-day-saints-in-the-us/",
-      "date": "2026-09-22"
     },
     {
       "title": "Who has heard or read a lot about AI, and how is awareness changing?",
@@ -168,11 +163,6 @@
       "title": "Concerns about AI are especially widespread in high-income countries",
       "link": "https://www.pewresearch.org/global/2026/09/17/concerns-about-ai-are-especially-widespread-in-high-income-countries/",
       "date": "2026-09-17"
-    },
-    {
-      "title": "Appendix A: Survey methodology",
-      "link": "https://www.pewresearch.org/global/2026/09/15/appendix-a-survey-methodology-coexistence/",
-      "date": "2026-09-15"
     },
     {
       "title": "Many across 37 countries view the UN favorably, but opinions have become more negative in some places",
@@ -530,11 +520,6 @@
       "date": "2025-08-20"
     },
     {
-      "title": "International Opinion on Global Threats",
-      "link": "https://www.pewresearch.org/global/2025/08/19/international-opinion-on-global-threats/",
-      "date": "2025-08-19"
-    },
-    {
       "title": "5. Spread of infectious diseases as a threat",
       "link": "https://www.pewresearch.org/global/2025/08/19/spread-of-infectious-diseases-as-a-threat/",
       "date": "2025-08-19"
@@ -722,6 +707,11 @@
     {
       "title": "12. Religion in the Middle East and North Africa",
       "link": "https://www.pewresearch.org/religion/2025/06/09/religion-in-the-middle-east-and-north-africa/",
+      "date": "2025-06-09"
+    },
+    {
+      "title": "1. Factors driving religious change, 2010-2020",
+      "link": "https://www.pewresearch.org/religion/2025/06/09/factors-driving-religious-change-2010-2020/",
       "date": "2025-06-09"
     },
     {
@@ -1070,6 +1060,11 @@
       "date": "2024-07-22"
     },
     {
+      "title": "72% of Americans say the U.S. used to be a good example of democracy, but isn\u2019t anymore",
+      "link": "https://www.pewresearch.org/short-reads/2024/07/10/72-of-americans-say-the-us-used-to-be-a-good-example-of-democracy-but-isnt-anymore/",
+      "date": "2024-07-10"
+    },
+    {
       "title": "Most People in 35 Countries Say China Has a Large Impact on Their National Economy",
       "link": "https://www.pewresearch.org/global/2024/07/09/most-people-in-35-countries-say-china-has-a-large-impact-on-their-national-economy/",
       "date": "2024-07-09"
@@ -1242,6 +1237,11 @@
     {
       "title": "4. Restrictions on religion in the world\u2019s 25 most populous countries in 2021",
       "link": "https://www.pewresearch.org/religion/2024/03/05/restrictions-on-religion-in-the-worlds-25-most-populous-countries-in-2021/",
+      "date": "2024-03-05"
+    },
+    {
+      "title": "3. Median scores for government restrictions peak, social hostilities involving religion tick down in 2021",
+      "link": "https://www.pewresearch.org/religion/2024/03/05/median-scores-for-government-restrictions-peak-social-hostilities-involving-religion-tick-down-in-2021/",
       "date": "2024-03-05"
     },
     {
@@ -1925,7 +1925,7 @@
       "date": "2021-07-06"
     },
     {
-      "title": "Q&#038;A: How Pew Research Center surveyed nearly 30,000 people in India",
+      "title": "Q&#38;A: How Pew Research Center surveyed nearly 30,000 people in India",
       "link": "https://www.pewresearch.org/decoded/2021/07/01/qa-how-pew-research-center-surveyed-nearly-30000-people-in-india/",
       "date": "2021-07-01"
     },
@@ -2632,11 +2632,6 @@
     {
       "title": "2. Publics satisfied with free speech, ability to improve living standards; many are critical of institutions, politicians",
       "link": "https://www.pewresearch.org/global/2019/04/29/publics-satisfied-with-free-speech-ability-to-improve-living-standards-many-are-critical-of-institutions-politicians/",
-      "date": "2019-04-29"
-    },
-    {
-      "title": "1. Dissatisfaction with performance of democracy is common in many nations",
-      "link": "https://www.pewresearch.org/global/2019/04/29/dissatisfaction-with-performance-of-democracy-is-common-in-many-nations/",
       "date": "2019-04-29"
     },
     {
@@ -3500,7 +3495,7 @@
       "date": "2016-06-15"
     },
     {
-      "title": "Q&#038;A: The impact and evolution of the sharing economy",
+      "title": "Q&#38;A: The impact and evolution of the sharing economy",
       "link": "https://www.pewresearch.org/short-reads/2016/05/23/qa-the-impact-and-evolution-of-the-sharing-economy/",
       "date": "2016-05-23"
     },
@@ -3790,6 +3785,11 @@
       "date": "2015-05-12"
     },
     {
+      "title": "Event: The Future of World Religions",
+      "link": "https://www.pewresearch.org/religion/2015/04/23/live-event-the-future-of-world-religions/",
+      "date": "2015-04-23"
+    },
+    {
       "title": "By 2050, India to have world\u2019s largest populations of Hindus and Muslims",
       "link": "https://www.pewresearch.org/short-reads/2015/04/21/by-2050-india-to-have-worlds-largest-populations-of-hindus-and-muslims/",
       "date": "2015-04-21"
@@ -3880,6 +3880,11 @@
       "date": "2015-03-19"
     },
     {
+      "title": "Internet Seen as Positive Influence on Education but Negative on Morality in Emerging and Developing Nations",
+      "link": "https://www.pewresearch.org/global/2015/03/19/internet-seen-as-positive-influence-on-education-but-negative-influence-on-morality-in-emerging-and-developing-nations/",
+      "date": "2015-03-19"
+    },
+    {
       "title": "Appendix A",
       "link": "https://www.pewresearch.org/global/2015/03/19/appendix-a-2/",
       "date": "2015-03-19"
@@ -3960,8 +3965,18 @@
       "date": "2015-01-15"
     },
     {
+      "title": "Typical Day Topline",
+      "link": "https://www.pewresearch.org/global/2014/12/30/typical-day-topline/",
+      "date": "2014-12-30"
+    },
+    {
       "title": "Methods in Detail",
       "link": "https://www.pewresearch.org/global/2014/12/18/methods-in-detail-17/",
+      "date": "2014-12-18"
+    },
+    {
+      "title": "Elaborations: More Expert Responses",
+      "link": "https://www.pewresearch.org/internet/2014/12/18/elaborations-more-expert-responses-4/",
       "date": "2014-12-18"
     },
     {
@@ -4490,11 +4505,6 @@
       "date": "2013-12-17"
     },
     {
-      "title": "Chapter 2: Migrant Destinations",
-      "link": "https://www.pewresearch.org/social-trends/2013/12/17/chapter-2-migrant-destinations/",
-      "date": "2013-12-17"
-    },
-    {
       "title": "Changing Patterns of Global Migration and Remittances",
       "link": "https://www.pewresearch.org/social-trends/2013/12/17/changing-patterns-of-global-migration-and-remittances/",
       "date": "2013-12-17"
@@ -4553,6 +4563,11 @@
       "title": "Record number of international students studying in U.S.",
       "link": "https://www.pewresearch.org/short-reads/2013/11/12/record-number-of-international-students-studying-in-u-s/",
       "date": "2013-11-12"
+    },
+    {
+      "title": "Media take sides on \u2018Redskins\u2019 name",
+      "link": "https://www.pewresearch.org/short-reads/2013/10/30/media-take-sides-on-redskins-name/",
+      "date": "2013-10-30"
     },
     {
       "title": "5 indicators of nonprofit news sustainability",
@@ -5082,6 +5097,11 @@
     {
       "title": "Chapter 1: Portrait of Asian Americans",
       "link": "https://www.pewresearch.org/social-trends/2012/06/19/chapter-1-portrait-of-asian-americans/",
+      "date": "2012-06-19"
+    },
+    {
+      "title": "Appendix 2: External Advisers",
+      "link": "https://www.pewresearch.org/social-trends/2012/06/19/appendix-2-external-advisers/",
       "date": "2012-06-19"
     },
     {
@@ -6105,6 +6125,11 @@
       "date": "2008-09-17"
     },
     {
+      "title": "The Bounce Effect",
+      "link": "https://www.pewresearch.org/politics/2008/09/11/the-bounce-effect/",
+      "date": "2008-09-11"
+    },
+    {
       "title": "China Olympics Attract Considerable Public Attention",
       "link": "https://www.pewresearch.org/politics/2008/08/14/china-olympics-attract-considerable-public-attention/",
       "date": "2008-08-14"
@@ -6665,6 +6690,11 @@
       "date": "2006-06-13"
     },
     {
+      "title": "How and Why Muhammad Made a Difference",
+      "link": "https://www.pewresearch.org/religion/2006/05/22/how-and-why-muhammad-made-a-difference/",
+      "date": "2006-05-22"
+    },
+    {
       "title": "Public Worried about Iran but Wary of Military Action",
       "link": "https://www.pewresearch.org/politics/2006/05/16/public-worried-about-iran-but-wary-of-military-action/",
       "date": "2006-05-16"
@@ -7066,27 +7096,27 @@
       18,
       1,
       22,
-      57,
+      58,
       39,
-      48,
+      49,
       49,
       54,
       51,
-      101,
+      102,
       51,
-      103,
-      82,
+      105,
+      84,
       57,
       58,
       48,
-      62,
+      61,
       66,
       56,
       41,
       64,
-      76,
+      78,
       102,
-      79
+      77
     ]
   }
 }

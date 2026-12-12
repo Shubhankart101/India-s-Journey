@@ -10,14 +10,15 @@ from django.conf import settings
 from django.core.cache import cache
 
 from ..models import AiUsage, Indicator
-from . import budget, llm, tools
+from . import budget, grounding, llm, tools
 
 MAX_TOOL_CALLS_PER_STEP = 3
 
 SYSTEM_PROMPT = """You are the data analyst for India's Journey, a public-data atlas of India.
 Rules:
 - Answer only from tool results. Never invent numbers, periods, sources or indicator keys. If the data is missing, say so.
-- Find indicators with search_indicators, then use get_series, series_stats or correlate for evidence.
+- Find indicators with search_indicators (by keyword) or browse_group (by atlas group), then use get_series, series_stats, correlate or compare_latest for evidence.
+- Quote a figure only if a tool returned it; a figure you compute yourself must be one of the tool's own computed fields.
 - Quote values with their unit and period. Cite the indicator key in square brackets, for example [gdp_growth].
 - Mention caveats the tools return (frequency, notes, correlation is not causation).
 - Be concise: at most six sentences or five bullet points. Stay neutral and non-partisan.
@@ -48,6 +49,15 @@ def _citations(keys: list[str]) -> list[dict[str, str]]:
     ]
 
 
+def _related(keys: list[str], limit: int = 3) -> list[dict[str, str]]:
+    """Indicators from the same subgroups as the cited ones: a free, model-less follow-up."""
+    subgroup_ids = list(Indicator.objects.filter(key__in=keys).values_list('subgroup_id', flat=True))
+    if not subgroup_ids:
+        return []
+    rows = Indicator.objects.filter(subgroup_id__in=subgroup_ids).exclude(key__in=keys).order_by('title')[:limit]
+    return [{'key': row.key, 'title': row.title} for row in rows]
+
+
 def ask(user, question: str, keys: list[str] | None = None) -> dict[str, Any]:
     keys = list(dict.fromkeys(keys or []))
     if not llm.is_configured():
@@ -71,7 +81,9 @@ def ask(user, question: str, keys: list[str] | None = None) -> dict[str, Any]:
     prompt_tokens = completion_tokens = steps = 0
     trace: list[dict[str, Any]] = []
     cited: list[str] = []
+    tool_outputs: list[str] = []
     answer = ''
+    revised_answer = False
     try:
         for step in range(settings.AI_MAX_STEPS):
             if spent_before + budget.cost_inr(prompt_tokens, completion_tokens) >= settings.AI_MONTHLY_BUDGET_INR:
@@ -96,7 +108,27 @@ def ask(user, question: str, keys: list[str] | None = None) -> dict[str, Any]:
                     trace.append({'tool': name, 'args': json.loads(arguments)})
                 except ValueError:
                     trace.append({'tool': name, 'args': {}})
-                messages.append({'role': 'tool', 'tool_call_id': call['id'], 'content': tools.serialize(result)})
+                content = tools.serialize(result)
+                tool_outputs.append(content)
+                messages.append({'role': 'tool', 'tool_call_id': call['id'], 'content': content})
+        evidence = tool_outputs + [question]
+        flagged = grounding.unverified_figures(answer, evidence) if answer else []
+        within_budget = spent_before + budget.cost_inr(prompt_tokens, completion_tokens) < settings.AI_MONTHLY_BUDGET_INR
+        if flagged and tool_outputs and within_budget:
+            # Verify pass: one tool-free revision that may only keep figures the tools returned.
+            messages.append({'role': 'assistant', 'content': answer})
+            messages.append({'role': 'user', 'content': (
+                f'These figures do not appear in the tool results: {", ".join(flagged)}. '
+                'Rewrite the answer keeping only figures the tools returned; remove or qualify the rest. Do not call tools.'
+            )})
+            reply = llm.chat(messages, tools=None)
+            steps += 1
+            prompt_tokens += reply['prompt_tokens']
+            completion_tokens += reply['completion_tokens']
+            revised = (reply['message'].get('content') or '').strip()[:2000]
+            if revised and len(grounding.unverified_figures(revised, evidence)) < len(flagged):
+                answer = revised
+                revised_answer = True
     finally:
         if steps:
             AiUsage.objects.create(
@@ -106,7 +138,12 @@ def ask(user, question: str, keys: list[str] | None = None) -> dict[str, Any]:
 
     if not answer:
         raise budget.AiUnavailable(502, 'The AI service did not return an answer. Try again shortly.')
-    payload = {'answer': answer, 'citations': _citations(cited), 'steps': trace}
+    payload = {
+        'answer': answer, 'citations': _citations(cited), 'steps': trace,
+        'related': _related(cited),
+        'unverified_figures': grounding.unverified_figures(answer, tool_outputs + [question]),
+        'revised': revised_answer,
+    }
     try:
         cache.set(key, payload, settings.AI_CACHE_SECONDS)
     except Exception:

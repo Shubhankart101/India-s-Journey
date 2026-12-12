@@ -407,6 +407,15 @@
   flex-shrink: 0;
 }
 
+.indus-map-basemap-status {
+  margin: 0;
+  padding: 7px 12px;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--line) 25%, var(--surface));
+  border-bottom: 1px solid var(--line);
+  font-size: 0.75rem;
+}
+
 .indus-map-toolbar-meta {
   display: flex;
   align-items: center;

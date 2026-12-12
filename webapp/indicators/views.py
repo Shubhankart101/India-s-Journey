@@ -25,9 +25,9 @@ from rest_framework.views import APIView
 from .auth import configured_providers
 from .caching import CachedAPIViewMixin
 from .ms_auth import MicrosoftBearerAuthentication
-from .models import Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
+from .models import AiFeedback, Article, Category, DataRefresh, Indicator, SavedChart, Subgroup
 from .serializers import (
-    AiAnswerSerializer, AiAskSerializer, AiStatusSerializer,
+    AiAnswerSerializer, AiAskSerializer, AiFeedbackSerializer, AiStatusSerializer,
     ArticleSerializer, AuthStateSerializer, CategorySerializer, CompareSerializer, DetailSerializer, HealthSerializer,
     IndicatorDetailSerializer, IndicatorSummarySerializer, ProviderSerializer, SavedChartSerializer, StatsSerializer,
     UserSerializer,
@@ -387,6 +387,41 @@ class AiAskView(APIView):
         return Response(data)
 
 
+class AiFeedbackView(APIView):
+    """Record a thumbs up/down on an Ask the Atlas answer."""
+    authentication_classes = [SessionAuthentication, MicrosoftBearerAuthentication]
+    permission_classes = [permissions.IsAuthenticated]
+
+    @extend_schema(summary='Rate an Ask the Atlas answer', request=AiFeedbackSerializer,
+                   responses={201: DetailSerializer, 400: DetailSerializer})
+    def post(self, request):
+        serializer = AiFeedbackSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        AiFeedback.objects.create(user=request.user, **serializer.validated_data)
+        return Response({'detail': 'Thanks for the feedback.'}, status=status.HTTP_201_CREATED)
+
+
+class AiBriefView(APIView):
+    """A model-free sector brief: the latest values of a group's indicators with sources. Costs no AI budget."""
+    authentication_classes = []
+    permission_classes = [permissions.AllowAny]
+
+    @extend_schema(summary='Latest-values brief for an atlas group',
+                   parameters=[OpenApiParameter('group', str, required=True), OpenApiParameter('subgroup', str)],
+                   responses={200: OpenApiTypes.OBJECT, 400: DetailSerializer})
+    def get(self, request):
+        from .ai import tools
+        group = request.query_params.get('group', '').strip()
+        if not group:
+            return Response({'detail': 'Pass ?group=<atlas group name>.'}, status=status.HTTP_400_BAD_REQUEST)
+        brief = tools.browse_group(group, request.query_params.get('subgroup', ''), limit=12)
+        keys = [row['key'] for row in brief.get('results', [])]
+        sources = {row.key: (row.source, row.source_url) for row in Indicator.objects.filter(key__in=keys)}
+        for row in brief.get('results', []):
+            row['source'], row['source_url'] = sources.get(row['key'], ('', ''))
+        return Response(brief)
+
+
 def spa_index(request, *args, **kwargs):
     index = settings.FRONTEND_DIST / 'index.html'
     if not index.exists():
@@ -447,7 +482,7 @@ def api_root(request):
             'compare': '/api/compare/?keys=a,b',
             'articles': '/api/articles/?kind=&q=',
             'stats': '/api/stats/',
-            'ai': ['/api/ai/status/', '/api/ai/ask/'],
+            'ai': ['/api/ai/status/', '/api/ai/ask/', '/api/ai/feedback/', '/api/ai/brief/'],
             'auth': ['/api/auth/providers/', '/api/auth/me/', '/api/auth/csrf/', '/api/auth/logout/'],
             'saved': ['/api/saved/', '/api/saved/<key>/'],
         },

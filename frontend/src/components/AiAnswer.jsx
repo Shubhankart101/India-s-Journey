@@ -40,7 +40,24 @@ function toBlocks(answer, titles) {
   return blocks;
 }
 
-export function AiAnswer({ result }) {
+function Feedback({ question }) {
+  const [sent, setSent] = useState(null);
+  const send = async helpful => {
+    setSent('sending');
+    try { await api.aiFeedback(question, helpful); setSent('done'); } catch { setSent('error'); }
+  };
+  if (sent === 'done') return <p className="muted small" role="status">Thanks for the feedback.</p>;
+  return (
+    <p className="muted small">
+      Was this helpful?{' '}
+      <button type="button" className="btn btn-ghost" disabled={sent === 'sending'} onClick={() => send(true)} aria-label="Helpful">👍</button>{' '}
+      <button type="button" className="btn btn-ghost" disabled={sent === 'sending'} onClick={() => send(false)} aria-label="Not helpful">👎</button>
+      {sent === 'error' && <span role="alert"> Could not send feedback.</span>}
+    </p>
+  );
+}
+
+export function AiAnswer({ result, question }) {
   const titles = new Map(result.citations.map(item => [item.key, item.title]));
   return (
     <div className="ai-answer" aria-live="polite">
@@ -58,6 +75,19 @@ export function AiAnswer({ result }) {
           </ul>
         </div>
       )}
+      {result.unverified_figures?.length > 0 && (
+        <p className="muted small" role="note">
+          Could not verify against the data: {result.unverified_figures.join(', ')}. Check these figures in the cited sources.
+        </p>
+      )}
+      {result.related?.length > 0 && (
+        <p className="muted small">
+          Related:{' '}
+          {result.related.map((item, index) => (
+            <span key={item.key}>{index > 0 && ' · '}<Link to={`/indicator/${item.key}`}>{item.title}</Link></span>
+          ))}
+        </p>
+      )}
       {result.steps.length > 0 && (
         <details className="ai-steps">
           <summary>How this answer was produced</summary>
@@ -68,6 +98,7 @@ export function AiAnswer({ result }) {
           </ol>
         </details>
       )}
+      {question && <Feedback question={question} />}
       <p className="muted small">
         AI-generated from catalogue data only; check the cited sources.
         {result.cached ? ' Served from cache.' : ''} {result.remaining_today} question{result.remaining_today === 1 ? '' : 's'} left today.
@@ -106,7 +137,7 @@ export function AiAskButton({ question, keys, label = 'Explain with AI' }) {
         <span aria-hidden="true">✨ </span>{state.phase === 'loading' ? 'Thinking…' : label}
       </button>
       {state.phase === 'error' && <AiError error={state.error} />}
-      {state.phase === 'done' && <AiAnswer result={state.result} />}
+      {state.phase === 'done' && <AiAnswer result={state.result} question={question} />}
     </div>
   );
 }

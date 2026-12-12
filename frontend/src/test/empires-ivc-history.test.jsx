@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import AncientEmpiresAtlas from '../components/AncientEmpiresAtlas.jsx';
 import IndusValleyAtlas from '../components/IndusValleyAtlas.jsx';
@@ -76,6 +76,22 @@ describe('Ancient Empires Atlas: Detailed History & Primary Epigraphs', () => {
     expect(nextBtn).toBeInTheDocument();
     fireEvent.click(nextBtn);
     expect(screen.getByText(/Event 2 of 12/i)).toBeInTheDocument();
+  });
+
+  it('allows selecting an event marker after panning the ancient empires map', () => {
+    const { container } = render(<AncientEmpiresAtlas initialEmpireId="maurya-empire" />);
+    const svg = container.querySelector('.empires-svg');
+    const eventPins = container.querySelectorAll('.event-pin');
+    const nextEvent = eventPins[1];
+
+    fireEvent.pointerDown(svg, { button: 0, clientX: 10, clientY: 10 });
+    fireEvent.pointerMove(svg, { clientX: 30, clientY: 30 });
+    fireEvent.pointerUp(svg);
+    fireEvent.pointerDown(nextEvent, { button: 0, clientX: 30, clientY: 30 });
+    fireEvent.pointerUp(nextEvent);
+    fireEvent.click(nextEvent);
+
+    expect(nextEvent).toHaveClass('active');
   });
 
   it('guarantees 12 uniquely shloka-defined events and non-clipping viewboxes across all 10 empires', () => {
@@ -171,7 +187,54 @@ describe('Indus Valley Atlas: Period Boundaries & ASI Memoirs', () => {
     const dholaviraJump = screen.getByRole('button', { name: /★ Dholavira/i });
     fireEvent.click(dholaviraJump);
     expect(screen.getByRole('tab', { name: /Excavation Site \(Dholavira\)/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Pan-Indus & Gulf/i })).not.toHaveClass('active');
     fireEvent.click(screen.getByRole('tab', { name: /Basin Charts/i }));
     expect(screen.getByText(/Top Excavated Urban Footprints/i)).toBeInTheDocument();
+  });
+
+  it('explains when either atlas cannot load its geographic basemap', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue({ ok: false, status: 404 });
+
+    render(
+      <>
+        <IndusValleyAtlas />
+        <AncientEmpiresAtlas initialEmpireId="maurya-empire" />
+      </>
+    );
+
+    expect(await screen.findByText(/Site pins and historical overlays remain available/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Historical boundaries and map markers remain available/i)).toBeInTheDocument();
+  });
+
+  it('keeps the period filter applied during search and selects a visible site', () => {
+    const { container } = render(<IndusValleyAtlas />);
+    const matureSites = sitesData.sites.filter(site => !site.period_era || site.period_era === 'mature');
+    const earlySite = sitesData.sites.find(site => site.period_era === 'early');
+
+    fireEvent.click(screen.getByRole('button', { name: /Mature Harappan/i }));
+
+    expect(container.querySelectorAll('.indus-site-pin')).toHaveLength(matureSites.length);
+    expect(screen.getByRole('tab', { name: new RegExp(`Excavation Site \\(${matureSites[0].name}\\)`, 'i') })).toBeInTheDocument();
+
+    fireEvent.change(screen.getByRole('searchbox', { name: /Search excavation sites/i }), { target: { value: earlySite.name } });
+
+    expect(container.querySelectorAll('.indus-site-pin')).toHaveLength(0);
+    expect(screen.getByText(/Showing 0 of 49 Excavations/i)).toBeInTheDocument();
+  });
+
+  it('restores pin clicks after panning the Indus map', () => {
+    const { container } = render(<IndusValleyAtlas />);
+    const svg = container.querySelector('.indus-svg');
+    const pin = container.querySelector('.indus-site-pin:not(.selected)');
+    const initialTab = screen.getByRole('tab', { name: /Excavation Site \(/i }).textContent;
+
+    fireEvent.pointerDown(svg, { button: 0, clientX: 10, clientY: 10 });
+    fireEvent.pointerMove(svg, { clientX: 30, clientY: 30 });
+    fireEvent.pointerUp(svg);
+    fireEvent.pointerDown(pin, { button: 0, clientX: 30, clientY: 30 });
+    fireEvent.pointerUp(pin);
+    fireEvent.click(pin);
+
+    expect(screen.getByRole('tab', { name: /Excavation Site \(/i }).textContent).not.toBe(initialTab);
   });
 });
