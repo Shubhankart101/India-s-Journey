@@ -4,7 +4,7 @@
   'use strict';
   var KEY = 'ij-anthem-played';
   var script = document.currentScript;
-  var audioUrl = script && script.src ? new URL('anthem.oga', script.src).href : '/splash/anthem.oga';
+  var audioUrl = script && script.src ? new URL('anthem.ogg', script.src).href : '/splash/anthem.ogg';
 
   // Automated browsers (e2e tests) cannot sit through the anthem.
   if (navigator.webdriver) return;

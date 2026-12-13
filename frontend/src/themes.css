@@ -357,3 +357,35 @@
   & .site-footer { background: #1d3c78; color: #f7efd9; border-top: 4px solid #c62828; }
   & .site-footer :is(a, p, .footer-motto) { color: #f7efd9; }
 }
+
+/* Navy and police pair a dark header bar with a light page, so the header controls need light-on-dark colours. */
+:root[data-theme="navy"] { --hdr-ink: #ffffff; --hdr-muted: #c9d3e6; --hdr-cta: #c9a227; --hdr-cta-ink: #0a1f44; }
+:root[data-theme="police"] { --hdr-ink: #f7efd9; --hdr-muted: #ddd2ae; --hdr-cta: #f2c94c; --hdr-cta-ink: #1b2440; }
+:root:is([data-theme="navy"], [data-theme="police"]) {
+  & .site-header .vintage-nav-sublabel { color: var(--hdr-muted); opacity: 1; }
+  & .site-header .desktop-nav a { color: var(--hdr-muted); }
+  & .site-header .desktop-nav a:is(:hover, .active) { color: var(--hdr-ink); }
+  & .site-header .header-auth-badge { color: var(--hdr-ink); background: rgba(255, 255, 255, 0.14) !important; }
+  & .site-header :is(.header-auth-btn, .header-logout-btn) { color: var(--hdr-ink); border-color: rgba(255, 255, 255, 0.45); opacity: 1 !important; }
+  & .site-header :is(.header-auth-btn, .header-logout-btn):hover:not(:disabled) { background: rgba(255, 255, 255, 0.16); border-color: var(--hdr-ink); }
+  & .site-header .contact-link { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.3); }
+  & .site-header .header-cta { background: var(--hdr-cta); border-color: var(--hdr-cta); color: var(--hdr-cta-ink) !important; }
+  & .site-header .header-cta:hover:not(:disabled) { background: var(--hdr-cta); color: var(--hdr-cta-ink) !important; filter: brightness(1.1); }
+  & .site-header :focus-visible { outline-color: var(--hdr-cta); }
+  & .tab-bar a, & .tab-bar .vintage-nav-sublabel { color: var(--hdr-muted); opacity: 1; }
+  & .tab-bar a.active { color: var(--hdr-ink); }
+}
+
+/* Military: the stencil nameplate and uppercase navigation are wide, so below 1480px the navigation drops to a second row. */
+:root[data-theme="military"] .desktop-nav a { white-space: nowrap; }
+@media (max-width: 1480px) {
+  :root[data-theme="military"] {
+    & .site-header { height: auto; min-height: var(--header-h); }
+    & .header-inner { flex-wrap: wrap; row-gap: 2px; padding-block: 6px 4px; gap: 10px; }
+    & .brand { margin-right: auto; min-width: 0; }
+    & .desktop-nav { order: 10; flex: 1 0 100%; justify-content: center; gap: clamp(14px, 3vw, 40px); padding-bottom: 2px; }
+  }
+}
+@media (max-width: 1080px) {
+  :root[data-theme="military"] .header-cta { display: none; }
+}
