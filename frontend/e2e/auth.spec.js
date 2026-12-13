@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('authentication and account features', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+
   test('password endpoints do not exist', async ({ request }) => {
     expect((await request.post('/api/auth/login/', { data: { username: 'a', password: 'b' } })).status()).toBe(404);
     expect((await request.post('/api/auth/register/', { data: { username: 'a', password: 'b' } })).status()).toBe(404);
@@ -20,6 +22,12 @@ test.describe('authentication and account features', () => {
       await instantBtn.click();
       await expect(page.getByText(/signed in/i)).toBeVisible();
     }
+  });
+
+  test('anonymous visitors get the Microsoft sign-in screen on protected pages', async ({ page }) => {
+    await page.goto('/explore');
+    await expect(page.getByRole('heading', { name: 'Sign in' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Continue with Microsoft' })).toBeVisible();
   });
 
   test('generic allauth login and signup URLs return to the dashboard', async ({ request }) => {

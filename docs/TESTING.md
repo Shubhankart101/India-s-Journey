@@ -51,16 +51,17 @@ CI runs all of these. See [Pipelines](PIPELINES.md#continuous-integration).
 
 ## End-to-end
 
-`playwright.config.js` starts Django in **production mode** (`DJANGO_DEBUG=0`) on port 8010. It runs from a temporary SQLite database with the catalogue imported and dummy OAuth client IDs. The suites are:
+`playwright.config.js` starts Django in **production mode** (`DJANGO_DEBUG=0`) on port 8010. It runs from a temporary SQLite database with the catalogue imported and dummy OAuth client IDs. The shared server settings live in `e2e/env.js`.
+
+Sign-in is Microsoft-only, so a `setup` project (`e2e/signin.setup.js`) runs first. It creates an `e2e` user and a real Django session through `manage.py shell`, then saves the session cookie as Playwright storage state. The `desktop` and `mobile` projects depend on it, so protected pages render as they would for a signed-in visitor. The storage state also marks the national-anthem opening screen as played. The suites are:
 
 - `site.spec.js`:
-  - home, explore (search survives a reload), indicator chart with CSV download, compare, and deep links on hard refresh;
+  - home, explore (search survives a reload), indicator chart with CSV download, compare, the India's Music playlist, the 15 August presentation (1947 photographs load, a silent film streams, thumbnails jump), and deep links on hard refresh;
   - SPA 404, JSON API 404 and server-rendered pages all link to the backup site;
   - health check.
-- `auth.spec.js`:
-  - exactly two OAuth buttons and no password form; each button reaches the provider's authorize URL, checked through the `Location` header without leaving the test;
-  - password endpoints don't exist, and allauth login/signup redirect to the SPA;
-  - saved charts require sign-in.
+- `auth.spec.js` (runs signed out):
+  - the sign-in page and its navigation; anonymous visitors to a protected page get the Microsoft sign-in screen;
+  - password endpoints don't exist, and allauth login/signup redirect to the SPA.
 - `swagger.spec.js`: Swagger UI lists the endpoints and executes a live request; ReDoc and the raw schema are served.
 - `responsive.spec.js`: tab bar on mobile and top navigation on desktop; no page scrolls sideways.
 

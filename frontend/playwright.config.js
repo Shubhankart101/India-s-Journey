@@ -1,10 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
-
-const PORT = Number(process.env.E2E_PORT || 8010);
-const baseURL = process.env.E2E_BASE_URL || `http://127.0.0.1:${PORT}`;
-const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
+import { AUTH_FILE, BASE_URL as baseURL, DJANGO_ENV, PORT, PYTHON as python } from './e2e/env.js';
 
 export default defineConfig({
   testDir: './e2e',
@@ -16,8 +11,9 @@ export default defineConfig({
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: { baseURL, trace: 'retain-on-failure', screenshot: 'only-on-failure' },
   projects: [
-    { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
-    { name: 'mobile', use: { ...devices['Pixel 7'] } },
+    { name: 'setup', testMatch: /.*\.setup\.js/ },
+    { name: 'desktop', dependencies: ['setup'], use: { ...devices['Desktop Chrome'], storageState: AUTH_FILE } },
+    { name: 'mobile', dependencies: ['setup'], use: { ...devices['Pixel 7'], storageState: AUTH_FILE } },
   ],
   // Boots the real Django app serving the built SPA (run `npm run build` first). Set E2E_BASE_URL to test a deployed site instead.
   webServer: process.env.E2E_BASE_URL ? undefined : {
@@ -26,17 +22,6 @@ export default defineConfig({
     url: `${baseURL}/api/health/`,
     timeout: 180_000,
     reuseExistingServer: !process.env.CI,
-    // Production settings (DEBUG off) so the custom 404/500 pages and manifest static files are exercised.
-    env: {
-      DJANGO_DEBUG: '0',
-      DJANGO_SECRET_KEY: 'e2e-only-not-secret',
-      DJANGO_SECURE_COOKIES: '0',
-      DJANGO_SQLITE_PATH: join(tmpdir(), 'indias-journey-e2e.sqlite3'),
-      GOOGLE_CLIENT_ID: 'e2e-google-client',
-      GOOGLE_CLIENT_SECRET: 'e2e-google-secret',
-      MICROSOFT_CLIENT_ID: 'e2e-microsoft-client',
-      MICROSOFT_CLIENT_SECRET: 'e2e-microsoft-secret',
-      PYTHONIOENCODING: 'utf-8',
-    },
+    env: DJANGO_ENV,
   },
 });

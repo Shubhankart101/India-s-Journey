@@ -2383,5 +2383,853 @@ export const LIBRARY_TRACKS = [
    "https://archive.org/details/karma-bhumi-bharat-hindi-raga-2"
   ],
   "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-150",
+  "file": "https://archive.org/download/mere-watanke-logo-hmv/mere%20watanke%20logo%20hmv.mp3",
+  "title": "Ae Mere Watan Ke Logon (1963 HMV record)",
+  "hindi": "ऐ मेरे वतन के लोगों",
+  "artist": "Lata Mangeshkar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1963",
+  "note": "The original HMV gramophone release of Kavi Pradeep's tribute to the soldiers of 1962.",
+  "source": [
+   "Ae Mere Watan Ke Logon (1963 HMV record) (Internet Archive)",
+   "https://archive.org/details/mere-watanke-logo-hmv"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-151",
+  "file": "https://archive.org/download/26MEREDESHKIDHARTISONAUGLEINH109337250/26%20MERE%20DESH%20KI%20DHARTI%20SONA%20UGLE%20-%20INH109337250.mp3",
+  "title": "Mere Desh Ki Dharti",
+  "hindi": "मेरे देश की धरती",
+  "artist": "Mahendra Kapoor",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1967",
+  "note": "From Manoj Kumar’s Upkar; words by Gulshan Bawra, music by Kalyanji–Anandji.",
+  "source": [
+   "Mere Desh Ki Dharti (Internet Archive)",
+   "https://archive.org/details/26MEREDESHKIDHARTISONAUGLEINH109337250"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-152",
+  "file": "https://archive.org/download/21APNIAZADIKOHUMINH109537200/21%20APNI%20AZADI%20KO%20HUM%20-%20INH109537200.mp3",
+  "title": "Apni Azadi Ko Hum Hargiz Mita Sakte Nahin",
+  "hindi": "अपनी आज़ादी को हम हरगिज़ मिटा सकते नहीं",
+  "artist": "Mohammed Rafi",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1964",
+  "note": "From Leader; words by Shakeel Badayuni, music by Naushad.",
+  "source": [
+   "Apni Azadi Ko Hum Hargiz Mita Sakte Nahin (Internet Archive)",
+   "https://archive.org/details/21APNIAZADIKOHUMINH109537200"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-153",
+  "file": "https://archive.org/download/22AEWATANAEWATANINH109833460/22%20AE%20WATAN%20AE%20WATAN%20-%20INH109833460.mp3",
+  "title": "Ae Watan Ae Watan Humko Teri Kasam",
+  "hindi": "ऐ वतन ऐ वतन हमको तेरी क़सम",
+  "artist": "Mohammed Rafi",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1965",
+  "note": "From Shaheed, the film on Bhagat Singh; written and composed by Prem Dhawan.",
+  "source": [
+   "Ae Watan Ae Watan Humko Teri Kasam (Internet Archive)",
+   "https://archive.org/details/22AEWATANAEWATANINH109833460"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-154",
+  "file": "https://archive.org/download/mera-rang-de-basanti-chola/Mera%20Rang%20De%20Basanti%20Chola.mp3",
+  "title": "Mera Rang De Basanti Chola",
+  "hindi": "मेरा रंग दे बसंती चोला",
+  "artist": "Mukesh, Mahendra Kapoor and Rajendra Mehta",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1965",
+  "note": "From Shaheed; the song of Bhagat Singh, Rajguru and Sukhdev, music by Prem Dhawan.",
+  "source": [
+   "Mera Rang De Basanti Chola (Internet Archive)",
+   "https://archive.org/details/mera-rang-de-basanti-chola"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-155",
+  "file": "https://archive.org/download/jinhe-naaz-hai/Jinhe%20naaz%20hai_.mp3",
+  "title": "Jinhe Naaz Hai Hind Par Woh Kahan Hain",
+  "hindi": "जिन्हें नाज़ है हिंद पर वो कहाँ हैं",
+  "artist": "Mohammed Rafi",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1957",
+  "note": "From Guru Dutt’s Pyaasa; Sahir Ludhianvi’s searching question to the new nation, music by S. D. Burman.",
+  "source": [
+   "Jinhe Naaz Hai Hind Par Woh Kahan Hain (Internet Archive)",
+   "https://archive.org/details/jinhe-naaz-hai"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-156",
+  "file": "https://archive.org/download/ae-watan-ke-naujawan/AE%20WATAN%20KE%20NAUJAWAN.mp3",
+  "title": "Ae Watan Ke Naujawan",
+  "hindi": "ऐ वतन के नौजवाँ",
+  "artist": "Not credited in the archive item",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1953",
+  "note": "From the film Baaz, music by O. P. Nayyar.",
+  "source": [
+   "Ae Watan Ke Naujawan (Internet Archive)",
+   "https://archive.org/details/ae-watan-ke-naujawan"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-157",
+  "file": "https://archive.org/download/nanha-munna-rahi-hoon/Nanha_Munna_Rahi_Hoon.mp3",
+  "title": "Nanha Munna Rahi Hoon",
+  "hindi": "नन्हा मुन्ना राही हूँ",
+  "artist": "Shanti Mathur",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1962",
+  "note": "A child’s promise to serve the country, from Son of India; music by Naushad.",
+  "source": [
+   "Nanha Munna Rahi Hoon (Internet Archive)",
+   "https://archive.org/details/nanha-munna-rahi-hoon"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-158",
+  "file": "https://archive.org/download/PradeepJiKiAawaaz/Users2nnameaaoBachchoTumheinjagruti.mp3",
+  "title": "Aao Bachcho Tumhe Dikhayen",
+  "hindi": "आओ बच्चो तुम्हें दिखाएँ",
+  "artist": "Kavi Pradeep",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1954",
+  "note": "Kavi Pradeep sings his own tour of India’s history and heroes, from Jagriti.",
+  "source": [
+   "Aao Bachcho Tumhe Dikhayen (Internet Archive)",
+   "https://archive.org/details/PradeepJiKiAawaaz"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-159",
+  "file": "https://archive.org/download/ab-tumhare-hawale-vatan-sathiyon-haqeeqat-raag.-fm/Allah%20Tero%20Naam%20Ishwar%20Tero%20Naam%20%28Hum%20Dono%29%20-%20%28Raag.Fm%29.mp3",
+  "title": "Allah Tero Naam Ishwar Tero Naam",
+  "hindi": "अल्लाह तेरो नाम ईश्वर तेरो नाम",
+  "artist": "Lata Mangeshkar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1961",
+  "note": "A prayer for peace and unity from Hum Dono; words by Sahir Ludhianvi, music by Jaidev.",
+  "source": [
+   "Allah Tero Naam Ishwar Tero Naam (Internet Archive)",
+   "https://archive.org/details/ab-tumhare-hawale-vatan-sathiyon-haqeeqat-raag.-fm"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-160",
+  "file": "https://archive.org/download/jahan-daal-daal-par-abhijeet-das-chorus/Jahan%20Daal%20Daal%20Par%20ABHIJEET%20DAS%20%26%20CHORUS.mp3",
+  "title": "Jahan Daal Daal Par Sone Ki Chidiya",
+  "hindi": "जहाँ डाल डाल पर सोने की चिड़िया",
+  "artist": "Abhijeet Das and chorus",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A choral rendition of Rajinder Krishan and Husnlal–Bhagatram’s classic, first sung by Mohammed Rafi in Sikandar-e-Azam (1965).",
+  "source": [
+   "Jahan Daal Daal Par Sone Ki Chidiya (Internet Archive)",
+   "https://archive.org/details/jahan-daal-daal-par-abhijeet-das-chorus"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-161",
+  "file": "https://archive.org/download/mile-sur-mera-tumhara/Mile%20Sur%20Mera%20Tumhara.mp3",
+  "title": "Mile Sur Mera Tumhara",
+  "hindi": "मिले सुर मेरा तुम्हारा",
+  "artist": "Bhimsen Joshi, Lata Mangeshkar, Balamuralikrishna and others",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1988",
+  "note": "Doordarshan’s national integration film, sung across Indian languages; written by Piyush Pandey, music by Ashok Patki.",
+  "source": [
+   "Mile Sur Mera Tumhara (Internet Archive)",
+   "https://archive.org/details/mile-sur-mera-tumhara"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-162",
+  "file": "https://archive.org/download/ar-rahman-vande-mataram-1997/01.%20A.R.%20Rahman%20-%20Maa%20Tujhe%20Salaam.mp3",
+  "title": "Maa Tujhe Salaam",
+  "hindi": "माँ तुझे सलाम",
+  "artist": "A. R. Rahman",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1997",
+  "note": "From the album Vande Mataram, released for fifty years of independence; words by Mehboob.",
+  "source": [
+   "Maa Tujhe Salaam (Internet Archive)",
+   "https://archive.org/details/ar-rahman-vande-mataram-1997"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-163",
+  "file": "https://archive.org/download/ar-rahman-vande-mataram-1997/02.%20A.R.%20Rahman%20-%20Revival%20%28Vande%20Mataram%29.mp3",
+  "title": "Revival (Vande Mataram)",
+  "hindi": "वन्दे मातरम्",
+  "artist": "A. R. Rahman",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1997",
+  "note": "Rahman’s reworking of Bankim Chandra’s national song for the fiftieth Independence Day.",
+  "source": [
+   "Revival (Vande Mataram) (Internet Archive)",
+   "https://archive.org/details/ar-rahman-vande-mataram-1997"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-164",
+  "file": "https://archive.org/download/ar-rahman-vande-mataram-1997/08.%20A.R.%20Rahman%20-%20Thai%20Mannai%20Vanakkam%20%28Tamil%20Version%20of%20Maa%20Tujhe%20Salaam%29.mp3",
+  "title": "Thai Mannai Vanakkam",
+  "hindi": "தாய் மண்ணே வணக்கம்",
+  "artist": "A. R. Rahman",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "1997",
+  "note": "The Tamil version of Maa Tujhe Salaam from the Vande Mataram album.",
+  "source": [
+   "Thai Mannai Vanakkam (Internet Archive)",
+   "https://archive.org/details/ar-rahman-vande-mataram-1997"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-165",
+  "file": "https://archive.org/download/SaareJahanSeAchhaHindostanHamara/Sare-Jahan-Se-Acha.mp3",
+  "title": "Saare Jahan Se Achha",
+  "hindi": "सारे जहाँ से अच्छा",
+  "artist": "Not credited in the archive item",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Muhammad Iqbal’s Tarana-e-Hind (1904), set to the tune played at every Beating Retreat.",
+  "source": [
+   "Saare Jahan Se Achha (Internet Archive)",
+   "https://archive.org/details/SaareJahanSeAchhaHindostanHamara"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-166",
+  "file": "https://archive.org/download/12SAREJAHANSEACHHA....INH100430680/12%20SARE%20JAHAN%20SE%20ACHHA....%20-%20INH100430680.mp3",
+  "title": "Saare Jahan Se Achha (HMV record)",
+  "hindi": "सारे जहाँ से अच्छा",
+  "artist": "Not credited in the archive item",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A gramophone-era HMV release of Iqbal’s Tarana-e-Hind.",
+  "source": [
+   "Saare Jahan Se Achha (HMV record) (Internet Archive)",
+   "https://archive.org/details/12SAREJAHANSEACHHA....INH100430680"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-167",
+  "file": "https://archive.org/download/SaareJahanSeAchchaInSanskrut/saare%20jahan%20se%20achcha%20in%20sanskrut.mp3",
+  "title": "Saare Jahan Se Achha in Sanskrit",
+  "hindi": "सारे जहाँ से अच्छा (संस्कृतम्)",
+  "artist": "Not credited in the archive item",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Iqbal’s song rendered in Sanskrit.",
+  "source": [
+   "Saare Jahan Se Achha in Sanskrit (Internet Archive)",
+   "https://archive.org/details/SaareJahanSeAchchaInSanskrut"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-168",
+  "file": "https://archive.org/download/3_20231129/A%20-%20Kadam%20Kadam%20Badhaye%20Ja%20-%20Hindi%20National%20Song.mp3",
+  "title": "Kadam Kadam Badhaye Ja",
+  "hindi": "क़दम क़दम बढ़ाए जा",
+  "artist": "Pankaj Mullick",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "",
+  "note": "The marching song of Netaji’s Indian National Army (words by Vanshidhar Shukla, tune by Captain Ram Singh Thakuri), on a 78-rpm record labelled “Hindi National Song”.",
+  "source": [
+   "Kadam Kadam Badhaye Ja (Internet Archive)",
+   "https://archive.org/details/3_20231129"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-169",
+  "file": "https://archive.org/download/3_20231129/B%20-%20Shubh%20Sukh%20Chain%20Ko%20-%20Yantra%20Sangeet%20-%20Instrumental%20%3D%20Indian%20National%20Anthem%20Orchestra.mp3",
+  "title": "Shubh Sukh Chain (INA anthem, orchestra)",
+  "hindi": "शुभ सुख चैन",
+  "artist": "Orchestra (78-rpm record)",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "",
+  "note": "Instrumental of Subhas Chandra Bose’s national anthem for Azad Hind, adapted from Jana Gana Mana by Captain Ram Singh Thakuri.",
+  "source": [
+   "Shubh Sukh Chain (INA anthem, orchestra) (Internet Archive)",
+   "https://archive.org/details/3_20231129"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-170",
+  "file": "https://archive.org/download/4_20231129_20231129_0619/A%20-%20Vande%20Mataram%20-%20Sarang%20-%20Rashtriya%20Geet.mp3",
+  "title": "Vande Mataram (Raag Sarang)",
+  "hindi": "वन्दे मातरम् (राग सारंग)",
+  "artist": "Vishnupant Pagnis",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "before 1943",
+  "note": "A 78-rpm “Rashtriya Geet” record by the stage and screen singer Vishnupant Pagnis (1892–1943).",
+  "source": [
+   "Vande Mataram (Raag Sarang) (Internet Archive)",
+   "https://archive.org/details/4_20231129_20231129_0619"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-171",
+  "file": "https://archive.org/download/3_20231128_20231128_1151/A%20%26%20B%20-%20Vande%20Mataram%20%28National%20Song%29%20-%20Part%20I%20%26%202.mp3",
+  "title": "Vande Mataram (National Song), parts 1 and 2",
+  "hindi": "वन्दे मातरम् (राष्ट्रगीत)",
+  "artist": "Pandit Omkarnath Thakur",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Omkarnath Thakur sang Vande Mataram on All India Radio on the morning of 15 August 1947; this is his two-sided gramophone recording.",
+  "source": [
+   "Vande Mataram (National Song), parts 1 and 2 (Internet Archive)",
+   "https://archive.org/details/3_20231128_20231128_1151"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-172",
+  "file": "https://archive.org/download/6_20231128_20231128_1535/A%20-%20Vande%20Mataram.mp3",
+  "title": "Vande Mataram",
+  "hindi": "वन्दे मातरम्",
+  "artist": "V. D. Ambaikar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A gramophone recording by the Hindustani vocalist V. D. Ambaikar.",
+  "source": [
+   "Vande Mataram (Internet Archive)",
+   "https://archive.org/details/6_20231128_20231128_1535"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-173",
+  "file": "https://archive.org/download/3_20231129_20231129/A%20-%20Jana%20Gana%20Mana%20Adhinayak.mp3",
+  "title": "Jana Gana Mana (orchestral arrangement)",
+  "hindi": "जन गण मन",
+  "artist": "Arranged by Alain Daniélou",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A gramophone-era orchestral arrangement of Tagore’s anthem.",
+  "source": [
+   "Jana Gana Mana (orchestral arrangement) (Internet Archive)",
+   "https://archive.org/details/3_20231129_20231129"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-174",
+  "file": "https://archive.org/download/3_20231129_20231129/B%20-%20Vande%20Mataram.mp3",
+  "title": "Vande Mataram (orchestral arrangement)",
+  "hindi": "वन्दे मातरम्",
+  "artist": "Arranged by Alain Daniélou",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Orchestral arrangement of the national song, the B-side of the Jana Gana Mana record.",
+  "source": [
+   "Vande Mataram (orchestral arrangement) (Internet Archive)",
+   "https://archive.org/details/3_20231129_20231129"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-175",
+  "file": "https://archive.org/download/a-vaishnav-jana-to-tene-kahiye/A%20-%20vaishnav%20jana%20to%20tene%20kahiye.mp3",
+  "title": "Vaishnav Jan To Tene Kahiye",
+  "hindi": "वैष्णव जन तो तेने कहिये",
+  "artist": "Dattubuva Tawde",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Narsinh Mehta’s Gujarati bhajan, Mahatma Gandhi’s favourite prayer.",
+  "source": [
+   "Vaishnav Jan To Tene Kahiye (Internet Archive)",
+   "https://archive.org/details/a-vaishnav-jana-to-tene-kahiye"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-176",
+  "file": "https://archive.org/download/a-vaishnav-jana-to-tene-kahiye/B%20-%20raghupati%20raghav%20rajaram%20ishwar%20allah%20tero%20naam.mp3",
+  "title": "Raghupati Raghav Raja Ram",
+  "hindi": "रघुपति राघव राजाराम",
+  "artist": "Dattubuva Tawde",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "The Ram Dhun sung on the Dandi March, with Gandhi’s line “Ishwar Allah tero naam”.",
+  "source": [
+   "Raghupati Raghav Raja Ram (Internet Archive)",
+   "https://archive.org/details/a-vaishnav-jana-to-tene-kahiye"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-177",
+  "file": "https://archive.org/download/a-raghupati-raghav-gajari/A%20-%20Raghupati%20Raghav%20Gajari.mp3",
+  "title": "Raghupati Raghav Gajari",
+  "hindi": "रघुपती राघव गजरी",
+  "artist": "Asha Bhosle",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A Marathi devotional record built on Gandhi’s Ram Dhun.",
+  "source": [
+   "Raghupati Raghav Gajari (Internet Archive)",
+   "https://archive.org/details/a-raghupati-raghav-gajari"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-178",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/03%20mat%20ro%20hindustan%20x%20mukesh%20chand%20x%20lalit%20goswami.mp3",
+  "title": "Mat Ro Hindustan",
+  "hindi": "मत रो हिंदुस्तान",
+  "artist": "Mukesh",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A lament for Mahatma Gandhi, consoling the nation after his assassination.",
+  "source": [
+   "Mat Ro Hindustan (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-179",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/04%20namratake%20sagar%20x%20manna%20dey%20x%20gandhji%20x%20vasant%20desai.mp3",
+  "title": "Namrata Ke Sagar",
+  "hindi": "नम्रता के सागर",
+  "artist": "Manna Dey",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A tribute to Gandhi, music by Vasant Desai.",
+  "source": [
+   "Namrata Ke Sagar (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-180",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/10%20Sabarmati%20Ka%20Sant%20x%20Jyotsna%20Mehta%20x%20Comp%20Ramesh%20Gupta.mp3",
+  "title": "Sabarmati Ke Sant",
+  "hindi": "साबरमती के संत",
+  "artist": "Jyotsna Mehta",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "The song of the saint of Sabarmati who “brought freedom without swords or shields”.",
+  "source": [
+   "Sabarmati Ke Sant (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-181",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/14%20Vaishnav%20Jan%20To%20x%20Hemant%20Kumar%20x%20M%20-%20Ninu%20Majhumdar.mp3",
+  "title": "Vaishnav Jan To",
+  "hindi": "वैष्णव जन तो",
+  "artist": "Hemant Kumar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Gandhi’s favourite bhajan, set by Ninu Majumdar.",
+  "source": [
+   "Vaishnav Jan To (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-182",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/08%20Ram%20Milanke%20Kaj%20x%20Kokilkanth%20M%20S%20Subbulakshmi.mp3",
+  "title": "Ram Milan Ke Kaj",
+  "hindi": "राम मिलन के काज",
+  "artist": "M. S. Subbulakshmi",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From a collection of songs associated with Mahatma Gandhi.",
+  "source": [
+   "Ram Milan Ke Kaj (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-183",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/05%20raghupati%20raghav%20rajaram%20x%20bismillah%20khan.mp3",
+  "title": "Raghupati Raghav Raja Ram (shehnai)",
+  "hindi": "रघुपति राघव राजाराम (शहनाई)",
+  "artist": "Ustad Bismillah Khan",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Gandhi’s Ram Dhun on the shehnai, by the musician who played at the Red Fort on 15 August 1947.",
+  "source": [
+   "Raghupati Raghav Raja Ram (shehnai) (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-184",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/06%20raghpati%20raghav%20rajaram%20x%20D%20V%20Paluskar.mp3",
+  "title": "Raghupati Raghav Raja Ram",
+  "hindi": "रघुपति राघव राजाराम",
+  "artist": "D. V. Paluskar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "The Ram Dhun as sung by D. V. Paluskar, whose father taught it at Gandhi’s ashram prayers.",
+  "source": [
+   "Raghupati Raghav Raja Ram (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-185",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/07%20Ram%20dhun%20x%20lalgudi%20jayraman%20and%20amjad%20ali%20khan.mp3",
+  "title": "Ram Dhun (violin and sarod)",
+  "hindi": "राम धुन",
+  "artist": "Lalgudi Jayaraman and Amjad Ali Khan",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Gandhi’s Ram Dhun as a Carnatic–Hindustani duet.",
+  "source": [
+   "Ram Dhun (violin and sarod) (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-186",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/12%20Vaishnav%20jan%20to%20x%20bismillah%20khan%20and%20v%20g%20jog.mp3",
+  "title": "Vaishnav Jan To (shehnai and violin)",
+  "hindi": "वैष्णव जन तो",
+  "artist": "Bismillah Khan and V. G. Jog",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Instrumental of Gandhi’s favourite bhajan.",
+  "source": [
+   "Vaishnav Jan To (shehnai and violin) (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-187",
+  "file": "https://archive.org/download/audio-recordings-of-songs-related-to-mahatma-gandhi/02%20labhala%20mahatma%20neta%20x%20Marathi%20song%20x%20v.s.desai%20x%20heerabai%20barodekar.mp3",
+  "title": "Labhala Mahatma Neta",
+  "hindi": "लाभला महात्मा नेता",
+  "artist": "Hirabai Barodekar",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "A Marathi song in praise of Gandhi’s leadership, music by Vasant Desai.",
+  "source": [
+   "Labhala Mahatma Neta (Internet Archive)",
+   "https://archive.org/details/audio-recordings-of-songs-related-to-mahatma-gandhi"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-188",
+  "file": "https://archive.org/download/1_20231018_20231018_0845/A%20-%20C.%20P.%20Gnanambal%2C%20Coimbatore%20-%20Yelo%20Yelo%20Gandhi%20Mahan.mp3",
+  "title": "Yelo Yelo Gandhi Mahan",
+  "hindi": "ஏலோ ஏலோ காந்தி மஹான்",
+  "artist": "C. P. Gnanambal",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "",
+  "note": "A Tamil gramophone song of the freedom movement in praise of Gandhi.",
+  "source": [
+   "Yelo Yelo Gandhi Mahan (Internet Archive)",
+   "https://archive.org/details/1_20231018_20231018_0845"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-189",
+  "file": "https://archive.org/download/1_20231018_20231018_0845/B%20-%20C.%20P.%20Gnanambal%20%26%20S.%20S.%20Rajamony%20-%20Gandhi%20Thatha.mp3",
+  "title": "Gandhi Thatha",
+  "hindi": "காந்தி தாத்தா",
+  "artist": "C. P. Gnanambal and S. S. Rajamony",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "",
+  "note": "A Tamil song to “Grandfather Gandhi”, the B-side of the same record.",
+  "source": [
+   "Gandhi Thatha (Internet Archive)",
+   "https://archive.org/details/1_20231018_20231018_0845"
+  ],
+  "rights": "A 78-rpm era gramophone recording digitised on the Internet Archive. Performance and label rights may persist; included for educational listening."
+ },
+ {
+  "id": "lib-190",
+  "file": "https://archive.org/download/dni.ncaa.CCRT-937-SP/CCRT-937-SP.mp3",
+  "title": "Songs on the Freedom Movement",
+  "hindi": "स्वतंत्रता आंदोलन के गीत",
+  "artist": "Centre for Cultural Resources and Training",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "1995",
+  "note": "A Government of India teaching recording of songs sung during the freedom struggle.",
+  "source": [
+   "Songs on the Freedom Movement (Internet Archive)",
+   "https://archive.org/details/dni.ncaa.CCRT-937-SP"
+  ],
+  "rights": "Streamed from the Internet Archive copy of the National Cultural Audiovisual Archives (Ministry of Culture, Government of India). Rights remain with the producing institution and performers."
+ },
+ {
+  "id": "lib-191",
+  "file": "https://archive.org/download/dni.ncaa.CCRT-952-SP/CCRT-952-SP.mp3",
+  "title": "Songs on the Freedom Movement, vol. 1",
+  "hindi": "स्वतंत्रता आंदोलन के गीत - भाग 1",
+  "artist": "Centre for Cultural Resources and Training",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "1995",
+  "note": "Freedom-struggle songs recorded for schools by CCRT, Ministry of Culture.",
+  "source": [
+   "Songs on the Freedom Movement, vol. 1 (Internet Archive)",
+   "https://archive.org/details/dni.ncaa.CCRT-952-SP"
+  ],
+  "rights": "Streamed from the Internet Archive copy of the National Cultural Audiovisual Archives (Ministry of Culture, Government of India). Rights remain with the producing institution and performers."
+ },
+ {
+  "id": "lib-192",
+  "file": "https://archive.org/download/dni.ncaa.CCRT-953-SP/CCRT-953-SP.mp3",
+  "title": "Songs on the Freedom Movement, vol. 2",
+  "hindi": "स्वतंत्रता आंदोलन के गीत - भाग 2",
+  "artist": "Centre for Cultural Resources and Training",
+  "group": "Patriotic",
+  "era": "Before 1947",
+  "year": "1995",
+  "note": "The second volume of CCRT’s freedom-struggle songs.",
+  "source": [
+   "Songs on the Freedom Movement, vol. 2 (Internet Archive)",
+   "https://archive.org/details/dni.ncaa.CCRT-953-SP"
+  ],
+  "rights": "Streamed from the Internet Archive copy of the National Cultural Audiovisual Archives (Ministry of Culture, Government of India). Rights remain with the producing institution and performers."
+ },
+ {
+  "id": "lib-193",
+  "file": "https://archive.org/download/dni.ncaa.ICCR-1679-AC/ICCR-1679-AC_SIDE_B.mp3",
+  "title": "Bengali Folk and Patriotic Songs",
+  "hindi": "বাংলা লোকগীতি ও দেশাত্মবোধক গান",
+  "artist": "Indian Council for Cultural Relations",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "Bengali swadeshi and patriotic songs from the ICCR archive.",
+  "source": [
+   "Bengali Folk and Patriotic Songs (Internet Archive)",
+   "https://archive.org/details/dni.ncaa.ICCR-1679-AC"
+  ],
+  "rights": "Streamed from the Internet Archive copy of the National Cultural Audiovisual Archives (Ministry of Culture, Government of India). Rights remain with the producing institution and performers."
+ },
+ {
+  "id": "lib-194",
+  "file": "https://archive.org/download/Hindostaan/Hindostaan-2.mp3",
+  "title": "Hindostaan",
+  "hindi": "हिन्दोस्तान",
+  "artist": "Hind-Yugm (Awaaz)",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "An independent patriotic composition shared by the Hindi web magazine Hind-Yugm.",
+  "source": [
+   "Hindostaan (Internet Archive)",
+   "https://archive.org/details/Hindostaan"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-195",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/AaoBachhoTumheDikhayen%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Aao Bachcho Tumhe Dikhayen (Anup Jalota)",
+  "hindi": "आओ बच्चो तुम्हें दिखाएँ",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Aao Bachcho Tumhe Dikhayen (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-196",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/ApniAazadiKoHum%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Apni Azadi Ko Hum (Anup Jalota)",
+  "hindi": "अपनी आज़ादी को हम",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Apni Azadi Ko Hum (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-197",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/AyeMereWatanKeLogo%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Ae Mere Watan Ke Logon (Anup Jalota)",
+  "hindi": "ऐ मेरे वतन के लोगों",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Ae Mere Watan Ke Logon (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-198",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/InsaafKiDagarPe%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Insaaf Ki Dagar Pe (Anup Jalota)",
+  "hindi": "इंसाफ़ की डगर पे",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Insaaf Ki Dagar Pe (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-199",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/JhandaUnchaRaheHamara%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Jhanda Ooncha Rahe Hamara (Anup Jalota)",
+  "hindi": "झंडा ऊँचा रहे हमारा",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Jhanda Ooncha Rahe Hamara (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-200",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/SareJahanSeAchha%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Saare Jahan Se Achha (Anup Jalota)",
+  "hindi": "सारे जहाँ से अच्छा",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Saare Jahan Se Achha (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-201",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/Vande%20Mataram%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Vande Mataram (Anup Jalota)",
+  "hindi": "वन्दे मातरम्",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Vande Mataram (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
+ },
+ {
+  "id": "lib-202",
+  "file": "https://archive.org/download/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota/WatanPeJoFidaHoga%28ATributeToNationIndia-Anup%20Jalota%29.mp3",
+  "title": "Watan Pe Jo Fida Hoga (Anup Jalota)",
+  "hindi": "वतन पे जो फ़िदा होगा",
+  "artist": "Anup Jalota",
+  "group": "Patriotic",
+  "era": "After 1947",
+  "year": "",
+  "note": "From Anup Jalota’s album A Tribute to the Nation.",
+  "source": [
+   "Watan Pe Jo Fida Hoga (Anup Jalota) (Internet Archive)",
+   "https://archive.org/details/aye-mere-watan-ke-logo-atribute-to-nation-india-anup-jalota"
+  ],
+  "rights": "Streamed from the Internet Archive, supplied by an uploader. Rights remain with the original performers, composers and labels; the date and performer details are as given in the archive item."
  }
 ];

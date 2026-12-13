@@ -3,15 +3,6 @@ import { expect, test } from '@playwright/test';
 const BACKUP = 'https://indiasjourney.netlify.app/';
 
 test.describe('site', () => {
-  test.beforeEach(async ({ page }) => {
-    await page.addInitScript(() => {
-      window.localStorage.setItem('ij_auth_user', JSON.stringify({
-        username: 'guest',
-        first_name: 'Guest User',
-        email: 'guest@example.com',
-      }));
-    });
-  });
   test('home loads stats, groups and navigation', async ({ page }) => {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
@@ -46,6 +37,24 @@ test.describe('site', () => {
     await page.goto(`/compare?keys=${keys}`);
     await expect(page.locator('canvas').first()).toBeVisible();
     await expect(page.getByRole('table')).toBeVisible();
+  });
+
+  test('music tab lists the patriotic playlist', async ({ page }) => {
+    await page.goto('/music');
+    await expect(page.locator('main')).toContainText(/Vande Mataram/i);
+  });
+
+  test('15 August presentation shows 1947 photographs and plays the silent films', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('button', { name: /Preview the 15 August midnight presentation/ }).click();
+    const dialog = page.getByRole('dialog', { name: /Tryst with Destiny/ });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('img.tryst-slide.on')).toHaveJSProperty('complete', true);
+    await expect.poll(() => dialog.locator('.tryst-video video').evaluate(v => v.readyState), { timeout: 15000 }).toBeGreaterThan(0);
+    await dialog.getByRole('button', { name: /^Photo 3:/ }).click();
+    await expect(dialog.getByRole('status')).toContainText('3/');
+    await dialog.getByRole('button', { name: 'Close the presentation' }).click();
+    await expect(dialog).toBeHidden();
   });
 
   test('API overview links to both published APIs', async ({ page }) => {
