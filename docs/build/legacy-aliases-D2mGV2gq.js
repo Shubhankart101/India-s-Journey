@@ -1,1 +1,0 @@
-export{n as default}from"./SubgroupPage-B7hy_1X5.js";

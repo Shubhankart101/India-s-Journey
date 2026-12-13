@@ -38,6 +38,8 @@
 .tryst-audio-credit { margin: 0; font-size: .76rem; color: #cfc6b4; }
 .tryst-audio-credit a { color: #ffcf8a; }
 @media (max-width: 900px) { .tryst-foot blockquote p + p { display: none; } }
+/* Keep the quote and note clear of the film / speech panel in the top right corner. */
+@media (min-width: 701px) { .tryst-foot blockquote, .tryst-note { max-width: calc(100% - min(38vw, 480px) - 24px); } }
 @media (max-width: 700px) { .tryst-video { width: auto; left: 12px; right: 12px; top: 108px; } .tryst-video video { aspect-ratio: 16 / 9; } .tryst-head h2 { font-size: 1.5rem; } .tryst-head { right: 64px; } .tryst-thumbs button { width: 48px; height: 34px; } .tryst-foot blockquote { font-size: .95rem; } .tryst-head { left: 16px; } .tryst-foot { padding: 0 16px 16px; } }
 @media (prefers-reduced-motion: reduce) { .tryst, .tryst-slide.on { animation: none; } .tryst-slide { transition: none; } }
 /* War anniversary shows: the speech plays in an embedded YouTube player in the top right corner. */

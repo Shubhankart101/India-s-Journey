@@ -69,6 +69,24 @@ test.describe('site', () => {
     await expect(dialog).toBeHidden();
   });
 
+  test('Republic Day and 1962 previews serve their real recordings and films', async ({ page, request }) => {
+    await page.goto('/');
+    await page.getByRole('button', { name: /26 January Republic Day/ }).click();
+    const dialog = page.getByRole('dialog', { name: /first Republic Day/ });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('img.tryst-slide.on')).not.toHaveJSProperty('naturalWidth', 0);
+    await expect(dialog.locator('.tryst-video video')).toHaveAttribute('src', /republic\/film-/);
+    await dialog.getByRole('button', { name: 'Close the presentation' }).click();
+    for (const file of ['republic/speech-1950-swearing-in.mp3', 'wars/china-1962/speech-nehru-1962.mp3', 'wars/zojila-1948/speech-cariappa.mp3']) {
+      const res = await request.get(`/${file}`);
+      expect(res.ok(), file).toBeTruthy();
+    }
+    await page.getByRole('button', { name: /1962 war/ }).click();
+    const war = page.getByRole('dialog', { name: /1962 war with China/ });
+    await expect(war.locator('.tryst-yt')).toHaveCount(0);
+    await expect(war.locator('.tryst-video video')).toHaveAttribute('src', /film-1962\.mp4/);
+  });
+
   test('API overview links to both published APIs', async ({ page }) => {
     await page.goto('/api');
     await expect(page.getByRole('heading', { name: 'API & endpoint explorer' })).toBeVisible();

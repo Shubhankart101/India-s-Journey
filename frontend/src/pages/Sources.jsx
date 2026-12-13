@@ -8,6 +8,7 @@ import { api } from '../api.js';
 import { assetUrl } from '../config.js';
 import { MUSIC_TRACKS, FLAG_CREDIT } from '../data/music.js';
 import { WARS } from '../data/wars.js';
+import { REPUBLIC } from '../data/republic.js';
 import { useAsync, useDebounced, useDocumentTitle } from '../hooks.js';
 
 const PUBLISHERS = [
@@ -276,12 +277,15 @@ export default function Sources() {
         </details>
 
         <details className="reference-panel">
-          <summary>War anniversary presentations: photographs &amp; speeches</summary>
-          <p className="muted">Photographs are downloaded from Wikimedia Commons (resized) under the licence shown; speeches are not copied and play from the official uploads through YouTube's embedded player.</p>
+          <summary>Republic Day &amp; war anniversary presentations: photographs, films &amp; speeches</summary>
+          <p className="muted">Photographs are downloaded from Wikimedia Commons (resized) under the licence shown. The Republic Day, 1947-48 and 1962 recordings and the silent films are copies of the uploads credited below, kept with their copyright owners (Prasar Bharati, INC Archives, British Pathé, British Movietone / AP Archive); the other speeches play from the official uploads through YouTube's embedded player.</p>
           <ul className="illustration-list">
-            {WARS.map(w => (
+            {[REPUBLIC, ...WARS].map(w => (
               <li key={w.id}>
-                <strong>{w.label}</strong> · speech: <External href={w.audioCredit[1]}>{w.audioCredit[0]}</External>
+                <strong>{w.label}</strong> · speech:{' '}
+                {(Array.isArray(w.audioCredit[0]) ? w.audioCredit : [w.audioCredit]).map(([label, url], i) => (
+                  <span key={url}>{i > 0 && ' · '}<External href={url}>{label}</External></span>
+                ))}
                 <ul>
                   {w.slides.map(s => <li key={s.file}><External href={s.page}>{s.caption}</External> · {s.creditLabel}</li>)}
                   {w.reel.map(r => <li key={r.src}><External href={r.page}>{r.caption}</External> · {r.credit}</li>)}

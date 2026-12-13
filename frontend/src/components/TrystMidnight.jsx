@@ -3,10 +3,12 @@ import { player } from '../audio/musicPlayer.js';
 import { assetUrl } from '../config.js';
 import { TRYST_AUDIO, TRYST_EVENT, TRYST_QUOTE, TRYST_REEL, TRYST_SLIDES, midnightWindowYear } from '../data/tryst.js';
 import { WARS, WAR_EVENT, anniversaryToday } from '../data/wars.js';
+import { REPUBLIC } from '../data/republic.js';
 import './TrystMidnight.css';
 
 const SLIDE_SECONDS = 9;
 const media = src => (/^https?:/.test(src) ? src : assetUrl(src));
+const ANNIVERSARIES = [...WARS, REPUBLIC];
 
 const TRYST = {
   id: 'tryst',
@@ -82,17 +84,29 @@ function Presentation({ show, onClose }) {
     };
     document.addEventListener('keydown', onKey);
     if (!show.audio) return () => document.removeEventListener('keydown', onKey);
-    const audio = new Audio(media(show.audio));
+    // `audio` may be one recording or several played back to back; progress spans all of them.
+    const tracks = [].concat(show.audio);
+    let part = 0;
+    const audio = new Audio(media(tracks[0]));
     audioRef.current = audio;
     audio.addEventListener('timeupdate', () => {
       if (!audio.duration) return;
-      const ratio = audio.currentTime / audio.duration;
+      const ratio = (part + audio.currentTime / audio.duration) / tracks.length;
       setProgress(ratio);
       if (Date.now() > manualUntil.current) setSlide(Math.min(slides.length - 1, Math.floor(ratio * slides.length)));
     });
     audio.addEventListener('play', () => setSpeaking(true));
     audio.addEventListener('pause', () => setSpeaking(false));
-    audio.addEventListener('ended', () => { setProgress(1); setSpeaking(false); });
+    audio.addEventListener('ended', () => {
+      if (part < tracks.length - 1) {
+        part += 1;
+        audio.src = media(tracks[part]);
+        audio.play().catch(() => setBlocked(true));
+        return;
+      }
+      setProgress(1);
+      setSpeaking(false);
+    });
     audio.play().catch(() => setBlocked(true));
     return () => { document.removeEventListener('keydown', onKey); audio.pause(); setSpeaking(false); };
   }, [show, slides, onClose]);
@@ -151,7 +165,13 @@ function Presentation({ show, onClose }) {
             </button>
           ))}
         </div>
-        {show.audioCredit && <p className="tryst-audio-credit">{show.youtube ? 'Speech' : 'Audio'}: <a href={show.audioCredit[1]} target="_blank" rel="noopener noreferrer">{show.audioCredit[0]}</a></p>}
+        {show.audioCredit && (
+          <p className="tryst-audio-credit">{show.youtube ? 'Speech' : 'Audio'}:{' '}
+            {(Array.isArray(show.audioCredit[0]) ? show.audioCredit : [show.audioCredit]).map(([label, url], i) => (
+              <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{label}</a></span>
+            ))}
+          </p>
+        )}
         {show.links?.length > 0 && (
           <ul className="tryst-links">
             {show.links.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
@@ -164,7 +184,8 @@ function Presentation({ show, onClose }) {
   );
 }
 
-// Opens by itself at midnight IST on 15 August and on each war anniversary (and on demand from the footer buttons).
+// Opens by itself at midnight IST on 15 August, at 08:00 IST on 26 January and at midnight on each war anniversary
+// (and on demand from the footer buttons).
 export default function TrystMidnight() {
   const [show, setShow] = useState(null);
   const resume = useRef(false);
@@ -178,7 +199,7 @@ export default function TrystMidnight() {
       });
     };
     const openTryst = () => open(TRYST);
-    const openWar = e => open(WARS.find(w => w.id === e.detail));
+    const openWar = e => open(ANNIVERSARIES.find(w => w.id === e.detail));
     window.addEventListener(TRYST_EVENT, openTryst);
     window.addEventListener(WAR_EVENT, openWar);
     const once = (key, fn) => {
@@ -190,8 +211,8 @@ export default function TrystMidnight() {
       timer = setInterval(() => {
         const year = midnightWindowYear();
         if (year) once(`ij-tryst-${year}`, openTryst);
-        const war = anniversaryToday();
-        if (war) once(`ij-war-${war.war.id}-${war.year}`, () => open(war.war));
+        const due = anniversaryToday(new Date(), ANNIVERSARIES);
+        if (due) once(`ij-war-${due.war.id}-${due.year}`, () => open(due.war));
       }, 1000);
     }
     return () => { window.removeEventListener(TRYST_EVENT, openTryst); window.removeEventListener(WAR_EVENT, openWar); clearInterval(timer); };
@@ -212,6 +233,9 @@ export function TrystPreviewButton() {
       ▶ Preview the 15 August midnight presentation
     </button>
     <button type="button" className="tryst-test" onClick={replayAnthem}>▶ Replay the opening national anthem</button>
+    <button type="button" className="tryst-test" onClick={() => window.dispatchEvent(new CustomEvent(WAR_EVENT, { detail: REPUBLIC.id }))}>
+      ▶ Preview the 26 January Republic Day presentation
+    </button>
     <div className="tryst-war-tests" role="group" aria-label="Preview the war anniversary presentations">
       {WARS.map(w => (
         <button key={w.id} type="button" className="tryst-test" onClick={() => window.dispatchEvent(new CustomEvent(WAR_EVENT, { detail: w.id }))}>

@@ -1,5 +1,5 @@
 // Midnight presentations for the anniversaries of India's wars, modelled on the 15 August "Tryst with Destiny" show.
-// The speeches are not copied: they play from the official uploads (mostly Prasar Bharati Archives) through YouTube's embedded player.
+// Speeches with `audio` play from local copies (so they always start); the rest play from the official uploads through YouTube's embedded player.
 const FILE = 'https://commons.wikimedia.org/wiki/File:';
 const YT = 'https://www.youtube.com/watch?v=';
 
@@ -25,10 +25,13 @@ export const WARS = [
       'Cariappa backed a daring plan: Stuart tanks of 7th Light Cavalry would be dismantled, moved up the pass in secret, and sent into battle at 11,575 feet, higher than tanks had ever fought.',
       'On 1 November 1948 the tanks broke through the snow at Zoji La, the enemy fled, and the road to Ladakh, Dras and Kargil was open again.',
     ],
-    note: "No recording of Cariappa's Zoji La orders has been published online. The clip below is the Prasar Bharati Archives tribute to him; the film link has footage from the Ladakh campaign.",
-    youtube: 'yIoBRwOyXME',
-    audioCredit: ['Prasar Bharati Archives: "Field Marshal K M Cariappa | Architect of Independent India\'s Army"', YT + 'yIoBRwOyXME'],
-    links: [['"Liberation of Ladakh", film by Serbjeet Singh (1948 footage, 28 min)', YT + 'M5nf8wWTcPM']],
+    note: "No recording of Cariappa's Zoji La orders has been published, so this is Cariappa in his own voice: his interview with Doordarshan, preserved by Prasar Bharati Archives. The film link has footage from the Ladakh campaign.",
+    audio: 'wars/zojila-1948/speech-cariappa.mp3',
+    audioCredit: ['Prasar Bharati Archives: "Interview with Field Marshal K.M. Cariappa | First Indian Commander-in-Chief"', YT + 'QH_JvZThcq4'],
+    links: [
+      ['"Liberation of Ladakh", film by Serbjeet Singh (1948 footage, 28 min)', YT + 'M5nf8wWTcPM'],
+      ['Prasar Bharati Archives tribute: "Field Marshal K M Cariappa | Architect of Independent India\'s Army"', YT + 'yIoBRwOyXME'],
+    ],
     slides: [
       photo('zojila-1948', 1, 'Indian soldiers land at Srinagar airfield, October 1947, to save the Kashmir valley.', 'Indian soldiers landing at Srinagar airfield during the 1947–1948 war.jpg', 'public domain'),
       photo('zojila-1948', 2, 'Dakotas of the Royal Indian Air Force at Poonch, 1947-48.', 'Dakotas in Poonch 1947.jpg', 'public domain'),
@@ -58,9 +61,13 @@ export const WARS = [
       'Nehru spoke to the nation on All India Radio as Bomdila fell and Tezpur was evacuated: "My heart goes out to the people of Assam."',
       'He promised that India would not submit to aggression, whatever the cost.',
     ],
-    youtube: 'lXJhEzdx8v4',
-    audioCredit: ['YouTube: "1962 India-China War: Nehru\'s ORIGINAL speech - My heart goes out ... to the people of Assam!"', YT + 'lXJhEzdx8v4'],
-    links: [['Nehru on the Chinese invasion, 22 October 1962 (ThePrint)', YT + 'oAVEdJcZoNw']],
+    note: 'This is the original All India Radio recording of the broadcast of 19 November 1962, in Hindi and English. The silent film is Prasar Bharati Archives footage of the war.',
+    audio: 'wars/china-1962/speech-nehru-1962.mp3',
+    audioCredit: ['YouTube (Luitporia Traveller): "1962 India-China War: Nehru\'s ORIGINAL speech - My heart goes out ... to the people of Assam!"', YT + 'lXJhEzdx8v4'],
+    links: [
+      ['ThePrint: what Nehru told the people of Assam on 19 November 1962', YT + 'gvJWGLP3COY'],
+      ['Nehru on the Chinese invasion, 22 October 1962 (ThePrint)', YT + 'oAVEdJcZoNw'],
+    ],
     slides: [
       photo('china-1962', 1, 'Indian soldiers on patrol during the 1962 border war.', 'Indian soldiers on patrol during the 1962 Sino-Indian border war.jpg', 'public domain'),
       photo('china-1962', 4, 'A helicopter at Namka Chu, where the war in the east began on 20 October 1962.', 'Mi-4 at Namka Chu.png', 'public domain'),
@@ -69,8 +76,18 @@ export const WARS = [
       photo('china-1962', 2, 'Indian soldiers taken prisoner in 1962.', 'Sino-indian-war-in-1962-surrender.jpg', 'public domain'),
       photo('china-1962', 7, 'Nehru with the US ambassador John Kenneth Galbraith, who helped bring American aid during the war.', 'John Kenneth Galbraith and Jawaharlal Nehru.jpg', 'public domain'),
       photo('china-1962', 6, 'The Tawang War Memorial to the soldiers who fell in 1962.', 'War Memorial Tawang.JPG', 'CC BY-SA 3.0, Kunal Dalui'),
+      photo('china-1962', 11, "The Rezang La memorial at Rewari, honouring 13 Kumaon's Charlie Company, who fought to the last man at Rezang La on 18 November 1962.", 'Rezang La Memorial.jpg', 'CC BY-SA 4.0, Hinduculture'),
+      photo('china-1962', 8, 'Indian prisoners of war in Lhasa, before the Potala, April 1963.', 'Indian military prisoners in Tibet before the Potala.jpg', 'public domain'),
     ],
-    reel: [],
+    reel: [
+      {
+        src: 'wars/china-1962/film-1962.mp4',
+        page: YT + 'pL8exZ7iFUw',
+        start: 0, end: null,
+        caption: 'Archival footage of the 1962 war.',
+        credit: 'Prasar Bharati Archives',
+      },
+    ],
     photosLabel: 'Photographs of the 1962 war',
   },
   {
@@ -128,6 +145,7 @@ export const WARS = [
       photo('vijay-diwas-1971', 6, 'Brigadier B. C. Pande briefs the Army Chief, General Sam Manekshaw, during the war.', 'Brig B C Pande briefs then Army Chief Gen Sam Manekshaw during the 1971 Liberation War of Bangladesh.jpg', 'CC BY-SA 4.0, PROBSFDelhi'),
       photo('vijay-diwas-1971', 5, 'A 10 Para (Special Forces) team after capturing Chachro in Sindh.', '10 Para (SF) team after capturing Chachro village in Pakistan.jpg', 'Indian Army'),
       photo('vijay-diwas-1971', 7, 'A steamer burns at Narayanganj after an Indian Air Force Hunter attack.', 'Burning Steamer at Narayan Ganj-Hunter Attack, 1971 Indo-Pak War.jpg', 'GODL-India'),
+      photo('vijay-diwas-1971', 9, 'Lt Col K. N. Thadani, Brig A. S. Vaidya and Maj Gen W. A. G. Pinto with their officers after the Battle of Basantar, December 1971.', 'Battle of Basantar.jpg', 'CC BY 4.0, Akash139'),
       photo('vijay-diwas-1971', 1, 'Lt Gen A. A. K. Niazi signs the Instrument of Surrender before Lt Gen Jagjit Singh Aurora, Dhaka, 16 December 1971.', 'Pakistan Instrument of Surrender signed by A A K Niazi and Jagjit Singh Aurora at Ramna Race Course Maidan 1971-12-16 (PID-h0029).jpg', 'public domain'),
       photo('vijay-diwas-1971', 3, 'A signed photograph of the surrender ceremony.', 'Signed photograph of 1971 Pakistani surrender to India.jpg', 'GODL-India'),
       photo('vijay-diwas-1971', 2, 'The Instrument of Surrender, 16 December 1971.', 'Pakistani Instrument of Surrender 1971.jpg', 'public domain'),
@@ -161,7 +179,10 @@ export const WARS = [
       photo('kargil-1999', 5, 'Weapons captured from the intruders.', 'Kargil war-Captured weapons of Pakistan.jpg', 'GODL-India'),
       photo('kargil-1999', 6, 'Prime Minister Vajpayee and Defence Minister George Fernandes with the Border Security Force.', 'Indian Border Security Force with Prime Minister Vajpayee and Defence Minister, George Fernandes.png', 'CC BY-SA 4.0, PROBSFDelhi'),
       photo('kargil-1999', 8, 'Tiger Hill, recaptured on 4 July 1999.', 'Tigerhill.jpg', 'CC BY-SA 4.0, Preetiyadavkv2'),
+      photo('kargil-1999', 12, 'Batalik, whose villagers carried arms and ammunition up to the Indian positions during the war.', 'Batalik A border village.jpg', 'CC BY-SA 4.0, Baltidiaries'),
       photo('kargil-1999', 9, 'The Kargil War Memorial at Dras.', 'Kargil War Memorial Drass.jpg', 'CC BY-SA 4.0, Lalitgupta isgec'),
+      photo('kargil-1999', 11, 'Memorial service for the fallen at Dras on the 15th Kargil Vijay Diwas, 26 July 2014.', 'Memorial service in honor of martyrs, on the occasion of the 15th anniversary celebrations of Kargil Vijay Diwas, at Dras, Jammu and Kashmir on July 26, 2014.jpg', 'GODL-India'),
+      photo('kargil-1999', 13, 'The 20th Kargil Vijay Diwas at the National War Memorial, New Delhi, 26 July 2019.', '20th anniversary of Kargil Vijay Divas at National War Memorial, New Delhi.jpg', 'GODL-India'),
     ],
     reel: [
       {
@@ -178,13 +199,14 @@ export const WARS = [
 
 export const WAR_EVENT = 'ij-war-open';
 
-// Returns { war, year } from 00:00 to 00:09 IST on a war anniversary, otherwise null.
-export function anniversaryToday(now = new Date()) {
+// Returns { war, year } during the first ten minutes (IST) of an anniversary's hour (`hour`, default midnight),
+// otherwise null. `list` defaults to the wars; the Republic Day show passes itself in with hour 8.
+export function anniversaryToday(now = new Date(), list = WARS) {
   const parts = Object.fromEntries(
     new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
       .formatToParts(now).map(p => [p.type, p.value]),
   );
-  if (Number(parts.hour) !== 0 || Number(parts.minute) >= 10) return null;
-  const war = WARS.find(w => w.month === Number(parts.month) && w.day === Number(parts.day));
+  if (Number(parts.minute) >= 10) return null;
+  const war = list.find(w => w.month === Number(parts.month) && w.day === Number(parts.day) && (w.hour || 0) === Number(parts.hour));
   return war ? { war, year: parts.year } : null;
 }
