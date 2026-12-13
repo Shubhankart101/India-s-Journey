@@ -11,25 +11,24 @@
   // Shown on every fresh visit; skipped only if it already played in the last 20 minutes (e.g. returning from sign-in).
   try { if (Date.now() - Number(localStorage.getItem(KEY) || 0) < 20 * 60 * 1000) return; } catch (e) { /* storage blocked: still show it */ }
 
-  var flagUrl = script && script.src ? new URL('../flag/india-flag.gif', script.src).href : '/flag/india-flag.gif';
+  var flagUrl = script && script.src ? new URL('../flag/flag-sky.webp', script.src).href : '/flag/flag-sky.webp';
+  var skyUrl = script && script.src ? new URL('../flag/sky.jpg', script.src).href : '/flag/sky.jpg';
 
   var css = '' +
     '#ij-anthem{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;color:#1d1d1f;' +
-    'background:radial-gradient(circle at 50% 30%,#fff 0,#fdf6ec 55%,#f1e4cf 100%);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:opacity .8s ease}' +
+    'background:linear-gradient(180deg,rgba(10,40,100,.25),rgba(8,28,64,.6)),url("' + skyUrl + '") center/cover no-repeat #1f4f8f;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:opacity .8s ease}' +
     '#ij-anthem.done{opacity:0;pointer-events:none}' +
-    '#ij-anthem .ij-flagwrap{display:flex;align-items:flex-start;filter:drop-shadow(0 14px 18px rgba(0,0,0,.22))}' +
-    '#ij-anthem .ij-pole{width:10px;height:min(48vh,360px);border-radius:6px;background:linear-gradient(90deg,#8a6b3b,#e7c98c 45%,#7a5a2c);position:relative}' +
-    '#ij-anthem .ij-pole:before{content:"";position:absolute;left:-2px;top:-8px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c2,#c9972d)}' +
-    '#ij-anthem img{display:block;width:min(70vw,480px);height:auto;margin-top:6px}' +
-    '#ij-anthem h1{margin:0;font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.02em}' +
-    '#ij-anthem p{margin:0;max-width:34em;color:#555;font-size:1rem}' +
-    '#ij-anthem .ij-title{font-size:1.1rem;color:#8a4b00;font-weight:600}' +
+    '#ij-anthem .ij-flagwrap{border-radius:18px;overflow:hidden;border:3px solid rgba(255,255,255,.85);box-shadow:0 0 0 6px rgba(255,153,51,.55),0 0 0 12px rgba(19,136,8,.5),0 24px 50px rgba(0,0,0,.45)}' +
+    '#ij-anthem img{display:block;width:min(86vw,600px,calc(38vh * 1.78));height:auto}' +
+    '#ij-anthem h1{margin:0;font-size:clamp(1.6rem,4.4vw,2.6rem);letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.5)}' +
+    '#ij-anthem p{margin:0;max-width:34em;color:rgba(255,255,255,.88);font-size:1rem}' +
+    '#ij-anthem .ij-title{font-size:1.1rem;color:#ffb866;font-weight:600}' +
     '#ij-anthem button{font:inherit;font-weight:600;padding:12px 26px;border-radius:999px;border:0;cursor:pointer;color:#fff;background:linear-gradient(90deg,#ff9933,#e4571b);box-shadow:0 6px 16px rgba(228,87,27,.35)}' +
     '#ij-anthem button[hidden]{display:none}' +
     '#ij-anthem button:focus-visible{outline:3px solid #138808;outline-offset:3px}' +
-    '#ij-anthem .ij-bar{width:min(70vw,360px);height:5px;border-radius:5px;background:rgba(0,0,0,.12);overflow:hidden}' +
+    '#ij-anthem .ij-bar{width:min(70vw,360px);height:5px;border-radius:5px;background:rgba(255,255,255,.25);overflow:hidden}' +
     '#ij-anthem .ij-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff9933,#fff 50%,#138808);box-shadow:0 0 0 1px rgba(0,0,0,.08)}' +
-    '#ij-anthem .ij-lyrics{position:relative;height:2.2em;width:min(90vw,30em);font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:600;color:#8a4b00}' +
+    '#ij-anthem .ij-lyrics{position:relative;height:2.2em;width:min(90vw,30em);font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:600;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.55)}' +
     '#ij-anthem .ij-lyrics span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}' +
     '#ij-anthem .ij-lyrics span.on{opacity:1;transform:none}' +
     '#ij-anthem:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 90%,rgba(255,153,51,.22),transparent 40%),radial-gradient(circle at 85% 90%,rgba(19,136,8,.2),transparent 40%);pointer-events:none}' +
@@ -37,8 +36,8 @@
     'html.ij-anthem-lock,html.ij-anthem-lock body{overflow:hidden!important}';
 
   var markup = '' +
-    '<div class="ij-flagwrap" aria-hidden="true"><div class="ij-pole"></div>' +
-    '<img src="' + flagUrl + '" alt="National flag of India" width="283" height="203"></div>' +
+    '<div class="ij-flagwrap" aria-hidden="true">' +
+    '<img src="' + flagUrl + '" alt="National flag of India waving" width="720" height="405"></div>' +
     '<h1 lang="hi">जन गण मन</h1>' +
     '<p class="ij-sub">Jana Gana Mana · National Anthem of India</p>' +
     '<p class="ij-title">India\'s Journey</p>' +
