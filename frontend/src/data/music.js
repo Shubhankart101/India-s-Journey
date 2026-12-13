@@ -377,6 +377,25 @@ const ARMY_RIGHTS = 'Official recording published by the Indian Army (Ministry o
 const ARMY_NOTE = `Martial tune performed by the Indian Army Band, from the Indian Army's official list of martial tunes (${ARMY_PAGE}).`;
 const BR_2019 = ['Wikimedia Commons: Beating Retreat Ceremony of 2019 at Vijay Chowk', COMMONS + 'Prime_Minister_Modi_attends_the_Beating_Retreat_Ceremony_of_2019_at_Vijay_Chowk.webm'];
 const BR_2019_RIGHTS = "Audio taken from the Prime Minister's Office video, licensed CC BY 3.0 (credit: Narendra Modi / narendramodi.in). Performance by the massed bands of the Indian Armed Forces.";
+// "MARTIAL MUSIC : INDIAN ARMY" series on the official ADGPI (Indian Army) YouTube channel, streamed rather than copied.
+const YT = 'https://www.youtube.com/watch?v=';
+function ADGPI_TRACKS() {
+  return [
+    ['CxU6L0EPKaE', 'Bhupal', 'भूपाल', 'Martial tune 9: quick march composed by J. N. Roy Chaudhary and arranged for military band by L. B. Gurung, based on Raag Bhupali.'],
+    ['nCptBwEXE7w', 'Giri Raj', 'गिरि राज', 'Quick march composed by S. R. Kandpal.'],
+    ['kZTRE7zOj-o', 'Sam Bahadur', 'सैम बहादुर', 'Martial tune 7, named after Field Marshal Sam Manekshaw.'],
+    ['0MnctFRtgUU', 'Bansiwala', 'बंसीवाला', 'Martial tune 8.'],
+    ['8cIOPlKzHAg', 'Sitare Hind', 'सितारे हिंद', 'Martial tune of the Indian Army.'],
+    ['nNUK0sLRy_s', 'Martial Music (quick march, 11 May 2016)', 'मार्शल संगीत', 'Quick march from the series.'],
+    ['b-9e59Ohxa4', 'Martial Music (11 May 2016)', 'मार्शल संगीत', 'Martial tune from the series.'],
+    ['hjYWdExDbQM', 'Martial Music (martial tune, 11 May 2016)', 'मार्शल संगीत', 'Quick march from the series.'],
+  ].map(([id, title, hindi, note]) => ({
+    id: `adgpi-${id.toLowerCase()}`, youtube: id, title, hindi, artist: 'Indian Army Band (ADGPI)', group: 'Bands', year: '2016',
+    note: `${note} From the "Martial Music: Indian Army" series published by the Additional Directorate General of Public Information. Streams from YouTube.`,
+    source: [`YouTube: ADGPI - Indian Army, "MARTIAL MUSIC : INDIAN ARMY" (${title})`, YT + id],
+    rights: 'Official upload by the Indian Army (ADGPI); played through the embedded YouTube player, not copied.',
+  }));
+}
 const army = (id, title, hindi, extra = '') => ({
   id, file: `music/bands/${id}.mp3`, title, hindi, artist: 'Indian Army Band', group: 'Bands', year: '', note: ARMY_NOTE + extra, source: ARMY_IA, rights: ARMY_RIGHTS,
 });
@@ -406,18 +425,60 @@ export const BAND_TRACKS = [
     source: BR_2019,
     rights: BR_2019_RIGHTS,
   })),
+  ...ADGPI_TRACKS(),
+  {
+    id: 'yt-jai-bharati-br-2024', youtube: 'txByNieRwCs', title: 'Jai Bharati at Beating Retreat 2024', hindi: 'जय भारती', artist: 'Indian Navy Band', group: 'Bands', year: '2024',
+    note: 'The Navy march played by the massed bands at the Beating Retreat ceremony, Vijay Chowk, 29 January 2024. Streams from YouTube.',
+    source: ['YouTube: Sansad TV, "Jai Bharati | Beating Retreat Ceremony 2024"', YT + 'txByNieRwCs'],
+    rights: 'Broadcast by Sansad TV (Parliament of India); played through the embedded YouTube player, not copied.',
+  },
+].map(t => ({ era: 'After 1947', ...t }));
+
+// Sung versions of the songs of the services; they stream from the official YouTube uploads.
+export const FORCES_SONGS = [
+  {
+    id: 'yt-jai-bharati-sung', youtube: '7IrYZUCW5V4', title: 'Jai Bharati (sung)', hindi: 'जय भारती', artist: 'Indian Navy (choir)', group: 'Forces', year: '',
+    note: 'The official marching song of the Indian Navy, sung with lyrics. The uploader notes this version was first published by the Ministry of Defence.',
+    source: ['YouTube: "जय भारती | Glory to India - Indian Navy Song"', YT + '7IrYZUCW5V4'],
+    rights: 'Rights remain with the Indian Navy / Ministry of Defence; played through the embedded YouTube player, not copied.',
+  },
+  {
+    id: 'yt-iaf-song', youtube: 'gZYafRbw3aY', title: 'Indian Air Force Song', hindi: 'भारतीय वायु सेना गान', artist: 'Indian Air Force', group: 'Forces', year: '2020',
+    note: 'The Air Force song released on Air Force Day 2020. Produced by the Directorate of Operations (Media and Public Relations), Air HQ (Vayu Bhawan); music director Chris Powell.',
+    source: ['YouTube: Indian Air Force (official channel), "Indian Air Force Song #AFDay2020"', YT + 'gZYafRbw3aY'],
+    rights: 'Official upload by the Indian Air Force; played through the embedded YouTube player, not copied.',
+  },
+  {
+    id: 'yt-navy-hum-taiyyar-hain', youtube: 'Uf9zDKR7MW4', title: "Hum Taiyyar Hain (Indian Navy Song 2022)", hindi: 'हम तैयार हैं', artist: 'Indian Navy', group: 'Forces', year: '2022',
+    note: 'The Navy Day 2022 song of the Indian Navy.',
+    source: ['YouTube: Indian Navy (official channel), "Indian Navy Song 2022: \'Hum Taiyyar hain\'"', YT + 'Uf9zDKR7MW4'],
+    rights: 'Official upload by the Indian Navy; played through the embedded YouTube player, not copied.',
+  },
+  {
+    id: 'yt-navy-song-reloaded', youtube: 'ohVaw5t8oB8', title: 'Navy Song Reloaded (2024)', hindi: 'हम तैयार हैं', artist: 'Indian Navy', group: 'Forces', year: '2024',
+    note: 'The Navy song re-recorded for Navy Day, 4 December 2024.',
+    source: ['YouTube: Indian Navy (official channel), "Navy Song Reloaded - 2024"', YT + 'ohVaw5t8oB8'],
+    rights: 'Official upload by the Indian Navy; played through the embedded YouTube player, not copied.',
+  },
+  {
+    id: 'yt-ina-academy-song', youtube: 'e89fMiIQQqA', title: 'Indian Naval Academy Song (Ahoy)', hindi: 'भारतीय नौसेना अकादमी गीत', artist: 'Cadets of the Indian Naval Academy', group: 'Forces', year: '2021',
+    note: 'Cadets sing the Indian Naval Academy song at their passing-out parade, Ezhimala.',
+    source: ['YouTube: Broken Cadence, "INA Song | Indian Naval Academy Song sung by cadets"', YT + 'e89fMiIQQqA'],
+    rights: 'Rights remain with the Indian Navy and the uploader; played through the embedded YouTube player, not copied.',
+  },
 ].map(t => ({ era: 'After 1947', ...t }));
 
 export const MUSIC_TRACKS = [
   ...LOCAL_TRACKS.map(t => ({ era: BEFORE_1947.has(t.id) ? 'Before 1947' : 'After 1947', ...t })),
   ...BAND_TRACKS,
+  ...FORCES_SONGS,
   ...LIBRARY_TRACKS,
 ];
 
 export const BAND_INDICES = MUSIC_TRACKS.flatMap((t, i) => (t.group === 'Bands' ? [i] : []));
 
-export const MUSIC_GROUPS = ['All', 'Bands', 'INA', 'National', 'Patriotic', 'Freedom Struggle', 'Vande Mataram', 'Speeches'];
-export const groupLabel = g => ({ INA: 'Indian National Army', Bands: 'Armed Forces Bands' }[g] || g);
+export const MUSIC_GROUPS = ['All', 'Bands', 'Forces', 'INA', 'National', 'Patriotic', 'Freedom Struggle', 'Vande Mataram', 'Speeches'];
+export const groupLabel = g => ({ INA: 'Indian National Army', Bands: 'Armed Forces Bands', Forces: 'Armed Forces Songs' }[g] || g);
 export const MUSIC_ERAS = ['Any era', 'Before 1947', 'After 1947'];
 
 export const FLAG_CREDIT = ['Wikimedia Commons: India flag-XL-anim.gif (Johnlord27)', 'https://commons.wikimedia.org/wiki/File:India_flag-XL-anim.gif', 'CC BY-SA 3.0; used unmodified.'];

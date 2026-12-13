@@ -25,4 +25,17 @@ describe('background music', () => {
     expect(player.getSnapshot().mode).toBe('all');
     expect(current().group).not.toBe('Bands');
   });
+
+  it('streams YouTube tracks in a visible player card instead of the audio element', () => {
+    const sung = MUSIC_TRACKS.findIndex(t => t.id === 'yt-jai-bharati-sung');
+    player.play(sung);
+    expect(current().youtube).toBe('7IrYZUCW5V4');
+    const dock = document.querySelector('.yt-dock');
+    expect(dock.hidden).toBe(false);
+    expect(dock).toHaveTextContent('Jai Bharati (sung)');
+    expect(document.querySelector('script[src="https://www.youtube.com/iframe_api"]')).not.toBeNull();
+
+    player.play(MUSIC_TRACKS.findIndex(t => t.file));
+    expect(dock.hidden).toBe(true);
+  });
 });

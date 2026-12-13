@@ -34,7 +34,7 @@ export default function Music() {
           <p className="eyebrow">India's Music · सङ्गीतम्</p>
           <h1>Songs of the nation</h1>
           <p className="muted">
-            National songs, patriotic classics, the marches of the Indian National Army and the bands of the Indian Armed Forces, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page.
+            National songs, patriotic classics, the marches of the Indian National Army, the bands of the Indian Armed Forces and the sung songs of the Navy and Air Force, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page. Tracks marked "via YouTube" stream from the official uploads in a small player card.
           </p>
           <div className="music-hero-actions">
             <button type="button" className="btn btn-primary" onClick={() => player.play()}>{p.playing ? 'Playing' : '▶ Play the playlist'}</button>
@@ -98,7 +98,7 @@ export default function Music() {
                 <span className="music-row-icon" aria-hidden="true">{i === p.index && p.playing ? '⏸' : '▶'}</span>
                 <span className="music-row-text">
                   <strong>{t.title} {t.hindi && <em lang="hi">{t.hindi}</em>}</strong>
-                  <small>{t.artist}{t.year ? ` · ${t.year}` : ''}</small>
+                  <small>{t.artist}{t.year ? ` · ${t.year}` : ''}{t.youtube ? ' · via YouTube' : ''}</small>
                 </span>
               </button>
               <details className="music-credit">
@@ -111,7 +111,7 @@ export default function Music() {
           ))}
         </ol>
         <p className="muted music-foot">
-          Recordings are hosted from Wikimedia Commons and the Internet Archive and remain the property of their respective rights holders. They are played here for educational listening; if you hold the rights and want a track removed, please contact us. All sources are listed on the Sources page.
+          Recordings are hosted from Wikimedia Commons and the Internet Archive, or streamed from official YouTube uploads (Indian Army, Navy, Air Force and Sansad TV) through YouTube's embedded player, and remain the property of their respective rights holders. They are played here for educational listening; if you hold the rights and want a track removed, please contact us. All sources are listed on the Sources page.
         </p>
       </section>
       <Thanks />

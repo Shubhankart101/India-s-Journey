@@ -57,6 +57,18 @@ test.describe('site', () => {
     await expect(dialog).toBeHidden();
   });
 
+  test('war anniversary preview shows the photographs and the embedded speech', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('button', { name: /Kargil war/ }).click();
+    const dialog = page.getByRole('dialog', { name: /Kargil war of 1999/ });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('img.tryst-slide.on')).toHaveJSProperty('complete', true);
+    await expect(dialog.locator('img.tryst-slide.on')).not.toHaveJSProperty('naturalWidth', 0);
+    await expect(dialog.locator('.tryst-yt iframe')).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/6DQJdCenisw/);
+    await dialog.getByRole('button', { name: 'Close the presentation' }).click();
+    await expect(dialog).toBeHidden();
+  });
+
   test('API overview links to both published APIs', async ({ page }) => {
     await page.goto('/api');
     await expect(page.getByRole('heading', { name: 'API & endpoint explorer' })).toBeVisible();

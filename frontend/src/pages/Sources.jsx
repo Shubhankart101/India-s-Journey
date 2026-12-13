@@ -7,6 +7,7 @@ import { Empty, ErrorState, Loading } from '../components/States.jsx';
 import { api } from '../api.js';
 import { assetUrl } from '../config.js';
 import { MUSIC_TRACKS, FLAG_CREDIT } from '../data/music.js';
+import { WARS } from '../data/wars.js';
 import { useAsync, useDebounced, useDocumentTitle } from '../hooks.js';
 
 const PUBLISHERS = [
@@ -271,6 +272,22 @@ export default function Sources() {
             ))}
             <li><strong>Jana Gana Mana (instrumental)</strong> · opening-screen anthem · <External href="https://commons.wikimedia.org/wiki/File:Jana_Gana_Mana_instrumental.ogg">Wikimedia Commons</External> · Public domain.</li>
             <li><strong>Waving Indian flag animation</strong> · <External href={FLAG_CREDIT[1]}>{FLAG_CREDIT[0]}</External> · {FLAG_CREDIT[2]}</li>
+          </ul>
+        </details>
+
+        <details className="reference-panel">
+          <summary>War anniversary presentations: photographs &amp; speeches</summary>
+          <p className="muted">Photographs are downloaded from Wikimedia Commons (resized) under the licence shown; speeches are not copied and play from the official uploads through YouTube's embedded player.</p>
+          <ul className="illustration-list">
+            {WARS.map(w => (
+              <li key={w.id}>
+                <strong>{w.label}</strong> · speech: <External href={w.audioCredit[1]}>{w.audioCredit[0]}</External>
+                <ul>
+                  {w.slides.map(s => <li key={s.file}><External href={s.page}>{s.caption}</External> · {s.creditLabel}</li>)}
+                  {w.reel.map(r => <li key={r.src}><External href={r.page}>{r.caption}</External> · {r.credit}</li>)}
+                </ul>
+              </li>
+            ))}
           </ul>
         </details>
 

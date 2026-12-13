@@ -33,6 +33,91 @@ let swapTimer = null;
 let retries = 0;
 let stallTimer = null;
 
+// Tracks with a `youtube` id stream through the YouTube IFrame player, shown in a small visible card.
+let yt = null;
+let ytApi = null;
+let ytPoll = null;
+let dock = null;
+const isYt = () => Boolean(state.queue[state.index]?.youtube);
+
+function loadYtApi() {
+  if (ytApi) return ytApi;
+  ytApi = new Promise(resolve => {
+    if (window.YT?.Player) { resolve(window.YT); return; }
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { prev?.(); resolve(window.YT); };
+    const s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    s.async = true;
+    document.head.appendChild(s);
+  });
+  return ytApi;
+}
+
+function ensureDock() {
+  if (dock || typeof document === 'undefined') return dock;
+  dock = document.createElement('aside');
+  dock.className = 'yt-dock';
+  dock.setAttribute('aria-label', 'YouTube player for the current track');
+  dock.hidden = true;
+  dock.innerHTML = '<p class="yt-dock-title"></p><div class="yt-dock-frame"><div id="ij-yt-frame"></div></div>';
+  document.body.appendChild(dock);
+  return dock;
+}
+
+function showDock(track) {
+  const d = ensureDock();
+  if (!d) return;
+  d.hidden = !track;
+  if (track) d.querySelector('.yt-dock-title').textContent = `▶ ${track.title} · via YouTube`;
+}
+
+function ytStop() {
+  clearInterval(ytPoll);
+  try { yt?.pauseVideo?.(); } catch { /* player not ready */ }
+  showDock(null);
+}
+
+function onYtState(e) {
+  const S = window.YT?.PlayerState || {};
+  if (e.data === S.PLAYING) {
+    state.playing = true; state.started = true; state.changing = false;
+    clearInterval(ytPoll);
+    ytPoll = setInterval(() => { state.time = yt.getCurrentTime?.() || 0; state.duration = yt.getDuration?.() || 0; publish(); }, 500);
+  } else if (e.data === S.PAUSED) {
+    state.playing = false; clearInterval(ytPoll);
+  } else if (e.data === S.ENDED) {
+    clearInterval(ytPoll);
+    if (state.repeat === 'one') { yt.seekTo(0); yt.playVideo(); return; }
+    load(nextIndex(1), true);
+    return;
+  }
+  publish();
+}
+
+function ytLoad(track, autoplay) {
+  showDock(track);
+  loadYtApi().then(YT => {
+    if (state.queue[state.index] !== track) return;
+    if (!yt) {
+      yt = new YT.Player('ij-yt-frame', {
+        width: 320, height: 180, videoId: track.youtube,
+        playerVars: { autoplay: autoplay ? 1 : 0, playsinline: 1, rel: 0 },
+        events: {
+          onReady: e => { e.target.setVolume(Math.round(state.volume * 100)); if (autoplay) e.target.playVideo(); },
+          onStateChange: onYtState,
+          onError: () => {
+            state.error = `Could not play "${track.title}" on YouTube. Skipping to the next track.`;
+            publish();
+            setTimeout(() => load(nextIndex(1), true), 1200);
+          },
+        },
+      });
+    } else if (autoplay) yt.loadVideoById(track.youtube);
+    else yt.cueVideoById(track.youtube);
+  });
+}
+
 // A new record is lowered onto the turntable first; the music starts once it has settled.
 function load(index, autoplay) {
   const track = state.queue[index];
@@ -40,10 +125,19 @@ function load(index, autoplay) {
   state.index = index;
   state.error = '';
   retries = 0;
-  audio.src = assetUrl(track.file);
   state.time = 0;
   state.duration = 0;
   clearTimeout(swapTimer);
+  if (track.youtube) {
+    audio.pause();
+    audio.removeAttribute('src');
+    state.changing = false;
+    ytLoad(track, autoplay);
+    publish();
+    return;
+  }
+  ytStop();
+  audio.src = assetUrl(track.file);
   if (autoplay) {
     const begin = () => { state.changing = false; audio.play().catch(() => { state.playing = false; publish(); }); publish(); };
     if (reduced()) begin();
@@ -94,6 +188,7 @@ function ensure() {
   audio.addEventListener('waiting', recover);
   audio.addEventListener('playing', () => clearTimeout(stallTimer));
   audio.addEventListener('error', () => {
+    if (isYt()) return;
     if (retries < 2) {
       retries += 1;
       const at = audio.currentTime;
@@ -120,28 +215,36 @@ export const player = {
     if (index !== undefined || !state.started) setMode('all');
     if (index !== undefined && index !== state.index) load(index, true);
     else if (!state.started) load(state.index, true);
+    else if (isYt()) yt?.playVideo?.();
     else audio.play().catch(() => {});
   },
-  pause() { clearTimeout(swapTimer); state.changing = false; audio?.pause(); publish(); },
+  pause() { clearTimeout(swapTimer); state.changing = false; if (isYt()) { try { yt?.pauseVideo?.(); } catch { /* not ready */ } state.playing = false; } audio?.pause(); publish(); },
   startBackground() {
     ensure();
     if (!audio) return;
     state.volume = Math.min(state.volume, 0.5);
     audio.volume = state.volume;
+    try { yt?.setVolume?.(Math.round(state.volume * 100)); } catch { /* not ready */ }
     const onBand = BAND_INDICES.includes(state.index);
     if (!state.started) setMode('bands');
     if (state.mode === 'bands' && (!state.started || !onBand)) load(onBand ? state.index : BAND_INDICES[0], true);
+    else if (isYt()) yt?.playVideo?.();
     else audio.play().catch(() => {});
   },
   toggle() { if (state.playing) player.pause(); else player.play(); },
   next() { ensure(); load(nextIndex(1), true); },
   prev() {
     ensure();
-    if (audio.currentTime > 4) { audio.currentTime = 0; return; }
+    const at = isYt() ? state.time : audio.currentTime;
+    if (at > 4) { player.seek(0); return; }
     load(nextIndex(-1), true);
   },
-  seek(seconds) { if (audio && Number.isFinite(seconds)) { audio.currentTime = seconds; } },
-  setVolume(v) { state.volume = v; if (audio) audio.volume = v; publish(); },
+  seek(seconds) {
+    if (!Number.isFinite(seconds)) return;
+    if (isYt()) { try { yt?.seekTo?.(seconds, true); } catch { /* not ready */ } return; }
+    if (audio) audio.currentTime = seconds;
+  },
+  setVolume(v) { state.volume = v; if (audio) audio.volume = v; try { yt?.setVolume?.(Math.round(v * 100)); } catch { /* not ready */ } publish(); },
   toggleShuffle() { state.shuffle = !state.shuffle; publish(); },
   cycleRepeat() { state.repeat = state.repeat === 'all' ? 'one' : 'all'; publish(); },
 };
