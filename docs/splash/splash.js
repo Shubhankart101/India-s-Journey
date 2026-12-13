@@ -10,13 +10,7 @@
   if (navigator.webdriver) return;
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) { /* storage blocked: still show it */ }
 
-  var spokes = '';
-  for (var i = 0; i < 24; i++) {
-    spokes += '<line x1="0" y1="-11" x2="0" y2="-1.8" transform="rotate(' + (i * 15) + ')"/>';
-  }
-  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var wave = reduced ? '' :
-    '<animate attributeName="baseFrequency" dur="6s" values="0.008 0.03;0.012 0.045;0.008 0.03" repeatCount="indefinite"/>';
+  var flagUrl = script && script.src ? new URL('../flag/india-flag.gif', script.src).href : '/flag/india-flag.gif';
 
   var css = '' +
     '#ij-anthem{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;color:#1d1d1f;' +
@@ -25,7 +19,7 @@
     '#ij-anthem .ij-flagwrap{display:flex;align-items:flex-start;filter:drop-shadow(0 14px 18px rgba(0,0,0,.22))}' +
     '#ij-anthem .ij-pole{width:10px;height:min(48vh,360px);border-radius:6px;background:linear-gradient(90deg,#8a6b3b,#e7c98c 45%,#7a5a2c);position:relative}' +
     '#ij-anthem .ij-pole:before{content:"";position:absolute;left:-2px;top:-8px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c2,#c9972d)}' +
-    '#ij-anthem svg{display:block;width:min(70vw,480px);height:auto;margin-top:6px}' +
+    '#ij-anthem img{display:block;width:min(70vw,480px);height:auto;margin-top:6px}' +
     '#ij-anthem h1{margin:0;font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.02em}' +
     '#ij-anthem p{margin:0;max-width:34em;color:#555;font-size:1rem}' +
     '#ij-anthem .ij-title{font-size:1.1rem;color:#8a4b00;font-weight:600}' +
@@ -38,12 +32,7 @@
 
   var markup = '' +
     '<div class="ij-flagwrap" aria-hidden="true"><div class="ij-pole"></div>' +
-    '<svg viewBox="0 0 300 200" role="img" aria-label="National flag of India">' +
-    '<defs><filter id="ij-wave" x="-5%" y="-10%" width="110%" height="120%">' +
-    '<feTurbulence type="fractalNoise" baseFrequency="0.01 0.035" numOctaves="1" seed="3" result="n">' + wave + '</feTurbulence>' +
-    '<feDisplacementMap in="SourceGraphic" in2="n" scale="' + (reduced ? 0 : 16) + '" xChannelSelector="R" yChannelSelector="G"/></filter></defs>' +
-    '<g filter="url(#ij-wave)"><rect width="300" height="67" fill="#FF9933"/><rect y="67" width="300" height="66" fill="#fff"/><rect y="133" width="300" height="67" fill="#138808"/>' +
-    '<g transform="translate(150 100)" fill="none" stroke="#000080" stroke-width="1.4"><circle r="12.5" stroke-width="1.8"/>' + spokes + '</g></g></svg></div>' +
+    '<img src="' + flagUrl + '" alt="National flag of India" width="283" height="203"></div>' +
     '<h1>Jana Gana Mana</h1>' +
     '<p class="ij-title">India\'s Journey</p>' +
     '<p class="ij-msg" role="status" aria-live="polite">The site opens when the national anthem ends.</p>' +

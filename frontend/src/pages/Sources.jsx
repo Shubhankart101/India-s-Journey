@@ -6,6 +6,7 @@ import Thanks from '../components/Thanks.jsx';
 import { Empty, ErrorState, Loading } from '../components/States.jsx';
 import { api } from '../api.js';
 import { assetUrl } from '../config.js';
+import { MUSIC_TRACKS, FLAG_CREDIT } from '../data/music.js';
 import { useAsync, useDebounced, useDocumentTitle } from '../hooks.js';
 
 const PUBLISHERS = [
@@ -257,6 +258,20 @@ export default function Sources() {
           <summary>Official sports data sources</summary>
           <p>Every Sports, Cricket, Hockey and Football chart, including the past-vs-current player records, is taken from the governing body, organiser or its official statistics partner below; no encyclopaedia or wiki pages are used. Snapshots are stored in <code>data/sports_sources/</code> and refreshed weekly by <code>scripts/refresh_sports_sources.py</code>.</p>
           <LinkList items={SPORTS_SOURCES} />
+        </details>
+
+        <details className="reference-panel">
+          <summary>India's Music: recordings, flag animation &amp; copyright</summary>
+          <p className="muted">Songs on the India's Music tab, the opening-screen anthem and the waving-flag animation are downloaded from the sources below, not created for this dashboard. They remain the property of their rights holders and are used for educational listening; contact us to request removal.</p>
+          <ul className="illustration-list">
+            {MUSIC_TRACKS.map(t => (
+              <li key={t.id}>
+                <strong>{t.title}</strong> · {t.artist} · <External href={t.source[1]}>{t.source[0]}</External> · {t.rights}
+              </li>
+            ))}
+            <li><strong>Jana Gana Mana (instrumental)</strong> · opening-screen anthem · <External href="https://commons.wikimedia.org/wiki/File:Jana_Gana_Mana_instrumental.ogg">Wikimedia Commons</External> · Public domain.</li>
+            <li><strong>Waving Indian flag animation</strong> · <External href={FLAG_CREDIT[1]}>{FLAG_CREDIT[0]}</External> · {FLAG_CREDIT[2]}</li>
+          </ul>
         </details>
 
         <details className="reference-panel">

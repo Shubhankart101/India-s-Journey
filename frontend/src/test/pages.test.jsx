@@ -115,8 +115,8 @@ describe('Layout and Home', () => {
     renderApp('/');
     const primary = screen.getByRole('navigation', { name: 'Primary' });
     const mobile = screen.getByRole('navigation', { name: 'Mobile' });
-    for (const nav of [primary, mobile]) {
-      expect(within(nav).getAllByRole('link')).toHaveLength(8);
+    for (const [nav, count] of [[primary, 9], [mobile, 8]]) {
+      expect(within(nav).getAllByRole('link')).toHaveLength(count);
     }
     expect(within(primary).getByRole('link', { name: 'API' })).toHaveAttribute('href', '/api');
     expect(within(primary).getByRole('link', { name: 'AI Hub' })).toHaveAttribute('href', '/ai');

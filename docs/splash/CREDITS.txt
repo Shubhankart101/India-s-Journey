@@ -1,2 +1,4 @@
 anthem.ogg: 'Jana Gana Mana instrumental', Wikimedia Commons (linked from the Wikipedia article 'Jana Gana Mana'), public domain.
 https://commons.wikimedia.org/wiki/File:Jana_Gana_Mana_instrumental.ogg
+
+flag/india-flag.gif: 'India flag-XL-anim.gif' by Johnlord27, Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:India_flag-XL-anim.gif

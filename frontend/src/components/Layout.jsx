@@ -10,6 +10,7 @@ import { ScrollProgress, ScrollTopButton, useAutoReveal, usePointerSpotlight, us
 import ThemeSelect, { ContactLinks, X_URL } from './ThemeSelect.jsx';
 import VintageChrome from './VintageChrome.jsx';
 import Breadcrumbs from './Breadcrumbs.jsx';
+import MiniPlayer from './MiniPlayer.jsx';
 import { MOTTO } from '../sanskrit.js';
 import { useAuth } from '../auth.jsx';
 
@@ -22,6 +23,7 @@ const NAV_LABELS = {
   Compare: 'तुलना',
   About: 'परिचयः',
   Articles: 'लेखाः',
+  "India's Music": 'सङ्गीतम्',
   API: 'अन्तरापृष्ठम्',
 };
 
@@ -33,6 +35,7 @@ const NAV = [
   { to: '/compare', label: 'Compare', icon: '⇄' },
   { to: '/about', label: 'About', icon: 'ℹ' },
   { to: '/articles', label: 'Articles', icon: '▤' },
+  { to: '/music', label: "India's Music", icon: '♪' },
   { to: '/api', label: 'API', icon: '{ }' },
 ];
 
@@ -163,8 +166,9 @@ export default function Layout() {
         <p className="footer-motto" lang="sa">{MOTTO}</p>
       </footer>
 
+      <MiniPlayer />
       <nav className="tab-bar" aria-label="Mobile">
-        {NAV.map(item => (
+        {NAV.filter(item => item.to !== '/api').map(item => (
           <NavLink key={item.to} to={item.to} end={item.end}>
             <span aria-hidden="true">{item.icon}</span>
             <small>{item.label}<span className="vintage-nav-sublabel" aria-hidden="true">{NAV_LABELS[item.label]}</span></small>

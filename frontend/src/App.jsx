@@ -17,6 +17,7 @@ const Compare = lazy(() => import('./pages/Compare.jsx'));
 const AiPage = lazy(() => import('./pages/AiPage.jsx'));
 const About = lazy(() => import('./pages/About.jsx'));
 const Articles = lazy(() => import('./pages/Articles.jsx'));
+const Music = lazy(() => import('./pages/Music.jsx'));
 const PulsePage = lazy(() => import('./pages/PulsePage.jsx'));
 const IndusScriptTranslator = lazy(() => import('./pages/IndusScriptTranslator.jsx'));
 const Api = lazy(() => import('./pages/Api.jsx'));
@@ -77,6 +78,7 @@ export function AppRoutes() {
           <Route path="indicator/:key" element={<ProtectedRoute><Indicator /></ProtectedRoute>} />
           <Route path="compare" element={<ProtectedRoute><Compare /></ProtectedRoute>} />
           <Route path="articles" element={<ProtectedRoute><Articles /></ProtectedRoute>} />
+          <Route path="music" element={<ProtectedRoute><Music /></ProtectedRoute>} />
           <Route path="about" element={<ProtectedRoute><About /></ProtectedRoute>} />
           <Route path="*" element={<NotFound />} />
         </Route>

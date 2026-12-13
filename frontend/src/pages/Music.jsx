@@ -1,0 +1,105 @@
+import { useMemo, useState } from 'react';
+import ArtBackdrop from '../components/ArtBackdrop.jsx';
+import Thanks from '../components/Thanks.jsx';
+import { MUSIC_GROUPS, MUSIC_TRACKS } from '../data/music.js';
+import { player, usePlayer } from '../audio/musicPlayer.js';
+import { assetUrl } from '../config.js';
+import { useDocumentTitle } from '../hooks.js';
+import './Music.css';
+
+export function fmtTime(s) {
+  if (!Number.isFinite(s) || s <= 0) return '0:00';
+  return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+}
+
+export default function Music() {
+  useDocumentTitle("India's Music");
+  const p = usePlayer();
+  const [group, setGroup] = useState('All');
+  const visible = useMemo(
+    () => MUSIC_TRACKS.map((t, i) => ({ t, i })).filter(({ t }) => group === 'All' || t.group === group),
+    [group],
+  );
+  const { track } = p;
+
+  return (
+    <>
+      <ArtBackdrop />
+      <section className="music-hero">
+        <div className="music-hero-text">
+          <p className="eyebrow">India's Music · सङ्गीतम्</p>
+          <h1>Songs of the nation</h1>
+          <p className="muted">
+            National songs, patriotic classics and the marches of the Indian National Army, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page.
+          </p>
+          <div className="music-hero-actions">
+            <button type="button" className="btn btn-primary" onClick={() => player.play()}>{p.playing ? 'Playing' : '▶ Play the playlist'}</button>
+            <button type="button" className="btn btn-secondary" onClick={() => player.toggleShuffle()} aria-pressed={p.shuffle}>Shuffle {p.shuffle ? 'on' : 'off'}</button>
+            <button type="button" className="btn btn-secondary" onClick={() => player.cycleRepeat()}>Repeat {p.repeat === 'one' ? 'one song' : 'whole playlist'}</button>
+          </div>
+        </div>
+        <div className={`music-flag ${p.playing ? 'is-playing' : ''}`}>
+          <img src={assetUrl('flag/india-flag.gif')} alt="The Indian national flag waving" width="360" height="240" decoding="async" />
+        </div>
+      </section>
+
+      <section className="music-player" aria-label="Music player">
+        <div className="music-now">
+          <span className={`music-disc ${p.playing ? 'spin' : ''}`} aria-hidden="true">☸</span>
+          <div className="music-now-meta">
+            <strong>{track.title}</strong>
+            <span lang="hi">{track.hindi}</span>
+            <small>{track.artist}{track.year ? ` · ${track.year}` : ''}</small>
+          </div>
+        </div>
+        <div className="music-controls">
+          <button type="button" onClick={() => player.prev()} aria-label="Previous song">⏮</button>
+          <button type="button" className="music-main" onClick={() => player.toggle()} aria-label={p.playing ? 'Pause' : 'Play'}>{p.playing ? '⏸' : '▶'}</button>
+          <button type="button" onClick={() => player.next()} aria-label="Next song">⏭</button>
+        </div>
+        <div className="music-seek">
+          <span>{fmtTime(p.time)}</span>
+          <input type="range" min="0" max={Math.max(p.duration, 1)} step="1" value={Math.min(p.time, p.duration || 0)} onChange={e => player.seek(Number(e.target.value))} aria-label="Seek" />
+          <span>{fmtTime(p.duration)}</span>
+        </div>
+        <label className="music-volume">Volume
+          <input type="range" min="0" max="1" step="0.05" value={p.volume} onChange={e => player.setVolume(Number(e.target.value))} />
+        </label>
+        {p.error && <p className="music-error" role="status">{p.error}</p>}
+      </section>
+
+      <section className="music-list-wrap">
+        <div className="music-tabs" role="tablist" aria-label="Playlist sections">
+          {MUSIC_GROUPS.map(g => (
+            <button key={g} type="button" role="tab" aria-selected={group === g} className={group === g ? 'active' : ''} onClick={() => setGroup(g)}>
+              {g === 'INA' ? 'Indian National Army' : g}
+            </button>
+          ))}
+        </div>
+        <ol className="music-list">
+          {visible.map(({ t, i }) => (
+            <li key={t.id} className={i === p.index ? 'current' : ''}>
+              <button type="button" className="music-row" onClick={() => (i === p.index && p.playing ? player.pause() : player.play(i))} aria-label={`${i === p.index && p.playing ? 'Pause' : 'Play'} ${t.title}`}>
+                <span className="music-row-icon" aria-hidden="true">{i === p.index && p.playing ? '⏸' : '▶'}</span>
+                <span className="music-row-text">
+                  <strong>{t.title} <em lang="hi">{t.hindi}</em></strong>
+                  <small>{t.artist}{t.year ? ` · ${t.year}` : ''}</small>
+                </span>
+              </button>
+              <details className="music-credit">
+                <summary>About &amp; copyright</summary>
+                <p>{t.note}</p>
+                <p><b>Source:</b> <a href={t.source[1]} target="_blank" rel="noopener noreferrer">{t.source[0]}</a></p>
+                <p><b>Rights:</b> {t.rights}</p>
+              </details>
+            </li>
+          ))}
+        </ol>
+        <p className="muted music-foot">
+          Recordings are hosted from Wikimedia Commons and the Internet Archive and remain the property of their respective rights holders. They are played here for educational listening; if you hold the rights and want a track removed, please contact us. All sources are listed on the Sources page.
+        </p>
+      </section>
+      <Thanks />
+    </>
+  );
+}

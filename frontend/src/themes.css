@@ -376,10 +376,10 @@
   & .tab-bar a.active { color: var(--hdr-ink); }
 }
 
-/* Military: the stencil nameplate and uppercase navigation are wide, so below 1480px the navigation drops to a second row. */
-:root[data-theme="military"] .desktop-nav a { white-space: nowrap; }
+/* The navigation has nine items, so below 1480px it drops to a second row (the print-edition themes already wrap their own header). */
+:root:not([data-theme="newspaper"], [data-theme="pamphlet"]) .desktop-nav a { white-space: nowrap; }
 @media (max-width: 1480px) {
-  :root[data-theme="military"] {
+  :root:not([data-theme="newspaper"], [data-theme="pamphlet"]) {
     & .site-header { height: auto; min-height: var(--header-h); }
     & .header-inner { flex-wrap: wrap; row-gap: 2px; padding-block: 6px 4px; gap: 10px; }
     & .brand { margin-right: auto; min-width: 0; }
