@@ -402,7 +402,7 @@ ${fallbackFn}
             <span className="brand-text">India's Journey<span className="brand-dot" aria-hidden="true">.</span></span>
           </span>
         </Link>
-        <div style={{ display: 'flex', gap: '10px' }}>
+        <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
           <Link to="/" className="btn btn-ghost" style={{ fontSize: '0.85rem' }}>← Home</Link>
           <Link to="/explore" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>Explore Data</Link>
         </div>

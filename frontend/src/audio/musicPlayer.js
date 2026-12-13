@@ -28,6 +28,8 @@ function publish() {
 
 const reduced = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 let swapTimer = null;
+let retries = 0;
+let stallTimer = null;
 
 // A new record is lowered onto the turntable first; the music starts once it has settled.
 function load(index, autoplay) {
@@ -35,6 +37,7 @@ function load(index, autoplay) {
   if (!track || !audio) return;
   state.index = index;
   state.error = '';
+  retries = 0;
   audio.src = assetUrl(track.file);
   state.time = 0;
   state.duration = 0;
@@ -59,7 +62,7 @@ function nextIndex(step) {
 function ensure() {
   if (audio || typeof Audio === 'undefined') return;
   audio = new Audio();
-  audio.preload = 'metadata';
+  audio.preload = 'auto';
   audio.volume = state.volume;
   audio.addEventListener('play', () => { state.playing = true; state.started = true; publish(); });
   audio.addEventListener('pause', () => { state.playing = false; publish(); });
@@ -69,7 +72,30 @@ function ensure() {
     if (state.repeat === 'one') { audio.currentTime = 0; audio.play().catch(() => {}); return; }
     load(nextIndex(1), true);
   });
+  // A network drop mid-song should resume from where it stopped instead of cutting the song short.
+  const recover = () => {
+    clearTimeout(stallTimer);
+    stallTimer = setTimeout(() => {
+      if (!state.playing || audio.ended || retries >= 3) return;
+      retries += 1;
+      const at = audio.currentTime;
+      audio.load();
+      audio.addEventListener('loadedmetadata', () => { audio.currentTime = at; audio.play().catch(() => {}); }, { once: true });
+    }, 8000);
+  };
+  audio.addEventListener('stalled', recover);
+  audio.addEventListener('waiting', recover);
+  audio.addEventListener('playing', () => clearTimeout(stallTimer));
   audio.addEventListener('error', () => {
+    if (retries < 2) {
+      retries += 1;
+      const at = audio.currentTime;
+      setTimeout(() => {
+        audio.load();
+        audio.addEventListener('loadedmetadata', () => { audio.currentTime = at; if (state.playing || state.started) audio.play().catch(() => {}); }, { once: true });
+      }, 1000);
+      return;
+    }
     state.error = `Could not play "${state.queue[state.index]?.title}". Skipping to the next track.`;
     publish();
     if (state.queue.length > 1) setTimeout(() => load(nextIndex(1), true), 1200);

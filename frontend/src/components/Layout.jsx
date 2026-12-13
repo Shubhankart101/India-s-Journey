@@ -11,6 +11,7 @@ import ThemeSelect, { ContactLinks, X_URL } from './ThemeSelect.jsx';
 import VintageChrome from './VintageChrome.jsx';
 import Breadcrumbs from './Breadcrumbs.jsx';
 import MiniPlayer from './MiniPlayer.jsx';
+import TrystMidnight, { TrystPreviewButton } from './TrystMidnight.jsx';
 import { MOTTO } from '../sanskrit.js';
 import { useAuth } from '../auth.jsx';
 
@@ -164,8 +165,10 @@ export default function Layout() {
           <a className="footer-btn" href={POLITYPOLICY_CONTACT_URL} target="_blank" rel="noopener noreferrer" aria-label="Contact Tushar Gupta on PolityPolicy (opens in a new tab)">Contact Tushar on PolityPolicy →</a>
         </p>
         <p className="footer-motto" lang="sa">{MOTTO}</p>
+        <TrystPreviewButton />
       </footer>
 
+      <TrystMidnight />
       <MiniPlayer />
       <nav className="tab-bar" aria-label="Mobile">
         {NAV.filter(item => item.to !== '/api').map(item => (

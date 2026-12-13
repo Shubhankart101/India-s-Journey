@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const GROUP_COLOURS = { INA: '#ff9933', National: '#138808', Patriotic: '#0a3d91', Speeches: '#b8860b' };
+const GROUP_COLOURS = { INA: '#ff9933', National: '#138808', Patriotic: '#0a3d91', Speeches: '#b8860b', 'Freedom Struggle': '#c0392b', 'Vande Mataram': '#7b3fa0' };
 
 function Record({ track, className = '' }) {
   const colour = GROUP_COLOURS[track.group] || '#ff9933';

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import ArtBackdrop from '../components/ArtBackdrop.jsx';
 import Thanks from '../components/Thanks.jsx';
-import { MUSIC_GROUPS, MUSIC_TRACKS } from '../data/music.js';
+import { MUSIC_ERAS, MUSIC_GROUPS, MUSIC_TRACKS } from '../data/music.js';
 import VinylPlayer from '../components/VinylPlayer.jsx';
 import { player, usePlayer } from '../audio/musicPlayer.js';
 import { backgroundEnabled, setBackgroundEnabled } from '../audio/backgroundMusic.js';
@@ -18,10 +18,11 @@ export default function Music() {
   useDocumentTitle("India's Music");
   const p = usePlayer();
   const [group, setGroup] = useState('All');
+  const [era, setEra] = useState('Any era');
   const [bg, setBg] = useState(backgroundEnabled());
   const visible = useMemo(
-    () => MUSIC_TRACKS.map((t, i) => ({ t, i })).filter(({ t }) => group === 'All' || t.group === group),
-    [group],
+    () => MUSIC_TRACKS.map((t, i) => ({ t, i })).filter(({ t }) => (group === 'All' || t.group === group) && (era === 'Any era' || t.era === era)),
+    [group, era],
   );
   const { track } = p;
 
@@ -55,7 +56,7 @@ export default function Music() {
         <div className="music-now">
           <div className="music-now-meta">
             <strong>{track.title}</strong>
-            <span lang="hi">{track.hindi}</span>
+            {track.hindi && <span lang="hi">{track.hindi}</span>}
             <small>{track.artist}{track.year ? ` · ${track.year}` : ''}</small>
           </div>
         </div>
@@ -83,13 +84,19 @@ export default function Music() {
             </button>
           ))}
         </div>
+        <div className="music-tabs music-eras" role="tablist" aria-label="Era">
+          {MUSIC_ERAS.map(e => (
+            <button key={e} type="button" role="tab" aria-selected={era === e} className={era === e ? 'active' : ''} onClick={() => setEra(e)}>{e}</button>
+          ))}
+          <span className="music-count">{visible.length} of {MUSIC_TRACKS.length} songs</span>
+        </div>
         <ol className="music-list">
           {visible.map(({ t, i }) => (
             <li key={t.id} className={i === p.index ? 'current' : ''}>
               <button type="button" className="music-row" onClick={() => (i === p.index && p.playing ? player.pause() : player.play(i))} aria-label={`${i === p.index && p.playing ? 'Pause' : 'Play'} ${t.title}`}>
                 <span className="music-row-icon" aria-hidden="true">{i === p.index && p.playing ? '⏸' : '▶'}</span>
                 <span className="music-row-text">
-                  <strong>{t.title} <em lang="hi">{t.hindi}</em></strong>
+                  <strong>{t.title} {t.hindi && <em lang="hi">{t.hindi}</em>}</strong>
                   <small>{t.artist}{t.year ? ` · ${t.year}` : ''}</small>
                 </span>
               </button>

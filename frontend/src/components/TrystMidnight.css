@@ -1,0 +1,26 @@
+.tryst { position: fixed; inset: 0; z-index: 2147482000; color: #fff; background: #07070b; overflow: hidden; font-family: system-ui, sans-serif; animation: tryst-in .8s ease; }
+@keyframes tryst-in { from { opacity: 0; } }
+.tryst-stage { position: absolute; inset: 0; }
+.tryst-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; filter: sepia(.35) contrast(1.05); transition: opacity 1.6s ease; }
+.tryst-slide.on { opacity: 1; animation: tryst-ken 40s ease-out forwards; }
+@keyframes tryst-ken { from { transform: scale(1); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
+.tryst-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.65), transparent 30%, transparent 45%, rgba(0,0,0,.88)); }
+.tryst-close { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.5); background: rgba(0,0,0,.5); color: #fff; font-size: 1.1rem; cursor: pointer; z-index: 3; }
+.tryst-head { position: absolute; top: 24px; left: 28px; right: 80px; z-index: 2; }
+.tryst-eyebrow { margin: 0; letter-spacing: .16em; text-transform: uppercase; font-size: .78rem; color: #ffcf8a; }
+.tryst-head h2 { margin: 4px 0 0; font-family: Georgia, serif; font-size: clamp(1.8rem, 5vw, 3.4rem); text-shadow: 0 2px 14px #000; }
+.tryst-video { position: absolute; right: 24px; bottom: 190px; width: min(32vw, 340px); margin: 0; z-index: 2; border: 3px solid rgba(255,255,255,.85); border-radius: 6px; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
+.tryst-video video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: grayscale(.4); }
+.tryst-video figcaption { padding: 4px 8px; font-size: .72rem; background: rgba(0,0,0,.75); }
+.tryst-video a, .tryst-caption a { color: #ffcf8a; }
+.tryst-foot { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 0 28px 22px; display: grid; gap: 10px; }
+.tryst-foot blockquote { margin: 0; max-width: 46em; font-family: Georgia, serif; font-style: italic; font-size: clamp(1rem, 2.2vw, 1.45rem); line-height: 1.45; text-shadow: 0 2px 10px #000; }
+.tryst-foot blockquote p { margin: 0 0 6px; }
+.tryst-caption { margin: 0; font-size: .9rem; color: #e8e0d0; max-width: 54em; }
+.tryst-play { justify-self: start; padding: 10px 22px; border: 0; border-radius: 999px; font-weight: 700; color: #fff; background: linear-gradient(90deg, #ff9933, #e4571b); cursor: pointer; }
+.tryst-bar { height: 4px; border-radius: 4px; background: rgba(255,255,255,.25); overflow: hidden; }
+.tryst-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ff9933, #fff, #138808); }
+.tryst-test { display: block; margin: 10px auto 0; padding: 4px 12px; font-size: .75rem; border-radius: 999px; border: 1px dashed currentColor; background: transparent; color: inherit; opacity: .65; cursor: pointer; }
+.tryst-test:hover, .tryst-test:focus-visible { opacity: 1; }
+@media (max-width: 700px) { .tryst-video { width: 38vw; bottom: auto; top: 110px; right: 12px; } .tryst-head { left: 16px; } .tryst-foot { padding: 0 16px 16px; } }
+@media (prefers-reduced-motion: reduce) { .tryst, .tryst-slide.on { animation: none; } .tryst-slide { transition: none; } }

@@ -1,9 +1,10 @@
 // Patriotic and Indian National Army recordings for the India's Music page.
 // `rights` is a plain-language note; the originals stay with their copyright holders.
 const IA = 'https://archive.org/details/';
+import { LIBRARY_TRACKS } from './musicLibrary.js';
 const COMMONS = 'https://commons.wikimedia.org/wiki/File:';
 
-export const MUSIC_TRACKS = [
+const LOCAL_TRACKS = [
   {
     id: 'kadam-kadam',
     file: 'music/kadam-kadam-badhaye-ja.mp3',
@@ -161,6 +162,150 @@ export const MUSIC_TRACKS = [
     rights: 'Historic 78 rpm commercial recording; rights remain with the original label and artists.',
   },
   {
+    id: 'aye-mere-pyare-watan',
+    file: 'music/aye-mere-pyare-watan.mp3',
+    title: 'Aye Mere Pyare Watan',
+    hindi: 'ऐ मेरे प्यारे वतन',
+    artist: 'Manna Dey',
+    group: 'Patriotic',
+    year: '1961',
+    note: "From the film Kabuliwala (1961); lyrics by Prem Dhawan, music by Salil Chowdhury. A song of love for the homeland sung by an exile.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Commercial film song; rights remain with the label, composer and lyricist. Shared by an Internet Archive contributor.',
+  },
+  {
+    id: 'jahan-daal-daal-rafi',
+    file: 'music/jahan-daal-daal-rafi.mp3',
+    title: 'Jahan Daal Daal Par Sone Ki Chidiya',
+    hindi: 'जहाँ डाल डाल पर सोने की चिड़िया',
+    artist: 'Mohammed Rafi (as titled in the archive file)',
+    group: 'Patriotic',
+    year: '1965',
+    note: "From the film Sikandar-e-Azam (1965); lyrics by Rajendra Krishan, music by Hansraj Behl. India as the golden bird.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Commercial film song; rights remain with the label, composer and lyricist. Shared by an Internet Archive contributor.',
+  },
+  {
+    id: 'aao-bachchon-tumhe-dikhayen',
+    file: 'music/aao-bachchon-tumhe-dikhayen.mp3',
+    title: 'Aao Bachchon Tumhe Dikhayen',
+    hindi: 'आओ बच्चों तुम्हें दिखाएँ',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '1954',
+    note: "From the film Jagriti (1954); lyrics by Pradeep, music by Hemant Kumar. A tour of India's land and history for children.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Commercial film song; rights remain with the label, composer and lyricist. Shared by an Internet Archive contributor.',
+  },
+  {
+    id: 'ho-jao-taiyaar-saathiyo',
+    file: 'music/ho-jao-taiyaar-saathiyo.mp3',
+    title: 'Ho Jao Taiyaar Saathiyo',
+    hindi: 'हो जाओ तैयार साथियो',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: 'A call to comrades to rise for the nation, from a collection of Hindi desh bhakti geet.',
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'utho-jawan-desh-ki-vasundhara',
+    file: 'music/utho-jawan-desh-ki-vasundhara.mp3',
+    title: 'Utho Jawan, Desh Ki Vasundhara Pukarti',
+    hindi: 'उठो जवान, देश की वसुंधरा पुकारती',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: 'A call to the youth: the land of the nation is calling.',
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'chandan-hai-is-desh-ki-mati',
+    file: 'music/chandan-hai-is-desh-ki-mati.mp3',
+    title: 'Chandan Hai Is Desh Ki Mati',
+    hindi: 'चन्दन है इस देश की माटी',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: "'The soil of this country is sandalwood': a devotional-patriotic song of reverence for the motherland.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'taqat-watan-ki',
+    file: 'music/taqat-watan-ki.mp3',
+    title: 'Taqat Watan Ki',
+    hindi: 'ताक़त वतन की',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: 'A song on the strength of the nation, from a collection of Hindi desh bhakti geet.',
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'janani-janmabhumi',
+    file: 'music/janani-janmabhumi.mp3',
+    title: 'Janani Janmabhoomi Swarg Se Mahaan Hai',
+    hindi: 'जननी जन्मभूमि स्वर्ग से महान है',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: "'Mother and motherland are greater than heaven', an old Sanskrit maxim set to music.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'honge-kaamyaab',
+    file: 'music/honge-kaamyaab.mp3',
+    title: 'Honge Kaamyaab',
+    hindi: 'होंगे कामयाब',
+    artist: 'Not credited in the archive item',
+    group: 'Patriotic',
+    year: '',
+    note: "The Hindi rendering of 'We shall overcome': a song of hope and perseverance.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: 'Rights holders are not stated in the archive item; shared by an Internet Archive contributor for listening.',
+  },
+  {
+    id: 'vande-mataram-anand-math',
+    file: 'music/vande-mataram-anand-math.mp3',
+    title: 'Vande Mataram (Anand Math)',
+    hindi: 'वन्दे मातरम् (आनन्दमठ)',
+    artist: 'As titled in the archive file',
+    group: 'National',
+    year: '1952',
+    note: "Bankim Chandra Chattopadhyay's national song, in the version from the film Anand Math.",
+    source: ['Internet Archive: DeshbhaktiGeet_201602', IA + 'DeshbhaktiGeet_201602'],
+    rights: "The poem is in the public domain; this film recording remains with its label and performers.",
+  },
+  {
+    id: 'vande-mataram-desh',
+    file: 'music/vande-mataram-desh.mp3',
+    title: 'Vande Mataram (Desh raag)',
+    hindi: 'वन्दे मातरम् (देश)',
+    artist: 'Not credited in the archive item',
+    group: 'National',
+    year: '',
+    note: "A short rendering of India's national song, listed on the archive as 'Indian National Song'.",
+    source: ['Internet Archive: Vande_Mataram', IA + 'Vande_Mataram'],
+    rights: 'Rights holders are not stated in the archive item; the poem itself is in the public domain.',
+  },
+  {
+    id: 'ik-onkar-rang-de-basanti',
+    file: 'music/ik-onkar-rang-de-basanti.mp3',
+    title: 'Ik Onkar',
+    hindi: 'इक ओंकार',
+    artist: 'A. R. Rahman',
+    group: 'Patriotic',
+    year: '2006',
+    note: "From the film Rang De Basanti (2006): the Sikh opening of the Guru Granth Sahib, 'Ik Onkar', set to music.",
+    source: ['Internet Archive: IkOnkar-RangDeBasantiAamirKhanA.R.Rahman.mp3', IA + 'IkOnkar-RangDeBasantiAamirKhanA.R.Rahman.mp3'],
+    rights: 'Commercial film recording; rights remain with the label and composer. Shared by an Internet Archive contributor.',
+  },
+  {
     id: 'tryst-with-destiny',
     file: 'music/tryst-with-destiny-nehru-1947.mp3',
     title: 'Tryst with Destiny',
@@ -198,6 +343,15 @@ export const MUSIC_TRACKS = [
   },
 ];
 
-export const MUSIC_GROUPS = ['All', 'INA', 'National', 'Patriotic', 'Speeches'];
+// era is the date of the recording where known, otherwise when the song or speech was made.
+const BEFORE_1947 = new Set(['kadam-kadam', 'shubh-sukh-chain', 'azad-hind-anthem', 'netaji-jgm', 'netaji-tokyo', 'sare-jahan', 'tryst-with-destiny', 'jgm-vocal']);
+
+export const MUSIC_TRACKS = [
+  ...LOCAL_TRACKS.map(t => ({ era: BEFORE_1947.has(t.id) ? 'Before 1947' : 'After 1947', ...t })),
+  ...LIBRARY_TRACKS,
+];
+
+export const MUSIC_GROUPS = ['All', 'INA', 'National', 'Patriotic', 'Freedom Struggle', 'Vande Mataram', 'Speeches'];
+export const MUSIC_ERAS = ['Any era', 'Before 1947', 'After 1947'];
 
 export const FLAG_CREDIT = ['Wikimedia Commons: India flag-XL-anim.gif (Johnlord27)', 'https://commons.wikimedia.org/wiki/File:India_flag-XL-anim.gif', 'CC BY-SA 3.0; used unmodified.'];

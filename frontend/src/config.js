@@ -12,6 +12,7 @@ export const MS_CLIENT_ID = import.meta.env.VITE_MS_CLIENT_ID || 'ce208b37-f8ec-
  * Accounts for GitHub Pages subpath (/India-s-Journey/), preview domains, and localhost.
  */
 export function assetUrl(relPath) {
+  if (/^https?:\/\//i.test(String(relPath || ''))) return relPath;
   const clean = String(relPath || '').replace(/^\/+/, '');
   if (typeof window !== 'undefined' && /^\/India-s-Journey/i.test(window.location?.pathname || '')) {
     return `/India-s-Journey/${clean}`;
