@@ -1,1 +1,0 @@
-import e from"./VoterRollAtlas-CBIRTeZZ.js";import{W as t}from"./index-BOIO9hjX.js";import{g as n}from"./charts-B6pdgxOd.js";var r=n();function i(){return t(`SIR, SSR and your voter roll`),(0,r.jsx)(e,{})}export{i as default};

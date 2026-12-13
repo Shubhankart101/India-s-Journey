@@ -8,7 +8,7 @@ const state = {
   playing: false,
   shuffle: false,
   repeat: 'all',
-  volume: 0.8,
+  volume: 0.6,
   time: 0,
   duration: 0,
   started: false,
@@ -17,6 +17,7 @@ const state = {
   snapshot: null,
 };
 
+const SWAP_MS = 1700;
 let audio = null;
 const listeners = new Set();
 
@@ -25,6 +26,10 @@ function publish() {
   listeners.forEach(fn => fn());
 }
 
+const reduced = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+let swapTimer = null;
+
+// A new record is lowered onto the turntable first; the music starts once it has settled.
 function load(index, autoplay) {
   const track = state.queue[index];
   if (!track || !audio) return;
@@ -33,10 +38,14 @@ function load(index, autoplay) {
   audio.src = assetUrl(track.file);
   state.time = 0;
   state.duration = 0;
-  if (autoplay) audio.play().catch(() => { state.playing = false; publish(); });
+  clearTimeout(swapTimer);
+  if (autoplay) {
+    const begin = () => { state.changing = false; audio.play().catch(() => { state.playing = false; publish(); }); publish(); };
+    if (reduced()) begin();
+    else { state.changing = true; state.playing = false; swapTimer = setTimeout(begin, SWAP_MS); }
+  } else state.changing = false;
   publish();
 }
-
 function nextIndex(step) {
   const n = state.queue.length;
   if (state.shuffle && n > 1) {
@@ -74,10 +83,13 @@ export const player = {
   getSnapshot() { if (!state.snapshot) publish(); return state.snapshot; },
   play(index) {
     ensure();
+    if (state.changing && index === undefined) return;
     if (index !== undefined && index !== state.index) load(index, true);
+    else if (!state.started) load(state.index, true);
     else audio.play().catch(() => {});
   },
-  pause() { audio?.pause(); },
+  pause() { clearTimeout(swapTimer); state.changing = false; audio?.pause(); publish(); },
+  startBackground() { ensure(); state.volume = Math.min(state.volume, 0.5); audio.volume = state.volume; if (!state.started) load(state.index, true); else audio.play().catch(() => {}); },
   toggle() { if (state.playing) player.pause(); else player.play(); },
   next() { ensure(); load(nextIndex(1), true); },
   prev() {

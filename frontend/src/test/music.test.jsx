@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
@@ -22,6 +22,6 @@ describe("India's Music", () => {
   it('starts the playlist from the play button', async () => {
     render(<MemoryRouter><Music /></MemoryRouter>);
     await userEvent.click(screen.getByRole('button', { name: /Play the playlist/ }));
-    expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled();
+    await waitFor(() => expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled(), { timeout: 3000 });
   });
 });

@@ -28,6 +28,11 @@
     '#ij-anthem button:focus-visible{outline:3px solid #138808;outline-offset:3px}' +
     '#ij-anthem .ij-bar{width:min(70vw,360px);height:5px;border-radius:5px;background:rgba(0,0,0,.12);overflow:hidden}' +
     '#ij-anthem .ij-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff9933,#fff 50%,#138808);box-shadow:0 0 0 1px rgba(0,0,0,.08)}' +
+    '#ij-anthem .ij-lyrics{min-height:3.2em;display:grid;gap:2px;font-size:clamp(1.05rem,2.6vw,1.35rem);color:#8a4b00}' +
+    '#ij-anthem .ij-lyrics span{opacity:.18;transition:opacity .6s,transform .6s;transform:translateY(4px)}' +
+    '#ij-anthem .ij-lyrics span.on{opacity:1;transform:none}' +
+    '#ij-anthem:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 90%,rgba(255,153,51,.22),transparent 40%),radial-gradient(circle at 85% 90%,rgba(19,136,8,.2),transparent 40%);pointer-events:none}' +
+    '@media (prefers-reduced-motion:reduce){#ij-anthem .ij-lyrics span{transition:none}}' +
     'html.ij-anthem-lock,html.ij-anthem-lock body{overflow:hidden!important}';
 
   var markup = '' +
@@ -35,6 +40,7 @@
     '<img src="' + flagUrl + '" alt="National flag of India" width="283" height="203"></div>' +
     '<h1>Jana Gana Mana</h1>' +
     '<p class="ij-title">India\'s Journey</p>' +
+    '<div class="ij-lyrics" lang="hi" aria-hidden="true"><span>जन गण मन अधिनायक जय हे</span><span>भारत भाग्य विधाता</span><span>पंजाब सिन्ध गुजरात मराठा</span><span>जय हे, जय हे, जय हे, जय जय जय जय हे</span></div>' +
     '<p class="ij-msg" role="status" aria-live="polite">The site opens when the national anthem ends.</p>' +
     '<button type="button" hidden>Begin with the national anthem</button>' +
     '<div class="ij-bar" aria-hidden="true"><i></i></div>';
@@ -56,12 +62,15 @@
   var msg = overlay.querySelector('.ij-msg');
   var bar = overlay.querySelector('.ij-bar i');
   var finished = false;
+  var lines = overlay.querySelectorAll('.ij-lyrics span');
 
   function open() {
     if (finished) return;
     finished = true;
     try { sessionStorage.setItem(KEY, '1'); } catch (e) { /* ignore */ }
     overlay.classList.add('done');
+    window.__ijAnthemDone = true;
+    try { window.dispatchEvent(new Event('ij-anthem-done')); } catch (e) { /* ignore */ }
     document.documentElement.classList.remove('ij-anthem-lock');
     setTimeout(function () { overlay.remove(); style.remove(); }, 900);
   }
@@ -84,7 +93,10 @@
   }
 
   audio.addEventListener('timeupdate', function () {
-    if (audio.duration) bar.style.width = Math.min(100, (audio.currentTime / audio.duration) * 100) + '%';
+    if (!audio.duration) return;
+    var ratio = Math.min(1, audio.currentTime / audio.duration);
+    bar.style.width = (ratio * 100) + '%';
+    for (var i = 0; i < lines.length; i++) lines[i].classList.toggle('on', ratio >= i / lines.length);
   });
   audio.addEventListener('ended', open);
   // If the recording cannot load or play, never lock the visitor out of the site.

@@ -160,8 +160,44 @@ export const MUSIC_TRACKS = [
     source: ['Internet Archive: 78_hamara-hindustan…', IA + '78_hamara-hindustan_the-light-symphonia-john-mayer-roberto-capelli_gbia3025279b'],
     rights: 'Historic 78 rpm commercial recording; rights remain with the original label and artists.',
   },
+  {
+    id: 'tryst-with-destiny',
+    file: 'music/tryst-with-destiny-nehru-1947.mp3',
+    title: 'Tryst with Destiny',
+    hindi: 'नियति से साक्षात्कार',
+    artist: 'Pandit Jawaharlal Nehru',
+    group: 'Speeches',
+    year: '1947',
+    note: "Nehru's address to the Constituent Assembly on the midnight of 14 August 1947: 'Long years ago we made a tryst with destiny...'. Original audio, about 4 minutes 40 seconds.",
+    source: ['Internet Archive: HindSwaraj-Speech-03-1', IA + 'HindSwaraj-Speech-03-1'],
+    rights: 'Marked CC0 (public domain dedication) on the Internet Archive item.',
+  },
+  {
+    id: 'hum-laye-hain-toofan-se',
+    file: 'music/hum-laye-hain-toofan-se.mp3',
+    title: 'Hum Laye Hain Toofan Se',
+    hindi: 'हम लाए हैं तूफ़ान से',
+    artist: 'Mohammed Rafi',
+    group: 'Patriotic',
+    year: '1954',
+    note: "From the film Jagriti (1954); lyrics by Pradeep, music by Hemant Kumar. 'We have brought this boat out of the storm; take care of this nation, children.'",
+    source: ['Internet Archive: 06HUMLAYEHAINTOOFANSEINH109634710', IA + '06HUMLAYEHAINTOOFANSEINH109634710'],
+    rights: 'Commercial film song; rights remain with the label, composer and lyricist. Uploaded by an Internet Archive contributor.',
+  },
+  {
+    id: 'mile-sur-mera-tumhara',
+    file: 'music/mile-sur-mera-tumhara.mp3',
+    title: 'Mile Sur Mera Tumhara',
+    hindi: 'मिले सुर मेरा तुम्हारा',
+    artist: 'Many Indian artists',
+    group: 'National',
+    year: '1988',
+    note: 'The 1988 national integration song, sung in many Indian languages by artists from music, cinema and sport.',
+    source: ['Internet Archive: mile-sur-mera-tumhara', IA + 'mile-sur-mera-tumhara'],
+    rights: 'Rights remain with the producers and performers; uploaded by an Internet Archive contributor.',
+  },
 ];
 
-export const MUSIC_GROUPS = ['All', 'INA', 'National', 'Patriotic'];
+export const MUSIC_GROUPS = ['All', 'INA', 'National', 'Patriotic', 'Speeches'];
 
 export const FLAG_CREDIT = ['Wikimedia Commons: India flag-XL-anim.gif (Johnlord27)', 'https://commons.wikimedia.org/wiki/File:India_flag-XL-anim.gif', 'CC BY-SA 3.0; used unmodified.'];

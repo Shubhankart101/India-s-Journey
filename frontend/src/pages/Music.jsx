@@ -2,7 +2,9 @@ import { useMemo, useState } from 'react';
 import ArtBackdrop from '../components/ArtBackdrop.jsx';
 import Thanks from '../components/Thanks.jsx';
 import { MUSIC_GROUPS, MUSIC_TRACKS } from '../data/music.js';
+import VinylPlayer from '../components/VinylPlayer.jsx';
 import { player, usePlayer } from '../audio/musicPlayer.js';
+import { backgroundEnabled, setBackgroundEnabled } from '../audio/backgroundMusic.js';
 import { assetUrl } from '../config.js';
 import { useDocumentTitle } from '../hooks.js';
 import './Music.css';
@@ -16,6 +18,7 @@ export default function Music() {
   useDocumentTitle("India's Music");
   const p = usePlayer();
   const [group, setGroup] = useState('All');
+  const [bg, setBg] = useState(backgroundEnabled());
   const visible = useMemo(
     () => MUSIC_TRACKS.map((t, i) => ({ t, i })).filter(({ t }) => group === 'All' || t.group === group),
     [group],
@@ -37,15 +40,19 @@ export default function Music() {
             <button type="button" className="btn btn-secondary" onClick={() => player.toggleShuffle()} aria-pressed={p.shuffle}>Shuffle {p.shuffle ? 'on' : 'off'}</button>
             <button type="button" className="btn btn-secondary" onClick={() => player.cycleRepeat()}>Repeat {p.repeat === 'one' ? 'one song' : 'whole playlist'}</button>
           </div>
+          <label className="music-bg-toggle">
+            <input type="checkbox" checked={bg} onChange={e => { setBg(e.target.checked); setBackgroundEnabled(e.target.checked); }} />
+            Play this playlist quietly in the background of the whole site after the opening anthem
+          </label>
         </div>
-        <div className={`music-flag ${p.playing ? 'is-playing' : ''}`}>
-          <img src={assetUrl('flag/india-flag.gif')} alt="The Indian national flag waving" width="360" height="240" decoding="async" />
+        <div className="music-deck">
+          <VinylPlayer track={track} index={p.index} playing={p.playing} changing={p.changing} />
+          <img className="music-flag-gif" src={assetUrl('flag/india-flag.gif')} alt="The Indian national flag waving" width="96" height="69" decoding="async" />
         </div>
       </section>
 
       <section className="music-player" aria-label="Music player">
         <div className="music-now">
-          <span className={`music-disc ${p.playing ? 'spin' : ''}`} aria-hidden="true">☸</span>
           <div className="music-now-meta">
             <strong>{track.title}</strong>
             <span lang="hi">{track.hindi}</span>
