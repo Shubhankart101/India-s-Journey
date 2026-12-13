@@ -41,3 +41,8 @@
   .stories-card, .stories-journey li p { animation: none; }
   .stories-rail span, .stories-pick { transition: none; }
 }
+.stories-verse { margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--story); border-radius: 0 10px 10px 0; background: color-mix(in srgb, var(--story) 10%, transparent); }
+.stories-verse blockquote { margin: 0 0 6px; font-family: Georgia, "Noto Serif Devanagari", serif; font-size: 1.05rem; font-style: italic; line-height: 1.5; }
+.stories-verse p { margin: 0 0 4px; color: var(--muted); }
+.stories-verse figcaption { font-size: .8rem; }
+.stories-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }

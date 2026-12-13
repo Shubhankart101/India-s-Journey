@@ -21,6 +21,14 @@ def sc(uid, segment, citation, human=None, work="Pali Canon", join_next=0):
             "work": work, "verified_from": SC + (human or uid) + "/en/sujato"}
 
 
+def ja(number, segment, title, join_next=3):
+    """A Jataka gatha (root Pali); most Jatakas have no English translation on SuttaCentral, so link the Pali page."""
+    uid = f"ja{number}"
+    spec = sc(uid, f"{uid}:{segment}", f"Jataka {number} ({title}), verse {segment.split('.')[0]}", work="Jataka", join_next=join_next)
+    spec["verified_from"] = f"{SC}{uid}/pli/ms"
+    return spec
+
+
 def gg(ang, needle, citation, join_next=0):
     return {"provider": "gg", "ang": ang, "needle": needle, "join_next": join_next, "lang": "pa",
             "citation": citation, "work": "Guru Granth Sahib",
@@ -43,6 +51,23 @@ VERSES = {
     "lafontaine": {"provider": "ws", "url": FR, "needle": "Je me sers d'animaux pour instruire les hommes", "join_next": 0,
                    "lang": "fr", "citation": "La Fontaine, Fables, dedication \u00ab \u00c0 Monseigneur le Dauphin \u00bb (1668)",
                    "work": "Fables of La Fontaine", "verified_from": FR},
+    # Jataka (root Pali gathas)
+    "ja1": ja(1, "2.1", "Apannaka Jataka"),
+    "ja12": ja(12, "1.1", "Nigrodhamiga Jataka"),
+    "ja37": ja(37, "1.1", "Tittira Jataka"),
+    "ja252": ja(252, "1.1", "Tilamutthi Jataka"),
+    "ja316": ja(316, "1.1", "Sasapandita Jataka"),
+    "ja407": ja(407, "1.1", "Mahakapi Jataka"),
+    "ja482": ja(482, "1.1", "Rurumigaraja Jataka"),
+    "ja499": ja(499, "1.1", "Sivi Jataka"),
+    "ja506": ja(506, "1.1", "Campeyya Jataka"),
+    "ja514": ja(514, "1.1", "Chaddanta Jataka"),
+    "ja531_kusavati": ja(531, "3.1", "Kusa Jataka"),
+    "ja531_madda": ja(531, "10.1", "Kusa Jataka"),
+    "ja539": ja(539, "25.1", "Mahajanaka Jataka"),
+    "ja540": ja(540, "1.1", "Suvannasama Jataka"),
+    "ja547_sivi": ja(547, "5.1", "Vessantara Jataka"),
+    "ja547_jetuttara": ja(547, "790.1", "Vessantara Jataka"),
     # Mahavira (Jain philosophy; the Prakrit canon could not be checked against an online text)
     "ts_1_2": ws("तत्त्वार्थसूत्रम्/प्रथमोऽध्यायः", "तत्त्वार्थश्रद्धानं", "sa", "Tattvartha Sutra 1.2", "Tattvartha Sutra"),
     "ts_5_21": ws("तत्त्वार्थसूत्रम्/पञ्चमोऽध्यायः", "परस्परोपग्रहो", "sa", "Tattvartha Sutra 5.21", "Tattvartha Sutra"),

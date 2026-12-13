@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { COLLECTIONS, STORY_JOURNEY } from '../data/stories.js';
 import './Stories.css';
 
@@ -39,6 +40,13 @@ export function StoriesShowcase() {
           <h3>{collection.name} <small>{collection.tradition}</small></h3>
           <p>{collection.summary}</p>
         </header>
+        {collection.verse && (
+          <figure className="stories-verse">
+            <blockquote lang={collection.verse.lang}>{collection.verse.text}</blockquote>
+            <p>{collection.verse.translation}</p>
+            <figcaption><a href={collection.verse.url} target="_blank" rel="noopener noreferrer">{collection.verse.citation}</a></figcaption>
+          </figure>
+        )}
         <div className="stories-columns">
           <div>
             <h4>Well-loved tales</h4>
@@ -73,6 +81,12 @@ export function StoriesShowcase() {
             </li>
           ))}
         </ol>
+        {collection.map && (
+          <p className="stories-links">
+            <Link className="btn btn-primary btn-sm" to={`/indicator/${collection.map}`}>Open the {collection.name} journey map with its verses →</Link>
+            {collection.stats && <Link className="btn btn-ghost btn-sm" to={`/indicator/${collection.stats}`}>The 547 tales by book →</Link>}
+          </p>
+        )}
       </div>
     </section>
   );

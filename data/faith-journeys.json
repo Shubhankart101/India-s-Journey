@@ -909,6 +909,474 @@
    ]
   },
   {
+   "id": "jataka",
+   "series_key": "india_journey_jataka",
+   "subgroup": "Jataka Tales: From the Ganga Plain to Borobudur",
+   "title": "The Jataka tales: the Buddha’s past lives across Asia",
+   "subtitle": "Eleven kingdoms and cities where the tales are set, then eleven monuments that carved, painted and carried them from Bharhut and Ajanta to Kizil, Dunhuang, Borobudur, Bagan and Sukhothai",
+   "tradition": "Jataka",
+   "color": "#b5651d",
+   "intro": "The 547 Jatakas survive as Pali verses with a prose commentary; the places are the ones the tales name, identified with modern sites by scholars and tradition, so several pins are approximate. Each verse is a root Pali gatha from the SuttaCentral (Mahasangiti) edition.",
+   "routes": [
+    {
+     "id": "tales",
+     "label": "Where the tales are set",
+     "colour": "#b5651d",
+     "summary": "Eleven places from the stories: Jetavana where the Buddha told them, Benares of King Brahmadatta, Takkasila’s teachers, Mithila, Kusavati, Champa and the Sivi capital Jetuttara.",
+     "stops": [
+      {
+       "id": "jetavana-jataka",
+       "name": "Jetavana, Savatthi",
+       "lat": 27.51,
+       "lon": 82.05,
+       "when": "The Buddha’s lifetime",
+       "description": "Most Jatakas open with the Buddha at the Jetavana monastery, telling a tale of a past life to explain something that has just happened. The Tittira (partridge) Jataka was told here when senior monks were left without lodgings.",
+       "approximate": false,
+       "quote": {
+        "text": "“Ye vuḍḍhamapacāyanti, narā dhammassa kovidā; Diṭṭheva dhamme pāsaṁsā, samparāye ca suggatī”ti.",
+        "lang": "pi",
+        "translation": "“Those people, skilled in the Dhamma, who honour their elders are praised in this very life and go to a good destination hereafter.”",
+        "citation": "Jataka 37 (Tittira Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja37/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 0
+      },
+      {
+       "id": "benares-jataka",
+       "name": "Benares (Varanasi)",
+       "lat": 25.32,
+       "lon": 83.01,
+       "when": "“When Brahmadatta reigned in Benares…”",
+       "description": "The great majority of the tales begin in Benares under King Brahmadatta. The very first, the Apannaka Jataka, tells of two caravan leaders crossing a desert: one trusts a demon’s lies and is lost, the Bodhisatta keeps to what is sure.",
+       "approximate": false,
+       "quote": {
+        "text": "“Apaṇṇakaṁ ṭhānameke, Dutiyaṁ āhu takkikā; Etadaññāya medhāvī, Taṁ gaṇhe yadapaṇṇakan”ti.",
+        "lang": "pi",
+        "translation": "“Some take one position, the reasoners speak of a second. Knowing this, the wise one should take up the one that is sure.”",
+        "citation": "Jataka 1 (Apannaka Jataka), verse 2",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja1/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 262
+      },
+      {
+       "id": "isipatana-jataka",
+       "name": "Isipatana deer park (Sarnath)",
+       "lat": 25.38,
+       "lon": 83.02,
+       "when": "Nigrodhamiga Jataka",
+       "description": "The Banyan deer king offers his own life in place of a pregnant doe. Moved, the king of Benares grants safety to all deer, and the tradition says this is how the deer park at Isipatana came to be.",
+       "approximate": false,
+       "quote": {
+        "text": "“Nigrodhameva seveyya, na sākhamupasaṁvase; Nigrodhasmiṁ mataṁ seyyo, yañce sākhasmi jīvitan”ti.",
+        "lang": "pi",
+        "translation": "“Keep to the Banyan deer alone; do not live with the Branch deer. Better to die with the Banyan than to live with the Branch.”",
+        "citation": "Jataka 12 (Nigrodhamiga Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja12/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 7
+      },
+      {
+       "id": "takkasila-jataka",
+       "name": "Takkasila (Taxila)",
+       "lat": 33.75,
+       "lon": 72.82,
+       "when": "Tilamutthi Jataka",
+       "description": "Princes and brahmins of the tales travel to world-famous teachers at Takkasila. In the Tilamutthi Jataka a prince is beaten by his teacher for stealing a handful of sesame, and plots revenge when he becomes king.",
+       "approximate": false,
+       "quote": {
+        "text": "“Ajjāpi me taṁ manasi, yaṁ maṁ tvaṁ tilamuṭṭhiyā; Bāhāya maṁ gahetvāna, laṭṭhiyā anutāḷayi.",
+        "lang": "pi",
+        "translation": "“Even today it stays in my mind, how for a handful of sesame you seized me by the arm and beat me with a stick.”",
+        "citation": "Jataka 252 (Tilamutthi Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja252/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1355
+      },
+      {
+       "id": "mithila-jataka",
+       "name": "Mithila (Janakpur)",
+       "lat": 26.73,
+       "lon": 85.93,
+       "when": "Mahajanaka Jataka",
+       "description": "Prince Mahajanaka survives a shipwreck by swimming for seven days, wins back the throne of Videha at Mithila, and at last renounces it to become an ascetic.",
+       "approximate": true,
+       "quote": {
+        "text": "Kadāhaṁ mithilaṁ phītaṁ, vibhattaṁ bhāgaso mitaṁ; Pahāya pabbajissāmi, taṁ kudāssu bhavissati.",
+        "lang": "pi",
+        "translation": "“When shall I leave prosperous Mithila, laid out and measured in its quarters, and go forth? When will that be?”",
+        "citation": "Jataka 539 (Mahajanaka Jataka), verse 25",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja539/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1480
+      },
+      {
+       "id": "kusavati-jataka",
+       "name": "Kusavati (Kushinagar)",
+       "lat": 26.74,
+       "lon": 83.89,
+       "when": "Kusa Jataka",
+       "description": "Kusavati, later Kusinara where the Buddha died, is the capital of King Kusa. Ugly but gifted, he follows his bride Pabhavati back to her father’s kingdom of Madda.",
+       "approximate": true,
+       "quote": {
+        "text": "“Nāhaṁ gamissāmi ito kusāvatiṁ, Pabhāvatī vaṇṇapalobhito tava; Ramāmi maddassa niketaramme, Hitvāna raṭṭhaṁ tava dassane rato.",
+        "lang": "pi",
+        "translation": "“I will not go back from here to Kusavati; drawn by your beauty, Pabhavati, I delight in the pleasant house of the Madda king, having left my kingdom for the sight of you.”",
+        "citation": "Jataka 531 (Kusa Jataka), verse 3",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja531/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 203
+      },
+      {
+       "id": "sagala-jataka",
+       "name": "Sagala, capital of Madda (Sialkot)",
+       "lat": 32.49,
+       "lon": 74.53,
+       "when": "Kusa Jataka",
+       "description": "To win Pabhavati back, King Kusa works as potter, basket-maker, gardener and cook in the Madda king’s palace at Sagala.",
+       "approximate": true,
+       "quote": {
+        "text": "Yadā maṁ bhakuṭiṁ katvā, rājaputtī udikkhati; Āḷāriko tadā homi, rañño maddassantepure.",
+        "lang": "pi",
+        "translation": "“When the princess looks at me with a frown, then I become a cook in the inner palace of the Madda king.”",
+        "citation": "Jataka 531 (Kusa Jataka), verse 10",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja531/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1107
+      },
+      {
+       "id": "champa-jataka",
+       "name": "Champa (Bhagalpur)",
+       "lat": 25.25,
+       "lon": 87.0,
+       "when": "Campeyya Jataka",
+       "description": "The Bodhisatta is the naga king Campeyya of the river between Anga and Magadha. Captured by a snake-charmer, he keeps his vow of virtue and does not strike back.",
+       "approximate": true,
+       "quote": {
+        "text": "“Kā nu vijjurivābhāsi, Osadhī viya tārakā; Devatā nusi gandhabbī, Na taṁ maññāmi mānusiṁ”.",
+        "lang": "pi",
+        "translation": "“Who are you, shining like lightning, like the healing star? Are you a goddess or a gandhabba? I do not think you human.”",
+        "citation": "Jataka 506 (Campeyya Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja506/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1455
+      },
+      {
+       "id": "sivi-jataka",
+       "name": "Aritthapura, Sivi kingdom (Punjab)",
+       "lat": 30.83,
+       "lon": 72.08,
+       "when": "Sivi Jataka",
+       "description": "King Sivi gives both his eyes to a blind brahmin, who is the god Sakka in disguise testing him. It is one of the most painted and carved of all the Jatakas.",
+       "approximate": true,
+       "quote": {
+        "text": "“Dūre apassaṁ therova, cakkhuṁ yācitumāgato; Ekanettā bhavissāma, cakkhuṁ me dehi yācito”.",
+        "lang": "pi",
+        "translation": "“Old as I am, I have come from far away to ask for an eye. Let us each have one eye: give me an eye, I beg you.”",
+        "citation": "Jataka 499 (Sivi Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja499/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1588
+      },
+      {
+       "id": "jetuttara-jataka",
+       "name": "Jetuttara (Nagari, near Chittorgarh)",
+       "lat": 24.82,
+       "lon": 74.68,
+       "when": "Vessantara Jataka",
+       "description": "Prince Vessantara, the last and longest Jataka, gives away everything, even his children, and is banished from the Sivi capital Jetuttara to Mount Vanka. Nagari in Rajasthan is the usual identification.",
+       "approximate": true,
+       "quote": {
+        "text": "Paṭiyatto rājamaggo, vicitto pupphasanthato; Vasi vessantaro yattha, yāvatāva jetuttarā.",
+        "lang": "pi",
+        "translation": "“The royal road was made ready, bright and strewn with flowers, from where Vessantara dwelt all the way to Jetuttara.”",
+        "citation": "Jataka 547 (Vessantara Jataka), verse 790",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja547/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 715
+      },
+      {
+       "id": "ganga-mahakapi",
+       "name": "Bank of the Ganga, Himalayan foothills",
+       "lat": 30.09,
+       "lon": 78.27,
+       "when": "Mahakapi Jataka",
+       "description": "The great monkey king stretches his body across the Ganga as a bridge so his troop can escape the archers of the king of Benares.",
+       "approximate": true,
+       "quote": {
+        "text": "“Attānaṁ saṅkamaṁ katvā, Yo sotthiṁ samatārayi; Kiṁ tvaṁ tesaṁ kime tuyhaṁ, Honti ete mahākapi”.",
+        "lang": "pi",
+        "translation": "“Making yourself a bridge, you brought them safely across. What are they to you, and what are you to them, great monkey?”",
+        "citation": "Jataka 407 (Mahakapi Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja407/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 685
+      }
+     ]
+    },
+    {
+     "id": "carved-and-carried",
+     "label": "Carved, painted and carried across Asia",
+     "colour": "#7b3f00",
+     "summary": "Eleven monuments from the labelled reliefs of Bharhut (c. 100 BCE) to the incised slabs of Wat Si Chum in Sukhothai (14th century).",
+     "stops": [
+      {
+       "id": "bharhut-jataka",
+       "name": "Bharhut stupa",
+       "lat": 24.45,
+       "lon": 80.93,
+       "when": "c. 100 BCE",
+       "description": "The railings of Bharhut carry the oldest Jataka reliefs, many with inscribed labels naming the story. The Mahakapi monkey-bridge panel is now in the Indian Museum, Kolkata.",
+       "approximate": false,
+       "quote": {
+        "text": "“Attānaṁ saṅkamaṁ katvā, Yo sotthiṁ samatārayi; Kiṁ tvaṁ tesaṁ kime tuyhaṁ, Honti ete mahākapi”.",
+        "lang": "pi",
+        "translation": "“Making yourself a bridge, you brought them safely across. What are they to you, and what are you to them, great monkey?”",
+        "citation": "Jataka 407 (Mahakapi Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja407/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 0
+      },
+      {
+       "id": "sanchi-jataka",
+       "name": "Sanchi stupa",
+       "lat": 23.48,
+       "lon": 77.74,
+       "when": "1st century BCE – 1st century CE",
+       "description": "The northern gateway carries the whole Vessantara story in a long frieze; the southern and western gateways show the six-tusked elephant Chaddanta.",
+       "approximate": false,
+       "quote": {
+        "text": "“Varañce me ado sakka, sabbabhūtānamissara; Sivirājassa bhaddante, tattha assaṁ nivesane.",
+        "lang": "pi",
+        "translation": "“If you grant me a boon, Sakka, lord of all beings: may I dwell in the palace of the Sivi king, good fortune to you.”",
+        "citation": "Jataka 547 (Vessantara Jataka), verse 5",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja547/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 342
+      },
+      {
+       "id": "amaravati-jataka",
+       "name": "Amaravati stupa",
+       "lat": 16.57,
+       "lon": 80.36,
+       "when": "2nd–3rd century CE",
+       "description": "The Satavahana-era limestone medallions and railings of Amaravati illustrate Jatakas beside scenes of the Buddha’s life.",
+       "approximate": false,
+       "quote": {
+        "text": "“Apaṇṇakaṁ ṭhānameke, Dutiyaṁ āhu takkikā; Etadaññāya medhāvī, Taṁ gaṇhe yadapaṇṇakan”ti.",
+        "lang": "pi",
+        "translation": "“Some take one position, the reasoners speak of a second. Knowing this, the wise one should take up the one that is sure.”",
+        "citation": "Jataka 1 (Apannaka Jataka), verse 2",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja1/pli/ms",
+        "generic": true,
+        "label": "From the text (general)"
+       },
+       "leg_km": 816
+      },
+      {
+       "id": "ajanta-jataka",
+       "name": "Ajanta caves",
+       "lat": 20.55,
+       "lon": 75.7,
+       "when": "2nd century BCE; 5th century CE",
+       "description": "Cave 10 shows the Chaddanta elephant; Cave 17 has the longest painted cycle in India, with Vessantara, Mahakapi, Sutasoma, Sibi and Sama among the murals.",
+       "approximate": false,
+       "quote": {
+        "text": "“Kiṁ nu socasinuccaṅgi, paṇḍūsi varavaṇṇini; Milāyasi visālakkhi, mālāva parimadditā”.",
+        "lang": "pi",
+        "translation": "“Why do you grieve, lovely one, so pale, so fair of form? You wither, wide-eyed one, like a garland crushed in the hand.”",
+        "citation": "Jataka 514 (Chaddanta Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja514/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 661
+      },
+      {
+       "id": "anuradhapura-jataka",
+       "name": "Anuradhapura (Mahavihara)",
+       "lat": 8.35,
+       "lon": 80.39,
+       "when": "c. 5th century CE",
+       "description": "The prose commentary that frames the verses, the Jatakatthavannana, was set down in Pali in the Mahavihara tradition of Sri Lanka, from older Sinhala commentaries.",
+       "approximate": false,
+       "quote": {
+        "text": "“Apaṇṇakaṁ ṭhānameke, Dutiyaṁ āhu takkikā; Etadaññāya medhāvī, Taṁ gaṇhe yadapaṇṇakan”ti.",
+        "lang": "pi",
+        "translation": "“Some take one position, the reasoners speak of a second. Knowing this, the wise one should take up the one that is sure.”",
+        "citation": "Jataka 1 (Apannaka Jataka), verse 2",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja1/pli/ms",
+        "generic": true,
+        "label": "From the text (general)"
+       },
+       "leg_km": 1447
+      },
+      {
+       "id": "kizil-jataka",
+       "name": "Kizil caves, Kucha",
+       "lat": 41.78,
+       "lon": 82.51,
+       "when": "4th–7th century CE",
+       "description": "The vaults of the Kizil caves are covered with diamond-shaped panels, each showing a single Jataka, including the hare who leaps into the fire to feed a hungry brahmin.",
+       "approximate": false,
+       "quote": {
+        "text": "“Satta me rohitā macchā, udakā thalamubbhatā; Idaṁ brāhmaṇa me atthi, etaṁ bhutvā vane vasa”.",
+        "lang": "pi",
+        "translation": "“I have seven red fish, brought up from the water onto the land. This is what I have, brahmin: eat it and stay in the forest.”",
+        "citation": "Jataka 316 (Sasapandita Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja316/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 3723
+      },
+      {
+       "id": "dunhuang-jataka",
+       "name": "Mogao caves, Dunhuang",
+       "lat": 40.04,
+       "lon": 94.8,
+       "when": "5th–6th century CE",
+       "description": "Cave 257 paints the Nine-Coloured Deer, the Chinese form of the golden Ruru deer who saves a drowning man who then betrays him.",
+       "approximate": false,
+       "quote": {
+        "text": "“Tassa gāmavaraṁ dammi, Nāriyo ca alaṅkatā; Yo metaṁ migamakkhāti, Migānaṁ migamuttamaṁ”.",
+        "lang": "pi",
+        "translation": "“To him I give a fine village and adorned women, whoever tells me of this deer, the finest of all deer.”",
+        "citation": "Jataka 482 (Rurumigaraja Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja482/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 1050
+      },
+      {
+       "id": "borobudur-jataka",
+       "name": "Borobudur",
+       "lat": -7.61,
+       "lon": 110.2,
+       "when": "c. 800 CE",
+       "description": "The galleries of Borobudur carve hundreds of Jataka and avadana panels, including the Sibi story, for pilgrims walking clockwise toward the summit.",
+       "approximate": false,
+       "quote": {
+        "text": "“Dūre apassaṁ therova, cakkhuṁ yācitumāgato; Ekanettā bhavissāma, cakkhuṁ me dehi yācito”.",
+        "lang": "pi",
+        "translation": "“Old as I am, I have come from far away to ask for an eye. Let us each have one eye: give me an eye, I beg you.”",
+        "citation": "Jataka 499 (Sivi Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja499/pli/ms",
+        "generic": false,
+        "label": ""
+       },
+       "leg_km": 5530
+      },
+      {
+       "id": "bagan-jataka",
+       "name": "Bagan (Ananda temple and Hpetleik pagodas)",
+       "lat": 21.17,
+       "lon": 94.86,
+       "when": "11th–12th century CE",
+       "description": "Glazed terracotta plaques with Mon and Pali captions illustrate all 547 Jatakas in order around the Hpetleik pagodas and the Ananda temple.",
+       "approximate": false,
+       "quote": {
+        "text": "“Varañce me ado sakka, sabbabhūtānamissara; Sivirājassa bhaddante, tattha assaṁ nivesane.",
+        "lang": "pi",
+        "translation": "“If you grant me a boon, Sakka, lord of all beings: may I dwell in the palace of the Sivi king, good fortune to you.”",
+        "citation": "Jataka 547 (Vessantara Jataka), verse 5",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja547/pli/ms",
+        "generic": true,
+        "label": "From the text (general)"
+       },
+       "leg_km": 3612
+      },
+      {
+       "id": "polonnaruwa-jataka",
+       "name": "Tivanka image house, Polonnaruwa",
+       "lat": 7.96,
+       "lon": 81.0,
+       "when": "12th–13th century CE",
+       "description": "The Tivanka image house keeps some of the finest surviving Jataka murals of Sri Lanka’s Polonnaruwa period. The devoted son Sama, shot by a king while drawing water for his blind parents, remains one of the best-loved tales in Sri Lankan and Thai temple painting.",
+       "approximate": false,
+       "quote": {
+        "text": "“Ko nu maṁ usunā vijjhi, pamattaṁ udahārakaṁ; Khattiyo brāhmaṇo vesso, ko maṁ viddhā nilīyasi.",
+        "lang": "pi",
+        "translation": "“Who has shot me with an arrow, careless as I carried water? Khattiya, brahmin or vessa, who is it that shot me and now hides?”",
+        "citation": "Jataka 540 (Suvannasama Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja540/pli/ms",
+        "generic": true,
+        "label": "From the text (general)"
+       },
+       "leg_km": 2090
+      },
+      {
+       "id": "sukhothai-jataka",
+       "name": "Wat Si Chum, Sukhothai",
+       "lat": 17.02,
+       "lon": 99.7,
+       "when": "14th century CE",
+       "description": "Over a hundred incised slate slabs in the stairway of Wat Si Chum illustrate Jatakas, each with a caption in Thai script.",
+       "approximate": false,
+       "quote": {
+        "text": "“Nigrodhameva seveyya, na sākhamupasaṁvase; Nigrodhasmiṁ mataṁ seyyo, yañce sākhasmi jīvitan”ti.",
+        "lang": "pi",
+        "translation": "“Keep to the Banyan deer alone; do not live with the Branch deer. Better to die with the Banyan than to live with the Branch.”",
+        "citation": "Jataka 12 (Nigrodhamiga Jataka), verse 1",
+        "work": "Jataka",
+        "verified_from": "https://suttacentral.net/ja12/pli/ms",
+        "generic": true,
+        "label": "From the text (general)"
+       },
+       "leg_km": 2264
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "buddha",
    "series_key": "india_journey_buddha",
    "subgroup": "The Buddha’s Journey and the Spread of Buddhism",

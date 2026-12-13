@@ -109,6 +109,21 @@ def pull_val(spec: dict) -> dict:
 
 
 PROVIDERS = {"ws": pull_ws, "sc": pull_sc, "gg": pull_gg, "epic": pull_epic, "mbh": pull_mbh, "val": pull_val}
+JATAKA_MENU = "https://suttacentral.net/api/menu/ja?language=en"
+JATAKA_OUT = ROOT / "data" / "faith-sources" / "jataka-nipatas.json"
+
+
+def pull_jataka_nipatas() -> None:
+    """How many Jatakas each of the 22 nipatas (books, grouped by number of verses) holds, from SuttaCentral's menu."""
+    books = []
+    for node in json.loads(js.fetch(JATAKA_MENU))[0]["children"]:
+        first, last = (int(n) for n in re.findall(r"\d+", node["child_range"]))
+        books.append({"uid": node["uid"], "name": node["root_name"], "english": (node.get("translated_name") or "").strip(),
+                      "first": first, "last": last, "count": last - first + 1})
+    if sum(b["count"] for b in books) != 547:
+        raise ValueError(f"expected 547 Jatakas, got {sum(b['count'] for b in books)}")
+    JATAKA_OUT.write_text(json.dumps({"source": "https://suttacentral.net/ja", "api": JATAKA_MENU, "nipatas": books},
+                                     ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def main() -> None:
@@ -137,6 +152,10 @@ def main() -> None:
             failed.append(f"{key}: {error}")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        pull_jataka_nipatas()
+    except Exception as error:
+        failed.append(f"jataka nipatas: {error}")
     print(f"Pulled {len(out)} of {len(VERSES)} verses")
     for line in failed:
         print("FAILED", line)

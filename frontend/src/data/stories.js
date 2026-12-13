@@ -5,6 +5,15 @@ export const COLLECTIONS = [
     native: 'जातक कथा',
     accent: '#d9a21b',
     tradition: 'Buddhist',
+    map: 'india_journey_jataka',
+    stats: 'india_jataka_tales_by_nipata',
+    verse: {
+      lang: 'pi',
+      text: '\u201cAtt\u0101na\u1e41 sa\u1e45kama\u1e41 katv\u0101, Yo sotthi\u1e41 samat\u0101rayi; Ki\u1e41 tva\u1e41 tesa\u1e41 kime tuyha\u1e41, Honti ete mah\u0101kapi\u201d.',
+      translation: '\u201cMaking yourself a bridge, you brought them safely across. What are they to you, and what are you to them, great monkey?\u201d',
+      citation: 'Jataka 407 (Mahakapi Jataka), verse 1 \u00b7 Pali, SuttaCentral',
+      url: 'https://suttacentral.net/ja407/pli/ms',
+    },
     summary: 'Stories of the Buddha\u2019s many earlier births as the Bodhisattva, told as animals, kings and ordinary people who practise generosity, patience and wisdom.',
     facts: [
       'The Pali collection counts 547 poems (Khuddaka Nikaya), each framed by a story of the present and a story of the past.',
@@ -25,6 +34,14 @@ export const COLLECTIONS = [
     native: 'पञ्चतन्त्र',
     accent: '#138808',
     tradition: 'Sanskrit niti',
+    map: 'india_journey_panchatantra',
+    verse: {
+      lang: 'sa',
+      text: '\u0938\u0915\u0932\u093e\u0930\u094d\u0925\u0936\u093e\u0938\u094d\u0924\u094d\u0930\u0938\u093e\u0930\u0902 \u091c\u0917\u0924\u093f \u0938\u092e\u093e\u0932\u094b\u0915\u094d\u092f \u0935\u093f\u0937\u094d\u0923\u0941\u0936\u0930\u094d\u092e\u0947\u0926\u092e\u094d\u0964',
+      translation: 'Having surveyed the whole world and drawn out the essence of every branch of learning, Vishnusharma (composed) this work.',
+      citation: 'Panchatantra, opening verse \u00b7 Sanskrit Wikisource',
+      url: 'https://sa.wikisource.org/wiki/\u092a\u091e\u094d\u091a\u0924\u0928\u094d\u0924\u094d\u0930\u092e\u094d_\u0966\u0967',
+    },
     summary: 'Five books of animal fables, attributed to Vishnu Sharma, told to teach three dull princes statecraft, friendship and shrewd everyday judgement.',
     facts: [
       'Its five books are Mitra-bheda, Mitra-labha, Kakolukiya, Labdhapranasha and Aparikshitakaraka.',
@@ -45,6 +62,12 @@ export const COLLECTIONS = [
 export const STORY_JOURNEY = [
   { era: '3rd c. BCE to 3rd c. CE', place: 'India', text: 'Jataka stories are carved at Bharhut and Sanchi, and the Panchatantra takes shape in Sanskrit.', side: 'both' },
   { era: 'About 3rd c. BCE onwards', place: 'Sri Lanka and Southeast Asia', text: 'Buddhist missions carry the Jatakas to Sri Lanka and on to Myanmar, Thailand and Java, where they reach the walls of Borobudur.', side: 'jataka' },
+  { era: 'About 1st c. BCE', place: 'Aluvihara, Sri Lanka', text: 'By Theravada tradition the Pali canon, with its 547 Jataka verse collections, is first written down on palm leaf at Aluvihara.', side: 'jataka' },
+  { era: '3rd to 8th c. CE', place: 'Kizil and Dunhuang', text: 'Along the Silk Road, Jataka scenes fill the cave walls of Kizil (Kucha) and Dunhuang, carrying the tales into Central Asia and China.', side: 'jataka' },
+  { era: 'About 5th c. CE', place: 'Ajanta and Anuradhapura', text: 'Ajanta\u2019s painters show the tales of Sibi, Mahajanaka and Vessantara, while in Sri Lanka the prose commentary (Jatakatthavannana) gathers the stories around the verses.', side: 'jataka' },
+  { era: 'About 800 CE', place: 'Borobudur, Java', text: 'Hundreds of Jataka and Avadana panels line the galleries of Borobudur, the largest Buddhist monument in the world.', side: 'jataka' },
+  { era: '11th to 14th c.', place: 'Bagan and Sukhothai', text: 'Glazed plaques at Bagan\u2019s temples and engraved slabs at Wat Si Chum in Sukhothai number and label the Jatakas for pilgrims.', side: 'jataka' },
+  { era: '1877 to 1907', place: 'Copenhagen and Cambridge', text: 'Fausb\u00f8ll prints the Pali Jataka in Roman script and Cowell\u2019s team publishes the full English translation, bringing all 547 tales to world readers.', side: 'jataka' },
   { era: 'About 570 CE', place: 'Sasanian Persia', text: 'The physician Burzoe brings the Panchatantra to the court of Khosrow I and it is rendered in Middle Persian, then into Syriac as Kalilag and Damnag.', side: 'panchatantra' },
   { era: 'About 750 CE', place: 'Baghdad', text: 'Ibn al-Muqaffa\u2019 translates it into Arabic as Kalila wa Dimna, a classic of Arabic prose.', side: 'panchatantra' },
   { era: '11th to 13th c.', place: 'Byzantium, Spain and Italy', text: 'Greek, Hebrew, Castilian and Latin versions follow, including John of Capua\u2019s Latin Directorium (about 1270).', side: 'panchatantra' },

@@ -82,7 +82,8 @@ The catalogue contains **3,031 indicators across 11 groups and 133 subgroups**. 
 - **Electoral-roll explainer:** an interactive guide to SSR (Special Summary Revision) and SIR (Special Intensive Revision), timelines, eligibility and forms. It is an explainer, not an application.
 - **Fiscal views:** State Finances Matrix, GDP explorer, spending by function, state head-to-head comparisons, Union Budget anatomy and How India Borrows.
 - **Epic atlas:** switch between **Kingdoms**, **Allegiance** and **Route** for the Mahabharata and Ramayana.
-- **Faith and story journeys:** maps for the Vedas and Upanishads, Panchatantra, Buddha, Mahavira and the ten Sikh Gurus.
+- **Faith and story journeys:** maps for the Vedas and Upanishads, Panchatantra, Jataka tales, Buddha, Mahavira and the ten Sikh Gurus.
+- **Jataka tales:** a two-route journey map (*Where the tales are set*: Jetavana, Benares, Takkasila, Mithila, Kusavati, Sagala, Champa, Aritthapura, Jetuttara; *Carved, painted and carried across Asia*: Bharhut, Sanchi, Amaravati, Ajanta, Anuradhapura, Kizil, Dunhuang, Borobudur, Bagan, Sukhothai). Every stop quotes a root Pali gatha (Ja 1, 12, 37, 252, 316, 407, 482, 499, 506, 514, 531, 539, 540, 547) verified against SuttaCentral's Mahasangiti edition, with an English translation. Stats charts show the 547 tales in each of the 22 books (nipatas) and a cumulative count, pulled from the SuttaCentral menu API (`scripts/pull_faith_verses.py`). The home page's Jataka showcase quotes the Mahakapi gatha, traces the tales from Bharhut to Cowell's Cambridge translation, and links to the map and the chart.
 - **Article-style explainers** add context, methodology and source notes to groups and subgroups. Publisher chips are concise, with additional sources expandable.
 - **Scripture verses:** Hindu, Buddhist, Jain and Sikh traditions are represented in original languages with English translations on indicator cards, maps and explainers.
 - **Sources audit:** `scripts/audit_sources.py` checks exported indicator attribution. The release-32 audit found **0 errors across 3,031 indicators**.
@@ -107,6 +108,7 @@ The catalogue contains **3,031 indicators across 11 groups and 133 subgroups**. 
   - **1999:** Vajpayee on Kargil, then Doordarshan's 1999 report with Captain Vikram Batra ("Yeh Dil Maange More"), with the IAF Mirage 2000 strike film.
 
   If one recording fails to load, the next one plays. Footer buttons preview each presentation.
+- **Presentation layout:** every presentation (wars, Republic Day, Tryst with Destiny) uses three bands: the title, then the photograph shown whole beside the silent films, then the text in its own dark panel. No subtitle, quote or credit is drawn over a photograph or a playing film. A blurred copy of the photograph fills the background. The text panel scrolls when it is long, and **Hide text** collapses it to the caption, thumbnails and progress bar. On phones the photograph, film and text stack vertically.
 - **First Republic Day at 08:00:** at 08:00 IST on 26 January the site opens a presentation of 26 January 1950: 13 photographs (the signing of the Constitution, Rajagopalachari's proclamation in Durbar Hall, President Prasad's state coach, the first parade, the inauguration stamps), the recordings from that day played back to back (the newsreel of Dr Rajendra Prasad's swearing-in and V. K. Krishna Menon's proclamation speech at India House, London) and three silent films (the swearing-in, British Pathé's Republic Day 1950 footage and the India House ceremony). **Preview the 26 January Republic Day presentation** in the footer shows it at any time.
 - **Tryst with Destiny at midnight:** at 00:00 IST on 15 August the site plays Nehru's speech as a full-screen presentation with 26 public-domain photographs of that night and of Delhi on 15 August 1947 (newspapers, crowds at North and South Block, Chandni Chowk, the Red Fort, the evening illuminations) and a reel of silent films: 1947 colour footage of New Delhi and the Films Division's archival footage of the midnight session and flag hoisting. Photos can be picked from the thumbnail strip, and the films have previous/next controls. Use **Preview the 15 August midnight presentation** in the footer to see it at any time.
 - **Faiths and stories:** Hindu, Buddhist, Jain and Sikh traditions, Jataka tales and the Panchatantra, and sounds of devotion, against themed background art that recedes as you scroll so text stays readable.
@@ -193,7 +195,7 @@ Open <http://localhost:8000>. To work on the React frontend with its dev server 
 <a id="testing"></a>
 ## Testing
 
-Current validation: **196 passing Vitest tests**, **175 passing Django tests** and **48 Playwright end-to-end tests** (desktop and mobile, signed in through a real Django session), plus the pytest data-pipeline suite. CI also validates the OpenAPI schema and builds/smoke-tests the container. Run the relevant suites locally:
+Current validation: **197 passing Vitest tests**, **175 passing Django tests** and **48 Playwright end-to-end tests** (desktop and mobile, signed in through a real Django session), plus the pytest data-pipeline suite. CI also validates the OpenAPI schema and builds/smoke-tests the container. Run the relevant suites locally:
 
 ```powershell
 python -m pytest tests -q --ignore=tests\test_dashboard_endpoints.py

@@ -1,54 +1,72 @@
-.tryst { position: fixed; inset: 0; z-index: 2147482000; color: #fff; background: #07070b; overflow: hidden; font-family: system-ui, sans-serif; animation: tryst-in .8s ease; }
+/* The presentation is laid out in three bands (title, photograph + films, text) so that no white text is
+   ever drawn over a photograph or a playing film. A blurred copy of the photograph fills the background. */
+.tryst { position: fixed; inset: 0; z-index: 2147482000; display: flex; flex-direction: column; color: #fff; background: #07070b; overflow: hidden; font-family: system-ui, sans-serif; animation: tryst-in .8s ease; }
 @keyframes tryst-in { from { opacity: 0; } }
-.tryst-stage { position: absolute; inset: 0; }
-.tryst-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; filter: sepia(.35) contrast(1.05); transition: opacity 1.6s ease; }
-.tryst-slide.on { opacity: 1; animation: tryst-ken 40s ease-out forwards; }
-@keyframes tryst-ken { from { transform: scale(1); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
-.tryst-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.65), transparent 30%, transparent 45%, rgba(0,0,0,.88)); }
+.tryst-stage { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.tryst-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.15); filter: blur(28px) brightness(.42) sepia(.35); animation: tryst-in 1.2s ease; }
+.tryst-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.15) 30%, rgba(0,0,0,.15) 60%, rgba(0,0,0,.6)); }
 .tryst-close { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.5); background: rgba(0,0,0,.5); color: #fff; font-size: 1.1rem; cursor: pointer; z-index: 3; }
-.tryst-head { position: absolute; top: 24px; left: 28px; right: 80px; z-index: 2; }
+
+.tryst-head { position: relative; z-index: 2; flex: none; padding: 20px 80px 10px 28px; }
 .tryst-eyebrow { margin: 0; letter-spacing: .16em; text-transform: uppercase; font-size: .78rem; color: #ffcf8a; }
-.tryst-head h2 { margin: 4px 0 0; font-family: Georgia, serif; font-size: clamp(1.8rem, 5vw, 3.4rem); text-shadow: 0 2px 14px #000; }
-.tryst-video { position: absolute; right: 24px; top: 96px; width: min(38vw, 480px); margin: 0; z-index: 2; border: 3px solid rgba(255,255,255,.85); border-radius: 6px; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
-.tryst-video video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; filter: grayscale(.25); }
-.tryst-video figcaption { display: grid; gap: 4px; padding: 6px 8px; font-size: .74rem; line-height: 1.35; background: rgba(0,0,0,.8); }
+.tryst-head h2 { margin: 4px 0 0; font-family: Georgia, serif; font-size: clamp(1.6rem, 4vw, 3rem); line-height: 1.15; text-shadow: 0 2px 14px #000; }
+.tryst-hindi { display: block; margin-top: 2px; font: 600 clamp(1rem, 2.2vw, 1.4rem)/1.3 "Noto Sans Devanagari", "Nirmala UI", sans-serif; color: #ffcf8a; }
+.tryst-speaker { margin: 6px 0 0; max-width: 56em; font-size: .9rem; color: #e8e0d0; text-shadow: 0 1px 6px #000; }
+
+.tryst-main { position: relative; z-index: 1; flex: 1 1 auto; min-height: 0; display: flex; gap: 20px; padding: 6px 24px; }
+.tryst-frame { position: relative; flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; border-radius: 8px; }
+.tryst-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; filter: sepia(.35) contrast(1.05) drop-shadow(0 10px 24px rgba(0,0,0,.6)); transition: opacity 1.6s ease; }
+.tryst-slide.on { opacity: 1; animation: tryst-ken 40s ease-out forwards; }
+@keyframes tryst-ken { from { transform: scale(1); } to { transform: scale(1.06); } }
+.tryst-media { flex: 0 0 min(36vw, 460px); min-height: 0; display: flex; flex-direction: column; justify-content: safe center; gap: 12px; overflow-y: auto; scrollbar-width: thin; }
+.tryst-media:empty { display: none; }
+.tryst-video, .tryst-yt { flex: none; margin: 0; border: 3px solid rgba(255,255,255,.85); border-radius: 6px; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
+.tryst-video video { display: block; width: 100%; aspect-ratio: 4 / 3; max-height: 34vh; object-fit: contain; background: #000; filter: grayscale(.25); }
+.tryst-video figcaption, .tryst-yt figcaption { display: grid; gap: 4px; padding: 6px 8px; font-size: .74rem; line-height: 1.35; background: #0b0b0f; }
+.tryst-yt iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.tryst-has-yt .tryst-video video { aspect-ratio: 16 / 9; }
 .tryst-reel-nav { display: flex; align-items: center; gap: 8px; }
 .tryst-reel-nav button { width: 28px; height: 28px; border-radius: 50%; border: 1px solid rgba(255,255,255,.55); background: transparent; color: #fff; font-size: 1rem; line-height: 1; cursor: pointer; }
 .tryst-reel-nav button:hover, .tryst-reel-nav button:focus-visible { background: rgba(255,153,51,.35); }
+
+.tryst-foot { position: relative; z-index: 2; flex: none; max-height: 30vh; overflow-y: auto; scrollbar-width: thin; margin: 10px 24px 16px; padding: 10px 18px 12px; display: grid; gap: 8px; border: 1px solid rgba(255,207,138,.25); border-radius: 12px; background: rgba(10,8,6,.82); box-shadow: 0 -6px 30px rgba(0,0,0,.4); }
+.tryst-text-toggle { justify-self: end; padding: 2px 12px; font-size: .72rem; border-radius: 999px; border: 1px solid rgba(255,207,138,.5); background: transparent; color: #ffcf8a; cursor: pointer; }
+.tryst-text-toggle:hover, .tryst-text-toggle:focus-visible { background: rgba(255,153,51,.2); }
+.tryst-foot-min .tryst-text-toggle { margin-bottom: -4px; }
+.tryst-foot blockquote { margin: 0; font-family: Georgia, serif; font-style: italic; font-size: clamp(.95rem, 1.8vw, 1.25rem); line-height: 1.45; }
+.tryst-foot blockquote p { margin: 0 0 6px; }
+.tryst-note { margin: 0; font-size: .8rem; color: #f3e6c8; }
+.tryst-caption { margin: 0; font-size: .88rem; color: #e8e0d0; }
+.tryst-caption b { color: #ffcf8a; margin-right: 4px; }
+.tryst-video a, .tryst-yt a, .tryst-caption a, .tryst-links a, .tryst-note a, .tryst-audio-credit a { color: #ffcf8a; }
 .tryst-thumbs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 4px; scrollbar-width: thin; }
 .tryst-thumbs button { flex: 0 0 auto; width: 64px; height: 44px; padding: 0; border: 2px solid transparent; border-radius: 4px; overflow: hidden; background: #000; opacity: .55; cursor: pointer; transition: opacity .2s, border-color .2s, transform .2s; }
 .tryst-thumbs button img { width: 100%; height: 100%; object-fit: cover; filter: sepia(.35); }
 .tryst-thumbs button:hover, .tryst-thumbs button:focus-visible { opacity: .9; transform: translateY(-2px); }
 .tryst-thumbs button.on { opacity: 1; border-color: #ff9933; }
-.tryst-caption b { color: #ffcf8a; margin-right: 4px; }
-.tryst-video a, .tryst-caption a { color: #ffcf8a; }
-.tryst-foot { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 0 28px 22px; display: grid; gap: 10px; }
-.tryst-foot blockquote { margin: 0; max-width: 46em; font-family: Georgia, serif; font-style: italic; font-size: clamp(1rem, 2.2vw, 1.45rem); line-height: 1.45; text-shadow: 0 2px 10px #000; }
-.tryst-foot blockquote p { margin: 0 0 6px; }
-.tryst-caption { margin: 0; font-size: .9rem; color: #e8e0d0; max-width: 54em; }
+.tryst-audio-credit { margin: 0; font-size: .76rem; color: #cfc6b4; }
+.tryst-links { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .76rem; }
 .tryst-play { justify-self: start; padding: 10px 22px; border: 0; border-radius: 999px; font-weight: 700; color: #fff; background: linear-gradient(90deg, #ff9933, #e4571b); cursor: pointer; }
 .tryst-bar { height: 4px; border-radius: 4px; background: rgba(255,255,255,.25); overflow: hidden; }
 .tryst-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ff9933, #fff, #138808); }
+
+/* Phones and narrow tablets: photograph, film and text stack vertically, still without overlapping. */
+@media (max-width: 700px) {
+  .tryst-head { padding: 14px 64px 6px 16px; }
+  .tryst-head h2 { font-size: 1.35rem; }
+  .tryst-speaker { font-size: .8rem; }
+  .tryst-main { flex-direction: column; gap: 8px; padding: 4px 12px; }
+  .tryst-frame { flex: 1 1 120px; }
+  .tryst-media { flex: none; overflow: visible; }
+  .tryst-video video { aspect-ratio: 16 / 9; max-height: 24vh; }
+  .tryst-has-yt .tryst-video { display: none; }
+  .tryst-foot { max-height: 30vh; margin: 8px 12px 12px; padding: 8px 12px 10px; }
+  .tryst-thumbs button { width: 48px; height: 34px; }
+}
+@media (max-height: 560px) and (min-width: 701px) { .tryst-head h2 { font-size: 1.4rem; } .tryst-speaker { display: none; } .tryst-foot { max-height: 40vh; } }
+@media (prefers-reduced-motion: reduce) { .tryst, .tryst-slide.on, .tryst-backdrop { animation: none; } .tryst-slide { transition: none; } }
+
 .tryst-test { display: block; margin: 10px auto 0; padding: 4px 12px; font-size: .75rem; border-radius: 999px; border: 1px dashed currentColor; background: transparent; color: inherit; opacity: .65; cursor: pointer; }
 .tryst-test:hover, .tryst-test:focus-visible { opacity: 1; }
 .tryst-war-tests { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 4px; }
 .tryst-war-tests .tryst-test { display: inline-block; margin: 0; }
-.tryst-hindi { display: block; margin-top: 2px; font: 600 clamp(1rem, 2.4vw, 1.5rem)/1.3 "Noto Sans Devanagari", "Nirmala UI", sans-serif; color: #ffcf8a; }
-.tryst-speaker { margin: 6px 0 0; max-width: 40em; font-size: .9rem; color: #e8e0d0; text-shadow: 0 1px 6px #000; }
-.tryst-audio-credit { margin: 0; font-size: .76rem; color: #cfc6b4; }
-.tryst-audio-credit a { color: #ffcf8a; }
-@media (max-width: 900px) { .tryst-foot blockquote p + p { display: none; } }
-/* Keep the quote and note clear of the film / speech panel in the top right corner. */
-@media (min-width: 701px) { .tryst-foot blockquote, .tryst-note { max-width: calc(100% - min(38vw, 480px) - 24px); } }
-@media (max-width: 700px) { .tryst-video { width: auto; left: 12px; right: 12px; top: 108px; } .tryst-video video { aspect-ratio: 16 / 9; } .tryst-head h2 { font-size: 1.5rem; } .tryst-head { right: 64px; } .tryst-thumbs button { width: 48px; height: 34px; } .tryst-foot blockquote { font-size: .95rem; } .tryst-head { left: 16px; } .tryst-foot { padding: 0 16px 16px; } }
-@media (prefers-reduced-motion: reduce) { .tryst, .tryst-slide.on { animation: none; } .tryst-slide { transition: none; } }
-/* War anniversary shows: the speech plays in an embedded YouTube player in the top right corner. */
-.tryst-yt { position: absolute; right: 24px; top: 96px; width: min(38vw, 480px); margin: 0; z-index: 3; border: 3px solid rgba(255,255,255,.85); border-radius: 6px; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
-.tryst-yt iframe { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
-.tryst-yt figcaption { padding: 6px 8px; font-size: .74rem; background: rgba(0,0,0,.8); }
-.tryst-yt a, .tryst-links a, .tryst-note a { color: #ffcf8a; }
-.tryst-has-yt .tryst-video { right: auto; left: 28px; top: 200px; width: min(28vw, 360px); }
-.tryst-note { margin: 0; max-width: 60em; font-size: .8rem; color: #f3e6c8; text-shadow: 0 1px 6px #000; }
-.tryst-links { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .76rem; }
-@media (max-width: 900px) { .tryst-has-yt .tryst-video { display: none; } .tryst-yt { width: min(52vw, 420px); } }
-@media (max-width: 700px) { .tryst-yt { width: auto; left: 12px; right: 12px; top: 108px; } .tryst-yt iframe { min-height: 0; } .tryst-note { display: none; } }

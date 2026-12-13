@@ -403,6 +403,105 @@
     "subgroup": "Folk & Story Traditions"
    }
   },
+  "india_journey_jataka": {
+   "labels": [
+    "jataka"
+   ],
+   "values": [
+    22
+   ],
+   "chartType": "journey-map",
+   "scope": "module",
+   "source": "https://suttacentral.net/ja37/pli/ms",
+   "note": "Eleven kingdoms and cities where the tales are set, then eleven monuments that carved, painted and carried them from Bharhut and Ajanta to Kizil, Dunhuang, Borobudur, Bagan and Sukhothai. 22 stops across 2 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (5 stops show a general verse of the text, labelled as such).",
+   "meta": {
+    "title": "The Jataka tales: the Buddha’s past lives across Asia",
+    "subtitle": "Eleven kingdoms and cities where the tales are set, then eleven monuments that carved, painted and carried them from Bharhut and Ajanta to Kizil, Dunhuang, Borobudur, Bagan and Sukhothai",
+    "frequency": "Journey",
+    "color": "#b5651d",
+    "suffix": " stops",
+    "category": "Epics, Faiths & Journeys",
+    "subgroup": "Folk & Story Traditions"
+   }
+  },
+  "india_journey_jataka_tales_leg_km": {
+   "labels": [
+    "Benares (Varanasi)",
+    "Isipatana deer park (Sarnath)",
+    "Takkasila (Taxila)",
+    "Mithila (Janakpur)",
+    "Kusavati (Kushinagar)",
+    "Sagala, capital of Madda (Sialkot)",
+    "Champa (Bhagalpur)",
+    "Aritthapura, Sivi kingdom (Punjab)",
+    "Jetuttara (Nagari, near Chittorgarh)",
+    "Bank of the Ganga, Himalayan foothills"
+   ],
+   "values": [
+    262,
+    7,
+    1355,
+    1480,
+    203,
+    1107,
+    1455,
+    1588,
+    715,
+    685
+   ],
+   "chartType": "bar",
+   "scope": "module",
+   "source": "https://suttacentral.net/ja37/pli/ms",
+   "note": "Straight-line (great-circle) distance between consecutive stops: a schematic of how far each leg is, not the walked route.",
+   "meta": {
+    "title": "The Jataka tales: the Buddha’s past lives across Asia (Where the tales are set): kilometres per leg",
+    "subtitle": "Distance from each stop to the next, Where the tales are set",
+    "frequency": "Per leg",
+    "color": "#b5651d",
+    "suffix": " km",
+    "category": "Epics, Faiths & Journeys",
+    "subgroup": "Folk & Story Traditions"
+   }
+  },
+  "india_journey_jataka_carved_and_carried_leg_km": {
+   "labels": [
+    "Sanchi stupa",
+    "Amaravati stupa",
+    "Ajanta caves",
+    "Anuradhapura (Mahavihara)",
+    "Kizil caves, Kucha",
+    "Mogao caves, Dunhuang",
+    "Borobudur",
+    "Bagan (Ananda temple and Hpetleik pagodas)",
+    "Tivanka image house, Polonnaruwa",
+    "Wat Si Chum, Sukhothai"
+   ],
+   "values": [
+    342,
+    816,
+    661,
+    1447,
+    3723,
+    1050,
+    5530,
+    3612,
+    2090,
+    2264
+   ],
+   "chartType": "bar",
+   "scope": "module",
+   "source": "https://suttacentral.net/ja407/pli/ms",
+   "note": "Straight-line (great-circle) distance between consecutive stops: a schematic of how far each leg is, not the walked route.",
+   "meta": {
+    "title": "The Jataka tales: the Buddha’s past lives across Asia (Carved, painted and carried across Asia): kilometres per leg",
+    "subtitle": "Distance from each stop to the next, Carved, painted and carried across Asia",
+    "frequency": "Per leg",
+    "color": "#7b3f00",
+    "suffix": " km",
+    "category": "Epics, Faiths & Journeys",
+    "subgroup": "Folk & Story Traditions"
+   }
+  },
   "india_journey_buddha": {
    "labels": [
     "buddha"
@@ -923,6 +1022,132 @@
     "suffix": " places",
     "category": "Epics, Faiths & Journeys",
     "subgroup": "Sikh Journeys"
+   }
+  },
+  "india_jataka_tales_by_nipata": {
+   "labels": [
+    "Ekakanipāta (Ones)",
+    "Dukanipāta (Twos)",
+    "Tikanipāta (Threes)",
+    "Catukkanipāta (Fours)",
+    "Pañcakanipāta (Fives)",
+    "Chakkanipāta (Sixes)",
+    "Sattakanipāta (Sevens)",
+    "Aṭṭhakanipāta (Eights)",
+    "Navakanipāta (Nines)",
+    "Dasakanipāta (Tens)",
+    "Ekādasakanipāta (Elevens)",
+    "Dvādasakanipāta (Twelves)",
+    "Terasakanipāta (Thirteens)",
+    "Pakiṇṇakanipāta (The Miscellaneous Book)",
+    "Vīsatinipāta (Twenties)",
+    "Tiṁsanipāta (Thirties)",
+    "Cattālīsanipāta (Forties)",
+    "Paṇṇāsanipāta (Fifties)",
+    "Saṭṭhinipāta (Sixties)",
+    "Sattatinipāta (Seventies)",
+    "Asītinipāta (Eighties)",
+    "Mahānipāta (The Great Book)"
+   ],
+   "values": [
+    150,
+    100,
+    50,
+    50,
+    25,
+    20,
+    21,
+    10,
+    12,
+    16,
+    9,
+    10,
+    10,
+    13,
+    14,
+    10,
+    5,
+    3,
+    2,
+    2,
+    5,
+    10
+   ],
+   "chartType": "bar",
+   "scope": "module",
+   "source": "https://suttacentral.net/ja",
+   "note": "The Pali Jataka arranges its 547 tales in 22 books (nipatas) by how many verses each tale has: 150 single-verse tales, 100 with two verses, and so on up to the ten great tales of the Mahanipata, ending with the Vessantara Jataka. Counts are read from SuttaCentral’s catalogue.",
+   "meta": {
+    "title": "The 547 Jataka tales by book (nipata)",
+    "subtitle": "Number of tales in each of the 22 books of the Pali Jataka",
+    "frequency": "Per book",
+    "color": "#b5651d",
+    "suffix": " tales",
+    "category": "Epics, Faiths & Journeys",
+    "subgroup": "Folk & Story Traditions"
+   }
+  },
+  "india_jataka_cumulative_by_nipata": {
+   "labels": [
+    "Ekakanipāta",
+    "Dukanipāta",
+    "Tikanipāta",
+    "Catukkanipāta",
+    "Pañcakanipāta",
+    "Chakkanipāta",
+    "Sattakanipāta",
+    "Aṭṭhakanipāta",
+    "Navakanipāta",
+    "Dasakanipāta",
+    "Ekādasakanipāta",
+    "Dvādasakanipāta",
+    "Terasakanipāta",
+    "Pakiṇṇakanipāta",
+    "Vīsatinipāta",
+    "Tiṁsanipāta",
+    "Cattālīsanipāta",
+    "Paṇṇāsanipāta",
+    "Saṭṭhinipāta",
+    "Sattatinipāta",
+    "Asītinipāta",
+    "Mahānipāta"
+   ],
+   "values": [
+    150,
+    250,
+    300,
+    350,
+    375,
+    395,
+    416,
+    426,
+    438,
+    454,
+    463,
+    473,
+    483,
+    496,
+    510,
+    520,
+    525,
+    528,
+    530,
+    532,
+    537,
+    547
+   ],
+   "chartType": "line",
+   "scope": "module",
+   "source": "https://suttacentral.net/ja",
+   "note": "Running total of tales at the end of each book: the first three books alone hold 300 of the 547 tales, while the last ten books hold just 39.",
+   "meta": {
+    "title": "Jataka tales: cumulative count through the 22 books",
+    "subtitle": "Tale number at the end of each nipata",
+    "frequency": "Per book",
+    "color": "#7b3f00",
+    "suffix": " tales",
+    "category": "Epics, Faiths & Journeys",
+    "subgroup": "Folk & Story Traditions"
    }
   }
  }

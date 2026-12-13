@@ -4,7 +4,7 @@ import { formatInt, loadAtlasJson, showTip } from './atlasData.js';
 import './JourneyMap.css';
 
 // Shared projection & verse tradition mapping across the journey datasets.
-const VERSE_TRADITION = { Vedic: 'Hindu', Panchatantra: 'Hindu', Mahabharata: 'Hindu', Ramayana: 'Hindu', Buddhist: 'Buddhist', Jain: 'Jain', Sikh: 'Sikh' };
+const VERSE_TRADITION = { Vedic: 'Hindu', Panchatantra: 'Hindu', Mahabharata: 'Hindu', Ramayana: 'Hindu', Buddhist: 'Buddhist', Jataka: 'Buddhist', Jain: 'Jain', Sikh: 'Sikh' };
 const project = (lon, lat, k) => [lon * k, -Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * (180 / Math.PI) * k];
 
 function frameFor(points, k) {

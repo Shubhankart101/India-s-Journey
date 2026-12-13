@@ -54,6 +54,23 @@ describe('war anniversary presentations', () => {
     expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled();
   });
 
+  it('keeps the text in its own panel, away from the photograph and the films, and lets it be hidden', async () => {
+    render(<TrystMidnight />);
+    act(() => { window.dispatchEvent(new CustomEvent(WAR_EVENT, { detail: 'china-1962' })); });
+    const dialog = screen.getByRole('dialog', { name: WARS[1].label });
+    const foot = dialog.querySelector('.tryst-foot');
+    expect(foot.contains(dialog.querySelector('.tryst-slide.on'))).toBe(false);
+    expect(dialog.querySelector('.tryst-main .tryst-frame .tryst-slide.on')).not.toBeNull();
+    expect(dialog.querySelector('.tryst-main .tryst-media .tryst-video video')).not.toBeNull();
+    expect(foot.querySelector('blockquote')).not.toBeNull();
+
+    await userEvent.click(within(dialog).getByRole('button', { name: /Hide text/ }));
+    expect(foot.querySelector('blockquote')).toBeNull();
+    expect(within(dialog).getByRole('status')).toHaveTextContent(`1/${WARS[1].slides.length}`);
+    await userEvent.click(within(dialog).getByRole('button', { name: /Show text/ }));
+    expect(foot.querySelector('blockquote')).not.toBeNull();
+  });
+
   it('opens a war from its preview button, plays the local speeches and keeps the photos moving', async () => {
     vi.useFakeTimers({ shouldAdvanceTime: true });
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });

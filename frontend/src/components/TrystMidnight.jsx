@@ -70,6 +70,7 @@ function Presentation({ show, onClose }) {
   const [blocked, setBlocked] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [textOpen, setTextOpen] = useState(true);
   const audioRef = useRef(null);
   const manualUntil = useRef(0);
 
@@ -127,10 +128,10 @@ function Presentation({ show, onClose }) {
   const current = slides[slide];
   return (
     <div className={`tryst tryst-${show.id}${show.youtube ? ' tryst-has-yt' : ''}`} role="dialog" aria-modal="true" aria-label={show.label}>
-      <div className="tryst-stage">
-        {slides.map((s, i) => (
-          <img key={s.file} src={media(s.file)} alt={i === slide ? s.caption : ''} className={`tryst-slide ${i === slide ? 'on' : ''}`} loading={Math.abs(i - slide) < 2 ? 'eager' : 'lazy'} />
-        ))}
+      {/* A blurred copy of the current photograph fills the screen; the sharp photograph, the films and the
+          text each get their own band so that no caption is ever drawn over a picture or a video. */}
+      <div className="tryst-stage" aria-hidden="true">
+        <img key={current.file} src={media(current.file)} alt="" className="tryst-backdrop" />
         <div className="tryst-shade" />
       </div>
       <button type="button" className="tryst-close" onClick={onClose} aria-label="Close the presentation">✕</button>
@@ -139,25 +140,39 @@ function Presentation({ show, onClose }) {
         <h2>{show.title}{show.hindi && <span className="tryst-hindi" lang="hi">{show.hindi}</span>}</h2>
         {show.speaker && <p className="tryst-speaker">{show.speaker}</p>}
       </header>
-      <Reel key={show.id} reel={show.reel} />
-      {show.youtube && (
-        <figure className="tryst-yt">
-          <iframe
-            src={`https://www.youtube-nocookie.com/embed/${show.youtube}?autoplay=1&rel=0&playsinline=1`}
-            title={`Speech: ${show.speaker || show.title}`}
-            allow="autoplay; encrypted-media; picture-in-picture"
-            allowFullScreen
-          />
-          <figcaption>
-            Speech plays from the official upload. <a href={`https://www.youtube.com/watch?v=${show.youtube}`} target="_blank" rel="noopener noreferrer">Open on YouTube</a>
-          </figcaption>
-        </figure>
-      )}
-      <footer className="tryst-foot">
-        <blockquote>
-          {show.quote.map(line => <p key={line}>{line}</p>)}
-        </blockquote>
-        {show.note && <p className="tryst-note">{show.note}</p>}
+      <div className="tryst-main">
+        <div className="tryst-frame">
+          {slides.map((s, i) => (
+            <img key={s.file} src={media(s.file)} alt={i === slide ? s.caption : ''} className={`tryst-slide ${i === slide ? 'on' : ''}`} loading={Math.abs(i - slide) < 2 ? 'eager' : 'lazy'} />
+          ))}
+        </div>
+        <div className="tryst-media">
+          <Reel key={show.id} reel={show.reel} />
+          {show.youtube && (
+            <figure className="tryst-yt">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${show.youtube}?autoplay=1&rel=0&playsinline=1`}
+                title={`Speech: ${show.speaker || show.title}`}
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowFullScreen
+              />
+              <figcaption>
+                Speech plays from the official upload. <a href={`https://www.youtube.com/watch?v=${show.youtube}`} target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+              </figcaption>
+            </figure>
+          )}
+        </div>
+      </div>
+      <footer className={`tryst-foot${textOpen ? '' : ' tryst-foot-min'}`}>
+        <button type="button" className="tryst-text-toggle" onClick={() => setTextOpen(o => !o)} aria-expanded={textOpen}>
+          {textOpen ? 'Hide text ▾' : 'Show text ▴'}
+        </button>
+        {textOpen && (
+          <blockquote>
+            {show.quote.map(line => <p key={line}>{line}</p>)}
+          </blockquote>
+        )}
+        {textOpen && show.note && <p className="tryst-note">{show.note}</p>}
         <p className="tryst-caption" role="status">
           <b>{slide + 1}/{slides.length}</b> {current.caption} <a href={current.page} target="_blank" rel="noopener noreferrer">{current.creditLabel || show.photoCredit}</a>
         </p>
@@ -168,14 +183,14 @@ function Presentation({ show, onClose }) {
             </button>
           ))}
         </div>
-        {show.audioCredit && (
+        {textOpen && show.audioCredit && (
           <p className="tryst-audio-credit">{show.youtube ? 'Speech' : 'Audio'}:{' '}
             {(Array.isArray(show.audioCredit[0]) ? show.audioCredit : [show.audioCredit]).map(([label, url], i) => (
               <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{label}</a></span>
             ))}
           </p>
         )}
-        {show.links?.length > 0 && (
+        {textOpen && show.links?.length > 0 && (
           <ul className="tryst-links">
             {show.links.map(([label, url]) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
           </ul>

@@ -21,7 +21,7 @@ GROUP = "Epics, Faiths & Journeys"
 JOURNEY_SUBGROUP = {
     "pandavas": "Epics: Mahabharata & Ramayana", "rama": "Epics: Mahabharata & Ramayana",
     "vedas-upanishads": "Vedic & Upanishadic Journeys", "buddha": "Buddhist Journeys", "mahavira": "Jain Journeys",
-    "sikh-gurus": "Sikh Journeys", "panchatantra": "Folk & Story Traditions",
+    "sikh-gurus": "Sikh Journeys", "panchatantra": "Folk & Story Traditions", "jataka": "Folk & Story Traditions",
 }
 
 
@@ -69,7 +69,34 @@ def journey_series():
         "meta": {"title": "The ten Sikh Gurus: key places mapped", "subtitle": "Stops per Guru", "frequency": "Per Guru",
                  "color": "#e07b00", "suffix": " places", "category": GROUP, "subgroup": "Sikh Journeys"},
     }
+    series.update(jataka_series(data))
     return series
+
+
+def jataka_series(data):
+    """The 547 Jatakas by nipata, from SuttaCentral's menu (cached by pull_faith_verses.py)."""
+    books = json.loads((DATA / "faith-sources" / "jataka-nipatas.json").read_text(encoding="utf-8"))
+    sub = JOURNEY_SUBGROUP["jataka"]
+    out = {
+        "india_jataka_tales_by_nipata": {
+            "labels": [f"{b['name']} ({b['english'].replace('The Book of the ', '')})" for b in books["nipatas"]],
+            "values": [b["count"] for b in books["nipatas"]],
+            "chartType": "bar", "scope": "module", "source": books["source"],
+            "note": ("The Pali Jataka arranges its 547 tales in 22 books (nipatas) by how many verses each tale has: 150 single-verse tales, "
+                     "100 with two verses, and so on up to the ten great tales of the Mahanipata, ending with the Vessantara Jataka. Counts are read from SuttaCentral\u2019s catalogue."),
+            "meta": {"title": "The 547 Jataka tales by book (nipata)", "subtitle": "Number of tales in each of the 22 books of the Pali Jataka",
+                     "frequency": "Per book", "color": "#b5651d", "suffix": " tales", "category": GROUP, "subgroup": sub},
+        },
+        "india_jataka_cumulative_by_nipata": {
+            "labels": [b["name"] for b in books["nipatas"]],
+            "values": [b["last"] for b in books["nipatas"]],
+            "chartType": "line", "scope": "module", "source": books["source"],
+            "note": "Running total of tales at the end of each book: the first three books alone hold 300 of the 547 tales, while the last ten books hold just 39.",
+            "meta": {"title": "Jataka tales: cumulative count through the 22 books", "subtitle": "Tale number at the end of each nipata",
+                     "frequency": "Per book", "color": "#7b3f00", "suffix": " tales", "category": GROUP, "subgroup": sub},
+        },
+    }
+    return out
 
 
 def main():

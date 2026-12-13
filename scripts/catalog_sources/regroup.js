@@ -149,7 +149,7 @@
     [G.faith, 'Buddhist Journeys', 'The Buddha\u2019s life from Lumbini to Kushinagar, and how his teaching spread across Asia.', 'Buddhist Journeys'],
     [G.faith, 'Jain Journeys', 'Mahavira\u2019s path from Kundagrama to Pavapuri.', 'Jain Journeys'],
     [G.faith, 'Sikh Journeys', 'The ten Gurus and the places that mark their lives, including Guru Nanak\u2019s long journeys.', 'Sikh Journeys'],
-    [G.faith, 'Folk & Story Traditions', 'The Panchatantra\u2019s road from India to Persia, the Arab world and Europe.', 'Folk & Story Traditions'],
+    [G.faith, 'Folk & Story Traditions', 'The Panchatantra\u2019s road from India to Persia, the Arab world and Europe, and the Jataka tales from Benares to Borobudur.', 'Folk & Story Traditions'],
     [G.maps, 'Payments & Banking Maps', 'UPI, cards, deposits and credit drawn state by state.', 'Payments & Digital Banking on the map'],
     [G.maps, 'State Economy & Fiscal Maps', 'GSDP, income, taxes and fiscal strength on the map.', 'State Performance & Regional Health on the map'],
     [G.maps, 'State Services & Welfare Maps', 'Power, water, housing and scheme coverage on the map.', 'State Performance & Regional Health on the map'],

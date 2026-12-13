@@ -131,6 +131,7 @@ JOURNEY_TEXT = {
     ],
     "Folk & Story Traditions": [
         "The Panchatantra, a Sanskrit book of animal fables, travelled from India to Persia in the sixth century, into Arabic as Kalila wa Dimna, and from there into Europe. The map follows the book's road with a verse for each stage.",
+        "The Jataka tales, 547 stories of the Buddha's past lives, are set in Benares, Takkasila, Mithila and the Sivi kingdom, and were carved at Bharhut and Sanchi, painted at Ajanta and carried to Kizil, Dunhuang, Borobudur, Bagan and Sukhothai. Each stop shows a Pali gatha from the tale.",
     ],
 }
 

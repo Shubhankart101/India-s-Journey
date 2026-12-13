@@ -11,7 +11,7 @@ SUBGROUPS = {
     "Sikh Journeys",
     "Folk & Story Traditions",
 }
-EXPECTED_JOURNEYS = {"vedas-upanishads", "panchatantra", "buddha", "mahavira", "sikh-gurus", "pandavas", "rama"}
+EXPECTED_JOURNEYS = {"vedas-upanishads", "panchatantra", "jataka", "buddha", "mahavira", "sikh-gurus", "pandavas", "rama"}
 
 
 def load(relative):
@@ -81,6 +81,18 @@ def test_group_is_present_among_eleven():
     map_ids = {item["series"]["labels"][0] for item in members if item["series"]["chart_type"] == "journey-map"}
     assert map_ids == EXPECTED_JOURNEYS
     assert {item["subgroup"] for item in members} == SUBGROUPS
+
+
+def test_jataka_journey_and_nipata_stats():
+    journey = next(j for j in load("data/faith-journeys.json")["journeys"] if j["id"] == "jataka")
+    for route in journey["routes"]:
+        for stop in route["stops"]:
+            assert stop["quote"]["lang"] == "pi" or stop["quote"]["work"] == "Jataka", stop["id"]
+            assert "suttacentral.net/ja" in stop["quote"]["verified_from"], stop["id"]
+    series = load("data/atlas-series.json")["series"]
+    by_book = series["india_jataka_tales_by_nipata"]
+    assert len(by_book["labels"]) == 22 and sum(by_book["values"]) == 547
+    assert series["india_jataka_cumulative_by_nipata"]["values"][-1] == 547
 
 
 def test_old_epic_location_still_resolves():
