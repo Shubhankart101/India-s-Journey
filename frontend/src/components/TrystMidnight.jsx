@@ -97,7 +97,7 @@ function Presentation({ show, onClose }) {
     });
     audio.addEventListener('play', () => setSpeaking(true));
     audio.addEventListener('pause', () => setSpeaking(false));
-    audio.addEventListener('ended', () => {
+    const advance = () => {
       if (part < tracks.length - 1) {
         part += 1;
         audio.src = media(tracks[part]);
@@ -106,7 +106,10 @@ function Presentation({ show, onClose }) {
       }
       setProgress(1);
       setSpeaking(false);
-    });
+    };
+    audio.addEventListener('ended', advance);
+    // A recording that fails to load is skipped so the rest of the speeches still play.
+    audio.addEventListener('error', () => { if (audio.getAttribute('src')) advance(); });
     audio.play().catch(() => setBlocked(true));
     return () => { document.removeEventListener('keydown', onKey); audio.pause(); setSpeaking(false); };
   }, [show, slides, onClose]);
@@ -194,7 +197,7 @@ export default function TrystMidnight() {
     const open = next => {
       if (!next) return;
       setShow(current => {
-        if (!current) { resume.current = player.getSnapshot().playing; player.pause(); }
+        if (!current) { resume.current = player.isActive(); player.pause(); }
         return next;
       });
     };

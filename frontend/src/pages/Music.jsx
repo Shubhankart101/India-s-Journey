@@ -25,6 +25,8 @@ export default function Music() {
     [group, era],
   );
   const { track } = p;
+  const on = p.playing || p.changing;
+  const pool = useMemo(() => visible.map(v => v.i), [visible]);
 
   return (
     <>
@@ -37,7 +39,7 @@ export default function Music() {
             National songs, patriotic classics, the marches of the Indian National Army, the bands of the Indian Armed Forces and the sung songs of the Navy and Air Force, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page. Tracks marked "via YouTube" stream from the official uploads in a small player card.
           </p>
           <div className="music-hero-actions">
-            <button type="button" className="btn btn-primary" onClick={() => player.play()}>{p.playing ? 'Playing' : '▶ Play the playlist'}</button>
+            <button type="button" className="btn btn-primary" onClick={() => player.play(p.started || on ? undefined : pool[0], pool)}>{on ? 'Playing' : '▶ Play the playlist'}</button>
             <button type="button" className="btn btn-secondary" onClick={() => player.toggleShuffle()} aria-pressed={p.shuffle}>Shuffle {p.shuffle ? 'on' : 'off'}</button>
             <button type="button" className="btn btn-secondary" onClick={() => player.cycleRepeat()}>Repeat {p.repeat === 'one' ? 'one song' : 'whole playlist'}</button>
           </div>
@@ -63,12 +65,12 @@ export default function Music() {
         </div>
         <div className="music-controls">
           <button type="button" onClick={() => player.prev()} aria-label="Previous song">⏮</button>
-          <button type="button" className="music-main" onClick={() => player.toggle()} aria-label={p.playing ? 'Pause' : 'Play'}>{p.playing ? '⏸' : '▶'}</button>
+          <button type="button" className="music-main" onClick={() => player.toggle()} aria-label={on ? 'Pause' : 'Play'}>{on ? '⏸' : '▶'}</button>
           <button type="button" onClick={() => player.next()} aria-label="Next song">⏭</button>
         </div>
         <div className="music-seek">
           <span>{fmtTime(p.time)}</span>
-          <input type="range" min="0" max={Math.max(p.duration, 1)} step="1" value={Math.min(p.time, p.duration || 0)} onChange={e => player.seek(Number(e.target.value))} aria-label="Seek" />
+          <input type="range" min="0" max={Math.max(p.duration, 1)} step="1" value={Math.min(p.time, p.duration || 0)} disabled={!p.duration} onChange={e => player.seek(Number(e.target.value))} aria-label="Seek" />
           <span>{fmtTime(p.duration)}</span>
         </div>
         <label className="music-volume">Volume
@@ -94,8 +96,8 @@ export default function Music() {
         <ol className="music-list">
           {visible.map(({ t, i }) => (
             <li key={t.id} className={i === p.index ? 'current' : ''}>
-              <button type="button" className="music-row" onClick={() => (i === p.index && p.playing ? player.pause() : player.play(i))} aria-label={`${i === p.index && p.playing ? 'Pause' : 'Play'} ${t.title}`}>
-                <span className="music-row-icon" aria-hidden="true">{i === p.index && p.playing ? '⏸' : '▶'}</span>
+              <button type="button" className="music-row" onClick={() => (i === p.index && on ? player.pause() : player.play(i, pool))} aria-label={`${i === p.index && on ? 'Pause' : 'Play'} ${t.title}`}>
+                <span className="music-row-icon" aria-hidden="true">{i === p.index && on ? '⏸' : '▶'}</span>
                 <span className="music-row-text">
                   <strong>{t.title} {t.hindi && <em lang="hi">{t.hindi}</em>}</strong>
                   <small>{t.artist}{t.year ? ` · ${t.year}` : ''}{t.youtube ? ' · via YouTube' : ''}</small>

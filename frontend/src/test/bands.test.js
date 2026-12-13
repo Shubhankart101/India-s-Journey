@@ -38,4 +38,33 @@ describe('background music', () => {
     player.play(MUSIC_TRACKS.findIndex(t => t.file));
     expect(dock.hidden).toBe(true);
   });
+
+  it('keeps next and previous inside the tab being browsed', () => {
+    const pool = MUSIC_TRACKS.flatMap((t, i) => (t.group === 'INA' ? [i] : [])).slice(0, 3);
+    player.play(pool[0], pool);
+    player.next();
+    expect(player.getSnapshot().index).toBe(pool[1]);
+    player.next(); player.next();
+    expect(player.getSnapshot().index).toBe(pool[0]);
+  });
+
+  it('can be paused while a record is still being lowered onto the turntable', () => {
+    vi.useFakeTimers();
+    const target = MUSIC_TRACKS.findIndex((t, i) => t.file && i !== player.getSnapshot().index);
+    player.play(target, null);
+    expect(player.getSnapshot().changing).toBe(true);
+    expect(player.isActive()).toBe(true);
+    player.toggle();
+    expect(player.isActive()).toBe(false);
+    window.HTMLMediaElement.prototype.play.mockClear();
+    vi.advanceTimersByTime(3000);
+    expect(window.HTMLMediaElement.prototype.play).not.toHaveBeenCalled();
+    vi.useRealTimers();
+  });
+
+  it('ignores a missing or infinite duration when seeking', () => {
+    expect(() => player.seek(Number.NaN)).not.toThrow();
+    player.seek(-5);
+    expect(player.getSnapshot().time).toBe(0);
+  });
 });

@@ -278,7 +278,7 @@ export default function Sources() {
 
         <details className="reference-panel">
           <summary>Republic Day &amp; war anniversary presentations: photographs, films &amp; speeches</summary>
-          <p className="muted">Photographs are downloaded from Wikimedia Commons (resized) under the licence shown. The Republic Day, 1947-48 and 1962 recordings and the silent films are copies of the uploads credited below, kept with their copyright owners (Prasar Bharati, INC Archives, British Pathé, British Movietone / AP Archive); the other speeches play from the official uploads through YouTube's embedded player.</p>
+          <p className="muted">Photographs are downloaded from Wikimedia Commons (resized) under the licence shown. Every speech recording and silent film is a copy of the upload credited below (Prasar Bharati Archives, Doordarshan, All India Radio, INC Archives, HMV, British Pathé, British Movietone / AP Archive), and its copyright stays with the owner; when a speech came inside a longer programme, only the speech was kept.</p>
           <ul className="illustration-list">
             {[REPUBLIC, ...WARS].map(w => (
               <li key={w.id}>

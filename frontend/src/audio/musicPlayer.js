@@ -15,8 +15,11 @@ const state = {
   error: '',
   queue: MUSIC_TRACKS,
   mode: 'all',
+  changing: false,
   snapshot: null,
 };
+// Indices the user is browsing (a playlist tab); "next" stays within them.
+let userPool = null;
 const setMode = m => { state.mode = m; };
 
 const SWAP_MS = 1700;
@@ -25,7 +28,34 @@ const listeners = new Set();
 
 function publish() {
   state.snapshot = { ...state, track: state.queue[state.index] };
+  syncMediaSession();
   listeners.forEach(fn => fn());
+}
+
+const finite = n => (Number.isFinite(n) && n > 0 ? n : 0);
+
+// Lock-screen, headset and keyboard media keys.
+let sessionTrack = null;
+function syncMediaSession() {
+  const ms = typeof navigator !== 'undefined' ? navigator.mediaSession : null;
+  if (!ms) return;
+  const track = state.queue[state.index];
+  if (track && track !== sessionTrack && typeof window.MediaMetadata === 'function') {
+    sessionTrack = track;
+    ms.metadata = new window.MediaMetadata({ title: track.title, artist: track.artist || '', album: "India's Music" });
+  }
+  ms.playbackState = state.playing ? 'playing' : 'paused';
+}
+
+function bindMediaKeys() {
+  const ms = typeof navigator !== 'undefined' ? navigator.mediaSession : null;
+  if (!ms?.setActionHandler) return;
+  const on = (action, fn) => { try { ms.setActionHandler(action, fn); } catch { /* unsupported action */ } };
+  on('play', () => player.play());
+  on('pause', () => player.pause());
+  on('nexttrack', () => player.next());
+  on('previoustrack', () => player.prev());
+  on('seekto', d => player.seek(d.seekTime));
 }
 
 const reduced = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -35,6 +65,8 @@ let stallTimer = null;
 
 // Tracks with a `youtube` id stream through the YouTube IFrame player, shown in a small visible card.
 let yt = null;
+let ytReady = false;
+let ytPending = null;
 let ytApi = null;
 let ytPoll = null;
 let dock = null;
@@ -74,6 +106,7 @@ function showDock(track) {
 
 function ytStop() {
   clearInterval(ytPoll);
+  ytPending = null;
   try { yt?.pauseVideo?.(); } catch { /* player not ready */ }
   showDock(null);
 }
@@ -83,7 +116,7 @@ function onYtState(e) {
   if (e.data === S.PLAYING) {
     state.playing = true; state.started = true; state.changing = false;
     clearInterval(ytPoll);
-    ytPoll = setInterval(() => { state.time = yt.getCurrentTime?.() || 0; state.duration = yt.getDuration?.() || 0; publish(); }, 500);
+    ytPoll = setInterval(() => { state.time = finite(yt.getCurrentTime?.()); state.duration = finite(yt.getDuration?.()); publish(); }, 500);
   } else if (e.data === S.PAUSED) {
     state.playing = false; clearInterval(ytPoll);
   } else if (e.data === S.ENDED) {
@@ -95,26 +128,36 @@ function onYtState(e) {
   publish();
 }
 
+function ytCue(track, autoplay) {
+  if (!ytReady) { ytPending = { track, autoplay }; return; }
+  ytPending = null;
+  yt.setVolume(Math.round(state.volume * 100));
+  if (autoplay) yt.loadVideoById(track.youtube);
+  else yt.cueVideoById(track.youtube);
+}
+
 function ytLoad(track, autoplay) {
   showDock(track);
   loadYtApi().then(YT => {
     if (state.queue[state.index] !== track) return;
     if (!yt) {
       yt = new YT.Player('ij-yt-frame', {
-        width: 320, height: 180, videoId: track.youtube,
-        playerVars: { autoplay: autoplay ? 1 : 0, playsinline: 1, rel: 0 },
+        width: 320, height: 180,
+        playerVars: { playsinline: 1, rel: 0 },
         events: {
-          onReady: e => { e.target.setVolume(Math.round(state.volume * 100)); if (autoplay) e.target.playVideo(); },
+          onReady: () => { ytReady = true; if (ytPending) ytCue(ytPending.track, ytPending.autoplay); },
           onStateChange: onYtState,
           onError: () => {
-            state.error = `Could not play "${track.title}" on YouTube. Skipping to the next track.`;
+            const current = state.queue[state.index];
+            if (!current?.youtube) return;
+            state.error = `Could not play "${current.title}" on YouTube. Skipping to the next track.`;
             publish();
-            setTimeout(() => load(nextIndex(1), true), 1200);
+            setTimeout(() => { if (state.queue[state.index] === current) load(nextIndex(1), true); }, 1200);
           },
         },
       });
-    } else if (autoplay) yt.loadVideoById(track.youtube);
-    else yt.cueVideoById(track.youtube);
+    }
+    ytCue(track, autoplay);
   });
 }
 
@@ -145,9 +188,10 @@ function load(index, autoplay) {
   } else state.changing = false;
   publish();
 }
-// In background mode the queue is limited to the armed forces band recordings.
+// In background mode the queue is limited to the armed forces band recordings; otherwise to the tab being browsed.
 function nextIndex(step) {
-  const pool = state.mode === 'bands' && BAND_INDICES.length ? BAND_INDICES : null;
+  const bands = state.mode === 'bands' && BAND_INDICES.length ? BAND_INDICES : null;
+  const pool = bands || (userPool?.length ? userPool : null);
   const n = pool ? pool.length : state.queue.length;
   const at = pool ? Math.max(0, pool.indexOf(state.index)) : state.index;
   const map = i => (pool ? pool[i] : i);
@@ -167,8 +211,9 @@ function ensure() {
   audio.volume = state.volume;
   audio.addEventListener('play', () => { state.playing = true; state.started = true; publish(); });
   audio.addEventListener('pause', () => { state.playing = false; publish(); });
-  audio.addEventListener('timeupdate', () => { state.time = audio.currentTime; publish(); });
-  audio.addEventListener('loadedmetadata', () => { state.duration = audio.duration || 0; publish(); });
+  audio.addEventListener('timeupdate', () => { state.time = finite(audio.currentTime); publish(); });
+  audio.addEventListener('loadedmetadata', () => { state.duration = finite(audio.duration); publish(); });
+  audio.addEventListener('durationchange', () => { state.duration = finite(audio.duration); publish(); });
   audio.addEventListener('ended', () => {
     if (state.repeat === 'one') { audio.currentTime = 0; audio.play().catch(() => {}); return; }
     load(nextIndex(1), true);
@@ -203,14 +248,17 @@ function ensure() {
     if (state.queue.length > 1) setTimeout(() => load(nextIndex(1), true), 1200);
   });
   state.snapshot = null;
+  bindMediaKeys();
   load(0, false);
 }
 
 export const player = {
   subscribe(fn) { listeners.add(fn); ensure(); return () => listeners.delete(fn); },
   getSnapshot() { if (!state.snapshot) publish(); return state.snapshot; },
-  play(index) {
+  // `pool` is the list of track indices currently on screen, so next/previous stay inside that tab.
+  play(index, pool) {
     ensure();
+    if (pool !== undefined) userPool = pool && pool.length ? pool : null;
     if (state.changing && index === undefined) return;
     if (index !== undefined || !state.started) setMode('all');
     if (index !== undefined && index !== state.index) load(index, true);
@@ -218,20 +266,23 @@ export const player = {
     else if (isYt()) yt?.playVideo?.();
     else audio.play().catch(() => {});
   },
-  pause() { clearTimeout(swapTimer); state.changing = false; if (isYt()) { try { yt?.pauseVideo?.(); } catch { /* not ready */ } state.playing = false; } audio?.pause(); publish(); },
+  pause() { clearTimeout(swapTimer); state.changing = false; if (ytPending) ytPending.autoplay = false; if (isYt()) { try { yt?.pauseVideo?.(); } catch { /* not ready */ } state.playing = false; } audio?.pause(); publish(); },
+  // True while music is playing or a record is being lowered and about to play.
+  isActive() { return state.playing || state.changing; },
   startBackground() {
     ensure();
     if (!audio) return;
     state.volume = Math.min(state.volume, 0.5);
     audio.volume = state.volume;
     try { yt?.setVolume?.(Math.round(state.volume * 100)); } catch { /* not ready */ }
+    publish();
     const onBand = BAND_INDICES.includes(state.index);
     if (!state.started) setMode('bands');
     if (state.mode === 'bands' && (!state.started || !onBand)) load(onBand ? state.index : BAND_INDICES[0], true);
     else if (isYt()) yt?.playVideo?.();
     else audio.play().catch(() => {});
   },
-  toggle() { if (state.playing) player.pause(); else player.play(); },
+  toggle() { if (state.playing || state.changing) player.pause(); else player.play(); },
   next() { ensure(); load(nextIndex(1), true); },
   prev() {
     ensure();
@@ -241,8 +292,9 @@ export const player = {
   },
   seek(seconds) {
     if (!Number.isFinite(seconds)) return;
-    if (isYt()) { try { yt?.seekTo?.(seconds, true); } catch { /* not ready */ } return; }
-    if (audio) audio.currentTime = seconds;
+    const t = Math.max(0, state.duration ? Math.min(seconds, state.duration - 0.5) : seconds);
+    if (isYt()) { try { yt?.seekTo?.(t, true); } catch { /* not ready */ } return; }
+    if (audio) { audio.currentTime = t; state.time = t; publish(); }
   },
   setVolume(v) { state.volume = v; if (audio) audio.volume = v; try { yt?.setVolume?.(Math.round(v * 100)); } catch { /* not ready */ } publish(); },
   toggleShuffle() { state.shuffle = !state.shuffle; publish(); },

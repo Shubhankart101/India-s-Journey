@@ -57,14 +57,14 @@ test.describe('site', () => {
     await expect(dialog).toBeHidden();
   });
 
-  test('war anniversary preview shows the photographs and the embedded speech', async ({ page }) => {
+  test('war anniversary preview shows the photographs and plays the local speeches', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('button', { name: /Kargil war/ }).click();
     const dialog = page.getByRole('dialog', { name: /Kargil war of 1999/ });
     await expect(dialog).toBeVisible();
     await expect(dialog.locator('img.tryst-slide.on')).toHaveJSProperty('complete', true);
     await expect(dialog.locator('img.tryst-slide.on')).not.toHaveJSProperty('naturalWidth', 0);
-    await expect(dialog.locator('.tryst-yt iframe')).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/6DQJdCenisw/);
+    await expect(dialog.locator('.tryst-yt')).toHaveCount(0);
     await dialog.getByRole('button', { name: 'Close the presentation' }).click();
     await expect(dialog).toBeHidden();
   });
@@ -77,7 +77,7 @@ test.describe('site', () => {
     await expect(dialog.locator('img.tryst-slide.on')).not.toHaveJSProperty('naturalWidth', 0);
     await expect(dialog.locator('.tryst-video video')).toHaveAttribute('src', /republic\/film-/);
     await dialog.getByRole('button', { name: 'Close the presentation' }).click();
-    for (const file of ['republic/speech-1950-swearing-in.mp3', 'wars/china-1962/speech-nehru-1962.mp3', 'wars/zojila-1948/speech-cariappa.mp3']) {
+    for (const file of ['republic/speech-1950-swearing-in.mp3', 'wars/china-1962/speech-nehru-oct-1962.mp3', 'wars/zojila-1948/speech-cariappa.mp3', 'wars/kargil-1999/speech-vajpayee.mp3']) {
       const res = await request.get(`/${file}`);
       expect(res.ok(), file).toBeTruthy();
     }

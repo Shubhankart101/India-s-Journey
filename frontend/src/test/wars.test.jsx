@@ -25,9 +25,12 @@ describe('war anniversary presentations', () => {
       expect(local.filter(f => !existsSync(resolve(PUBLIC, f)))).toEqual([]);
       expect(war.audio || war.youtube).toBeTruthy();
     }
-    // The 1948 and 1962 speeches are the real recordings, served locally so they always play.
-    expect(WARS[0].audio).toMatch(/cariappa\.mp3$/);
-    expect(WARS[1].audio).toMatch(/nehru-1962\.mp3$/);
+    // Every war speech is a real recording served locally, so it always plays.
+    for (const war of WARS) expect([].concat(war.audio).length).toBeGreaterThanOrEqual(2);
+    expect(WARS[0].audio[0]).toMatch(/cariappa\.mp3$/);
+    // 1962 is Nehru's broadcast of 22 October 1962 announcing the Chinese attack, not the later Assam broadcast.
+    expect(WARS[1].audio[0]).toMatch(/nehru-oct-1962\.mp3$/);
+    expect(WARS[1].audioCredit[0][1]).toContain('KrjBxbaUXk0');
   });
 
   it('opens in the first ten minutes IST of each anniversary only, Republic Day at 08:00', () => {
@@ -51,7 +54,7 @@ describe('war anniversary presentations', () => {
     expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled();
   });
 
-  it('opens a war from its preview button with the embedded speech and keeps the photos moving', async () => {
+  it('opens a war from its preview button, plays the local speeches and keeps the photos moving', async () => {
     vi.useFakeTimers({ shouldAdvanceTime: true });
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     render(<><TrystMidnight /><TrystPreviewButton /></>);
@@ -59,9 +62,9 @@ describe('war anniversary presentations', () => {
     await user.click(screen.getByRole('button', { name: /Kargil war/ }));
 
     const dialog = await screen.findByRole('dialog', { name: kargil.label });
-    expect(within(dialog).getByTitle(/^Speech:/).getAttribute('src')).toContain(`/embed/${kargil.youtube}`);
-    expect(within(dialog).getByRole('link', { name: 'Open on YouTube' })).toHaveAttribute('href', expect.stringContaining(kargil.youtube));
-    expect(within(dialog).queryByRole('button', { name: /Play the speech/ })).toBeNull();
+    expect(within(dialog).queryByTitle(/^Speech:/)).toBeNull();
+    expect(window.HTMLMediaElement.prototype.play).toHaveBeenCalled();
+    expect(within(dialog).getByRole('link', { name: /Vikram Batra/ })).toHaveAttribute('href', expect.stringContaining('O4DQa2MXUBo'));
     expect(screen.getByRole('status')).toHaveTextContent(`1/${kargil.slides.length}`);
 
     act(() => { vi.advanceTimersByTime(9500); });

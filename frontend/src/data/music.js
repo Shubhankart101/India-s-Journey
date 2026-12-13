@@ -377,7 +377,8 @@ const ARMY_RIGHTS = 'Official recording published by the Indian Army (Ministry o
 const ARMY_NOTE = `Martial tune performed by the Indian Army Band, from the Indian Army's official list of martial tunes (${ARMY_PAGE}).`;
 const BR_2019 = ['Wikimedia Commons: Beating Retreat Ceremony of 2019 at Vijay Chowk', COMMONS + 'Prime_Minister_Modi_attends_the_Beating_Retreat_Ceremony_of_2019_at_Vijay_Chowk.webm'];
 const BR_2019_RIGHTS = "Audio taken from the Prime Minister's Office video, licensed CC BY 3.0 (credit: Narendra Modi / narendramodi.in). Performance by the massed bands of the Indian Armed Forces.";
-// "MARTIAL MUSIC : INDIAN ARMY" series on the official ADGPI (Indian Army) YouTube channel, streamed rather than copied.
+// "MARTIAL MUSIC : INDIAN ARMY" series on the official ADGPI (Indian Army) YouTube channel, kept as local copies so
+// the background playlist never depends on the YouTube player.
 const YT = 'https://www.youtube.com/watch?v=';
 function ADGPI_TRACKS() {
   return [
@@ -390,10 +391,57 @@ function ADGPI_TRACKS() {
     ['b-9e59Ohxa4', 'Martial Music (11 May 2016)', 'मार्शल संगीत', 'Martial tune from the series.'],
     ['hjYWdExDbQM', 'Martial Music (martial tune, 11 May 2016)', 'मार्शल संगीत', 'Quick march from the series.'],
   ].map(([id, title, hindi, note]) => ({
-    id: `adgpi-${id.toLowerCase()}`, youtube: id, title, hindi, artist: 'Indian Army Band (ADGPI)', group: 'Bands', year: '2016',
-    note: `${note} From the "Martial Music: Indian Army" series published by the Additional Directorate General of Public Information. Streams from YouTube.`,
+    id: `adgpi-${id.toLowerCase()}`, file: `music/bands/yt-${id}.mp3`, title, hindi, artist: 'Indian Army Band (ADGPI)', group: 'Bands', year: '2016',
+    note: `${note} From the "Martial Music: Indian Army" series published by the Additional Directorate General of Public Information.`,
     source: [`YouTube: ADGPI - Indian Army, "MARTIAL MUSIC : INDIAN ARMY" (${title})`, YT + id],
-    rights: 'Official upload by the Indian Army (ADGPI); played through the embedded YouTube player, not copied.',
+    rights: 'Official upload by the Indian Army (ADGPI); audio copied from the upload, rights remain with the Indian Army.',
+  }));
+}
+// A set of the services' marches, slow marches and calls in the "The Unsung Heroes" YouTube collection.
+function MARCH_TRACKS() {
+  return [
+    ['3qBuldAibmw', 'Kadam Kadam Badhaye Ja (band)', 'कदम कदम बढ़ाए जा', 'The INA marching song of 1943, now the quick march of the Indian Army.'],
+    ['YAKpHMuvYQk', 'Jai Bharti (band)', 'जय भारती', 'The march of the Indian Navy.'],
+    ['M4iU6S94D7Y', 'Vaayu Sena Nishan', 'वायु सेना निशान', 'Slow march of the Indian Air Force, played when the Colour is marched on.'],
+    ['3uu2wSHDs2M', 'Sam Bahadur (quick march)', 'सैम बहादुर', 'Composed by Rifleman L. B. Gurung and Harold Joseph in honour of Field Marshal Sam Manekshaw.'],
+    ['zplaZv41s80', 'Desh Pukare Jab Sabko', 'देश पुकारे जब सबको', 'March of the Indian Air Force.'],
+    ['ib69leOnWh0', 'Indian Fleet', 'इंडियन फ्लीट', 'Quick march of the Indian Navy.'],
+    ['GSMK1-zrtzY', 'Samman Guard', 'सम्मान गार्ड', 'Slow march played for a guard of honour.'],
+    ['POc7xkYcBUQ', 'Almora', 'अल्मोड़ा', 'Quick march.'],
+    ['3puK1JAUGTY', 'Veer Bharat', 'वीर भारत', 'Quick march.'],
+    ['ewy5ps7A-4g', 'Aakash Ganga', 'आकाश गंगा', 'Slow march.'],
+    ['Y3ZM3xWMUec', 'Hanste Lushai', 'हँसते लुशाई', 'Quick march.'],
+    ['zMCjgOUYWf4', 'Anand Lok', 'आनंद लोक', 'Slow march.'],
+    ['I2ojToDwZFM', 'Samudra Manthan', 'समुद्र मंथन', 'Quick march.'],
+    ['oCYLOUFXCYM', 'Shaurya Gyan Sankalp', 'शौर्य ज्ञान संकल्प', 'Quick march.'],
+    ['zFPiabNe_kU', 'Northern Border', 'नॉर्दर्न बॉर्डर', 'Quick march.'],
+    ['LNQ9h1vxa1o', 'Vijay Bharat', 'विजय भारत', 'Quick march.'],
+    ['hxST9J6A33I', 'Gorkha Brigade', 'गोरखा ब्रिगेड', 'Pipes and drums.'],
+    ['0dwRrwYpFjc', "Drummer's Call", 'ड्रमर्स कॉल', 'Massed drums.'],
+    ['Harjrp9Xc4Y', 'Shyok Shastra', 'श्योक शस्त्र', 'Bugle call.'],
+    ['NbRhDKeenFk', 'Sare Jahan Se Achha (band)', 'सारे जहाँ से अच्छा', 'The band arrangement played at every Beating Retreat.'],
+    ['5EYKl5RUYVM', 'Taaqat Watan Ki', 'ताक़त वतन की', 'Band arrangement of the patriotic song.'],
+  ].map(([id, title, hindi, note]) => ({
+    id: `march-${id.toLowerCase()}`, file: `music/bands/yt-${id}.mp3`, title, hindi, artist: 'Indian Armed Forces band', group: 'Bands', year: '',
+    note: `${note} Military band recording; the collection does not name the band.`,
+    source: [`YouTube: The Unsung Heroes, "${title.replace(' (band)', '')}"`, YT + id],
+    rights: 'Military band recording republished on YouTube by The Unsung Heroes; performer and rights holder not stated. Audio copied from the upload.',
+  }));
+}
+// Performances by the service bands at the Beating Retreat ceremony, from broadcaster uploads.
+function RETREAT_TRACKS() {
+  return [
+    ['rTHzmhIPzmM', 'Air Force Colour: Air Force Band at Beating Retreat 2020', 'वायु सेना बैंड', 'Indian Air Force Band', '2020', 'Doordarshan National, "Air Force Band I Air Force Colour I Beating the Retreat Ceremony 2020"', 'Broadcast by Doordarshan (Prasar Bharati).'],
+    ['FuyrDj-_pnA', 'Indian Air Force Band at Beating Retreat 2021', 'वायु सेना बैंड', 'Indian Air Force Band', '2021', 'WildFilmsIndia, "Indian Air Force Band at Beating the Retreat 2021"', 'Footage distributed by WildFilmsIndia.'],
+    ['fgj23qMYrJw', 'Indian Naval Band at Beating Retreat', 'नौसेना बैंड', 'Indian Navy Band', '', 'Narendra Modi, "Terrific display of talent by the Naval Band at Beating Retreat!"', "Published on the Prime Minister's official channel."],
+    ['Iz5uIjhayDE', 'Air Force Band tribute to Operation Sindoor at Beating Retreat', 'वायु सेना बैंड', 'Indian Air Force Band', '', 'Narendra Modi, "The Air Force Band gave a glorious tribute to Operation Sindoor at Beating Retreat!"', "Published on the Prime Minister's official channel."],
+    ['uV3koIdUNDE', 'Sare Jahan Se Achha at Beating Retreat 2021', 'सारे जहाँ से अच्छा', 'Massed bands of the Indian Armed Forces', '2021', 'DeshGujaratHD, "Sare Jahan Se Acchha at Beating Retreat 2021 by Armed Forces Band"', 'Footage published by DeshGujaratHD.'],
+    ['4A5Igc-ihlI', 'Abide with Me at Beating Retreat 2021', 'एबाइड विद मी', 'Massed bands of the Indian Armed Forces', '2021', 'DeshGujaratHD, "Abide With Me by William H. Monk at Beating Retreat 2021"', 'Footage published by DeshGujaratHD.'],
+  ].map(([id, title, hindi, artist, year, src, rights]) => ({
+    id: `retreat-${id.toLowerCase()}`, file: `music/bands/yt-${id}.mp3`, title, hindi, artist, group: 'Bands', year,
+    note: 'Recorded live at the Beating Retreat ceremony, Vijay Chowk, New Delhi, which closes the Republic Day celebrations every 29 January.',
+    source: [`YouTube: ${src}`, YT + id],
+    rights: `${rights} Audio copied from the upload.`,
   }));
 }
 const army = (id, title, hindi, extra = '') => ({
@@ -426,11 +474,13 @@ export const BAND_TRACKS = [
     rights: BR_2019_RIGHTS,
   })),
   ...ADGPI_TRACKS(),
+  ...MARCH_TRACKS(),
+  ...RETREAT_TRACKS(),
   {
-    id: 'yt-jai-bharati-br-2024', youtube: 'txByNieRwCs', title: 'Jai Bharati at Beating Retreat 2024', hindi: 'जय भारती', artist: 'Indian Navy Band', group: 'Bands', year: '2024',
-    note: 'The Navy march played by the massed bands at the Beating Retreat ceremony, Vijay Chowk, 29 January 2024. Streams from YouTube.',
+    id: 'yt-jai-bharati-br-2024', file: 'music/bands/yt-txByNieRwCs.mp3', title: 'Jai Bharati at Beating Retreat 2024', hindi: 'जय भारती', artist: 'Indian Navy Band', group: 'Bands', year: '2024',
+    note: 'The Navy march played by the massed bands at the Beating Retreat ceremony, Vijay Chowk, 29 January 2024.',
     source: ['YouTube: Sansad TV, "Jai Bharati | Beating Retreat Ceremony 2024"', YT + 'txByNieRwCs'],
-    rights: 'Broadcast by Sansad TV (Parliament of India); played through the embedded YouTube player, not copied.',
+    rights: 'Broadcast by Sansad TV (Parliament of India); audio copied from the upload.',
   },
 ].map(t => ({ era: 'After 1947', ...t }));
 
