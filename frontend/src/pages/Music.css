@@ -93,3 +93,4 @@
 .music-deck .music-flag-gif { position: absolute; right: 10px; bottom: 10px; width: clamp(44px, 9vw, 64px); height: auto; filter: drop-shadow(0 6px 8px rgba(0,0,0,.3)); }
 .music-bg-toggle { display: flex; gap: 8px; align-items: flex-start; margin-top: 14px; font-size: .9rem; cursor: pointer; }
 .music-bg-toggle input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; padding: 0; accent-color: #138808; }
+.music-bg-note { margin: 6px 0 0 26px; font-size: .82rem; }

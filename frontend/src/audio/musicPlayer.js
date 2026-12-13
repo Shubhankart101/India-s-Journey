@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { MUSIC_TRACKS } from '../data/music.js';
+import { BAND_INDICES, MUSIC_TRACKS } from '../data/music.js';
 import { assetUrl } from '../config.js';
 
 // One shared <audio> element so the playlist keeps playing while visitors move between pages.
@@ -14,8 +14,10 @@ const state = {
   started: false,
   error: '',
   queue: MUSIC_TRACKS,
+  mode: 'all',
   snapshot: null,
 };
+const setMode = m => { state.mode = m; };
 
 const SWAP_MS = 1700;
 let audio = null;
@@ -49,14 +51,19 @@ function load(index, autoplay) {
   } else state.changing = false;
   publish();
 }
+// In background mode the queue is limited to the armed forces band recordings.
 function nextIndex(step) {
-  const n = state.queue.length;
+  const pool = state.mode === 'bands' && BAND_INDICES.length ? BAND_INDICES : null;
+  const n = pool ? pool.length : state.queue.length;
+  const at = pool ? Math.max(0, pool.indexOf(state.index)) : state.index;
+  const map = i => (pool ? pool[i] : i);
   if (state.shuffle && n > 1) {
-    let pick = state.index;
-    while (pick === state.index) pick = Math.floor(Math.random() * n);
-    return pick;
+    let pick = at;
+    while (pick === at) pick = Math.floor(Math.random() * n);
+    return map(pick);
   }
-  return (state.index + step + n) % n;
+  if (pool && !pool.includes(state.index)) return pool[0];
+  return map((at + step + n) % n);
 }
 
 function ensure() {
@@ -110,12 +117,22 @@ export const player = {
   play(index) {
     ensure();
     if (state.changing && index === undefined) return;
+    if (index !== undefined || !state.started) setMode('all');
     if (index !== undefined && index !== state.index) load(index, true);
     else if (!state.started) load(state.index, true);
     else audio.play().catch(() => {});
   },
   pause() { clearTimeout(swapTimer); state.changing = false; audio?.pause(); publish(); },
-  startBackground() { ensure(); state.volume = Math.min(state.volume, 0.5); audio.volume = state.volume; if (!state.started) load(state.index, true); else audio.play().catch(() => {}); },
+  startBackground() {
+    ensure();
+    if (!audio) return;
+    state.volume = Math.min(state.volume, 0.5);
+    audio.volume = state.volume;
+    const onBand = BAND_INDICES.includes(state.index);
+    if (!state.started) setMode('bands');
+    if (state.mode === 'bands' && (!state.started || !onBand)) load(onBand ? state.index : BAND_INDICES[0], true);
+    else audio.play().catch(() => {});
+  },
   toggle() { if (state.playing) player.pause(); else player.play(); },
   next() { ensure(); load(nextIndex(1), true); },
   prev() {

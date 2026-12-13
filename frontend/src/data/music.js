@@ -370,12 +370,54 @@ const LOCAL_TRACKS = [
 // era is the date of the recording where known, otherwise when the song or speech was made.
 const BEFORE_1947 = new Set(['kadam-kadam', 'shubh-sukh-chain', 'azad-hind-anthem', 'netaji-jgm', 'netaji-tokyo', 'sare-jahan', 'tryst-with-destiny', 'jgm-vocal']);
 
+// Recordings by the bands of the Indian Army, Navy and Air Force. Only these play as the site's background music.
+const ARMY_PAGE = 'https://www.indianarmy.nic.in/KnowYourArmy/know-your-army-main/martial-tunes';
+const ARMY_IA = ['Internet Archive: indian_army-band-martial_tunes (mirror of the Indian Army martial tunes page)', IA + 'indian_army-band-martial_tunes'];
+const ARMY_RIGHTS = 'Official recording published by the Indian Army (Ministry of Defence, Government of India) on indianarmy.nic.in; rights remain with the Indian Army.';
+const ARMY_NOTE = `Martial tune performed by the Indian Army Band, from the Indian Army's official list of martial tunes (${ARMY_PAGE}).`;
+const BR_2019 = ['Wikimedia Commons: Beating Retreat Ceremony of 2019 at Vijay Chowk', COMMONS + 'Prime_Minister_Modi_attends_the_Beating_Retreat_Ceremony_of_2019_at_Vijay_Chowk.webm'];
+const BR_2019_RIGHTS = "Audio taken from the Prime Minister's Office video, licensed CC BY 3.0 (credit: Narendra Modi / narendramodi.in). Performance by the massed bands of the Indian Armed Forces.";
+const army = (id, title, hindi, extra = '') => ({
+  id, file: `music/bands/${id}.mp3`, title, hindi, artist: 'Indian Army Band', group: 'Bands', year: '', note: ARMY_NOTE + extra, source: ARMY_IA, rights: ARMY_RIGHTS,
+});
+
+export const BAND_TRACKS = [
+  army('army-amar-senani', 'Amar Senani', 'अमर सेनानी', " 'Immortal soldier', a march honouring the fallen."),
+  army('army-abhinandan', 'Abhinandan', 'अभिनंदन', " 'Salutation', a welcome march."),
+  army('army-26-january', '26 January', 'छब्बीस जनवरी', ' A march for Republic Day.'),
+  army('army-aj-diya-rati', 'Aj Diya Rati', 'अज दिया राती'),
+  army('army-abide-with-me', 'Abide with Me', 'एबाइड विद मी', ' The hymn played at the close of Beating Retreat every 29 January.'),
+  army('army-abhinandan-short', 'Abhinandan (short version)', 'अभिनंदन'),
+  {
+    id: 'navy-jai-bharati', file: 'music/bands/navy-jai-bharati.mp3', title: 'Jai Bharati', hindi: 'जय भारती', artist: 'Indian Navy Band', group: 'Bands', year: '2020',
+    note: 'Composed by M. Dias and arranged by J. Rodriguez; performed by the Indian Navy Band at the Indian Navy Band Concert, 6 December 2020.',
+    source: ['Wikimedia Commons: Jai Bharati.ogg', COMMONS + 'Jai_Bharati.ogg'],
+    rights: 'Licensed CC BY 2.5 India by the Indian Navy; converted to MP3, otherwise unmodified.',
+  },
+  {
+    id: 'beating-retreat-1972', file: 'music/bands/beating-retreat-1972.mp3', title: 'Beating Retreat, 1972', hindi: 'बीटिंग रिट्रीट', artist: 'Bands of the Army, Navy and Air Force', group: 'Bands', year: '1972',
+    note: 'Soundtrack of the Films Division documentary on the Beating Retreat ceremony at Vijay Chowk, New Delhi: "a feast of music provided by the bands of the Army, Navy and Air Force". Includes some English narration.',
+    source: ['Internet Archive: dli.MoI.BeatingRatreat1972_Eng', IA + 'dli.MoI.BeatingRatreat1972_Eng'],
+    rights: 'Films Division, Ministry of Information and Broadcasting, Government of India.',
+  },
+  ...[1, 2, 3, 4, 5].map(n => ({
+    id: `beating-retreat-2019-part${n}`, file: `music/bands/beating-retreat-2019-part${n}.mp3`, title: `Beating Retreat 2019, part ${n} of 5`, hindi: 'बीटिंग रिट्रीट २०१९', artist: 'Massed bands of the Army, Navy, Air Force and CAPF', group: 'Bands', year: '2019',
+    note: 'The Beating Retreat ceremony at Vijay Chowk, New Delhi, on 29 January 2019, which closes the Republic Day celebrations. The 75-minute recording is split into five parts at natural pauses.',
+    source: BR_2019,
+    rights: BR_2019_RIGHTS,
+  })),
+].map(t => ({ era: 'After 1947', ...t }));
+
 export const MUSIC_TRACKS = [
   ...LOCAL_TRACKS.map(t => ({ era: BEFORE_1947.has(t.id) ? 'Before 1947' : 'After 1947', ...t })),
+  ...BAND_TRACKS,
   ...LIBRARY_TRACKS,
 ];
 
-export const MUSIC_GROUPS = ['All', 'INA', 'National', 'Patriotic', 'Freedom Struggle', 'Vande Mataram', 'Speeches'];
+export const BAND_INDICES = MUSIC_TRACKS.flatMap((t, i) => (t.group === 'Bands' ? [i] : []));
+
+export const MUSIC_GROUPS = ['All', 'Bands', 'INA', 'National', 'Patriotic', 'Freedom Struggle', 'Vande Mataram', 'Speeches'];
+export const groupLabel = g => ({ INA: 'Indian National Army', Bands: 'Armed Forces Bands' }[g] || g);
 export const MUSIC_ERAS = ['Any era', 'Before 1947', 'After 1947'];
 
 export const FLAG_CREDIT = ['Wikimedia Commons: India flag-XL-anim.gif (Johnlord27)', 'https://commons.wikimedia.org/wiki/File:India_flag-XL-anim.gif', 'CC BY-SA 3.0; used unmodified.'];

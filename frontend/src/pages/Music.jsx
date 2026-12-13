@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import ArtBackdrop from '../components/ArtBackdrop.jsx';
 import Thanks from '../components/Thanks.jsx';
-import { MUSIC_ERAS, MUSIC_GROUPS, MUSIC_TRACKS } from '../data/music.js';
+import { MUSIC_ERAS, MUSIC_GROUPS, MUSIC_TRACKS, groupLabel } from '../data/music.js';
 import VinylPlayer from '../components/VinylPlayer.jsx';
 import { player, usePlayer } from '../audio/musicPlayer.js';
 import { backgroundEnabled, setBackgroundEnabled } from '../audio/backgroundMusic.js';
@@ -34,7 +34,7 @@ export default function Music() {
           <p className="eyebrow">India's Music · सङ्गीतम्</p>
           <h1>Songs of the nation</h1>
           <p className="muted">
-            National songs, patriotic classics and the marches of the Indian National Army, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page.
+            National songs, patriotic classics, the marches of the Indian National Army and the bands of the Indian Armed Forces, played as a looping playlist. Press play and keep browsing; the music continues in the corner of every page.
           </p>
           <div className="music-hero-actions">
             <button type="button" className="btn btn-primary" onClick={() => player.play()}>{p.playing ? 'Playing' : '▶ Play the playlist'}</button>
@@ -43,8 +43,9 @@ export default function Music() {
           </div>
           <label className="music-bg-toggle">
             <input type="checkbox" checked={bg} onChange={e => { setBg(e.target.checked); setBackgroundEnabled(e.target.checked); }} />
-            Play this playlist quietly in the background of the whole site after the opening anthem
+            Play armed forces band music (Army, Navy and Air Force bands) quietly in the background of the whole site after the opening anthem
           </label>
+          {p.mode === 'bands' && p.started && <p className="music-bg-note muted">Now in background mode: only the Armed Forces Bands recordings play. Pick any song below to play the full playlist.</p>}
         </div>
         <div className="music-deck">
           <VinylPlayer track={track} index={p.index} playing={p.playing} changing={p.changing} />
@@ -80,7 +81,7 @@ export default function Music() {
         <div className="music-tabs" role="tablist" aria-label="Playlist sections">
           {MUSIC_GROUPS.map(g => (
             <button key={g} type="button" role="tab" aria-selected={group === g} className={group === g ? 'active' : ''} onClick={() => setGroup(g)}>
-              {g === 'INA' ? 'Indian National Army' : g}
+              {groupLabel(g)}
             </button>
           ))}
         </div>

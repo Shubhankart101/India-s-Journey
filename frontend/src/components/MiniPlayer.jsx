@@ -20,7 +20,7 @@ export default function MiniPlayer() {
   return (
     <div className="mini-player" role="region" aria-label="Music player">
       <button type="button" onClick={() => player.toggle()} aria-label={p.playing ? 'Pause music' : 'Play music'}>{p.playing ? '⏸' : '▶'}</button>
-      <Link to="/music"><strong>India's Music</strong><span>{p.track.title}</span></Link>
+      <Link to="/music"><strong>{p.mode === 'bands' ? 'Armed Forces Bands' : "India's Music"}</strong><span>{p.track.title}</span></Link>
       <button type="button" className="mini-next" onClick={() => player.next()} aria-label="Next song">⏭</button>
     </div>
   );
