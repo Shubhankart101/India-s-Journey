@@ -35,8 +35,8 @@
   };
   const slug = name => String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const subgroupFor = group => `${group} on the map`;
-  // Bump when scripts/build_india_maps.py output changes; earlier broken SVGs may sit in browser caches.
-  const ART_VERSION = '4';
+  // Bump when scripts/paint_art.py output changes; earlier art may sit in browser caches.
+  const ART_VERSION = '5';
   const artFor = group => `assets/maps-${slug(group)}.svg?v=${ART_VERSION}`;
   const finite = value => value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value));
 

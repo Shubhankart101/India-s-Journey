@@ -46,6 +46,18 @@ International tourism arrival, departure, and receipt series use World Bank indi
 
 UNESCO property counts are reconstructed from current World Heritage List pages and inscription dates, not from archived snapshots of the list. The result is a count of currently listed properties by inscription year, not visitor attendance or tourism revenue. State-wise tourism and monument-level annual visitation are not presented without a comparable source.
 
+## India–Canada trade and the US import market
+
+The **India–Canada Trade & CEPA** and **India in the US Market** groups use the data embedded in two PolityPolicy tools by Tushar Gupta: [How to Read CEPA](https://politypolicy.com/HowToReadCEPA) and [India in the US Market](https://politypolicy.com/IndiaInTheUSMarket). The tools draw on DGCI&S TRADESTAT, the RBI Handbook, Statistics Canada, UN Comtrade, the CBSA Customs Tariff, USGS, the World Nuclear Association, the IMF, the US Census Bureau International Trade API and MoSPI's Annual Survey of Industries. Every chart credits both the official publisher and PolityPolicy. The snapshot is refreshed only when the page changes; it is not a live feed.
+
+- **Two ledgers.** India (DGCI&S) counts by financial year (April–March), values exports FOB and imports CIF, and credits imports to the country of consignment. Canada (Statistics Canada, via UN Comtrade) counts by calendar year, values imports FOB and credits them to the country of origin. The two totals never match. Each financial year is plotted against the calendar year it starts in, so it is an approximate pairing, not an exact one.
+- **Origin against consignment.** Goods shipped through a third country are credited differently by each ledger. Canadian crude oil is the clearest case: US$1,981 million by origin in 2025, US$46 million by consignment, and none on Canada's own export record.
+- **Duty in the US market.** Product duty is calculated duty ÷ imports for consumption (`CAL_DUT_MO / CON_VAL_MO`) for August–October 2026. The same formula applies to India and every rival. A rival is counted on a product only if it shipped at least US$250,000 of it in the quarter. Monthly duty divides calculated duty by general imports (`GEN_VAL_MO`), which include goods entering bonded warehouses, so it is not directly comparable with the quarterly product rates. Customs values exclude freight and insurance.
+- **Product coverage.** The product, rival and labour charts use only the 540 largest products. Those carry US$93.4 billion, 90% of India's US$103.8 billion of 2025 sales. The other 3,533 product lines and the special codes (HS chapters 98–99) appear only in the coverage chart.
+- **Labour intensity** is persons engaged per ₹1 crore of gross value added in the industry that makes the product (MoSPI ASI 2023-24, Statement 5A): High is 10 or more, Middle 6 to 10, Low under 6. It describes the industry, not the specific exporting firm.
+- **Critical minerals.** Reserve ranks use USGS *Mineral Commodity Summaries 2026*; uranium uses known recoverable resources from the World Nuclear Association. Of the 34 minerals on Canada's 2024 critical minerals list, 21 have no published Canadian reserve figure, and they are shown as such rather than estimated.
+- **Agreement terms.** The CEPA was concluded in December 2026 and is yet to be signed. The duty-gap charts show what goods paid in calendar 2025 under the tariffs then in force, not the agreed CEPA schedule.
+
 ## Interpreting frequency
 
 Refresh schedules describe how often a pipeline checks a source, not how often the source publishes new observations. A three-hourly election-page check may return unchanged counts; annual estimates remain annual even if an API is queried daily.

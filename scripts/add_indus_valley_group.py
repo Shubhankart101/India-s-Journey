@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Adds/updates the "Indus Valley Civilisation" category in data/catalog.json and group-explainers.json
+Adds/updates the "Indus Valley Civilisation" category in data/catalog.json
 as a SINGLE unified subgroup article:
   "The Indus Valley Civilisation Comprehensive Excavation Map"
 All 5 IVC indicators belong to this single subgroup.
@@ -9,13 +9,9 @@ All 5 IVC indicators belong to this single subgroup.
 import json
 
 CATALOG_PATH = 'data/catalog.json'
-EXPLAINERS_PATH = 'frontend/src/data/group-explainers.json'
 
 with open(CATALOG_PATH, 'r', encoding='utf-8') as f:
     catalog = json.load(f)
-
-with open(EXPLAINERS_PATH, 'r', encoding='utf-8') as f:
-    explainers = json.load(f)
 
 SUBGROUP_NAME = "The Indus Valley Civilisation Comprehensive Excavation Map"
 SUBGROUP_SLUG = "the-indus-valley-civilisation-comprehensive-excavation-map"
@@ -312,87 +308,4 @@ catalog['indicators'] = list(cat_inds_map.values())
 with open(CATALOG_PATH, 'w', encoding='utf-8') as f:
     json.dump(catalog, f, indent=2, ensure_ascii=False)
 
-# 3. Update group-explainers.json
-ivc_explainer = {
-    "name": "Indus Valley Civilisation",
-    "article": {
-        "pattern": "archeological-civilisation",
-        "headline": "The Bronze Age Metropolis of the Indus",
-        "dek": "Across 1.5 million square kilometres from the Oxus to the Arabian Sea, the Harappan world pioneered grid-iron urban planning, sanitary hydraulics, standard metrology, oceanic seafaring, and an enigmatic undeciphered script.",
-        "paragraphs": [
-            "The Indus Valley Civilisation (c. 3300 – 1300 BCE) represents one of the three foundational cradles of Afro-Eurasian urban civilisation alongside Egypt and Mesopotamia, yet it surpassed both in geographical extent, standardized metrology, and public sanitation.",
-            "From the high citadels and Great Bath of Mohenjo-daro to the massive stone-cut rainwater reservoirs of Dholavira and the tidal lock-gates of Lothal, Harappan engineers developed a hydraulic civilization unequaled until the Roman empire.",
-            "Overseas records from King Sargon of Akkad (c. 2334 BCE) document masted seafaring vessels docking at Mesopotamian quays bearing timber, carnelian beads, copper, and lapis lazuli from 'Meluhha'—the Sumerian designation for the Indus realm."
-        ],
-        "watch": "Epigraphic decipherment computational breakthroughs, Rakhigarhi ancient DNA paleogenomics, and underwater survey of submerged coastal ports in the Gulf of Khambhat.",
-        "sources": [
-            "Archeological Survey of India (ASI) Centennial Excavation Reports",
-            "Corpus of Indus Seals and Inscriptions (CISI, Vols 1–3, Asko Parpola & Jagat Pati Joshi)",
-            "The Indus Script: Texts, Concordance and Tables (Iravatham Mahadevan, ASI 1977)",
-            "The Indus Civilization: A Contemporary Perspective (Gregory L. Possehl, 2002)"
-        ],
-        "indicatorCount": 9,
-        "subgroupCount": 1,
-        "verse": {
-            "id": "rv-10-75",
-            "source": "Rigveda 10.75 (Nadistuti Sukta)",
-            "text": "सिन्धोः प्रभावे तद् अस्य वर्धते यत् स्तोतृभ्यः शंस्यं राध एति",
-            "transliteration": "sindhoh prabhave tad asya vardhate",
-            "meaning": "By the mighty power of the Indus, may fortune flourish and abundance flow unto the singers."
-        },
-        "subgroups": [
-            {
-                "name": SUBGROUP_NAME,
-                "headline": "The Indus Valley Civilisation Comprehensive Excavation Map, Urbanism & Script",
-                "dek": "49 cataloged excavations across 9 countries with exact GPS coordinates, excavated structures, material culture, script decipherment concordance, and peer-reviewed monograph citations.",
-                "format": "map",
-                "paragraphs": [
-                    "Harappan civilization demonstrated continent-wide standardization: uniform 4:2:1 fired brick proportions, standardized binary-decimal chert weights, right-to-left epigraphy, and civic drainage networks spanning 1.5 million square kilometres without signs of monarchical palaces or standing military garrisons.",
-                    "The decipherment of the Indus script remains a paramount computational and archaeological objective, with over 4,000 cataloged inscriptions demonstrating sign entropy consistent with natural human languages."
-                ],
-                "watch": "ASI Rakhigarhi excavations, Dholavira UNESCO World Heritage hydraulic preservation, and computational positional n-gram analyses of Indus script inscriptions.",
-                "sources": [
-                    "Archaeological Survey of India (ASI)",
-                    "Corpus of Indus Seals and Inscriptions (CISI)",
-                    "Iravatham Mahadevan Concordance (ASI 1977)"
-                ],
-                "indicatorCount": 9,
-                "sections": [
-                    {
-                        "title": "Urban Planning & Hydraulic Genius",
-                        "text": "Every major Harappan city was laid out on an aligned orthogonal grid with cardinal orientations, subterranean corbelled street drains, and hundreds of public wedge-brick wells alongside massive rainwater reservoirs at Dholavira.",
-                        "keys": ["ivc_urban_settlement_area", "ivc_excavated_wells_density"]
-                    },
-                    {
-                        "title": "Standardized Metrology & Glyptic Art",
-                        "text": "Indus weights followed a binary system in lower denominations (1, 2, 4, 8, 16, 32, 64) and decimal in higher denominations (160, 200, 320, 640), accurate to fractions of a gram, while over 4,000 inscribed steatite seals and tablets regulated commerce.",
-                        "keys": ["ivc_weight_metrology_scale", "ivc_steatite_seals_by_site", "ivc_inscribed_artifact_typology"]
-                    },
-                    {
-                        "title": "Long-Distance Maritime Trade Corridors",
-                        "text": "Indus merchant guilds sailed over 2,500 km across the Arabian Sea, trading textiles, timber, ivory, and etched carnelian for Mesopotamian wool, tin, and silver.",
-                        "keys": ["ivc_international_trade_distance"]
-                    },
-                    {
-                        "title": "Sign Concordance & Positional Entropy",
-                        "text": "Sign M-342 (the Jar/Vessel sign) occurs over 1,390 times, almost exclusively at the terminal (leftmost) position of texts, functioning as an inflectional or patronymic suffix.",
-                        "keys": ["ivc_top_script_signs_frequency"]
-                    },
-                    {
-                        "title": "Settlement Transitions & Demographic Shift Across Basins",
-                        "text": "From the Kot Diji and Ravi early phases through the Mature urban climax along the Saraswati–Indus plains to the massive eastward movement into Haryana and the Gangetic Doab during the Late Harappan era, Harappan settlements formed the deep substrate of Indian history.",
-                        "keys": ["ivc_radiocarbon_phases", "ivc_settlement_count_by_basin"]
-                    }
-                ]
-            }
-        ]
-    }
-}
-
-explainers['groups'] = [g for g in explainers['groups'] if g['name'] != 'Indus Valley Civilisation']
-explainers['groups'].append(ivc_explainer)
-
-with open(EXPLAINERS_PATH, 'w', encoding='utf-8') as f:
-    json.dump(explainers, f, indent=2, ensure_ascii=False)
-
-print(f"Updated {CATALOG_PATH} and {EXPLAINERS_PATH} with unified Indus Valley subgroup.")
+print(f"Updated {CATALOG_PATH} with unified Indus Valley subgroup.")

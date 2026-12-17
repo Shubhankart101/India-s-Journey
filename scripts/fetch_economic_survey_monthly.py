@@ -2,11 +2,17 @@ from __future__ import annotations
 
 import json
 import io
+import os
 import re
+import ssl
+import sys
+import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import URLError
 from urllib.request import Request, urlopen
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import pdfplumber
 import openpyxl
@@ -75,15 +81,64 @@ def parse_number(value: object) -> float | None:
         return None
 
 
+def _is_cert_verify_error(error: BaseException) -> bool:
+    reason = getattr(error, "reason", error)
+    return isinstance(reason, ssl.SSLCertVerificationError)
+
+
+_CHAIN_CONTEXTS: dict[str, ssl.SSLContext] = {}
+
+
+def _chain_completing_context(host: str) -> ssl.SSLContext:
+    """Return a verifying context that also trusts the issuer named in the server certificate's AIA field.
+
+    eaindustry.nic.in omits its intermediate certificate. Browsers and Windows fetch it automatically; OpenSSL
+    does not. The issuer is still checked against the system roots, so verification stays on.
+    """
+    if host not in _CHAIN_CONTEXTS:
+        leaf = ssl.get_server_certificate((host, 443), timeout=30)
+        with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as handle:
+            handle.write(leaf)
+        try:
+            issuers = ssl._ssl._test_decode_cert(handle.name).get("caIssuers") or ()
+        finally:
+            os.unlink(handle.name)
+        if not issuers:
+            raise ssl.SSLError(f"{host} sends an incomplete chain and names no issuer to fetch")
+        with urlopen(Request(issuers[0], headers={"User-Agent": USER_AGENT}), timeout=30) as response:
+            issuer = response.read()
+        context = ssl.create_default_context()
+        context.load_verify_locations(cadata=issuer.decode() if issuer.startswith(b"-----") else ssl.DER_cert_to_PEM_cert(issuer))
+        _CHAIN_CONTEXTS[host] = context
+    return _CHAIN_CONTEXTS[host]
+
+
+def open_url(url: str, attempts: int = 3):
+    request = Request(url, headers={"User-Agent": USER_AGENT})
+    host = urlparse(url).hostname or ""
+    for attempt in range(attempts):
+        try:
+            if host in _CHAIN_CONTEXTS:
+                return urlopen(request, timeout=60, context=_CHAIN_CONTEXTS[host])
+            return urlopen(request, timeout=60)
+        except URLError as error:
+            if _is_cert_verify_error(error):
+                _chain_completing_context(host)
+                continue
+            # The OEA server sometimes resets the connection that follows a failed handshake.
+            if not isinstance(getattr(error, "reason", None), ConnectionResetError) or attempt == attempts - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+    return urlopen(request, timeout=60, context=_CHAIN_CONTEXTS.get(host))
+
+
 def fetch_wpi() -> dict:
-    request = Request(OEA_URL, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=60) as response:
+    with open_url(OEA_URL) as response:
         page = response.read().decode("utf-8", errors="replace")
     match = re.search(r'href=["\']([^"\']*wpi_monthly_index_\d+\.xlsx)', page, re.I)
     if not match:
         raise ValueError("OEA WPI monthly workbook link not found")
-    request = Request(urljoin(OEA_URL, match.group(1)), headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=60) as response:
+    with open_url(urljoin(OEA_URL, match.group(1))) as response:
         workbook = openpyxl.load_workbook(io.BytesIO(response.read()), data_only=True, read_only=True)
     rows = workbook.active.iter_rows(values_only=True)
     header = next(rows)
@@ -98,10 +153,22 @@ def fetch_wpi() -> dict:
                 values[period] = float(value)
             except (TypeError, ValueError):
                 continue
-    if len(values) < 6:
-        raise ValueError("OEA WPI workbook yielded too few observations")
-    labels = sorted(values)
-    return {"labels": labels, "values": [values[label] for label in labels], "source": "Office of Economic Adviser WPI monthly workbook"}
+    # The dashboard charts WPI inflation, which OEA defines as the year-on-year change in the All Commodities index.
+    inflation = {}
+    for period, index in values.items():
+        year, month = period.split("-")
+        base = values.get(f"{int(year) - 1}-{month}")
+        if base:
+            inflation[period] = round((index / base - 1) * 100, 2)
+    if len(inflation) < 6:
+        raise ValueError("OEA WPI workbook yielded too few year-on-year observations")
+    labels = sorted(inflation)
+    return {
+        "labels": labels,
+        "values": [inflation[label] for label in labels],
+        "source": "Office of Economic Adviser, DPIIT: WPI (base 2022-23 = 100) monthly index workbook, All Commodities",
+        "note": "Year-on-year change in the All Commodities index, the definition used in OEA's monthly WPI press release.",
+    }
 
 
 def fetch_fiscal_deficit() -> dict:
@@ -153,7 +220,22 @@ def extract(pdf_bytes: bytes, target: str) -> dict:
     return values
 
 
+def _keep_previous(result: dict, previous: dict, key: str, error: str) -> None:
+    """Keep the last published series when a refresh fails, so one outage cannot blank a chart."""
+    earlier = previous.get(key) or {}
+    if earlier.get("labels") and earlier.get("values"):
+        result["series"][key] = earlier
+        print(f"warning: {key} refresh failed, keeping the previous series: {error}", file=sys.stderr)
+    else:
+        result["series"][key] = {"error": error}
+
+
 def main() -> None:
+    output = ROOT / "data" / "economic-survey-monthly.json"
+    try:
+        previous = json.loads(output.read_text(encoding="utf-8")).get("series", {})
+    except (OSError, ValueError):
+        previous = {}
     result = {"generated_at_utc": datetime.now(timezone.utc).replace(microsecond=0).isoformat(), "series": {}}
     for key, (filename, target) in TARGETS.items():
         merged = {}
@@ -166,23 +248,20 @@ def main() -> None:
                 errors.append(f"{edition}: {error}")
         labels = sorted(merged)
         if len(labels) < 6:
-            result["series"][key] = {"error": "; ".join(errors) or "No observations extracted"}
+            _keep_previous(result, previous, key, "; ".join(errors) or "No observations extracted")
         else:
             result["series"][key] = {
                 "labels": labels,
                 "values": [merged[label] for label in labels],
                 "source": "Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition",
             }
-    try:
-        result["series"]["wpi"] = fetch_wpi()
-    except Exception as error:
-        result["series"]["wpi"] = {"error": str(error)}
-    try:
-        result["series"]["fiscal_deficit"] = fetch_fiscal_deficit()
-    except Exception as error:
-        result["series"]["fiscal_deficit"] = {"error": str(error)}
+    for key, fetch in (("wpi", fetch_wpi), ("fiscal_deficit", fetch_fiscal_deficit)):
+        try:
+            result["series"][key] = fetch()
+        except Exception as error:
+            _keep_previous(result, previous, key, str(error))
     result_text = json.dumps(result, indent=2) + "\n"
-    (ROOT / "data" / "economic-survey-monthly.json").write_text(result_text, encoding="utf-8")
+    output.write_text(result_text, encoding="utf-8")
     (ROOT / "docs" / "data" / "economic-survey-monthly.json").write_text(result_text, encoding="utf-8")
 
 

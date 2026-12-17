@@ -95,7 +95,9 @@ def audit_catalog(catalog: dict) -> dict:
                 if expected not in table_numbers:
                     _problem(errors, item, "rbi_table_title_mismatch", f"{title!r} is generated from Table {expected}, but source lists {table_numbers}")
             url_ids = re.findall(r"(?:^|[?&])id=(\d+)\b", parsed_url.query, re.IGNORECASE)
-            if table_numbers and (not url_ids or int(url_ids[0]) != RBI_TABLE_ID_OFFSET + table_numbers[0]):
+            # The id offset maps table numbers to pages only for the Indian States handbook.
+            states_handbook = "handbook of statistics on indian states" in source.lower()
+            if table_numbers and states_handbook and (not url_ids or int(url_ids[0]) != RBI_TABLE_ID_OFFSET + table_numbers[0]):
                 _problem(errors, item, "rbi_table_url_mismatch", "RBI source_url does not point to the first cited Handbook table")
 
         source_key = _source_key_for_map(key, by_key)

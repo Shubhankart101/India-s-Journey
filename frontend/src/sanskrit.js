@@ -20,6 +20,8 @@ export const GROUP_SANSKRIT = {
   'indus-valley-civilisation': 'सिन्धु-सरस्वती सभ्यता',
   'empires-ancient-india': 'प्राचीन भारतीय साम्राज्यानि',
   'empires-of-ancient-india': 'प्राचीन भारतीय साम्राज्यानि',
+  'india-canada-trade-cepa': 'भारत-कनाडा वाणिज्यम्',
+  'india-in-the-us-market': 'अमेरिकी विपण्यां भारतम्',
 };
 
 export const groupSanskrit = slug => GROUP_SANSKRIT[slug] || '';

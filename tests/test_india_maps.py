@@ -91,7 +91,7 @@ def test_catalog_exports_the_india_in_maps_group():
     assert all(item["category"] == "Elections & Democracy" for item in voter_roll_indicators)
     group = next(item for item in catalog["categories"] if item["name"] == "India in Maps")
     assert group["art"].startswith("india-maps.svg") and len(group["subgroups"]) >= 5
-    assert all(sub["art"].startswith("maps-") or sub["art"].startswith("india-maps.svg") for sub in group["subgroups"])
+    assert all(sub["art"].startswith(("maps-", "india-maps.svg", "metro-atlas.svg")) for sub in group["subgroups"])
     assert any(sub["name"].startswith("Court Maps") for sub in group["subgroups"])
 
 

@@ -865,7 +865,7 @@ async function main() {
     "Football": "assets/football.svg",
     "Innovation & Technology": "assets/innovation.svg",
     "Judiciary & Pending Cases": "assets/judiciary.svg",
-    "India in Maps": "assets/india-maps.svg?v=5",
+    "India in Maps": "assets/india-maps.svg?v=6",
     "Epics, Faiths & Journeys": "assets/epics-faiths.svg"
   };
 

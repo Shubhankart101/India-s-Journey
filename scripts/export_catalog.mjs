@@ -275,6 +275,26 @@ legacyAliases.groups['empires-ancient-india'] = { group: 'Empires of Ancient Ind
 legacyAliases.groups['empires-of-ancient-india'] = { group: 'Empires of Ancient India', subgroup: '' };
 legacyAliases.groups['indus-valley'] = { group: 'Indus Valley Civilisation', subgroup: '' };
 legacyAliases.groups['indus-valley-civilisation'] = { group: 'Indus Valley Civilisation', subgroup: '' };
+legacyAliases.groups['india-canada'] = { group: 'India–Canada Trade & CEPA', subgroup: '' };
+legacyAliases.groups['india-canada-cepa'] = { group: 'India–Canada Trade & CEPA', subgroup: '' };
+legacyAliases.groups['india-canada-trade-cepa'] = { group: 'India–Canada Trade & CEPA', subgroup: '' };
+legacyAliases.groups['how-to-read-cepa'] = { group: 'India–Canada Trade & CEPA', subgroup: '' };
+legacyAliases.groups['india-us-market'] = { group: 'India in the US Market', subgroup: '' };
+legacyAliases.groups['india-in-the-us-market'] = { group: 'India in the US Market', subgroup: '' };
+
+// NJDG stopped naming jurisdictions in its senior-citizen and women tables, so those charts were dropped and the two
+// High Court "Leading jurisdictions" subgroups merged; keep their old links pointing at the surviving subgroup.
+const justice = 'Security, Justice & Defence';
+const highCourtLeaders = categories.find(item => item.name === justice)?.subgroups
+  .find(item => item.name.startsWith('High Courts · Leading jurisdictions'));
+if (highCourtLeaders) {
+  for (const old of [
+    'High Courts · Leading jurisdictions: Filings, Disposals & Filings this year',
+    'High Courts · Leading jurisdictions: Disposals this year, Senior citizens & Women',
+  ]) {
+    if (old !== highCourtLeaders.name) legacyAliases.subgroups[`${justice}|${old}`] = { group: justice, subgroup: highCourtLeaders.name };
+  }
+}
 
 const catalog = {
   generated_at_utc: payload.generated_at_utc || new Date().toISOString(),
@@ -290,6 +310,7 @@ try {
   execSync('python scripts/add_indus_valley_group.py', { cwd: root, stdio: 'inherit' });
   execSync('python scripts/add_ancient_empires_and_art.py', { cwd: root, stdio: 'inherit' });
   execSync('python scripts/add_metro_to_catalog.py', { cwd: root, stdio: 'inherit' });
+  execSync('python scripts/add_trade_partner_groups.py', { cwd: root, stdio: 'inherit' });
 } catch (err) {
   console.warn('Could not enrich groups:', err.message);
 }

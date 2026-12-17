@@ -59,6 +59,18 @@ const PUBLISHERS = [
   ['https://apeda.gov.in/', 'Agricultural and Processed Food Products Export Development Authority (APEDA) — Export Database'],
   ['https://www.fao.org/faostat/', 'Food and Agriculture Organization of the United Nations (FAOSTAT)'],
   ['https://www.aciworldwide.com/real-time-payments-report', 'ACI Worldwide — Prime Time for Real-Time Payments Global Benchmark'],
+  ['https://tradestat.commerce.gov.in/', 'DGCI&S TRADESTAT — India’s export-import data bank (Department of Commerce)'],
+  ['https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook+of+Statistics+on+Indian+Economy', 'Reserve Bank of India — Handbook of Statistics on Indian Economy'],
+  ['https://www.statcan.gc.ca/en/statistical-programs/document/2201_D9_V7', 'Statistics Canada — Canadian International Merchandise Trade'],
+  ['https://comtradeplus.un.org/', 'UN Comtrade — international merchandise trade statistics'],
+  ['https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/index.aspx', 'Global Affairs Canada — Canada–India Comprehensive Economic Partnership Agreement'],
+  ['https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html', 'Canada Border Services Agency — Customs Tariff'],
+  ['https://www.canada.ca/en/campaign/critical-minerals-in-canada/critical-minerals-an-opportunity-for-canada.html', 'Government of Canada — Canada’s critical minerals list'],
+  ['https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries', 'U.S. Geological Survey — Mineral Commodity Summaries'],
+  ['https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requireme', 'World Nuclear Association — world reactors and uranium requirements'],
+  ['https://www.imf.org/en/Publications/WEO', 'International Monetary Fund — World Economic Outlook'],
+  ['https://www.census.gov/data/developers/data-sets/international-trade.html', 'U.S. Census Bureau — International Trade API'],
+  ['https://www.mospi.gov.in/annual-survey-industries', 'MoSPI — Annual Survey of Industries'],
 ];
 
 const SPORTS_SOURCES = [
@@ -85,6 +97,8 @@ const SPORTS_SOURCES = [
 
 const PROJECT_REFERENCES = [
   ['https://politypolicy.com/', 'PolityPolicy — public-data storytelling'],
+  ['https://politypolicy.com/HowToReadCEPA', 'PolityPolicy — How to Read CEPA (India–Canada trade)'],
+  ['https://politypolicy.com/IndiaInTheUSMarket', 'PolityPolicy — India in the US Market'],
   ['https://politypolicy.substack.com/', 'Polity and Policy — essays and analysis'],
   ['https://substack.com/@indianmatrix', 'Indian Matrix — public writing'],
 ];
@@ -140,6 +154,8 @@ const ILLUSTRATIONS = [
   ['judiciary.svg', 'Scales of justice and case-file scene', 'https://njdg.ecourts.gov.in/', 'National Judicial Data Grid'],
   ['high-court.svg', 'High Court arcade and clock scene', 'https://njdg.ecourts.gov.in/hcnjdg_v2/', 'High Courts NJDG'],
   ['district-court.svg', 'District courthouse and case-file scene', 'https://njdg.ecourts.gov.in/njdg_v3/', 'District Courts NJDG'],
+  ['india-canada-cepa.svg', 'Maple leaf, chakra and container ship scene', 'https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/index.aspx', 'Global Affairs Canada — Canada–India CEPA'],
+  ['india-us-market.svg', 'Torch, skyline and container port scene', 'https://www.census.gov/data/developers/data-sets/international-trade.html', 'U.S. Census Bureau — International Trade'],
 ];
 
 async function loadSources(signal) {
@@ -297,7 +313,7 @@ export default function Sources() {
 
         <details className="reference-panel">
           <summary>Original background illustrations</summary>
-          <p className="muted">These are original vector illustrations created for this dashboard. Their subjects are visual interpretations, not official depictions.</p>
+          <p className="muted">These are original paintings made for this dashboard by a procedural renderer (<code>scripts/paint_art.py</code>); no photographs or third-party artwork are used. Their subjects are visual interpretations, not official depictions.</p>
           <ul className="illustration-list">
             {ILLUSTRATIONS.map(([file, label, href, source]) => (
               <li key={file}>

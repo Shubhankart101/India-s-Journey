@@ -1966,35 +1966,35 @@
             "sections": [
               {
                 "title": "IIP growth and Related Measures",
-                "text": "The 5 charts here follow IIP growth, Eight-core industries and Automobile production and 2 related series. IIP growth rose from 54% in 2020-04 to 151% in 2025-10, a shift of 97.1 percentage points. Its high point was 166% in 2025-03. Eight-core industries rose from 81.2 index in 2020-04 to 162 index in 2025-10, a change of 100%. Its high point was 183 index in 2025-03. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of IIP growth provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow IIP growth, WPI inflation and Eight-core industries and 2 related series. IIP growth rose from 54% in 2020-04 to 151% in 2025-10, a shift of 97.1 percentage points. Its high point was 166% in 2025-03. WPI inflation rose from 0.91% in 2024-04 to 11.92% in 2026-11, a shift of 11.01 percentage points. Its high point was 12.29% in 2026-10. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of IIP growth provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "iip",
+                  "wpi",
                   "core_industries",
                   "auto_production_volume",
-                  "auto_domestic_sales",
-                  "crude_steel_production"
+                  "auto_domestic_sales"
                 ]
               },
               {
-                "title": "Electronics manufacturing output and Related Measures",
-                "text": "The 5 charts here follow Electronics manufacturing output, Pharmaceutical exports and Textiles & apparel exports and 2 related series. Electronics manufacturing output rose from 1.9 INR Lakh Cr in 2015 to 15 INR Lakh Cr in 2026, a change of 689%. Pharmaceutical exports rose from 15.4 USD bn in 2014 to 35.5 USD bn in 2026, a change of 131%. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "title": "Crude steel production and Related Measures",
+                "text": "The 5 charts here follow Crude steel production, Electronics manufacturing output and Pharmaceutical exports and 2 related series. Crude steel production rose from 88.9 Million Tonnes in 2014 to 160 Million Tonnes in 2026, a change of 80%. Electronics manufacturing output rose from 1.9 INR Lakh Cr in 2015 to 15 INR Lakh Cr in 2026, a change of 689%. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
+                  "crude_steel_production",
                   "electronics_manufacturing",
                   "pharma_exports_trajectory",
                   "textiles_apparel_exports",
-                  "agriculture_gdp_share",
-                  "industry_gdp_share"
+                  "agriculture_gdp_share"
                 ]
               },
               {
-                "title": "Services Value Added and Related Measures",
-                "text": "The 5 charts here follow Services Value Added, Manufacturing Value Added and Agricultural Land and 2 related series. Services Value Added rose from 38.78% GDP in 1960 to 49.34% GDP in 2025, a shift of 10.56 percentage points. Its high point was 50.08% GDP in 2019. Manufacturing Value Added fell from 14.75% GDP in 1960 to 13.47% GDP in 2025, a shift of 1.28 percentage points. Its high point was 17.87% GDP in 1995. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Services Value Added. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "title": "Industry Value Added and Related Measures",
+                "text": "The 5 charts here follow Industry Value Added, Services Value Added and Manufacturing Value Added and 2 related series. Industry Value Added rose from 20.83% GDP in 1960 to 25.2% GDP in 2025, a shift of 4.37 percentage points. Its high point was 31.14% GDP in 2008. Services Value Added rose from 38.78% GDP in 1960 to 49.34% GDP in 2025, a shift of 10.56 percentage points. Its high point was 50.08% GDP in 2019. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Industry Value Added. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
+                  "industry_gdp_share",
                   "services_gdp_share",
                   "manufacturing_gdp_share",
                   "agricultural_land_share",
-                  "cereal_yield",
-                  "agricultural_employment_share"
+                  "cereal_yield"
                 ]
               },
               {
@@ -2031,7 +2031,7 @@
                 ]
               }
             ],
-            "pullQuote": "IIP growth rose from 54% in 2020-04 to 151% in 2025-10, a shift of 97.1 percentage points. Its high point was 166% in 2025-03.",
+            "pullQuote": "WPI inflation rose from 0.91% in 2024-04 to 11.92% in 2026-11, a shift of 11.01 percentage points. Its high point was 12.29% in 2026-10.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -2570,22 +2570,11 @@
                 ]
               },
               {
-                "title": "Energy Mineral Prices Compared and Related Measures",
-                "text": "The 5 charts here follow Energy Mineral Prices Compared, Fine Particulate Matter Exposure and Energy Use per Person and 2 related series. Energy Mineral Prices Compared rose from 114 index in 2012-04 to 214 index in 2026-04, a change of 87%. Fine Particulate Matter Exposure rose from 51.2 µg/m3 in 1990 to 54.05 µg/m3 in 2023, a change of 6%. Its high point was 56.68 µg/m3 in 2018. Hover along the line to read each period's value; the axis shows the unit.\n\nLong-term policy roadmaps toward 2030 and 2047 emphasize the integration of sustainable technologies, climate resilience, and standardized governance frameworks to maximize the developmental multiplier of these indicators.",
+                "title": "Comparative Energy Price Trends & Particulate Exposure",
+                "text": "The 2 charts here follow Energy Mineral Prices Compared and Fine Particulate Matter Exposure. Energy Mineral Prices Compared rose from 114 index in 2012-04 to 214 index in 2026-04, a change of 87%. Fine Particulate Matter Exposure rose from 51.2 µg/m3 in 1990 to 54.05 µg/m3 in 2023, a change of 6%. Its high point was 56.68 µg/m3 in 2018. Hover along the line to read each period's value; the axis shows the unit.\n\nLong-term policy roadmaps toward 2030 and 2047 emphasize the integration of sustainable technologies, climate resilience, and standardized governance frameworks to maximize the developmental multiplier of these indicators.",
                 "keys": [
                   "wpi_compare_energy_minerals",
-                  "pm25_exposure",
-                  "wb_energy_use_per_capita",
-                  "wb_electricity_use_per_capita",
-                  "wb_energy_intensity"
-                ]
-              },
-              {
-                "title": "Transmission & Distribution Losses & Renewable Energy: Core Measures",
-                "text": "The 2 charts here follow Transmission & Distribution Losses and Renewable Electricity Output. Transmission & Distribution Losses fell from 19.53% in 1990 to 14.54% in 2024, a shift of 4.99 percentage points. Its high point was 28.66% in 2001. Renewable Electricity Output fell from 24.77% in 1990 to 19.13% in 2021, a shift of 5.64 percentage points. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Transmission & Distribution Losses provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from World Bank API EG.ELC.LOSS.ZS and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
-                "keys": [
-                  "wb_grid_losses",
-                  "wb_renewable_electricity"
+                  "pm25_exposure"
                 ]
               }
             ],
@@ -3587,7 +3576,7 @@
             "sections": [
               {
                 "title": "National Metro Rapid Transit Expansion: 17 Cities & 1,000+ Operational Kilometres",
-                "text": "This chart follows Indian Metro Rail Networks. In Indian Metro Rail Networks, Delhi-NCR leads at 393 km, ahead of Bengaluru at 76.9 km; Bhopal-Indore is lowest at 6 km. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Indian Metro Rail Networks provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Ministry of Housing and Urban Affairs (MoHUA) & DMRC and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "This chart follows Indian Metro Rail Networks. In Indian Metro Rail Networks, Delhi-NCR leads at 393 km, ahead of Bengaluru at 76.9 km; Bhopal-Indore is lowest at 6 km. Bars follow the published order; hover a bar for its exact figure.\n\nAnalyzing the trajectory of Indian Metro Rail Networks provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Ministry of Housing and Urban Affairs (MoHUA) & DMRC and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "indian_metro_rail_networks_17_cities"
                 ]
@@ -7138,7 +7127,7 @@
         "headline": "⚖️ Security, Justice & Defence",
         "dek": "Defence budgets and forces, terrorism and insurgency, rule of law, and the full pending-case picture of the Supreme Court, High Courts and lower courts.",
         "paragraphs": [
-          "This chapter brings together 36 catalogued lenses: Defence Budget, Production & Exports, Armed Forces & Military Spending, Insurgency & Militancy, Terrorism, Conflict & Displacement, Violence, Crime & Rule of Law, Supreme Court · Total cases · Pending & 2018–21, Supreme Court · Total cases · 2022–26, Supreme Court · Civil · Pending & 2018–21, Supreme Court · Civil · 2022–26, Supreme Court · Criminal · Pending & 2018–21, Supreme Court · Criminal · 2022–26, High Courts · Total cases · Pending & 2018–20, High Courts · Total cases · 2020–23, High Courts · Total cases · 2023–26, High Courts · Civil & criminal · Pending, High Courts · Allahabad to Chhattisgarh, High Courts · Delhi to Jammu and Kashmir and Ladakh, High Courts · Jharkhand to Madras, High Courts · Manipur to Punjab and Haryana, High Courts · Rajasthan to Uttarakhand, High Courts · Leading jurisdictions: Filings, Disposals & Filings this year, High Courts · Leading jurisdictions: Disposals this year, Senior citizens & Women, Lower Courts · Total cases · Pending & 2018–20, Lower Courts · Total cases · 2020–23, Lower Courts · Total cases · 2023–26, Lower Courts · Civil & criminal · Pending, Lower Courts · Delhi, Haryana, Punjab & Chandigarh, Lower Courts · Himalayan States & Ladakh, Lower Courts · Uttar Pradesh, Rajasthan & Central India, Lower Courts · Bihar, Jharkhand, Odisha & West Bengal, Lower Courts · Assam, Arunachal, Manipur & Meghalaya, Lower Courts · Mizoram, Nagaland, Tripura & Sikkim, Lower Courts · Maharashtra, Gujarat & Goa, Lower Courts · Karnataka, Kerala, Tamil Nadu & Telangana, Lower Courts · Islands & Puducherry, Lower Courts · Leading jurisdictions: Filings to Delays.",
+          "This chapter brings together 35 catalogued lenses: Defence Budget, Production & Exports, Armed Forces & Military Spending, Insurgency & Militancy, Terrorism, Conflict & Displacement, Violence, Crime & Rule of Law, Supreme Court · Total cases · Pending & 2018–21, Supreme Court · Total cases · 2022–26, Supreme Court · Civil · Pending & 2018–21, Supreme Court · Civil · 2022–26, Supreme Court · Criminal · Pending & 2018–21, Supreme Court · Criminal · 2022–26, High Courts · Total cases · Pending & 2018–20, High Courts · Total cases · 2020–23, High Courts · Total cases · 2023–26, High Courts · Civil & criminal · Pending, High Courts · Allahabad to Chhattisgarh, High Courts · Delhi to Jammu and Kashmir and Ladakh, High Courts · Jharkhand to Madras, High Courts · Manipur to Punjab and Haryana, High Courts · Rajasthan to Uttarakhand, High Courts · Leading jurisdictions: Filings to Disposals this year, Lower Courts · Total cases · Pending & 2018–20, Lower Courts · Total cases · 2020–23, Lower Courts · Total cases · 2023–26, Lower Courts · Civil & criminal · Pending, Lower Courts · Delhi, Haryana, Punjab & Chandigarh, Lower Courts · Himalayan States & Ladakh, Lower Courts · Uttar Pradesh, Rajasthan & Central India, Lower Courts · Bihar, Jharkhand, Odisha & West Bengal, Lower Courts · Assam, Arunachal, Manipur & Meghalaya, Lower Courts · Mizoram, Nagaland, Tripura & Sikkim, Lower Courts · Maharashtra, Gujarat & Goa, Lower Courts · Karnataka, Kerala, Tamil Nadu & Telangana, Lower Courts · Islands & Puducherry, Lower Courts · Leading jurisdictions: Filings to Delays.",
           "Read the measures alongside their chart titles, reporting periods, units and source notes; no single series is a complete account of its subject."
         ],
         "watch": "Check the period and unit on each chart, then compare related lenses without assuming their definitions or coverage are identical.",
@@ -7174,8 +7163,8 @@
           "NCRB Crime in India historical volumes & Ministry of Home Affairs reports",
           "ncrb.gov.in"
         ],
-        "indicatorCount": 886,
-        "subgroupCount": 36,
+        "indicatorCount": 874,
+        "subgroupCount": 35,
         "verse": {
           "text": "अहिंसा परमो धर्मः",
           "transliteration": "ahimsa paramo dharmah",
@@ -7882,7 +7871,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 2,549 cases, ahead of \"1-2 year\" at 308 cases, and holds 88% of the total. In India, \"Dismissed\" leads at 1,396 cases, ahead of \"Others\" at 300 cases, and holds 79% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 2,549 cases, ahead of 1-2 year at 308 cases, and holds 88% of the total. In India, Dismissed leads at 1,396 cases, ahead of Others at 300 cases, and holds 79% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2018_disposal_time",
                   "jud_supreme_court_national_ci1_disposed_2018_disposal_nature",
@@ -7893,7 +7882,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 3,802 cases, ahead of \"1-2 year\" at 657 cases, and holds 75% of the total. In India, \"Dismissed\" leads at 2,524 cases, ahead of \"Others\" at 230 cases, and holds 85% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 3,802 cases, ahead of 1-2 year at 657 cases, and holds 75% of the total. In India, Dismissed leads at 2,524 cases, ahead of Others at 230 cases, and holds 85% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2019_disposal_time",
                   "jud_supreme_court_national_ci1_disposed_2019_disposal_nature",
@@ -7904,7 +7893,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 1,262 cases in 2020 to 4 cases in 2007, a change of 100%. Its high point was 1,701 cases in 2019. In India, \"Within 1 year\" leads at 2,792 cases, ahead of \"1-2 year\" at 290 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 5 charts here follow India. India fell from 1,262 cases in 2020 to 4 cases in 2007, a change of 100%. Its high point was 1,701 cases in 2019. In India, Within 1 year leads at 2,792 cases, ahead of 1-2 year at 290 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2020_filing_year",
                   "jud_supreme_court_national_ci1_disposed_2020_disposal_time",
@@ -8011,7 +8000,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Others\" leads at 9,723 cases, ahead of \"Dismissed\" at 3,592 cases, and holds 72% of the total. In India, SLP (C) leads at 2,585 cases, ahead of SLP (Crl) at 1,425 cases; OS is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow India. In India, Others leads at 9,723 cases, ahead of Dismissed at 3,592 cases, and holds 72% of the total. In India, SLP (C) leads at 2,585 cases, ahead of SLP (Crl) at 1,425 cases; OS is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2022_disposal_nature",
                   "jud_supreme_court_national_ci1_disposed_2023_case_types",
@@ -8022,7 +8011,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 5,413 cases, ahead of \"1-2 year\" at 384 cases, and holds 89% of the total. In India, \"Dismissed\" leads at 3,168 cases, ahead of \"Disposed of\" at 208 cases, and holds 89% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 5,413 cases, ahead of 1-2 year at 384 cases, and holds 89% of the total. In India, Dismissed leads at 3,168 cases, ahead of Disposed of at 208 cases, and holds 89% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2023_disposal_time",
                   "jud_supreme_court_national_ci1_disposed_2023_disposal_nature",
@@ -8033,7 +8022,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 4,972 cases in 2024 to 2 cases in 2014, a change of 100%. In India, \"Within 1 year\" leads at 6,892 cases, ahead of \"1-2 year\" at 376 cases, and holds 90% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. India fell from 4,972 cases in 2024 to 2 cases in 2014, a change of 100%. In India, Within 1 year leads at 6,892 cases, ahead of 1-2 year at 376 cases, and holds 90% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci1_disposed_2024_filing_year",
                   "jud_supreme_court_national_ci1_disposed_2024_disposal_time",
@@ -8159,7 +8148,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Dismissed\" leads at 1,087 cases, ahead of \"Others\" at 284 cases, and holds 76% of the total. In India, SLP (C) leads at 2,578 cases, ahead of Misc. Appln at 483 cases; Arb Pet is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Dismissed leads at 1,087 cases, ahead of Others at 284 cases, and holds 76% of the total. In India, SLP (C) leads at 2,578 cases, ahead of Misc. Appln at 483 cases; Arb Pet is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2018_disposal_nature",
                   "jud_supreme_court_national_ci2_disposed_2019_case_types",
@@ -8170,7 +8159,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 2,920 cases, ahead of \"1-2 year\" at 539 cases, and holds 75% of the total. In India, \"Dismissed\" leads at 1,947 cases, ahead of \"Others\" at 222 cases, and holds 82% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 2,920 cases, ahead of 1-2 year at 539 cases, and holds 75% of the total. In India, Dismissed leads at 1,947 cases, ahead of Others at 222 cases, and holds 82% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2019_disposal_time",
                   "jud_supreme_court_national_ci2_disposed_2019_disposal_nature",
@@ -8181,7 +8170,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 965 cases in 2020 to 4 cases in 2007, a change of 100%. Its high point was 1,252 cases in 2019. In India, \"Within 1 year\" leads at 2,089 cases, ahead of \"1-2 year\" at 212 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 5 charts here follow India. India fell from 965 cases in 2020 to 4 cases in 2007, a change of 100%. Its high point was 1,252 cases in 2019. In India, Within 1 year leads at 2,089 cases, ahead of 1-2 year at 212 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2020_filing_year",
                   "jud_supreme_court_national_ci2_disposed_2020_disposal_time",
@@ -8287,7 +8276,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Others\" leads at 7,766 cases, ahead of \"Dismissed\" at 2,664 cases, and holds 74% of the total. In India, SLP (C) leads at 2,585 cases, ahead of Misc. Appln at 698 cases; OS is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow India. In India, Others leads at 7,766 cases, ahead of Dismissed at 2,664 cases, and holds 74% of the total. In India, SLP (C) leads at 2,585 cases, ahead of Misc. Appln at 698 cases; OS is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2022_disposal_nature",
                   "jud_supreme_court_national_ci2_disposed_2023_case_types",
@@ -8298,7 +8287,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 3,828 cases, ahead of \"1-2 year\" at 298 cases, and holds 88% of the total. In India, \"Dismissed\" leads at 2,280 cases, ahead of \"Disposed of\" at 194 cases, and holds 86% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 3,828 cases, ahead of 1-2 year at 298 cases, and holds 88% of the total. In India, Dismissed leads at 2,280 cases, ahead of Disposed of at 194 cases, and holds 86% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2023_disposal_time",
                   "jud_supreme_court_national_ci2_disposed_2023_disposal_nature",
@@ -8309,7 +8298,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 3,622 cases in 2024 to 2 cases in 2014, a change of 100%. In India, \"Within 1 year\" leads at 5,016 cases, ahead of \"1-2 year\" at 341 cases, and holds 88% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. India fell from 3,622 cases in 2024 to 2 cases in 2014, a change of 100%. In India, Within 1 year leads at 5,016 cases, ahead of 1-2 year at 341 cases, and holds 88% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci2_disposed_2024_filing_year",
                   "jud_supreme_court_national_ci2_disposed_2024_disposal_time",
@@ -8435,7 +8424,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Dismissed\" leads at 309 cases, ahead of \"Others\" at 16 cases, and holds 93% of the total. In India, SLP (Crl) leads at 939 cases, ahead of TP (Crl) at 83 cases; Suo Moto Cont (Crl ) is lowest at 3 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Dismissed leads at 309 cases, ahead of Others at 16 cases, and holds 93% of the total. In India, SLP (Crl) leads at 939 cases, ahead of TP (Crl) at 83 cases; Suo Moto Cont (Crl ) is lowest at 3 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2018_disposal_nature",
                   "jud_supreme_court_national_ci3_disposed_2019_case_types",
@@ -8446,7 +8435,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 882 cases, ahead of \"1-2 year\" at 118 cases, and holds 77% of the total. In India, \"Dismissed\" leads at 577 cases, ahead of \"Disposed of\" at 14 cases, and holds 96% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 882 cases, ahead of 1-2 year at 118 cases, and holds 77% of the total. In India, Dismissed leads at 577 cases, ahead of Disposed of at 14 cases, and holds 96% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2019_disposal_time",
                   "jud_supreme_court_national_ci3_disposed_2019_disposal_nature",
@@ -8457,7 +8446,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 297 cases in 2020 to 1 cases in 2016, a change of 100%. Its high point was 449 cases in 2019. In India, \"Within 1 year\" leads at 703 cases, ahead of \"1-2 year\" at 78 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 5 charts here follow India. India fell from 297 cases in 2020 to 1 cases in 2016, a change of 100%. Its high point was 449 cases in 2019. In India, Within 1 year leads at 703 cases, ahead of 1-2 year at 78 cases, and holds 89% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2020_filing_year",
                   "jud_supreme_court_national_ci3_disposed_2020_disposal_time",
@@ -8563,7 +8552,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Others\" leads at 1,957 cases, ahead of \"Dismissed\" at 928 cases, and holds 67% of the total. In India, SLP (Crl) leads at 1,425 cases, ahead of TP (Crl) at 138 cases; Contempt (Crl) is lowest at 4 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow India. In India, Others leads at 1,957 cases, ahead of Dismissed at 928 cases, and holds 67% of the total. In India, SLP (Crl) leads at 1,425 cases, ahead of TP (Crl) at 138 cases; Contempt (Crl) is lowest at 4 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2022_disposal_nature",
                   "jud_supreme_court_national_ci3_disposed_2023_case_types",
@@ -8574,7 +8563,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 1,585 cases, ahead of \"1-2 year\" at 86 cases, and holds 91% of the total. In India, \"Dismissed\" leads at 888 cases, ahead of \"Disposed of\" at 14 cases, and holds 97% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 1,585 cases, ahead of 1-2 year at 86 cases, and holds 91% of the total. In India, Dismissed leads at 888 cases, ahead of Disposed of at 14 cases, and holds 97% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2023_disposal_time",
                   "jud_supreme_court_national_ci3_disposed_2023_disposal_nature",
@@ -8585,7 +8574,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 1,350 cases in 2024 to 1 cases in 2017, a change of 100%. In India, \"Within 1 year\" leads at 1,876 cases, ahead of \"1-2 year\" at 35 cases, and holds 97% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. India fell from 1,350 cases in 2024 to 1 cases in 2017, a change of 100%. In India, Within 1 year leads at 1,876 cases, ahead of 1-2 year at 35 cases, and holds 97% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_supreme_court_national_ci3_disposed_2024_filing_year",
                   "jud_supreme_court_national_ci3_disposed_2024_disposal_time",
@@ -8710,7 +8699,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 4 charts here follow India. India fell from 1,146,579 cases in 2018 to 1 cases in 1956, a change of 100%. In India, \"Within 1 year\" leads at 1,344,052 cases, ahead of \"1-2 year\" at 124,134 cases, and holds 73% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 4 charts here follow India. India fell from 1,146,579 cases in 2018 to 1 cases in 1956, a change of 100%. In India, Within 1 year leads at 1,344,052 cases, ahead of 1-2 year at 124,134 cases, and holds 73% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_high_courts_national_ci1_disposed_2018_filing_year",
                   "jud_high_courts_national_ci1_disposed_2018_disposal_time",
@@ -8730,7 +8719,7 @@
               },
               {
                 "title": "India & Monthly institutions and disposals - Total cases: Core Measures",
-                "text": "The 4 charts here follow India and Monthly institutions and disposals - Total cases. In India, \"DISPOSED OTHERWISE/WITH DIRECTION\" leads at 992,084 cases, ahead of \"DISMISSED/REJECTED/RULE DISCHARGED/ON CONDITION/WITH DIRECTION/ BY CONFIRMATION \" at 420,249 cases, and holds 48% of the total. In India, Regular leads at 281,699 cases, ahead of Bail at 246,506 cases; Suo Motu is lowest at 13 cases. Slices are shares of one total, with the smallest folded into Other.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 4 charts here follow India and Monthly institutions and disposals - Total cases. In India, DISPOSED OTHERWISE/WITH DIRECTION leads at 992,084 cases, ahead of DISMISSED/REJECTED/RULE DISCHARGED/ON CONDITION/WITH DIRECTION/ BY CONFIRMATION at 420,249 cases, and holds 48% of the total. In India, Regular leads at 281,699 cases, ahead of Bail at 246,506 cases; Suo Motu is lowest at 13 cases. Slices are shares of one total, with the smallest folded into Other.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_high_courts_national_ci1_disposed_2019_disposal_nature",
                   "jud_high_courts_national_ci1_disposed_2020_case_types",
@@ -8837,7 +8826,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"DISPOSED OTHERWISE/WITH DIRECTION\" leads at 666,311 cases, ahead of \"ALLOWED/GRANTED/RULE MADE ABSOLUTE/BY REVERSAL OR MODIFICATION\" at 410,450 cases, and holds 39% of the total. In India, Regular leads at 611,425 cases, ahead of Misc at 399,180 cases; Recrimination is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow India. In India, DISPOSED OTHERWISE/WITH DIRECTION leads at 666,311 cases, ahead of ALLOWED/GRANTED/RULE MADE ABSOLUTE/BY REVERSAL OR MODIFICATION at 410,450 cases, and holds 39% of the total. In India, Regular leads at 611,425 cases, ahead of Misc at 399,180 cases; Recrimination is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_high_courts_national_ci1_disposed_2022_disposal_nature",
                   "jud_high_courts_national_ci1_disposed_2023_case_types",
@@ -8911,7 +8900,7 @@
             "sections": [
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 1,540,593 cases, ahead of \"1-2 year\" at 155,632 cases, and holds 68% of the total. In India, \"DISPOSED OTHERWISE/WITH DIRECTION\" leads at 727,382 cases, ahead of \"ALLOWED/GRANTED/RULE MADE ABSOLUTE/BY REVERSAL OR MODIFICATION\" at 441,794 cases, and holds 40% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAnalyzing the trajectory of India provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/hcnjdg_v2/ (home/newPendDashboard; total cases, disposed, year 2023) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 1,540,593 cases, ahead of 1-2 year at 155,632 cases, and holds 68% of the total. In India, DISPOSED OTHERWISE/WITH DIRECTION leads at 727,382 cases, ahead of ALLOWED/GRANTED/RULE MADE ABSOLUTE/BY REVERSAL OR MODIFICATION at 441,794 cases, and holds 40% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAnalyzing the trajectory of India provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/hcnjdg_v2/ (home/newPendDashboard; total cases, disposed, year 2023) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "jud_high_courts_national_ci1_disposed_2023_disposal_time",
                   "jud_high_courts_national_ci1_disposed_2023_disposal_nature",
@@ -8922,7 +8911,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 1,312,630 cases in 2024 to 1 cases in 1951, a change of 100%. In India, \"Within 1 year\" leads at 1,575,179 cases, ahead of \"1-2 year\" at 168,843 cases, and holds 68% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow India. India fell from 1,312,630 cases in 2024 to 1 cases in 1951, a change of 100%. In India, Within 1 year leads at 1,575,179 cases, ahead of 1-2 year at 168,843 cases, and holds 68% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "jud_high_courts_national_ci1_disposed_2024_filing_year",
                   "jud_high_courts_national_ci1_disposed_2024_disposal_time",
@@ -9780,11 +9769,11 @@
             }
           },
           {
-            "name": "High Courts · Leading jurisdictions: Filings, Disposals & Filings this year",
-            "headline": "High Courts · Leading jurisdictions: Filings, Disposals & Filings this year",
-            "dek": "Which jurisdictions lead high courts filings and disposals (filings, disposals & filings this year), with their share of the national total.",
+            "name": "High Courts · Leading jurisdictions: Filings to Disposals this year",
+            "headline": "High Courts · Leading jurisdictions: Filings to Disposals this year",
+            "dek": "Which jurisdictions lead high courts filings and disposals (filings to disposals this year), with their share of the national total.",
             "paragraphs": [
-              "The administration of justice and judicial workflow management under the High Courts of India forms the bedrock of constitutional rule of law, commercial contract enforcement, and democratic rights across India. The High Courts · Leading jurisdictions: Filings, Disposals & Filings this year lens monitors case filings, institution rates, disposals, and pendency horizons across 18 official judicial indicator series.",
+              "The administration of justice and judicial workflow management under the High Courts of India forms the bedrock of constitutional rule of law, commercial contract enforcement, and democratic rights across India. The High Courts · Leading jurisdictions: Filings to Disposals this year lens monitors case filings, institution rates, disposals, and pendency horizons across 24 official judicial indicator series.",
               "Historically, the Indian judicial framework inherited colonial procedural codes—principally the Code of Civil Procedure (1908) and Code of Criminal Procedure (1973)—which favored extensive procedural formality, multiple layers of appeal, and frequent adjournments. As population and commercial activities expanded, case filings rapidly outstripped institutional disposal capacity, generating chronic case backlogs.",
               "Judicial modernization was catalyzed by the e-Courts Integrated Mission Mode Project, conceptualized under the National Policy and Action Plan for Implementation of Information and Communication Technology in the Indian Judiciary. The rollout of computerized case management systems, digitized cause lists, virtual courts, and electronic summons delivery has fundamentally upgraded court registry workflows.",
               "Empirical telemetry derived from the National Judicial Data Grid (NJDG) highlights critical systemic inflections: while annual case filings have expanded alongside growing rights consciousness and commercial complexity, case clearance rates (CCR) in leading benches have demonstrated resilience, achieving near-parity between fresh institutions and disposals in mature jurisdictions.",
@@ -9797,7 +9786,7 @@
             "sources": [
               "National Judicial Data Grid"
             ],
-            "indicatorCount": 18,
+            "indicatorCount": 24,
             "pattern": "reading-journey",
             "sections": [
               {
@@ -9824,22 +9813,34 @@
               },
               {
                 "title": "Top jurisdictions by cases disposed in the last and Related Measures",
-                "text": "The 4 charts here follow Top jurisdictions by cases disposed in the last, Share of cases disposed in the last month by and Top jurisdictions by cases instituted this year and 1 related series. In Top jurisdictions by cases disposed in the last, Allahabad High Court leads at 13,534 cases, ahead of Madras High Court at 10,623 cases; High Court for State of Telangana is lowest at 1,084 cases. In Share of cases disposed in the last month by, Allahabad High Court leads at 13,534 cases, ahead of All other jurisdictions at 12,239 cases, and holds 21% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Top jurisdictions by cases disposed in the last. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Top jurisdictions by cases disposed in the last, Share of cases disposed in the last month by and Top jurisdictions by cases instituted this year and 1 related series. In Top jurisdictions by cases disposed in the last, Allahabad High Court leads at 13,534 cases, ahead of Madras High Court at 10,623 cases; High Court for State of Telangana is lowest at 1,084 cases. In Share of cases disposed in the last month by, Allahabad High Court leads at 13,534 cases, ahead of All other jurisdictions at 12,239 cases, and holds 21% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Top jurisdictions by cases disposed in the last. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_high_courts_rank_disp_ci3",
                   "jud_high_courts_share_disp_ci3",
                   "jud_high_courts_rank_inscurr_ci1",
-                  "jud_high_courts_share_inscurr_ci1"
+                  "jud_high_courts_share_inscurr_ci1",
+                  "jud_high_courts_rank_inscurr_ci2"
                 ]
               },
               {
-                "title": "Top jurisdictions by cases instituted this year & Share of cases instituted this year by leading: Core Measures",
-                "text": "The 4 charts here follow Top jurisdictions by cases instituted this year and Share of cases instituted this year by leading. In Top jurisdictions by cases instituted this year, Madras High Court leads at 275,850 cases, ahead of Allahabad High Court at 153,299 cases; High Court of Gujarat is lowest at 36,921 cases. In Share of cases instituted this year by leading, All other jurisdictions leads at 405,171 cases, ahead of Madras High Court at 275,850 cases, and holds 27% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in top jurisdictions by cases instituted this year remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "title": "Share of cases instituted this year by leading and Related Measures",
+                "text": "The 5 charts here follow Share of cases instituted this year by leading, Top jurisdictions by cases instituted this year and Top jurisdictions by cases disposed this year and 1 related series. In Share of cases instituted this year by leading, All other jurisdictions leads at 405,171 cases, ahead of Madras High Court at 275,850 cases, and holds 27% of the total. In Top jurisdictions by cases instituted this year, Allahabad High Court leads at 203,769 cases, ahead of Madras High Court at 141,872 cases; High Court of Delhi is lowest at 21,883 cases. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in share of cases instituted this year by leading remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
-                  "jud_high_courts_rank_inscurr_ci2",
                   "jud_high_courts_share_inscurr_ci2",
                   "jud_high_courts_rank_inscurr_ci3",
-                  "jud_high_courts_share_inscurr_ci3"
+                  "jud_high_courts_share_inscurr_ci3",
+                  "jud_high_courts_rank_dispcurr_ci1",
+                  "jud_high_courts_share_dispcurr_ci1"
+                ]
+              },
+              {
+                "title": "Top jurisdictions by cases disposed this year & Share of cases disposed this year by leading: Core Measures",
+                "text": "The 4 charts here follow Top jurisdictions by cases disposed this year and Share of cases disposed this year by leading. In Top jurisdictions by cases disposed this year, Madras High Court leads at 262,727 cases, ahead of Bombay High Court at 153,593 cases; High Court of Delhi is lowest at 34,274 cases. In Share of cases disposed this year by leading, All other jurisdictions leads at 371,184 cases, ahead of Madras High Court at 262,727 cases, and holds 26% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "keys": [
+                  "jud_high_courts_rank_dispcurr_ci2",
+                  "jud_high_courts_share_dispcurr_ci2",
+                  "jud_high_courts_rank_dispcurr_ci3",
+                  "jud_high_courts_share_dispcurr_ci3"
                 ]
               }
             ],
@@ -9864,104 +9865,7 @@
               "jud_high_courts_rank_inscurr_ci2",
               "jud_high_courts_share_inscurr_ci2",
               "jud_high_courts_rank_inscurr_ci3",
-              "jud_high_courts_share_inscurr_ci3"
-            ],
-            "keyNumbers": [
-              {
-                "label": "Indicator series",
-                "value": 18
-              },
-              {
-                "label": "Named publishers",
-                "value": 1
-              }
-            ],
-            "verse": {
-              "text": "अहिंसा परमो धर्मः",
-              "transliteration": "ahimsa paramo dharmah",
-              "meaning": "Non-violence is the highest dharma."
-            }
-          },
-          {
-            "name": "High Courts · Leading jurisdictions: Disposals this year, Senior citizens & Women",
-            "headline": "High Courts · Leading jurisdictions: Disposals this year, Senior citizens & Women",
-            "dek": "Which jurisdictions lead high courts filings and disposals (disposals this year, senior citizens & women), with their share of the national total.",
-            "paragraphs": [
-              "The administration of justice and judicial workflow management under the High Courts of India forms the bedrock of constitutional rule of law, commercial contract enforcement, and democratic rights across India. The High Courts · Leading jurisdictions: Disposals this year, Senior citizens & Women lens monitors case filings, institution rates, disposals, and pendency horizons across 18 official judicial indicator series.",
-              "Historically, the Indian judicial framework inherited colonial procedural codes—principally the Code of Civil Procedure (1908) and Code of Criminal Procedure (1973)—which favored extensive procedural formality, multiple layers of appeal, and frequent adjournments. As population and commercial activities expanded, case filings rapidly outstripped institutional disposal capacity, generating chronic case backlogs.",
-              "Judicial modernization was catalyzed by the e-Courts Integrated Mission Mode Project, conceptualized under the National Policy and Action Plan for Implementation of Information and Communication Technology in the Indian Judiciary. The rollout of computerized case management systems, digitized cause lists, virtual courts, and electronic summons delivery has fundamentally upgraded court registry workflows.",
-              "Empirical telemetry derived from the National Judicial Data Grid (NJDG) highlights critical systemic inflections: while annual case filings have expanded alongside growing rights consciousness and commercial complexity, case clearance rates (CCR) in leading benches have demonstrated resilience, achieving near-parity between fresh institutions and disposals in mature jurisdictions.",
-              "Spatial analysis across state jurisdictions reveals significant variation in pendency intensity and judge-to-population ratios. While industrialized states such as Maharashtra, Gujarat, and Tamil Nadu process heavy dockets of commercial and corporate litigation, populous northern states face extensive backlogs in land title disputes and petty criminal offenses.",
-              "The categorization of pendency by age bracket—under 1 year, 1 to 3 years, 3 to 5 years, and cases lingering beyond a decade—provides essential diagnostic granularity. Specialized fast-track courts, commercial courts under the Commercial Courts Act of 2015, and Lok Adalat alternative dispute resolution benches have emerged as vital institutional levers to purge legacy arrears.",
-              "Real-time institutional surveillance is enabled through NJDG open data portals, which track daily court proceedings, judge vacancy levels, and disposal rates across thousands of courtroom complexes nationwide. This digital visibility empowers High Court administrative committees to reallocate judicial manpower to overburdened benches.",
-              "Looking toward 2030, systemic judicial transformation requires filling long-standing judicial vacancies against sanctioned bench strength, standardizing court management techniques, expanding pre-litigation mediation under the Mediation Act of 2023, and integrating artificial intelligence tools for automated translation, case law summarization, and paperless digital registries."
-            ],
-            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
-            "sources": [
-              "National Judicial Data Grid"
-            ],
-            "indicatorCount": 18,
-            "pattern": "by-the-numbers",
-            "sections": [
-              {
-                "title": "Top jurisdictions by cases filed by senior citizens & Share of cases filed by senior citizens by leading: Core Measures",
-                "text": "The 5 charts here follow Top jurisdictions by cases filed by senior citizens and Share of cases filed by senior citizens by leading. In Top jurisdictions by cases filed by senior citizens, None leads at 138,658 cases, ahead of None at 105,478 cases. In Share of cases filed by senior citizens by leading, All other jurisdictions leads at 200,409 cases, ahead of None at 138,658 cases, and holds 23% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAnalyzing the trajectory of Top jurisdictions by cases filed by senior citizens provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/hcnjdg_v2/ (home/fetchStateData; flag=citizen, ci_cri=1) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
-                "keys": [
-                  "jud_high_courts_rank_citizen_ci1",
-                  "jud_high_courts_share_citizen_ci1",
-                  "jud_high_courts_rank_citizen_ci2",
-                  "jud_high_courts_share_citizen_ci2",
-                  "jud_high_courts_rank_citizen_ci3"
-                ]
-              },
-              {
-                "title": "Share of cases filed by senior citizens by leading and Related Measures",
-                "text": "The 5 charts here follow Share of cases filed by senior citizens by leading, Top jurisdictions by cases filed by women - Total and Share of cases filed by women by leading and 1 related series. In Share of cases filed by senior citizens by leading, None leads at 51,225 cases, ahead of None at 45,925 cases, and holds 25% of the total. In Top jurisdictions by cases filed by women - Total, None leads at 83,232 cases, ahead of None at 67,031 cases. Slices are shares of one total, with the smallest folded into Other.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
-                "keys": [
-                  "jud_high_courts_share_citizen_ci3",
-                  "jud_high_courts_rank_women_ci1",
-                  "jud_high_courts_share_women_ci1",
-                  "jud_high_courts_rank_women_ci2",
-                  "jud_high_courts_share_women_ci2"
-                ]
-              },
-              {
-                "title": "Top jurisdictions by cases filed by women and Related Measures",
-                "text": "The 4 charts here follow Top jurisdictions by cases filed by women, Share of cases filed by women by leading and Top jurisdictions by cases disposed this year and 1 related series. In Top jurisdictions by cases filed by women, None leads at 19,344 cases, ahead of None at 15,297 cases. In Share of cases filed by women by leading, None leads at 19,344 cases, ahead of None at 15,297 cases, and holds 21% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Top jurisdictions by cases filed by women. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
-                "keys": [
-                  "jud_high_courts_rank_women_ci3",
-                  "jud_high_courts_share_women_ci3",
-                  "jud_high_courts_rank_dispcurr_ci1",
-                  "jud_high_courts_share_dispcurr_ci1"
-                ]
-              },
-              {
-                "title": "Top jurisdictions by cases disposed this year & Share of cases disposed this year by leading: Core Measures",
-                "text": "The 4 charts here follow Top jurisdictions by cases disposed this year and Share of cases disposed this year by leading. In Top jurisdictions by cases disposed this year, Madras High Court leads at 262,727 cases, ahead of Bombay High Court at 153,593 cases; High Court of Delhi is lowest at 34,274 cases. In Share of cases disposed this year by leading, All other jurisdictions leads at 371,184 cases, ahead of Madras High Court at 262,727 cases, and holds 26% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in top jurisdictions by cases disposed this year remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
-                "keys": [
-                  "jud_high_courts_rank_dispcurr_ci2",
-                  "jud_high_courts_share_dispcurr_ci2",
-                  "jud_high_courts_rank_dispcurr_ci3",
-                  "jud_high_courts_share_dispcurr_ci3"
-                ]
-              }
-            ],
-            "pullQuote": "In Top jurisdictions by cases filed by senior citizens, None leads at 51,225 cases, ahead of None at 45,925 cases.",
-            "mapKeys": [],
-            "format": "article",
-            "chartKeys": [
-              "jud_high_courts_rank_citizen_ci1",
-              "jud_high_courts_share_citizen_ci1",
-              "jud_high_courts_rank_citizen_ci2",
-              "jud_high_courts_share_citizen_ci2",
-              "jud_high_courts_rank_citizen_ci3",
-              "jud_high_courts_share_citizen_ci3",
-              "jud_high_courts_rank_women_ci1",
-              "jud_high_courts_share_women_ci1",
-              "jud_high_courts_rank_women_ci2",
-              "jud_high_courts_share_women_ci2",
-              "jud_high_courts_rank_women_ci3",
-              "jud_high_courts_share_women_ci3",
+              "jud_high_courts_share_inscurr_ci3",
               "jud_high_courts_rank_dispcurr_ci1",
               "jud_high_courts_share_dispcurr_ci1",
               "jud_high_courts_rank_dispcurr_ci2",
@@ -9972,7 +9876,7 @@
             "keyNumbers": [
               {
                 "label": "Indicator series",
-                "value": 18
+                "value": 24
               },
               {
                 "label": "Named publishers",
@@ -10004,7 +9908,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "two-lenses",
+            "pattern": "by-the-numbers",
             "sections": [
               {
                 "title": "India: Key Trends & Indicators",
@@ -10030,7 +9934,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. India fell from 6,576,164 cases in 2018 to 1 cases in 1951, a change of 100%. In India, \"Within 1 year\" leads at 8,161,406 cases, ahead of \"1-2 year\" at 1,588,765 cases, and holds 61% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. India fell from 6,576,164 cases in 2018 to 1 cases in 1951, a change of 100%. In India, Within 1 year leads at 8,161,406 cases, ahead of 1-2 year at 1,588,765 cases, and holds 61% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2018_filing_year",
                   "jud_lower_courts_national_ci1_disposed_2018_disposal_time",
@@ -10125,7 +10029,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 23,
-            "pattern": "pull-quote",
+            "pattern": "two-lenses",
             "sections": [
               {
                 "title": "India: Key Trends & Indicators",
@@ -10151,7 +10055,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"ADR SETLD\" leads at 2,477,171 cases, ahead of \"DISPSD OTH\" at 2,241,204 cases, and holds 19% of the total. In India, MAGISTRIAL CASES leads at 10.5 million cases, ahead of MISC. CRIM APLN at 3,011,409 cases; CO-OP APEAL MISC is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow India. In India, ADR SETLD leads at 2,477,171 cases, ahead of DISPSD OTH at 2,241,204 cases, and holds 19% of the total. In India, MAGISTRIAL CASES leads at 10.5 million cases, ahead of MISC. CRIM APLN at 3,011,409 cases; CO-OP APEAL MISC is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for India. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2021_disposal_nature",
                   "jud_lower_courts_national_ci1_disposed_2022_case_types",
@@ -10162,7 +10066,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 4 charts here follow India. India fell from 11.1 million cases in 2022 to 2 cases in 1951, a change of 100%. In India, \"Within 1 year\" leads at 12.8 million cases, ahead of \"1-2 year\" at 1,827,430 cases, and holds 64% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 4 charts here follow India. India fell from 11.1 million cases in 2022 to 2 cases in 1951, a change of 100%. In India, Within 1 year leads at 12.8 million cases, ahead of 1-2 year at 1,827,430 cases, and holds 64% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2022_filing_year",
                   "jud_lower_courts_national_ci1_disposed_2022_disposal_time",
@@ -10181,7 +10085,7 @@
                 ]
               }
             ],
-            "pullQuote": "In India, \"DISPSD OTH\" leads at 1,131,702 cases, ahead of \"ALLWD AFT\" at 887,723 cases, and holds 16% of the total.",
+            "pullQuote": "In India, MAGISTRIAL CASES leads at 7,831,224 cases, ahead of MISC. CRIM APLN at 2,084,976 cases; CO-OP APEAL MISC is lowest at 15 cases.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -10244,11 +10148,11 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 23,
-            "pattern": "lede-stat-strip",
+            "pattern": "pull-quote",
             "sections": [
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 5 charts here follow India. In India, \"Within 1 year\" leads at 15.2 million cases, ahead of \"1-2 year\" at 2,539,651 cases, and holds 65% of the total. In India, \"ADR SETLD\" leads at 3,467,409 cases, ahead of \"DISPSD OTH\" at 3,274,974 cases, and holds 17% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAnalyzing the trajectory of India provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/njdg_v3/ (home/newPendDashboard; total cases, disposed, year 2023) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow India. In India, Within 1 year leads at 15.2 million cases, ahead of 1-2 year at 2,539,651 cases, and holds 65% of the total. In India, ADR SETLD leads at 3,467,409 cases, ahead of DISPSD OTH at 3,274,977 cases, and holds 17% of the total. Slices are shares of one total, with the smallest folded into Other.\n\nAnalyzing the trajectory of India provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/njdg_v3/ (home/newPendDashboard; total cases, disposed, year 2023) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2023_disposal_time",
                   "jud_lower_courts_national_ci1_disposed_2023_disposal_nature",
@@ -10281,7 +10185,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 4 charts here follow India. In India, \"ADR SETLD\" leads at 4,555,768 cases, ahead of \"DISPSD OTH\" at 4,401,293 cases, and holds 21% of the total. In India, MAGISTRIAL CASES leads at 14.2 million cases, ahead of MISC. CRIM APLN at 2,780,876 cases; COMMERCIAL SUIT is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 4 charts here follow India. In India, ADR SETLD leads at 4,555,768 cases, ahead of DISPSD OTH at 4,401,293 cases, and holds 21% of the total. In India, MAGISTRIAL CASES leads at 14.2 million cases, ahead of MISC. CRIM APLN at 2,780,877 cases; CO-OP APEAL MISC is lowest at 3 cases. Slices are shares of one total, with the smallest folded into Other.\n\nAddressing structural bottlenecks in india remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2025_disposal_nature",
                   "jud_lower_courts_national_ci1_disposed_2026_case_types",
@@ -10291,7 +10195,7 @@
               },
               {
                 "title": "India: Key Trends & Indicators",
-                "text": "The 4 charts here follow India. In India, Process Issue leads at 3,929,569 cases, ahead of Appln. Hearing at 2,825,890 cases. India fell from 14.5 million cases in 2026 to 1 cases in 1955, a change of 100%. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 4 charts here follow India. In India, Process Issue leads at 3,929,570 cases, ahead of Appln. Hearing at 2,825,890 cases; Discovery/Insp is lowest at 2,100 cases. India fell from 14.5 million cases in 2026 to 1 cases in 1955, a change of 100%. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_lower_courts_national_ci1_disposed_2026_case_stage",
                   "jud_lower_courts_national_ci1_disposed_2026_filing_year",
@@ -10300,7 +10204,7 @@
                 ]
               }
             ],
-            "pullQuote": "In India, \"ADR SETLD\" leads at 3,467,409 cases, ahead of \"DISPSD OTH\" at 3,274,974 cases, and holds 17% of the total.",
+            "pullQuote": "In India, MAGISTRIAL CASES leads at 12.7 million cases, ahead of MISC. CRIM APLN at 3,781,244 cases; CO-OP MISC. is lowest at 37 cases.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -10363,7 +10267,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 14,
-            "pattern": "question-answer",
+            "pattern": "lede-stat-strip",
             "sections": [
               {
                 "title": "India: Key Trends & Indicators",
@@ -10452,7 +10356,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "reading-journey",
+            "pattern": "question-answer",
             "sections": [
               {
                 "title": "Chandigarh: Key Trends & Indicators",
@@ -10573,7 +10477,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "by-the-numbers",
+            "pattern": "reading-journey",
             "sections": [
               {
                 "title": "Himachal Pradesh: Key Trends & Indicators",
@@ -10694,7 +10598,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "two-lenses",
+            "pattern": "by-the-numbers",
             "sections": [
               {
                 "title": "Chhattisgarh: Key Trends & Indicators",
@@ -10815,7 +10719,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "pull-quote",
+            "pattern": "two-lenses",
             "sections": [
               {
                 "title": "Bihar: Key Trends & Indicators",
@@ -10863,7 +10767,7 @@
               },
               {
                 "title": "West Bengal: Key Trends & Indicators",
-                "text": "The 4 charts here follow West Bengal. In West Bengal, 0 to 1 Years leads at 1,626,572 cases, ahead of 1 to 3 Years at 883,224 cases, and holds 37% of the total. In West Bengal, NBW leads at 1,119,814 cases, ahead of Notice/Summons at 585,405 cases; Report is lowest at 1 cases. Slices are shares of one total, with the smallest folded into Other.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 4 charts here follow West Bengal. In West Bengal, 0 to 1 Years leads at 1,626,572 cases, ahead of 1 to 3 Years at 883,224 cases, and holds 37% of the total. In West Bengal, NBW leads at 1,119,814 cases, ahead of Notice/Summons at 585,405 cases; Stayed HC is lowest at 7 cases. Slices are shares of one total, with the smallest folded into Other.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "jud_lower_courts_west_bengal_ci1_pending_pending_age",
                   "jud_lower_courts_west_bengal_ci1_pending_case_stage",
@@ -10936,7 +10840,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "lede-stat-strip",
+            "pattern": "pull-quote",
             "sections": [
               {
                 "title": "Arunachal Pradesh: Key Trends & Indicators",
@@ -11057,7 +10961,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "question-answer",
+            "pattern": "lede-stat-strip",
             "sections": [
               {
                 "title": "Mizoram: Key Trends & Indicators",
@@ -11178,7 +11082,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 24,
-            "pattern": "reading-journey",
+            "pattern": "question-answer",
             "sections": [
               {
                 "title": "Goa: Key Trends & Indicators",
@@ -11299,7 +11203,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 30,
-            "pattern": "by-the-numbers",
+            "pattern": "reading-journey",
             "sections": [
               {
                 "title": "Andhra Pradesh: Key Trends & Indicators",
@@ -11336,7 +11240,7 @@
               },
               {
                 "title": "Kerala & Tamil Nadu: Core Measures",
-                "text": "The 5 charts here follow Kerala and Tamil Nadu. In Kerala, Process Issue leads at 500,946 cases, ahead of None at 218,752 cases; Discovery/Insp is lowest at 18 cases. Kerala fell from 447,694 cases in 2026 to 1 cases in 1957, a change of 100%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in kerala remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow Kerala and Tamil Nadu. In Kerala, Process Issue leads at 500,946 cases, ahead of Not recorded at 218,752 cases; Discovery/Insp is lowest at 18 cases. Kerala fell from 447,694 cases in 2026 to 1 cases in 1957, a change of 100%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in kerala remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "jud_lower_courts_kerala_ci1_pending_case_stage",
                   "jud_lower_courts_kerala_ci1_pending_filing_year",
@@ -11438,7 +11342,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 17,
-            "pattern": "two-lenses",
+            "pattern": "by-the-numbers",
             "sections": [
               {
                 "title": "Andaman and Nicobar: Key Trends & Indicators",
@@ -11463,7 +11367,7 @@
               },
               {
                 "title": "Lakshadweep & Puducherry: Core Measures",
-                "text": "The 4 charts here follow Lakshadweep and Puducherry. In Lakshadweep, Witness Exmn. leads at 164 cases, ahead of Arg. On Charge at 93 cases; None is lowest at 1 cases. Lakshadweep fell from 144 cases in 2026 to 1 cases in 1997, a change of 99%. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Lakshadweep. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 4 charts here follow Lakshadweep and Puducherry. In Lakshadweep, Witness Exmn. leads at 164 cases, ahead of Arg. On Charge at 93 cases; Not recorded is lowest at 1 cases. Lakshadweep fell from 144 cases in 2026 to 1 cases in 1997, a change of 99%. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Lakshadweep. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "jud_lower_courts_lakshadweep_ci1_pending_case_stage",
                   "jud_lower_courts_lakshadweep_ci1_pending_filing_year",
@@ -11539,7 +11443,7 @@
               "National Judicial Data Grid"
             ],
             "indicatorCount": 30,
-            "pattern": "pull-quote",
+            "pattern": "two-lenses",
             "sections": [
               {
                 "title": "Top jurisdictions by cases instituted in the last & Share of cases instituted in the last month by: Core Measures",
@@ -15567,7 +15471,7 @@
             "sections": [
               {
                 "title": "National Metro Rapid Transit Expansion: 17 Cities & 1,000+ Operational Kilometres",
-                "text": "This chart follows Indian Metro Rail Networks. In Indian Metro Rail Networks, Delhi-NCR leads at 393 km, ahead of Bengaluru at 76.9 km; Bhopal-Indore is lowest at 6 km. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Indian Metro Rail Networks provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Ministry of Housing and Urban Affairs (MoHUA) & DMRC and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Indian Metro Rail Networks. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.\n\nAddressing structural bottlenecks in indian metro rail networks remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "This chart follows Indian Metro Rail Networks. In Indian Metro Rail Networks, Delhi-NCR leads at 393 km, ahead of Bengaluru at 76.9 km; Bhopal-Indore is lowest at 6 km. Bars follow the published order; hover a bar for its exact figure.\n\nAnalyzing the trajectory of Indian Metro Rail Networks provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Ministry of Housing and Urban Affairs (MoHUA) & DMRC and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Indian Metro Rail Networks. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.\n\nAddressing structural bottlenecks in indian metro rail networks remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "indian_metro_rail_networks_17_cities"
                 ]
@@ -16894,7 +16798,7 @@
               },
               {
                 "title": "Total cases cases by listed stage pending: Key Trends & Indicators",
-                "text": "The 5 charts here follow Total cases cases by listed stage pending. In Total cases cases by listed stage pending, West Bengal leads at 222,679 cases, ahead of Karnataka at 25,087 cases; Jharkhand is lowest at 2 cases. In Total cases cases by listed stage pending, Maharashtra leads at 86,018 cases, ahead of Andhra Pradesh at 79,256 cases; Uttarakhand is lowest at 1 cases. Shading marks quintiles of States and Union Territories; the bars show the leaders.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Total cases cases by listed stage pending. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Total cases cases by listed stage pending. In Total cases cases by listed stage pending, West Bengal leads at 222,684 cases, ahead of Karnataka at 25,087 cases; Jharkhand is lowest at 2 cases. In Total cases cases by listed stage pending, Maharashtra leads at 86,018 cases, ahead of Andhra Pradesh at 79,256 cases; Uttarakhand is lowest at 1 cases. Shading marks quintiles of States and Union Territories; the bars show the leaders.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Total cases cases by listed stage pending. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__attachment",
                   "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__alerts",
@@ -17041,7 +16945,7 @@
                 "keys": [
                   "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__evidence",
                   "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__stayed-hc",
-                  "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__none",
+                  "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__not-recorded",
                   "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__adr-rpt"
                 ]
               },
@@ -17080,7 +16984,7 @@
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__stayed",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__evidence",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__stayed-hc",
-              "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__none",
+              "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__not-recorded",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__adr-rpt",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__admission",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__sentnc-hearing",
@@ -17105,7 +17009,7 @@
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__stayed",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__evidence",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__stayed-hc",
-              "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__none",
+              "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__not-recorded",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__adr-rpt",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__admission",
               "map__jur__judiciary-pending-cases__total-cases-cases-by-listed-stage-pending__sentnc-hearing",
@@ -17414,6 +17318,7 @@
           "Archaeological Survey of India Epigraphy Branch & CII Volumes",
           "Arthashastra & Curtius Rufus History of Alexander",
           "ASI Epigraphia Indica & South Indian Inscriptions Corpus",
+          "ASI Gandhara Survey & UNESCO Silk Roads Archaeological Inventory",
           "Megasthenes Indica, Arrian, Curtius & Xuanzang",
           "Nilakanta Sastri & Majumdar Dynastic Chronology",
           "Osmund Bopearachchi, Monnaies greco-bactriennes et indo-grecques",
@@ -17421,7 +17326,6 @@
           "R. Nagaswamy, Roman Karur & ASI Arikamedu Reports",
           "Schwartzberg Historical Atlas of South Asia",
           "Schwartzberg Historical Atlas of South Asia & ASI Epigraphy Branch",
-          "UNESCO Silk Roads Archaeological Inventory & ASI Gandhara Survey",
           "Xuanzang, Si-Yu-Ki: Buddhist Records of the Western World"
         ],
         "indicatorCount": 14,
@@ -17453,6 +17357,7 @@
               "Archaeological Survey of India Epigraphy Branch & CII Volumes",
               "Arthashastra & Curtius Rufus History of Alexander",
               "ASI Epigraphia Indica & South Indian Inscriptions Corpus",
+              "ASI Gandhara Survey & UNESCO Silk Roads Archaeological Inventory",
               "Megasthenes Indica, Arrian, Curtius & Xuanzang",
               "Nilakanta Sastri & Majumdar Dynastic Chronology",
               "Osmund Bopearachchi, Monnaies greco-bactriennes et indo-grecques",
@@ -17460,7 +17365,6 @@
               "R. Nagaswamy, Roman Karur & ASI Arikamedu Reports",
               "Schwartzberg Historical Atlas of South Asia",
               "Schwartzberg Historical Atlas of South Asia & ASI Epigraphy Branch",
-              "UNESCO Silk Roads Archaeological Inventory & ASI Gandhara Survey",
               "Xuanzang, Si-Yu-Ki: Buddhist Records of the Western World"
             ],
             "indicatorCount": 14,
@@ -17544,6 +17448,855 @@
               "text": "धर्मो रक्षति रक्षितः",
               "transliteration": "dharmo rakshati rakshitah",
               "meaning": "Dharma protects those who protect it."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "India–Canada Trade & CEPA",
+      "article": {
+        "pattern": "annotated-captions",
+        "headline": "🍁 India–Canada Trade & CEPA",
+        "dek": "India and Canada read from both customs ledgers: goods trade since 2009-10, Canada's place among India's partners, what crosses the border each way, the duty Indian goods pay in Canada that the CEPA would remove, and the pulses, potash, uranium and critical minerals behind the partnership.",
+        "paragraphs": [
+          "On 12 December 2026, in Ottawa, India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement. Signing is expected in 2027, and both governments want two-way trade to reach C$70 billion by 2030. This chapter sets out the goods trade that target starts from.",
+          "Before any total, it shows how the trade is counted. India's DGCI&S records financial years, values imports CIF and credits them to the country of consignment; Statistics Canada records calendar years, values imports FOB and credits them to the country of origin. The two ledgers never agree, so every chart names the one it uses.",
+          "From there the chapter places Canada among the 25 largest economies India trades with, lists what crosses the border each way, measures the duty Indian goods pay in Canada today, and follows the goods both governments call strategic: pulses, potash, crude oil, uranium and the critical minerals in Canada's rocks.",
+          "All figures are taken from Tushar Gupta's data story How to Read CEPA on PolityPolicy.com, which compiles DGCI&S TRADESTAT, the RBI Handbook of Statistics, Statistics Canada via UN Comtrade, Canada's Customs Tariff, the World Nuclear Association, USGS Mineral Commodity Summaries and the IMF World Economic Outlook."
+        ],
+        "watch": "Check the period and unit on each chart, then compare related lenses without assuming their definitions or coverage are identical.",
+        "sources": [
+          "Tushar Gupta, PolityPolicy.com",
+          "DGCI&S TRADESTAT",
+          "Statistics Canada via UN Comtrade",
+          "RBI Handbook of Statistics on Indian Economy, Direction of Foreign Trade - US Dollar",
+          "CBSA Customs Tariff T2026-3",
+          "UN Comtrade",
+          "World Nuclear Association",
+          "USGS Mineral Commodity Summaries 2026",
+          "Government of Canada Critical Minerals List",
+          "IMF World Economic Outlook",
+          "Cameco",
+          "Prime Minister of Canada"
+        ],
+        "indicatorCount": 31,
+        "subgroupCount": 6,
+        "verse": {
+          "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+          "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+          "meaning": "May noble thoughts come to us from every side."
+        },
+        "subgroups": [
+          {
+            "name": "Two Ledgers: What Each Side Records",
+            "headline": "Two Ledgers: India's and Canada's Records of the Same Trade",
+            "dek": "The same goods counted twice: India's DGCI&S records by financial year against Statistics Canada's records by calendar year, and why the two never agree.",
+            "paragraphs": [
+              "This subgroup sets India's and Canada's records of the same trade side by side, in both directions, from 2009-10 to the latest year: India's DGCI&S figures by financial year, Statistics Canada's by calendar year, and the gap between them.",
+              "Read each pair of lines as one flow measured twice. Where Canada's line for Indian goods sits above India's, Canada is crediting India with Indian-made goods that reached it through other countries; where India's line for Canadian goods sits above Canada's, India's import value includes freight and insurance to Indian ports.",
+              "India's records come from DGCI&S TRADESTAT from 2017-18 and from the Direction of Foreign Trade tables in the RBI Handbook of Statistics on Indian Economy for earlier years. Canada's come from Statistics Canada on a customs basis, as reported to UN Comtrade in US dollars.",
+              "The differences are definitions, not errors: valuation (CIF against FOB), attribution (country of consignment against country of origin) and the reporting year. Together they decide how balanced the relationship looks from each capital.",
+              "Any target for the relationship, including the C$70 billion goal for 2030, is a number on one of these ledgers. Naming the ledger is the first step in judging whether the target is met."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "DGCI&S TRADESTAT",
+              "RBI Handbook of Statistics on Indian Economy, Direction of Foreign Trade - US Dollar",
+              "Statistics Canada via UN Comtrade",
+              "Tushar Gupta, PolityPolicy.com"
+            ],
+            "indicatorCount": 4,
+            "pattern": "lede-stat-strip",
+            "sections": [
+              {
+                "title": "India's Sales to Canada, Counted Twice",
+                "text": "Every shipment between India and Canada is counted twice, once by each customs service, and the two counts never match. This chart follows India's Exports to Canada: Two Ledgers. The two lines measure one flow. In 2025-26 India recorded US$4.67 billion; Canada recorded US$6.94 billion for 2025. Canada's line sits above India's in every year since 2009.\n\nCanada records an import from India wherever the goods were made, even if they reached Canada through a US or European port; India records an export against the country it shipped the goods to. Indian-made goods routed through third countries therefore appear on Canada's ledger but not on India's Canada line.",
+                "keys": [
+                  "cepa_ledger_india_sells"
+                ]
+              },
+              {
+                "title": "Canada's Sales to India, Counted Twice",
+                "text": "This chart follows India's Imports from Canada: Two Ledgers. India's import line is above Canada's export line in 16 of 17 years. In 2025-26 India recorded US$3.28 billion against Canada's US$2.78 billion for 2025.\n\nIndia values its imports CIF, with freight and insurance to an Indian port included, while Canada values its exports FOB at its own port of exit. The same cargo is therefore worth more on India's ledger than on Canada's, before any difference in which country it is credited to.",
+                "keys": [
+                  "cepa_ledger_india_buys"
+                ]
+              },
+              {
+                "title": "How Far Apart the Ledgers Are",
+                "text": "The 2 charts here follow the Ledger Gap and the Latest Year on Both Ledgers. Red bars are positive in all 17 years: Canada always finds more Indian goods than India reports sending. In 2025 the gap was US$2.26 billion. Saffron bars are positive in 16 of 17 years. By India's records two-way trade was US$7.96 billion in 2025-26 with a surplus of US$1.39 billion. By Canada's records it was US$9.72 billion in 2025, and India's surplus was US$4.15 billion.\n\nA third difference is the calendar: India's financial year runs April to March and Canada's January to December, so each Indian year is set beside the Canadian year it starts in. None of the three differences means trade is missing; they mean any bilateral total, including the C$70 billion target, needs its ledger named.",
+                "keys": [
+                  "cepa_ledger_gap",
+                  "cepa_ledger_latest"
+                ]
+              }
+            ],
+            "pullQuote": "The two lines measure one flow. In 2025-26 India recorded US$4.67 billion; Canada recorded US$6.94 billion for 2025. Canada's line sits above India's in every year since 2009.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_ledger_india_sells",
+              "cepa_ledger_india_buys",
+              "cepa_ledger_gap",
+              "cepa_ledger_latest"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 4
+              },
+              {
+                "label": "Named publishers",
+                "value": 4
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          },
+          {
+            "name": "Canada Among the 25 Largest Economies",
+            "headline": "Where Canada Ranks in India's Trade",
+            "dek": "India's goods trade with each of the world's 25 largest economies, Canada's rank and share year by year, and how much India trades for each dollar of partner GDP.",
+            "paragraphs": [
+              "This subgroup compares India's goods trade with Canada against its trade with each of the world's 25 largest economies, from 2009-10 to the latest year: by value, by rank, by share of India's total and scaled by the partner's GDP.",
+              "All values are India's records. Rank is Canada's place among the 25 by exports plus imports, so a lower number is better; trade per trillion dollars of partner GDP is a rough measure of how closely two economies are tied, whatever their size.",
+              "Canada is the world's 10th largest economy in the IMF's 2025 figures, yet it sits near the foot of India's list of large partners, and lower still when trade is scaled by GDP. The charts measure that gap; they do not by themselves explain it.",
+              "Canada's shares of India's exports and imports are each around one per cent or less, so even a large rise in India–Canada trade would leave Canada a modest part of India's total. That frames what the agreement can and cannot change.",
+              "The two-way chart adds the balance on India's records, where India has run a surplus in only a few years. Canada's own ledger shows a larger Indian surplus in every year, for the reasons set out under Two Ledgers."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "DGCI&S TRADESTAT",
+              "Tushar Gupta, PolityPolicy.com",
+              "RBI Handbook of Statistics on Indian Economy, Direction of Foreign Trade - US Dollar",
+              "IMF World Economic Outlook"
+            ],
+            "indicatorCount": 5,
+            "pattern": "question-answer",
+            "sections": [
+              {
+                "title": "Canada Against the 25 Largest Economies",
+                "text": "Canada is one of the world's ten largest economies, but it sits near the foot of the 25 largest in India's goods trade. The 2 charts here follow India's Trade with the 25 Largest Economies, 2025-26 and India's Trade per Trillion Dollars of Partner GDP. Canada is 19th of 25 at US$7.96 billion, although it is the 9th largest of the 25 by GDP (the world's 10th including India). China leads at US$151.09 billion. Canada trades US$3.43 billion with India per trillion dollars of its GDP, 25th of 25. Saudi Arabia is first at US$32.25 billion.\n\nThe 25 economies are the largest by 2025 GDP in current US dollars in the IMF's October 2026 World Economic Outlook, with India left out. Dividing trade by the partner's GDP corrects for size: an economy that trades little with India sits low on the second chart however large it is.",
+                "keys": [
+                  "cepa_partner_trade",
+                  "cepa_trade_intensity"
+                ]
+              },
+              {
+                "title": "Rank and Share Year by Year",
+                "text": "The 2 charts here follow Canada's Rank in India's Trade and Canada's Share of India's Trade. Lower is better. Canada ranked 18th in 2009-10, 16th at best and 19th in 2025-26. Canada took 1.06% of India's exports and supplied 0.42% of its imports in 2025-26, against 0.63% and 0.73% in 2009-10.\n\nRank and share strip out the growth of India's trade as a whole, which lifts most partners' totals over time. A partner can trade more with India every year and still lose ground if others grow faster; on the rank chart a lower number is better.",
+                "keys": [
+                  "cepa_partner_rank",
+                  "cepa_canada_share"
+                ]
+              },
+              {
+                "title": "Two-Way Trade and the Balance",
+                "text": "This chart follows India–Canada Goods Trade and Balance. Exports grew from US$1.12 billion to US$4.67 billion; imports peaked at US$4.73 billion in 2017-18. On India's own records it ran a surplus only in 2020-21, 2021-22 and 2025-26, the largest US$1.39 billion in 2025-26.\n\nThese are India's records: exports FOB and imports CIF, by financial year. The balance is exports minus imports, so a positive value is an Indian surplus on India's own count; Canada's ledger shows a larger Indian surplus in every year.",
+                "keys": [
+                  "cepa_two_way"
+                ]
+              }
+            ],
+            "pullQuote": "Canada is 19th of 25 at US$7.96 billion, although it is the 9th largest of the 25 by GDP (the world's 10th including India). China leads at US$151.09 billion.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_partner_trade",
+              "cepa_partner_rank",
+              "cepa_trade_intensity",
+              "cepa_canada_share",
+              "cepa_two_way"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 5
+              },
+              {
+                "label": "Named publishers",
+                "value": 4
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          },
+          {
+            "name": "What India and Canada Trade",
+            "headline": "Medicines, Jewellery and Machinery One Way; Pulses, Aircraft, Coal and Potash the Other",
+            "dek": "India's exports to and imports from Canada by HS chapter and four-digit heading, 2024-25 against 2025-26, India's records.",
+            "paragraphs": [
+              "This subgroup lists what crosses the border each way on India's records: the largest HS chapters and four-digit headings India sells to and buys from Canada in the latest two financial years, and how much of India's sales the top five chapters carry.",
+              "Bars are ranked by the latest year, with the previous year beside them in grey. Chapters are broad product groups and headings the products within them, so the two views of each direction count the same trade at different levels of detail.",
+              "India's sales lean on manufactured goods — medicines, jewellery, machinery, steel articles and chemicals — while its purchases are a commodity basket of pulses, coal, potash, wood pulp, ores and diamonds, along with aircraft.",
+              "Commodity purchases swing with harvests, prices and import duties, and aircraft arrive as single large orders, so India's imports from Canada can move sharply from one year to the next without any change in policy.",
+              "The agreement's tariff schedule matters most for manufactured lines where Canada still charges duty, such as clothing and footwear; The Duty Gap CEPA Would Close measures those duties line by line, on Canada's records."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "DGCI&S TRADESTAT",
+              "Tushar Gupta, PolityPolicy.com"
+            ],
+            "indicatorCount": 5,
+            "pattern": "reading-journey",
+            "sections": [
+              {
+                "title": "What India Sells Canada",
+                "text": "India sends Canada medicines, jewellery and machinery; Canada sends India pulses, aircraft, coal and potash. The 2 charts here follow India's Exports to Canada by HS Chapter and India's Top Exports to Canada by Product. Pharmaceutical Products (HS 30) leads at US$548 million in 2025-26, against US$540 million in 2024-25. Medicines (HS 3004) leads at US$517 million in 2025-26, against US$493 million in 2024-25.\n\nChapters are the two-digit level of the Harmonized System and headings the four-digit products beneath them, so one chapter bar adds up many headings. Bars are ranked by the latest financial year with the year before beside them, which shows which lines are growing and which are shrinking.",
+                "keys": [
+                  "cepa_export_chapters",
+                  "cepa_export_products"
+                ]
+              },
+              {
+                "title": "What India Buys from Canada",
+                "text": "The 2 charts here follow India's Imports from Canada by HS Chapter and India's Top Imports from Canada by Product. Vegetables, Including Pulses (HS 07) leads at US$618 million in 2025-26, against US$949 million in 2024-25. Pulses (Peas, Lentils) (HS 0713) leads at US$618 million in 2025-26, against US$949 million in 2024-25.\n\nIndia's purchases are a commodity basket: pulses depend on Indian harvests and import duties, aircraft arrive as single large orders, and coal, potash and wood pulp follow world prices. Swings in this list from one year to the next say more about those forces than about the relationship.",
+                "keys": [
+                  "cepa_import_chapters",
+                  "cepa_import_products"
+                ]
+              },
+              {
+                "title": "How Concentrated the Export Basket Is",
+                "text": "This chart follows How Concentrated India's Exports to Canada Are. The top five chapters carry 39.3% of the US$4.67 billion total.\n\nA basket spread across many product groups is less exposed to a shock in any one sector. Whether the top five chapters' share falls is one simple test of whether the agreement broadens the trade rather than deepening a few lines.",
+                "keys": [
+                  "cepa_export_concentration"
+                ]
+              }
+            ],
+            "pullQuote": "Pharmaceutical Products (HS 30) leads at US$548 million in 2025-26, against US$540 million in 2024-25.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_export_chapters",
+              "cepa_import_chapters",
+              "cepa_export_products",
+              "cepa_import_products",
+              "cepa_export_concentration"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 5
+              },
+              {
+                "label": "Named publishers",
+                "value": 2
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          },
+          {
+            "name": "The Duty Gap CEPA Would Close",
+            "headline": "What Indian Goods Pay at Canada's Border",
+            "dek": "Canada's 2025 imports from India by the duty they face, the six sectors where the CEPA brings duty to zero, and the products Canada buys and India sells that rarely meet.",
+            "paragraphs": [
+              "This subgroup reads Canada's 2025 imports from India by the duty each product pays today, the six sectors where the agreement brings duty to zero, and the products Canada buys in bulk and India sells in bulk that rarely travel between them.",
+              "These are Canada's records, by country of origin, with duty taken from Canada's Customs Tariff in force in December 2026. Trade values are in US dollars; duty rates are averages across the eight-digit tariff lines beneath each six-digit product.",
+              "Most of what India sells Canada already enters duty free, so tariff cuts touch only the dutiable slice. The agreement's larger gains depend on new products reaching Canada rather than cheaper versions of those already sold.",
+              "The six sectors are those named by India's Commerce Ministry: auto parts and transport goods; gems and jewellery; textiles and clothing; furniture, toys and sports goods; leather and footwear; and glass, ceramics and headgear. In each, India supplies only a small share of Canada's imports, and rivals with Canadian trade agreements often pay less duty.",
+              "Duty shown is Canada's standard rate. Steel under quota enters duty free for India within quarterly quotas, with a 50% surtax above them, and US goods may also face Canada's counter-tariffs, which are not shown."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "CBSA Customs Tariff T2026-3",
+              "Statistics Canada via UN Comtrade",
+              "Tushar Gupta, PolityPolicy.com",
+              "UN Comtrade"
+            ],
+            "indicatorCount": 5,
+            "pattern": "by-the-numbers",
+            "sections": [
+              {
+                "title": "Duty Bands on Canada's Imports from India",
+                "text": "Most Indian goods already enter Canada duty free, so the agreement's tariff gains sit in a smaller dutiable slice and in products the two countries barely trade yet. This chart follows Canada's Imports from India by Duty Band, 2025. 62% already enters duty free. US$2.47 billion pays a duty, of which US$643 million pays 15% or more.\n\nThese are Canada's records, by country of origin, for calendar 2025. Each product's duty is the average of Canada's Customs Tariff rates on the eight-digit lines beneath its six-digit code, at the rates in force in December 2026; India pays the standard most-favoured-nation rate.",
+                "keys": [
+                  "cepa_duty_bands"
+                ]
+              },
+              {
+                "title": "The Six Sectors Where Duty Goes to Zero",
+                "text": "The 3 charts here follow the Six CEPA Sectors: Canada's Market and India's Sales, India's Share of Canada's Imports in the Six CEPA Sectors and Duty India Pays in the Six CEPA Sectors. Canada bought US$99.76 billion of auto parts and transport goods in 2025; India sold it US$315 million. Across the six sectors India's sales total US$2.20 billion. India's best share is in textiles and clothing at 5.00%; in auto parts it is 0.32%. Textiles and clothing carry the heaviest average duty at 12.89%, with lines up to 18%; leather and footwear average 10.30%.\n\nThe six sectors are those where, by India's Commerce Ministry's account, the agreement brings duty to zero. Each rival is shown at the lowest rate its own trade agreements or preferences give it, so the cut matters most where Canada's market is large, India's share is small and today's duty is high.",
+                "keys": [
+                  "cepa_six_sectors_market",
+                  "cepa_six_sectors_share",
+                  "cepa_six_sectors_duty"
+                ]
+              },
+              {
+                "title": "Missed Connections",
+                "text": "This chart follows Missed Connections: Big Markets, Big Indian Exports, Small Sales. Light Fuels (Petrol, Naphtha) leads: Canada imported US$8,803 million, India exported US$19,959 million worldwide, and India sold Canada US$95 million. 10 of these 15 lines already enter Canada duty free.\n\nOverlap is the smaller of Canada's imports of a product from the world and India's exports of it to the world: trade that could happen if Indian sellers met Canadian buyers. Where such products already enter duty free, the barrier is distance, standards or buyer links rather than tariffs.",
+                "keys": [
+                  "cepa_missed_connections"
+                ]
+              }
+            ],
+            "pullQuote": "62% already enters duty free. US$2.47 billion pays a duty, of which US$643 million pays 15% or more.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_duty_bands",
+              "cepa_six_sectors_market",
+              "cepa_six_sectors_share",
+              "cepa_six_sectors_duty",
+              "cepa_missed_connections"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 5
+              },
+              {
+                "label": "Named publishers",
+                "value": 4
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          },
+          {
+            "name": "Strategic Goods: Pulses, Potash, Crude and Uranium",
+            "headline": "India's Dal Bowl Leans on Canada; Its Fuel Tank Barely Does",
+            "dek": "Sixteen goods both governments call strategic, crude oil counted three ways, and the Cameco uranium contract against what India's reactors need.",
+            "paragraphs": [
+              "This subgroup follows the sixteen goods both governments call strategic — pulses, potash, metals, fuels, uranium and aero engines — measuring how much of India's purchases come from Canada and how much of Canada's sales go to India, then counting Canadian crude three ways and setting the Cameco uranium contract against India's reactor needs.",
+              "The dependence charts are calendar 2025 by value, from UN Comtrade: India's imports by country of origin and Canada's exports by destination. A good with no figure on one side is left off that chart and named in its note.",
+              "Pulses are the one place where dependence runs both ways: Canada supplies more than half of India's imported peas and lentils, and India takes a fifth or more of Canada's exports of each. Potash also leans on Canada; fuels do not, on any of the three counts.",
+              "Crude oil shows why the ledger matters. Counted by country of origin, India bought Canadian crude worth close to US$2 billion in 2025; counted by consignment it bought very little, and Canada recorded none going to India, because the oil reached India by way of other countries.",
+              "Uranium is the most concrete strategic item. The CAD 2.6 billion Cameco contract signed in March 2026 runs from 2027 to 2035, and India's goal of 100 GW of nuclear capacity by 2047 means its fuel needs will grow with every reactor it builds."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "DGCI&S TRADESTAT",
+              "UN Comtrade",
+              "World Nuclear Association",
+              "Cameco",
+              "Prime Minister of Canada"
+            ],
+            "indicatorCount": 6,
+            "pattern": "two-lenses",
+            "sections": [
+              {
+                "title": "Who Depends on Whom",
+                "text": "India's dal bowl leans on Canada; its fuel tank barely does. The 2 charts here follow How Much of India's Strategic Imports Come from Canada and How Much of Canada's Strategic Exports Go to India. Canada supplies 68% of India's imported peas, 53% of its lentils and 25% of its potash, but 1.4% of its crude oil and nothing of its LPG or LNG. India takes 24% of Canada's pea exports and 21% of its lentils; for most other goods it takes under 5%.\n\nThe sixteen goods are those both governments call strategic, from pulses and potash to metals, fuels, uranium and aero engines. Both charts are calendar 2025 by value: India's imports by country of origin and Canada's exports by destination, each as reported to UN Comtrade.",
+                "keys": [
+                  "cepa_strategic_dependence",
+                  "cepa_strategic_reliance"
+                ]
+              },
+              {
+                "title": "One Barrel, Three Answers",
+                "text": "This chart follows One Barrel, Three Answers: Canadian Crude in India. By origin India bought US$1,981 million of Canadian crude in 2025; by consignment only US$46 million; Canada recorded none going to India.\n\nOrigin credits the country where the oil was produced, consignment the country it was shipped from, and Canada records exports by the destination known when they leave. The joint statement of 2 March 2026 says India intends to source LNG from Canada and work toward its first long-term LPG supply arrangement, and also names potash and heavy oil.",
+                "keys": [
+                  "cepa_crude_three_ways"
+                ]
+              },
+              {
+                "title": "Uranium and the Cameco Contract",
+                "text": "The 2 charts here follow Uranium Needed by the Ten Largest Users, 2025 and How Far the Cameco Deal Goes. India needed 1,884 tonnes, 7th in the world; the United States needed 19,011. About 8,462 tonnes of uranium over nine years is roughly 940 tonnes a year, 50% of India's 2025 requirement and 1.7 times the 2015 contract's yearly average.\n\nCameco, based in Saskatoon, is one of the world's largest uranium producers. In March 2026 India's Department of Atomic Energy signed with it for nearly 22 million pounds of uranium concentrate, to be delivered from 2027 to 2035; delivery schedules are not public, so the yearly figure spreads the contract evenly over nine years.",
+                "keys": [
+                  "cepa_uranium_requirements",
+                  "cepa_cameco_coverage"
+                ]
+              },
+              {
+                "title": "India's Nuclear Pipeline",
+                "text": "This chart follows India's Nuclear Pipeline Against the 100 GW Goal. Operable capacity is 7.9 GW; everything in the pipeline adds up to 53.6 GW, leaving 46 GW with no project behind it. India's reactors make 2.6% of its electricity.\n\nThe World Nuclear Association's reactor table counts operable capacity net and other stages gross; planned reactors are approved, funded or committed, and proposed ones are specific programmes or sites. The gap to 100 GW by 2047 is capacity that no project yet stands behind.",
+                "keys": [
+                  "cepa_nuclear_pipeline"
+                ]
+              }
+            ],
+            "pullQuote": "Canada supplies 68% of India's imported peas, 53% of its lentils and 25% of its potash, but 1.4% of its crude oil and nothing of its LPG or LNG.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_strategic_dependence",
+              "cepa_strategic_reliance",
+              "cepa_crude_three_ways",
+              "cepa_uranium_requirements",
+              "cepa_cameco_coverage",
+              "cepa_nuclear_pipeline"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 6
+              },
+              {
+                "label": "Named publishers",
+                "value": 6
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          },
+          {
+            "name": "Critical Minerals: Reserves and Imports",
+            "headline": "Canada Has the Rocks; India Barely Buys Them",
+            "dek": "Canada's share of the world's reserves and mine output for its critical minerals, and what India imports of them — and how much from Canada.",
+            "paragraphs": [
+              "This subgroup sets Canada's share of world reserves and world mine output, for the critical minerals where a Canadian reserve figure is published, against what India imports of those minerals and how much of it comes from Canada.",
+              "Reserves and production come from USGS Mineral Commodity Summaries 2026, with uranium from the World Nuclear Association. Ranks are among countries with a published reserve figure, so a shorter bar is a better place. India's imports are calendar 2025 values in US dollars, with Canada's part beside the total.",
+              "Canada is a top-three holder of potash, titanium, niobium and uranium, and mines a large share of the world's potash and uranium but a small share of most metals on its list. Production, not reserves, is what can be shipped this decade.",
+              "India buys most of these minerals elsewhere. Its purchases of graphite, lithium and rare earths, the battery and magnet inputs, are small, although Canada supplies a large part of its natural graphite; Canada supplies a small part of the copper ore India imports and almost none of its refined copper, aluminium, zinc or iron ore.",
+              "A memorandum of understanding on critical minerals cooperation was signed on 2 March 2026, but it names no minerals or projects. Of the 34 minerals on Canada's list, most have no published Canadian reserve figure, so claims about Canada's weight in them rest on thinner evidence."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "USGS Mineral Commodity Summaries 2026",
+              "Government of Canada Critical Minerals List",
+              "World Nuclear Association",
+              "DGCI&S TRADESTAT",
+              "UN Comtrade"
+            ],
+            "indicatorCount": 6,
+            "pattern": "pull-quote",
+            "sections": [
+              {
+                "title": "Canada's Share of World Reserves",
+                "text": "Canada has the rocks; India barely buys them. The 2 charts here follow Canada's Share of World Reserves and Canada's World Rank by Reserves. Potash stands out at 18.6% (rank 2), followed by titanium at 10.2%; Canada holds 10% of the world's known uranium resources, 3rd in the world; Australia leads with 28%. Shorter bars are better. Canada is 2nd for potash and 3rd for titanium, niobium and uranium; its weakest showing is copper at 13th.\n\nReserves are the part of known deposits that can be mined at today's prices with today's technology, reported by USGS on the basis it states for each mineral, such as K2O for potash or contained metal for nickel. Uranium is shown by known recoverable resources from the World Nuclear Association, a wider measure, so compare it with care.",
+                "keys": [
+                  "cepa_minerals_reserves",
+                  "cepa_minerals_rank"
+                ]
+              },
+              {
+                "title": "What Canada Mines",
+                "text": "This chart follows Canada's Share of World Mine Production. Canada mined 24% of the world's uranium and 31% of its potash, but well under 5% of most metals on the list.\n\nMine output is what can be shipped this decade, while reserves describe the longer run. A large share of world production means a partner can supply now; a large reserve share with little production points to projects that would need investment first.",
+                "keys": [
+                  "cepa_minerals_production"
+                ]
+              },
+              {
+                "title": "What India Imports, and From Canada",
+                "text": "The 2 charts here follow India's Imports of Battery and Magnet Minerals and India's Imports of Metals and Fertiliser Minerals. India bought US$41 million of natural graphite, 43% of it from Canada; lithium imports from Canada were close to zero. India imported US$5.26 billion of copper ore, US$243 million of it Canadian; in refined copper, aluminium, zinc and iron ore Canada's share is close to nil.\n\nThe battery and magnet minerals are India's imports by country of consignment (DGCI&S), and the metals and potash by country of origin (UN Comtrade), both for calendar 2025. The memorandum of understanding on critical minerals signed on 2 March 2026 names no minerals or projects.",
+                "keys": [
+                  "cepa_minerals_battery_imports",
+                  "cepa_minerals_metal_imports"
+                ]
+              },
+              {
+                "title": "Where No Reserve Figure Exists",
+                "text": "This chart follows Canada's 34 Critical Minerals: Where a Reserve Figure Exists. 13 of the 34 have a published reserve figure; 21 — including aluminium, gallium, germanium, tungsten and zinc — have none in USGS's 2026 summaries.\n\nCanada's critical minerals list, published in June 2024, names 34 minerals. Where USGS publishes no reserve figure for Canada, any claim about Canada's share of that mineral rests on production or exploration data instead.",
+                "keys": [
+                  "cepa_minerals_list_coverage"
+                ]
+              }
+            ],
+            "pullQuote": "Potash stands out at 18.6% (rank 2), followed by titanium at 10.2%; Canada holds 10% of the world's known uranium resources, 3rd in the world; Australia leads with 28%.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "cepa_minerals_reserves",
+              "cepa_minerals_rank",
+              "cepa_minerals_production",
+              "cepa_minerals_battery_imports",
+              "cepa_minerals_metal_imports",
+              "cepa_minerals_list_coverage"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 6
+              },
+              {
+                "label": "Named publishers",
+                "value": 6
+              }
+            ],
+            "verse": {
+              "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+              "transliteration": "aa no bhadrah kratavo yantu vishvatah",
+              "meaning": "May noble thoughts come to us from every side."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "India in the US Market",
+      "article": {
+        "pattern": "lede-stat-strip",
+        "headline": "🗽 India in the US Market",
+        "dek": "India's goods sales in America's US$3.4 trillion import market, read from US customs records: month-by-month value and duty since January 2025, all 21 tariff-schedule categories, the duty India pays against 22 rival exporters, the 540 products that make up 90% of sales, and how labour-intensive they are.",
+        "paragraphs": [
+          "America imported US$3.4 trillion of goods in 2025, and India supplied about 3% of them. This chapter reads India's place in that market from America's own customs records, as published by the US Census Bureau: what India sells, how big each market is, and what the border takes in duty.",
+          "Every duty comparison uses the same products, the same months and the same formula for India and every rival: calculated duty divided by imports for consumption. A rival is counted on a product only if it shipped at least US$250,000 of it in the quarter, so occasional consignments do not set the benchmark.",
+          "The chapter begins month by month, with the value of Indian goods arriving and the duty calculated on them since January 2025. It then takes apart the 540 products that make up 90% of India's 2025 sales: by the 21 sections of the US tariff schedule, by the duty India pays against 22 rival exporters, product by product for the twenty largest, and by how many people the Indian industry making each product employs.",
+          "All figures are taken from Tushar Gupta's India in the US Market data tool on PolityPolicy.com, built on the US Census Bureau's International Trade API and MoSPI's Annual Survey of Industries 2023-24."
+        ],
+        "watch": "Check the period and unit on each chart, then compare related lenses without assuming their definitions or coverage are identical.",
+        "sources": [
+          "Tushar Gupta, PolityPolicy.com",
+          "US Census Bureau International Trade API",
+          "MoSPI Annual Survey of Industries 2023-24"
+        ],
+        "indicatorCount": 22,
+        "subgroupCount": 5,
+        "verse": {
+          "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+          "transliteration": "uttishthata jagrata prapya varan nibodhata",
+          "meaning": "Arise, awake, and learn from the worthy."
+        },
+        "subgroups": [
+          {
+            "name": "Month by Month: Sales and Duty",
+            "headline": "India's Sales to the US and the Duty Rate, Month by Month",
+            "dek": "The value of Indian goods arriving in the US each month since January 2025, the duty paid on them, and how much of the total the 540 products on these pages cover.",
+            "paragraphs": [
+              "This subgroup follows the value of Indian goods arriving in the US each month since January 2025, the duty US Customs calculated on them, the same months of the latest two years side by side, and how much of India's 2025 sales the 540 products studied in this group cover.",
+              "Bars are US$ billion at customs value, excluding freight and insurance; the duty line is a share of that value. The year-to-date chart compares identical months, which removes the seasonal pattern single months carry.",
+              "The duty rate on Indian goods rose several-fold through 2025, peaking in October, and fell back in early 2026; sales slid from their March 2025 high to a low in February 2026 before recovering. The data shows the timing; on its own it cannot separate the effect of duties from currency, demand or shipping changes.",
+              "General imports count everything arriving, including goods entering bonded warehouses; imports for consumption, used for the rival comparisons elsewhere in this group, count only goods released into the US market. The two can differ in any month.",
+              "Every other chart in the group is built on the 540 products that make up 90% of India's 2025 sales, so their coverage is what the group's conclusions rest on."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "US Census Bureau International Trade API"
+            ],
+            "indicatorCount": 4,
+            "pattern": "question-answer",
+            "sections": [
+              {
+                "title": "Monthly Sales Since January 2025",
+                "text": "US customs records show, month by month, how much India sold America and how much duty its goods paid at the border. This chart follows India's Monthly Sales to the US. Sales peaked at US$11.20 billion in March 2025 and fell to US$6.78 billion in February 2026; October 2026 came in at US$9.91 billion.\n\nThese are general imports: the customs value of all goods arriving from India, including those entering bonded warehouses before release, excluding freight and insurance. Monthly totals move with shipping schedules and seasonal orders as well as with tariffs, so read single months with care.",
+                "keys": [
+                  "usmkt_monthly_value"
+                ]
+              },
+              {
+                "title": "The Duty Rate Month by Month",
+                "text": "This chart follows Duty Paid on Indian Goods, Month by Month. The rate was 2.3% in January 2025, peaked at 22.0% in October 2025 and was 8.7% in October 2026.\n\nThe monthly rate divides the duty US Customs calculated by the value of all goods arriving that month. It is what Indian goods actually paid on average, so it moves with the mix of products shipped as well as with the tariff schedule.",
+                "keys": [
+                  "usmkt_monthly_duty"
+                ]
+              },
+              {
+                "title": "Year to Date and Coverage",
+                "text": "The 2 charts here follow India's Sales to the US, Jan–Oct 2025 and 2026 and What the 540 Products Cover. India sold US$86.80 billion against US$88.29 billion, down 1.7%; the value-weighted duty rate went from 7.8% to 10.0%. The 540 products carry US$93.42 billion, 90% of the total; India's sales are 3.0% of America's US$3.41 trillion import bill.\n\nComparing the same months of two years removes seasonality. The 540 products are India's largest lines in 2025, ranked by value until they add up to 90% of its sales; the rest is spread over thousands of smaller product lines and the special codes of HS chapters 98 and 99.",
+                "keys": [
+                  "usmkt_year_to_date",
+                  "usmkt_coverage"
+                ]
+              }
+            ],
+            "pullQuote": "Sales peaked at US$11.20 billion in March 2025 and fell to US$6.78 billion in February 2026; October 2026 came in at US$9.91 billion.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "usmkt_monthly_value",
+              "usmkt_monthly_duty",
+              "usmkt_year_to_date",
+              "usmkt_coverage"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 4
+              },
+              {
+                "label": "Named publishers",
+                "value": 2
+              }
+            ],
+            "verse": {
+              "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+              "transliteration": "uttishthata jagrata prapya varan nibodhata",
+              "meaning": "Arise, awake, and learn from the worthy."
+            }
+          },
+          {
+            "name": "21 Categories of the US Tariff Schedule",
+            "headline": "India's 21 Export Categories to the US",
+            "dek": "The 540 products grouped into the 21 sections of the Harmonized System: India's 2025 sales, its share of each US market, and the room left to grow.",
+            "paragraphs": [
+              "This subgroup sorts the 540 products into the 21 sections of the Harmonized System and shows, for each, India's 2025 sales, the number of products, India's share of the US market for them and the part of that market other countries supply.",
+              "Sales and the untapped market are in US$ billion; share is a per cent of US imports of the same products from all countries. Only products India already sells are counted, so a category's share describes India's footing in its existing lines, not in the whole section.",
+              "Machinery and electronics, chemicals and pharmaceuticals, and textiles and apparel carry most of the value. India's shares are highest in farm and natural-resource categories such as fats and oils, seafood, wood and vegetable products, and lowest in instruments, works of art and footwear.",
+              "The untapped market is largest in machinery and electronics, where America buys far more from other suppliers than from India; small shares in very large markets are where growth is most possible.",
+              "Electronics, medicines and gems behave very differently under US tariffs, so the mix of categories decides how exposed India's sales are to any single tariff decision."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "US Census Bureau International Trade API"
+            ],
+            "indicatorCount": 4,
+            "pattern": "reading-journey",
+            "sections": [
+              {
+                "title": "Sales and Products by Category",
+                "text": "The 540 products fall into all 21 sections of the US tariff schedule, but a few categories carry most of the value. The 2 charts here follow India's US Sales by Category, 2025 and Number of Products in Each Category. Machinery & Electronics lead at US$35.78 billion, followed by Chemicals & Pharma at US$19.59 billion and Textiles & Apparel at US$9.06 billion. Machinery & Electronics has the most products (109); categories ranked high by value but low by count depend on a few big lines.\n\nThe 21 sections of the Harmonized System group its 97 chapters, from live animals to works of art; the short names here were written for the source page. A category built on a few large lines is more exposed to a single tariff action than one spread across many products.",
+                "keys": [
+                  "usmkt_section_sales",
+                  "usmkt_section_products"
+                ]
+              },
+              {
+                "title": "India's Share of Each US Market",
+                "text": "This chart follows India's Share of Each US Market. India's share is highest in Fats & Oils at 47.8% and lowest in Instruments at 1.1%. Across all 540 products it is 6.3%.\n\nShare is India's sales divided by US imports of the same products from all countries, so it is measured only on the products India already sells, not on the whole of each section.",
+                "keys": [
+                  "usmkt_section_share"
+                ]
+              },
+              {
+                "title": "The Untapped Market",
+                "text": "This chart follows the Untapped US Market by Category. In Machinery & Electronics America bought US$565.71 billion from others in 2025. Across the 540 products the untapped market is US$1,389.09 billion.\n\nUntapped is the US market for these products minus India's sales. Because India already sells every product counted, gaining share here is a matter of price, scale and duty rather than entering a new market.",
+                "keys": [
+                  "usmkt_section_untapped"
+                ]
+              }
+            ],
+            "pullQuote": "Machinery & Electronics lead at US$35.78 billion, followed by Chemicals & Pharma at US$19.59 billion and Textiles & Apparel at US$9.06 billion.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "usmkt_section_sales",
+              "usmkt_section_products",
+              "usmkt_section_share",
+              "usmkt_section_untapped"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 4
+              },
+              {
+                "label": "Named publishers",
+                "value": 2
+              }
+            ],
+            "verse": {
+              "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+              "transliteration": "uttishthata jagrata prapya varan nibodhata",
+              "meaning": "Arise, awake, and learn from the worthy."
+            }
+          },
+          {
+            "name": "Duty Paid Against Rivals",
+            "headline": "What India Pays at the US Border Against 22 Rival Exporters",
+            "dek": "The duty India pays on its 540 largest exports to the US, category by category, against rivals combined, against China and against each of 22 rival exporters, August to October 2026.",
+            "paragraphs": [
+              "This subgroup compares the duty India pays on its 540 largest US exports with the rate 22 rival exporters pay on the same products — combined, against China and one by one — category by category, over the latest three months published.",
+              "Duty is calculated duty divided by imports for consumption, the same formula for every country. Rank is India's place among all suppliers with data, lowest duty first; the lowest-duty chart counts products where India pays no more than the cheapest rival.",
+              "India pays less than China in every category, but more than its rivals combined in several, including vehicles and aircraft, gems and jewellery, and food, drinks and tobacco.",
+              "Across the 540 products India sits near the middle of the 23 suppliers, and rates across the field differ many times over, so where a product comes from now matters at the US border as much as what it is.",
+              "A rival enters a product's comparison only if it shipped at least US$250,000 of it in the quarter, which keeps occasional consignments from setting the benchmark."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "US Census Bureau International Trade API"
+            ],
+            "indicatorCount": 4,
+            "pattern": "by-the-numbers",
+            "sections": [
+              {
+                "title": "India, Rivals and China by Category",
+                "text": "At the US border what counts is not India's duty rate on its own but the rate its competitors pay on the same goods. This chart follows Duty Rate by Category: India, Rivals and China. Across the 540 products India paid 8.3% in August–October 2026. India pays less than China in all 21 categories.\n\nDuty is calculated duty divided by imports for consumption over the latest three months published, the same formula for every country. Rivals combined pools all 22 rivals' shipments of the same products, so it leans towards the largest rival suppliers in each category.",
+                "keys": [
+                  "usmkt_section_duty_vs_rivals"
+                ]
+              },
+              {
+                "title": "India's Place in the Duty Queue",
+                "text": "The 2 charts here follow India's Place in the Duty Queue by Category and Products Where India Pays the Lowest Duty. Measured against the size of each field, India does best in Paper (7th of 21 suppliers) and worst in Vehicles & Aircraft (18th of 21). It is in the cheaper half of suppliers in 6 of 21 categories. India pays the lowest duty on 24 of 532 products that have rival data.\n\nIndia's rank is its place among every supplier with data, lowest duty first. Importers compare suppliers, so a moderate rate is a handicap when the field pays less, and a high one can still be an edge when rivals pay more.",
+                "keys": [
+                  "usmkt_section_rank",
+                  "usmkt_section_lowest_duty"
+                ]
+              },
+              {
+                "title": "Twenty-Three Suppliers Compared",
+                "text": "This chart follows Duty Rate Paid by Each Supplier on India's 540 Products. India paid 8.3%, 13th of 23; Ireland paid the least at 1.1% and Bangladesh the most at 25.6%.\n\nEach country's rate pools only those of the 540 products where it shipped at least US$250,000 in the quarter, so the rates cover different baskets: a supplier selling mostly duty-free goods ranks well even if it pays heavy duty on a few lines.",
+                "keys": [
+                  "usmkt_rival_rates"
+                ]
+              }
+            ],
+            "pullQuote": "Across the 540 products India paid 8.3% in August–October 2026. India pays less than China in all 21 categories.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "usmkt_section_duty_vs_rivals",
+              "usmkt_section_rank",
+              "usmkt_section_lowest_duty",
+              "usmkt_rival_rates"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 4
+              },
+              {
+                "label": "Named publishers",
+                "value": 2
+              }
+            ],
+            "verse": {
+              "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+              "transliteration": "uttishthata jagrata prapya varan nibodhata",
+              "meaning": "Arise, awake, and learn from the worthy."
+            }
+          },
+          {
+            "name": "Top 20 Products and Their Markets",
+            "headline": "India's Largest Exports to the US, Product by Product",
+            "dek": "India's 20 largest exports to the US, its share of each market, the duty it pays against rivals, the biggest markets India barely supplies, and who else sells America the same goods.",
+            "paragraphs": [
+              "This subgroup looks at India's 20 largest US exports — their 2025 sales, India's share of each US market and the duty India pays against its rivals — and then at the biggest US markets India barely supplies and the countries that sell America the same goods.",
+              "Sales and market sizes are US$ billion in 2025; duty compares India with all rivals pooled, over the latest three months published. A share near 100% means India is already the main supplier; a small one means the market is mostly someone else's.",
+              "Smartphones and generic medicines dominate the list, followed by diamonds, fuels, telecom gear, jewellery and shrimp. India's share runs from near-dominance in polished lab-grown diamonds to a few per cent in network gear.",
+              "On duty, India pays more than its rivals on a number of its largest lines, including cut diamonds, vehicle parts and brakes, which gives US buyers a reason to look elsewhere.",
+              "Mexico, China, Vietnam and Ireland sell America more of India's 540 products than India does; they, rather than the whole world, are the suppliers an American buyer weighs against an Indian one."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "Tushar Gupta, PolityPolicy.com",
+              "US Census Bureau International Trade API"
+            ],
+            "indicatorCount": 5,
+            "pattern": "two-lenses",
+            "sections": [
+              {
+                "title": "The Top 20 and India's Share",
+                "text": "A short list of products carries most of India's US sales, led by smartphones and generic medicines. The 2 charts here follow India's 20 Largest Exports to the US, 2025 and India's Share of the US Market in Its Top 20 Products. Smartphones lead at US$21.98 billion, 24% of the 540 products' value; the top 20 together make 60%. India's share runs from 91.9% of US imports (Lab-Grown Diamonds, Polished) down to 3.2% (Network and Telecom Gear).\n\nProducts are six-digit HS codes with short plain-English names written for the source page; values are 2025 general imports at customs value. A few very large lines make India's US sales sensitive to any tariff decision on them.",
+                "keys": [
+                  "usmkt_top_products",
+                  "usmkt_top_share"
+                ]
+              },
+              {
+                "title": "Duty on the Top 20",
+                "text": "This chart follows Duty on India's Top 20 Products: India Against Rivals. India pays more than its rivals combined on 11 of the 20 products.\n\nWhere India pays more than its rivals on a top product, US buyers have the clearest reason to switch supplier; where it pays less, the gap is an advantage to defend.",
+                "keys": [
+                  "usmkt_top_duty"
+                ]
+              },
+              {
+                "title": "Big Markets and Big Rivals",
+                "text": "The 2 charts here follow the Biggest US Markets India Barely Supplies and Who Supplies America with India's 540 Products. Computer Parts: America bought US$88.40 billion from other suppliers in 2025, while India sold US$0.07 billion. Mexico supplied US$190.04 billion; India US$93.42 billion, 5th of 19.\n\nWho supplies is each country's 2025 US sales of India's 540 products, available for India and 18 of the 22 rivals. The untapped list shows markets where a single point of share would be worth more than many of India's smaller product lines.",
+                "keys": [
+                  "usmkt_untapped_products",
+                  "usmkt_who_supplies"
+                ]
+              }
+            ],
+            "pullQuote": "Smartphones lead at US$21.98 billion, 24% of the 540 products' value; the top 20 together make 60%.",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "usmkt_top_products",
+              "usmkt_top_share",
+              "usmkt_top_duty",
+              "usmkt_untapped_products",
+              "usmkt_who_supplies"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 5
+              },
+              {
+                "label": "Named publishers",
+                "value": 2
+              }
+            ],
+            "verse": {
+              "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+              "transliteration": "uttishthata jagrata prapya varan nibodhata",
+              "meaning": "Arise, awake, and learn from the worthy."
+            }
+          },
+          {
+            "name": "Labour-Intensive Exports",
+            "headline": "How Many Jobs India's US Exports Carry",
+            "dek": "India's US sales split by how labour-intensive the industry making them is (persons engaged per ₹1 crore of value added, Annual Survey of Industries 2023-24), and the duty each band pays against rivals.",
+            "paragraphs": [
+              "This subgroup sorts India's US sales by how labour-intensive the Indian industry making each product is, using persons engaged per ₹1 crore of gross value added in the Annual Survey of Industries 2023-24, and compares the duty India pays in each band with its rivals.",
+              "High labour intensity is 10 or more persons per ₹1 crore of value added, middle 6 to 10 and low under 6. A small number of products could not be matched to an industry and are shown as not classified. The measure describes the industry, not each exporting firm.",
+              "The high band is led by diamonds, jewellery, shrimp, towels, bed linen and cotton garments. Leather and travel goods are the most labour-intensive category, and minerals and fuels the least.",
+              "On the most job-rich products India pays about what its rivals pay, but those products carry far higher duties than the rest of India's sales, so US tariffs fall hardest on the goods that employ the most people in India.",
+              "The category chart weights each product by India's sales, showing where in the export basket those employment stakes are concentrated."
+            ],
+            "watch": "Follow each series across its reported periods and check its source note before comparing values.",
+            "sources": [
+              "MoSPI Annual Survey of Industries 2023-24",
+              "Tushar Gupta, PolityPolicy.com",
+              "US Census Bureau International Trade API"
+            ],
+            "indicatorCount": 5,
+            "pattern": "pull-quote",
+            "sections": [
+              {
+                "title": "Sales and Products by Labour Band",
+                "text": "The same dollar of exports supports very different numbers of Indian jobs depending on what is sold. The 2 charts here follow India's US Sales by Labour Intensity, 2025 and Number of Products by Labour Intensity. High labour-intensity products earned US$25.89 billion (28%), middle US$41.64 billion (45%) and low US$25.72 billion (28%). 217 products are high labour intensity, 190 middle and 131 low.\n\nLabour intensity is persons engaged per ₹1 crore of gross value added in the Indian industry that makes each product, from MoSPI's Annual Survey of Industries 2023-24 (Statement 5A). High is 10 or more, middle 6 to 10 and low under 6; it describes the industry, not the individual exporter.",
+                "keys": [
+                  "usmkt_labour_sales",
+                  "usmkt_labour_products"
+                ]
+              },
+              {
+                "title": "Duty by Labour Band",
+                "text": "This chart follows Duty by Labour Intensity: India Against Rivals. On high labour-intensity products India paid 17.6% against 17.5% for rivals combined; on low-intensity products 7.1% against 5.4%.\n\nThe duty comparison uses the same quarter and formula as the rest of the group. If the heaviest duties fall on the most job-rich goods, the employment cost of US tariffs is larger than the trade figures alone suggest.",
+                "keys": [
+                  "usmkt_labour_duty"
+                ]
+              },
+              {
+                "title": "The Most Job-Rich Exports",
+                "text": "The 2 charts here follow India's Largest Labour-Intensive Exports to the US and Labour Intensity by Category. Cut and Polished Diamonds lead at US$3,371 million; its industry engages 11.9 persons per ₹1 crore of value added. Leather & Travel Goods are the most labour-intensive at 24.6 persons per ₹1 crore; Minerals & Fuels the least at 1.1.\n\nCategory figures are sales-weighted averages of their products. Because the same dollar of exports supports very different numbers of jobs, the composition of the basket matters as much as its size.",
+                "keys": [
+                  "usmkt_labour_top",
+                  "usmkt_labour_by_category"
+                ]
+              }
+            ],
+            "pullQuote": "High labour-intensity products earned US$25.89 billion (28%), middle US$41.64 billion (45%) and low US$25.72 billion (28%).",
+            "mapKeys": [],
+            "format": "article",
+            "chartKeys": [
+              "usmkt_labour_sales",
+              "usmkt_labour_products",
+              "usmkt_labour_duty",
+              "usmkt_labour_top",
+              "usmkt_labour_by_category"
+            ],
+            "keyNumbers": [
+              {
+                "label": "Indicator series",
+                "value": 5
+              },
+              {
+                "label": "Named publishers",
+                "value": 3
+              }
+            ],
+            "verse": {
+              "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+              "transliteration": "uttishthata jagrata prapya varan nibodhata",
+              "meaning": "Arise, awake, and learn from the worthy."
             }
           }
         ]

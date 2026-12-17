@@ -12,6 +12,11 @@ Ensures every subgroup has at least 6-8 substantial, analytical paragraphs cover
 
 import re
 
+try:
+    from scripts.trade_partner_explainers import SUBGROUP_ARTICLES as TRADE_PARTNER_ARTICLES
+except ImportError:
+    from trade_partner_explainers import SUBGROUP_ARTICLES as TRADE_PARTNER_ARTICLES
+
 # Comprehensive custom articles for core national policy domains
 ARTICLES = {}
 
@@ -126,6 +131,7 @@ ARTICLES["Metro Rail Networks & Urban Transit"] = [
 ]
 
 ARTICLES["Metro Networks & Transit Atlas"] = ARTICLES["Metro Rail Networks & Urban Transit"]
+ARTICLES.update(TRADE_PARTNER_ARTICLES)
 
 
 def get_subgroup_article_paragraphs(subgroup_name, category_name, description, indicator_count=0):

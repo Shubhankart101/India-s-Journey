@@ -219,12 +219,12 @@ const PULSE_INDICATORS = [
     name: 'Wholesale Price Index (WPI)',
     category: 'Prices & Inflation',
     pillar: 'prices',
-    value: '2.36%',
+    value: '11.92%',
     unit: 'YoY %',
-    period: 'OCT 2026',
-    change: '+0.52% MoM',
-    changeType: 'neutral',
-    series: [1.3, 1.8, 2.6, 3.4, 2.0, 1.8, 2.36],
+    period: 'NOV 2026',
+    change: '-0.37% MoM',
+    changeType: 'positive',
+    series: [9.88, 9.97, 9.78, 9.92, 11.39, 12.29, 11.92],
     target: 'Manufacturer Inputs',
     source: 'Office of Economic Adviser',
     key: 'wpi',
@@ -728,7 +728,7 @@ export default function PulseDashboard({ showFilters = false }) {
           </Link>
           <span className="pulse-footer-sep">·</span>
           <Link to="/explore">
-            Explore all 13 groups &amp; 138+ historical subgroups in the Atlas →
+            Explore all 15 groups &amp; 150+ historical subgroups in the Atlas →
           </Link>
         </div>
       </div>

@@ -31,7 +31,7 @@ Editable draw.io diagrams live in [`docs/diagrams/architecture.drawio`](diagrams
 | `scripts/`, `.github/workflows/*update*.yml` | Collectors that fetch official sources and write `data/` |
 | `docs/` | React static build with generated API snapshots, published on Netlify and mirrored on GitHub Pages; backup for the web app |
 | `scripts/export_catalog.mjs` | Evaluates the dashboard's chart definitions and writes `data/catalog.json` |
-| `scripts/generate_art.py` | Generates shared artwork into `frontend/public/art/`, copied into the static build |
+| `scripts/paint_art.py`, `scripts/artkit/` | Paints every backdrop and card illustration (procedural, painterly scenes; WebP inside SVG) into `frontend/public/art/` and `docs/art/` |
 | `frontend/src/components/ArtBackdrop.jsx` | Cross-fading, parallax page backdrop used by the Home, Explore, Indicator and About pages |
 | `frontend/src/components/Motion.jsx` | Interaction layer: scroll progress, glassy header, scroll-in reveals, cursor spotlight, count-up stats, typewriter, subgroup marquee, back-to-top |
 | `netlify.toml` | Builds the shared React static site and publishes `docs/` on Netlify; `deploy-dashboard.yml` builds the same output for GitHub Pages |

@@ -125,6 +125,19 @@ STEPS: tuple[Step, ...] = (
          dependencies=("collect-indian-matrix", "collect-substack", "collect-us-campaign-finance", "collect-ncrb",
                        "collect-pew-snapshots", "collect-pew-reports", "fetch-economic-survey", "collect-legal"),
          network=True, source="World Bank, RBI, MoSPI, UNESCO, NJDG and other official sources", cadence="Daily"),
+    Step("pull-politypolicy-trade", py("pull_politypolicy_trade.py"),
+         outputs=("data/india-canada-cepa.json", "data/india-us-market.json"), network=True,
+         source="PolityPolicy trade tools (DGCI&S, Statistics Canada, CBSA, US Census Bureau, MoSPI)", cadence="On source update",
+         notes="Reads the data embedded in politypolicy.com/HowToReadCEPA and /IndiaInTheUSMarket."),
+    Step("collect-dpi-payments", py("collect_dpi_and_payments.py", "--skip-azure"),
+         outputs=("data/dpi_payments_snapshot.json",), source="NPCI, RBI, NHAI / IHMCL", cadence="Monthly",
+         notes="The scheduled workflow runs it without --skip-azure to archive the snapshot."),
+    Step("collect-infrastructure-energy", py("collect_energy_and_infrastructure.py", "--skip-azure"),
+         outputs=("data/infrastructure_energy_snapshot.json",), source="MNRE, CEA, MoRTH / NHAI", cadence="Bi-monthly",
+         notes="The scheduled workflow runs it without --skip-azure to archive the snapshot."),
+    Step("collect-market-indices", py("collect_market_and_commodity_indices.py", "--skip-azure"),
+         outputs=("data/market_indices_snapshot.json",), source="BSE, NSE, RBI, PPAC", cadence="Weekdays",
+         notes="The scheduled workflow runs it without --skip-azure to archive the snapshot."),
     Step("export-catalog", ("node", str(ROOT / "scripts" / "export_catalog.mjs")),
          outputs=("data/catalog.json",), source="Dashboard definitions and published datasets", cadence="After data builds"),
     Step("build-scripture-bundle", py("build_scripture_verses.py"),
@@ -143,6 +156,7 @@ STEPS: tuple[Step, ...] = (
 MANUAL_DATASETS = {
     "source_publishers.json": ("Curated publisher/host mapping", "Manually maintained", "As reviewed"),
     "scripture-verses.json": ("Reviewed scripture corpus", "Manually maintained editorial source", "As reviewed"),
+    "openapi.json": ("Django REST API schema (drf-spectacular)", "cd webapp && python manage.py spectacular --file ../data/openapi.json --format openapi-json", "When the API changes"),
 }
 WORKFLOW_DATASETS = {"latest.json": "site-status", "latest-status.json": "site-status"}
 STEP_BY_NAME = {step.name: step for step in STEPS}
@@ -152,7 +166,7 @@ for _step in STEPS:
         _path = Path(_output)
         if _path.parent == Path("data") and _path.suffix == ".json" and "*" not in _path.name:
             DATASET_REGISTRY[_path.name] = {
-                "step": _step.name, "source": _step.source, "script": _step.command[-1], "cadence": _step.cadence,
+                "step": _step.name, "source": _step.source, "script": _step.command[1], "cadence": _step.cadence,
             }
 for _name, (_source, _script, _cadence) in MANUAL_DATASETS.items():
     DATASET_REGISTRY[_name] = {"step": "manual", "source": _source, "script": _script, "cadence": _cadence}

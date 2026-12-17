@@ -138,6 +138,19 @@ describe('map subgroup and region page', () => {
     expect(figures).toHaveLength(1);
   });
 
+  it('follows a legacy alias whose old subgroup name contains an ampersand', async () => {
+    const sub = (name, slug, order) => ({ name, slug, order, title: name, description: '', art: 'parliament.svg', indicator_count: 1, live_count: 1 });
+    mockApi({
+      '/api/categories/': [{
+        name: 'Economy & Markets', slug: 'economy-markets', order: 0, title: 'Economy', description: '', badges: [], art: 'parliament.svg', indicator_count: 2, live_count: 2,
+        subgroups: [sub('Household Income Surveys', 'household-income-surveys', 0), sub('Growth, Income & Monetary Policy', 'growth-income-monetary-policy', 1)],
+      }],
+      '/api/indicators/': page([summary({ key: 'gdp', title: 'GDP growth', category: 'Economy & Markets', subgroup: 'Growth, Income & Monetary Policy', subgroup_slug: 'growth-income-monetary-policy' })]),
+    });
+    renderApp('/explore/economic/per-capita-income-wealth');
+    expect(await screen.findByText('Economy & Markets · Growth, Income & Monetary Policy')).toBeInTheDocument();
+  });
+
   it('renders Metro in Maps workbench when navigating to /explore/india-in-maps/metro-in-maps', async () => {
     mockApi({
       '/api/categories/': [{

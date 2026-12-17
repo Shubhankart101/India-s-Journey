@@ -63,6 +63,18 @@ def _numbers(values: list[Any]) -> list[float | int]:
     return result
 
 
+def _clean_label(value: Any) -> str:
+    return str(value).strip().strip('"').strip()
+
+
+def _merge_duplicates(labels: list[str], values: list[float | int]) -> tuple[list[str], list[float | int]]:
+    # NJDG lists some categories under several internal codes with the same display name; one bar per name.
+    totals: dict[str, float | int] = {}
+    for label, value in zip(labels, values):
+        totals[label] = totals.get(label, 0) + value
+    return list(totals), list(totals.values())
+
+
 def _table_pairs(table: Any) -> tuple[list[str], list[float | int]]:
     if not isinstance(table, list) or len(table) < 2:
         return [], []
@@ -71,7 +83,8 @@ def _table_pairs(table: Any) -> tuple[list[str], list[float | int]]:
     for row in table[1:]:
         if not isinstance(row, list) or len(row) < 2:
             continue
-        label = str(row[0]).strip()
+        # NJDG returns null for rows whose category was never entered; keep their counts under a readable label.
+        label = "Not recorded" if row[0] is None else _clean_label(row[0])
         if not label or label.lower().startswith("total"):
             continue
         numeric = _numbers([row[-1]])
@@ -81,7 +94,7 @@ def _table_pairs(table: Any) -> tuple[list[str], list[float | int]]:
         values.append(numeric[0])
     if not any(values):
         return [], []
-    return labels, values
+    return _merge_duplicates(labels, values)
 
 
 def _array_pairs(data: dict[str, Any], labels_key: str, values_key: str) -> tuple[list[str], list[float | int]]:
@@ -94,11 +107,11 @@ def _array_pairs(data: dict[str, Any], labels_key: str, values_key: str) -> tupl
     values: list[float | int] = []
     for label, value in zip(labels_raw, values_raw):
         numeric = _numbers([value])
-        text = str(label).strip() if label is not None else ""
+        text = _clean_label(label) if label is not None else ""
         if text and numeric and numeric[0] > 0:
             labels.append(text)
             values.append(numeric[0])
-    return labels, values
+    return _merge_duplicates(labels, values)
 
 
 def _meta(title: str, subtitle: str, subgroup: str, unit: str, explain: tuple[str, str, str], color: str) -> dict[str, Any]:
@@ -260,7 +273,7 @@ def _state_rows(data: dict[str, Any], ci_cri: str) -> tuple[list[str], list[floa
     labels: list[str] = []
     values: list[float | int] = []
     for row in table[1:]:
-        if len(row) <= max(label_index, value_index):
+        if len(row) <= max(label_index, value_index) or row[label_index] is None:
             continue
         label = str(row[label_index]).strip()
         if not label or label.lower().startswith("total") or label.isdigit():
@@ -329,7 +342,7 @@ def _add_monthly_series(output: dict[str, dict[str, Any]], data: dict[str, Any],
     disposals = _numbers(arrays.get("disp_count", []))
     if not isinstance(labels, list) or len(labels) != len(institutions) or len(labels) != len(disposals) or not labels:
         return
-    labels = [str(label) for label in labels]
+    labels = [_clean_label(label) for label in labels]
     title = f"Monthly institutions and disposals - {CASE_TYPES[ci_cri]}"
     _add_series(
         output, f"jud_{subgroup_key}_monthly_institution_vs_disposal_ci{ci_cri}", labels, None,

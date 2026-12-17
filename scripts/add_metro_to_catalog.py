@@ -66,13 +66,14 @@ def main():
             "frequency": "annual",
             "suffix": " km",
             "color": "#0284c7",
-            "chart_type": "map",
+            "source_url": "https://mohua.gov.in/",
             "is_live": True,
             "latest_value": 1042.0,
             "latest_label": "2026",
             "series": {
+                "chart_type": "bar",
+                "index_axis": "y",
                 "source": "Ministry of Housing and Urban Affairs (MoHUA) & DMRC",
-                "source_url": "https://mohua.gov.in/",
                 "labels": [
                     "Delhi-NCR", "Bengaluru", "Mumbai", "Hyderabad", "Chennai",
                     "Kolkata", "Ahmedabad", "Nagpur", "Pune", "Noida",

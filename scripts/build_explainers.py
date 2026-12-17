@@ -6,9 +6,11 @@ from pathlib import Path
 try:
     from scripts.subgroup_articles import build_subgroup_article
     from scripts.rich_article_content import get_subgroup_article_paragraphs
+    from scripts.trade_partner_explainers import GROUP_TEXT as TRADE_PARTNER_TEXT
 except ImportError:
     from subgroup_articles import build_subgroup_article
     from rich_article_content import get_subgroup_article_paragraphs
+    from trade_partner_explainers import GROUP_TEXT as TRADE_PARTNER_TEXT
 
 ROOT = Path(__file__).resolve().parents[1]
 PATTERNS = (
@@ -64,6 +66,8 @@ GROUP_VERSE = {
     "India in Maps": "janani janmabhumish cha svargad api gariyasi",
     "Indus Valley Civilisation": "sindhoh prabhave tad asya vardhate",
     "Empires of Ancient India": "dharmo rakshati rakshitah",
+    "India–Canada Trade & CEPA": "aa no bhadrah kratavo yantu vishvatah",
+    "India in the US Market": "uttishthata jagrata prapya varan nibodhata",
     "Economic": "udyamena hi siddhyanti karyani na manorathaih",
     "Industry Trends & Performance": "yogah karmasu kaushalam",
     "Mining & Natural Resources": "mata bhumih putro'ham prithivyah",
@@ -134,6 +138,7 @@ JOURNEY_TEXT = {
         "The Jataka tales, 547 stories of the Buddha's past lives, are set in Benares, Takkasila, Mithila and the Sivi kingdom, and were carved at Bharhut and Sanchi, painted at Ajanta and carried to Kizil, Dunhuang, Borobudur, Bagan and Sukhothai. Each stop shows a Pali gatha from the tale.",
     ],
 }
+JOURNEY_TEXT.update(TRADE_PARTNER_TEXT)
 
 
 PUBLISHER_HOSTS = {

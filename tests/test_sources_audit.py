@@ -39,3 +39,12 @@ def test_audit_flags_bad_urls_and_mismatches():
     assert "doubled_github_url" in _codes(_item(source_url="https://github.com/https://github.com/a/b"))
     assert "blank_source" in _codes(_item(series={"source": ""}))
     assert "duplicate_key" in _codes(_item(), _item())
+
+
+def test_rbi_table_url_rule_only_applies_to_the_states_handbook():
+    rbi = dict(details="", source_url="https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=17909")
+    states = _item(key="rbi_x", series={"source": "RBI Handbook of Statistics on Indian States 2024-25, Table 21"}, **rbi)
+    economy = _item(key="rbi_y", series={"source": "RBI Handbook of Statistics on Indian Economy, Table 134"}, **rbi)
+    assert "rbi_table_url_mismatch" in _codes(states)
+    assert "rbi_table_url_mismatch" not in _codes(economy)
+    assert "rbi_table_missing" in _codes(_item(key="rbi_z", series={"source": "RBI Handbook of Statistics on Indian Economy"}, **rbi))

@@ -3,20 +3,16 @@
 Adds the "Empires of Ancient India" group and updates all subgroup artworks in data/catalog.json.
 Consolidates Empires of Ancient India into ONE unified subgroup article:
   "Empires of Ancient India: Dynastic Atlases, Battles & Inscriptions"
-Also updates group-explainers.json with the unified subgroup explainer.
+Explainers for the group are built from the catalogue by scripts/build_explainers.py.
 """
 
 import json
 import os
 
 CATALOG_PATH = 'data/catalog.json'
-EXPLAINERS_PATH = 'frontend/src/data/group-explainers.json'
 
 with open(CATALOG_PATH, 'r', encoding='utf-8') as f:
     catalog = json.load(f)
-
-with open(EXPLAINERS_PATH, 'r', encoding='utf-8') as f:
-    explainers = json.load(f)
 
 # 1. Update existing subgroup artworks to bespoke files
 ART_MAP = {
@@ -282,7 +278,7 @@ empire_indicators = [
         "series": {
             "chart_type": "bar",
             "index_axis": "y",
-            "source": "UNESCO Silk Roads Archaeological Inventory & ASI Gandhara Survey",
+            "source": "ASI Gandhara Survey & UNESCO Silk Roads Archaeological Inventory",
             "labels": ["Gandhara & Taxila Basin", "Mathura & Yamuna Valley", "Bactria & Oxus River Basin", "Kashmir Valley", "Begram / Kapisa Valley"],
             "datasets": [
                 {
@@ -466,87 +462,4 @@ catalog['indicators'] = list(cat_inds_map.values())
 with open(CATALOG_PATH, 'w', encoding='utf-8') as f:
     json.dump(catalog, f, indent=2, ensure_ascii=False)
 
-# 4. Update group-explainers.json
-empires_explainer = {
-    "name": "Empires of Ancient India",
-    "article": {
-        "pattern": "imperial-dynasties",
-        "headline": "Dynastic Borders, Battlefields & Sacred Epigraphy (600 BCE – 850 CE)",
-        "dek": "Across fourteen centuries from the Later Vedic dawn to the Classical Golden Ages, South Asia forged continent-spanning empires, codified political economy in the Arthashastra, repelled Mediterranean invasions, and inscribed profound moral charters upon living rock in Brahmi, Sanskrit, Greek, and Sangam Tamil.",
-        "paragraphs": [
-            "The geopolitical evolution of ancient India was defined by the perpetual dialectic between imperial centralization (Samrajya) and vibrant regional sovereignty. Following the urbanization of the 16 Mahajanapadas, the Mauryan Empire established the first pan-Indian state, governing over 50 million people under an administration of exceptional institutional complexity.",
-            "Alexander the Great's brief incursion into the Punjab in 326 BCE catalyzed profound cross-cultural syntheses, giving rise to the bilingual Indo-Greek kingdoms of Menander and the trans-continental Kushan Empire that united the Silk Roads of Central Asia with the sacred shrines of Mathura and Varanasi.",
-            "Under the Gupta Empire, the Deccan Satavahanas, Harsha of Kannauj, and the Classical Southern dynasties (Cholas, Cheras, Pandyas, Pallavas, and Chalukyas), peninsular India became the maritime hub of the Indian Ocean, producing enduring monuments of architectural majesty from Ajanta and Ellora to Mamallapuram and Thanjavur."
-        ],
-        "watch": "ASI epigraphic digitisation in Epigraphia Indica, underwater archaeology at Muziris and Poompuhar, and spatial GIS corridor modeling of ancient Dakshinapatha and Uttarapatha highways.",
-        "sources": [
-            "Archaeological Survey of India (ASI) Memoirs & Epigraphia Indica",
-            "Corpus Inscriptionum Indicarum (CII), Volumes I to IV",
-            "The History and Culture of the Indian People (R.C. Majumdar, Vols II–III)",
-            "A Political History of Ancient India (H.C. Raychaudhuri)"
-        ],
-        "indicatorCount": 14,
-        "subgroupCount": 1,
-        "verse": {
-            "id": "git-4-7",
-            "source": "Bhagavad Gita 4.7 & Ashokan 12th Rock Edict",
-            "text": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत । अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥",
-            "transliteration": "yada yada hi dharmasya glanir bhavati bharata",
-            "meaning": "Whenever righteousness wanes and unrighteousness rises up, O Bharata, then do I manifest Myself upon the earth."
-        },
-        "subgroups": [
-            {
-                "name": EMP_SUBGROUP_NAME,
-                "headline": "Dynastic Atlases, Battles & Inscriptions (600 BCE – 850 CE)",
-                "dek": "Interactive geospatial atlases mapping shifting imperial frontiers, decisive battlefields, and epigraphic records in Ashokan Brahmi, Classical Sanskrit, Ancient Greek, and Sangam Tamil.",
-                "format": "map",
-                "paragraphs": [
-                    "Explore the complete chronological sweep of ancient Indian sovereignty across 10 defined imperial eras: from the balance of power among the 16 Mahajanapadas, to Mahapadma Nanda's standing army, Alexander the Great's trans-continental campaign limit, Ashoka's pan-Indian Dhamma state, Menander's Indo-Greek synthesis, Gautamiputra Satakarni's maritime dominion, Kanishka's Silk Road superpower, the Gupta Golden Age, Harshavardhana's Kannauj court, and the Sangam maritime thalassocracies of the deep South.",
-                    "Each imperial era features multi-phase territorial boundaries, interactive battle locations with military commanders and casualty chronicles, capital cities, and primary epigraphic inscriptions preserved in their original scripts with scholarly translations."
-                ],
-                "watch": "ASI epigraphic revisions, satellite remotesensing of ancient frontier fortifications, and numismatic hoards.",
-                "sources": [
-                    "Archaeological Survey of India (ASI)",
-                    "Corpus Inscriptionum Indicarum (CII)",
-                    "Epigraphia Indica"
-                ],
-                "indicatorCount": 14,
-                "sections": [
-                    {
-                        "title": "Imperial Territorial Extent & Chronological Hegemony",
-                        "text": "The Mauryan Empire at its peak under Ashoka the Great covered approximately 5 million square kilometres, making it one of the largest states on the planet in the 3rd century BCE, followed by the Gupta Empire (3.5 million km²) and the Kushans (3.0 million km²).",
-                        "keys": ["ancient_empires_territorial_span", "ancient_empires_imperial_timeline"]
-                    },
-                    {
-                        "title": "Standing Armies & Chaturanga Military Formations",
-                        "text": "Classical Indian warfare relied upon the four-fold army (Chaturanga-bala): infantry, cavalry, chariots, and war elephants. Greek historians Pliny and Megasthenes recorded that Chandragupta Maurya maintained a standing host of 600,000 infantry, 30,000 cavalry, and 9,000 war elephants.",
-                        "keys": ["ancient_empires_military_infantry", "ancient_empires_war_elephants"]
-                    },
-                    {
-                        "title": "Epigraphic Records, Script Families & Monumental Architecture",
-                        "text": "Over 25,000 royal inscriptions have been cataloged by the Archaeological Survey of India alongside enduring rock-cut chaityas, Ashokan pillars, and stone temple complexes spanning fourteen centuries.",
-                        "keys": ["ancient_empires_inscriptions_count", "ancient_empires_epigraphic_scripts_share", "ancient_empires_reign_durations", "ancient_empires_monumental_architecture"]
-                    },
-                    {
-                        "title": "Early Polity, Monetary Weight Standards & Silk Road Monasteries",
-                        "text": "From early monarchical states and Gana-Sangha republics among the 16 Mahajanapadas to bilingual Indo-Greek silver drachms, Kushan–Gupta gold dinara/suvarna metrology, and Uttarapatha monastic networks, political pluralism catalyzed cultural synthesis.",
-                        "keys": ["mahajanapadas_political_systems", "indogreek_numismatic_coin_types", "ancient_empires_coinage_gold_weights", "kushan_silkroad_monasteries"]
-                    },
-                    {
-                        "title": "Imperial Assemblies & Indian Ocean Maritime Trade",
-                        "text": "Philosophical assemblies such as Harsha's 20-king gathering at Kannauj and rich hoards of Roman gold coins and amphorae excavated across Chera, Chola, Pandya, and Pallava seaports highlight India's centrality in ancient Afro-Eurasian diplomacy and sea commerce.",
-                        "keys": ["harsha_imperial_assemblies", "sangam_maritime_ports_trade"]
-                    }
-                ]
-            }
-        ]
-    }
-}
-
-explainers['groups'] = [g for g in explainers['groups'] if g['name'] != 'Empires of Ancient India']
-explainers['groups'].append(empires_explainer)
-
-with open(EXPLAINERS_PATH, 'w', encoding='utf-8') as f:
-    json.dump(explainers, f, indent=2, ensure_ascii=False)
-
-print(f"Updated {CATALOG_PATH} and {EXPLAINERS_PATH} with unified Empires of Ancient India subgroup.")
+print(f"Updated {CATALOG_PATH} with unified Empires of Ancient India subgroup.")

@@ -226,8 +226,30 @@ function ExploreBrowse() {
           </div>
         </div>
       )}
+      {category?.slug === 'india-canada-trade-cepa' && (
+        <div className="subgroup-callout trade-portal-callout" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', marginBlock: '1rem', background: 'rgba(213, 43, 30, 0.08)', borderColor: '#d52b1e' }}>
+          <div>
+            <strong>🍁 How to Read CEPA:</strong> These charts come from Tushar Gupta&apos;s PolityPolicy explainer on the India–Canada Comprehensive Economic Partnership Agreement, which reads India&apos;s and Canada&apos;s customs records side by side.
+          </div>
+          <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <a href="https://politypolicy.com/HowToReadCEPA" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">Read How to Read CEPA ↗</a>
+            <a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/index.aspx" target="_blank" rel="noopener noreferrer" className="btn btn-secondary btn-sm">Government of Canada: CEPA ↗</a>
+          </div>
+        </div>
+      )}
+      {category?.slug === 'india-in-the-us-market' && (
+        <div className="subgroup-callout trade-portal-callout" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', marginBlock: '1rem', background: 'rgba(59, 130, 246, 0.08)', borderColor: '#3b82f6' }}>
+          <div>
+            <strong>🗽 India in the US Market:</strong> These charts come from Tushar Gupta&apos;s PolityPolicy explainer on India&apos;s place in America&apos;s US$3.4 trillion import market, built from US Census Bureau customs records.
+          </div>
+          <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <a href="https://politypolicy.com/IndiaInTheUSMarket" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">Read India in the US Market ↗</a>
+            <a href="https://www.census.gov/data/developers/data-sets/international-trade.html" target="_blank" rel="noopener noreferrer" className="btn btn-secondary btn-sm">US Census trade API ↗</a>
+          </div>
+        </div>
+      )}
 
-      {/* Quick Jump Bar for all 13 groups */}
+      {/* Quick Jump Bar for all 15 groups */}
       <nav className="explore-groups-nav" aria-label="Groups of India's Journey">
         <button
           type="button"

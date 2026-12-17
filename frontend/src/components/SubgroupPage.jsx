@@ -405,17 +405,25 @@ function useSubgroup(categorySlug, subgroupSlug) {
 
   let targetGroupSlug = '';
   let targetSubSlug = '';
-  for (const [key, val] of Object.entries(legacySubgroups)) {
+  // Catalogue slugs drop "&" while slugify() spells it "and", so an alias matches under either form.
+  const slugForms = value => new Set([slugify(value), slugify(String(value ?? '').replace(/&/g, ' '))]);
+  // A URL that already names a live subgroup never goes through an alias; otherwise an alias for
+  // this exact group wins over one that only shares the subgroup slug.
+  const isLivePage = (categories.data || []).some(item => slugify(item.slug) === normCatSlug
+    && (item.subgroups || []).some(sub => slugify(sub.slug) === normSubSlug));
+  let alias = null;
+  for (const [key, val] of isLivePage ? [] : Object.entries(legacySubgroups)) {
     const parts = key.split('|');
-    if (parts.length === 2) {
-      const gSlug = slugify(parts[0]);
-      const sSlug = slugify(parts[1]);
-      if ((gSlug === normCatSlug && sSlug === normSubSlug) || sSlug === normSubSlug) {
-        targetGroupSlug = slugify(val.group);
-        targetSubSlug = slugify(val.subgroup);
-        break;
-      }
+    if (parts.length !== 2 || !slugForms(parts[1]).has(normSubSlug)) continue;
+    if (slugForms(parts[0]).has(normCatSlug)) {
+      alias = val;
+      break;
     }
+    if (!alias) alias = val;
+  }
+  if (alias) {
+    targetGroupSlug = slugify(alias.group);
+    targetSubSlug = slugify(alias.subgroup);
   }
 
   if (!targetGroupSlug && legacyGroups) {

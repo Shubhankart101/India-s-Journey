@@ -140,20 +140,19 @@
   width: 100%;
   height: 110px;
   border-radius: 10px;
-  overflow: visible;
+  overflow: hidden;
   margin-bottom: 12px;
   background: transparent !important;
   border: none !important;
-  box-shadow: none !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .18) !important;
   position: relative;
   z-index: 1;
 }
 .explore-tile-art img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
-  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .2));
   transition: transform 0.4s ease-out;
 }
 .explore-tile:hover .explore-tile-art img {

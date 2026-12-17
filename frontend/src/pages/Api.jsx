@@ -6,7 +6,7 @@ import './Api.css';
 
 const ENDPOINTS = [
   { path: '/api/stats/', name: 'Statistics', desc: 'Read indicator, group and data-point totals.', method: 'GET' },
-  { path: '/api/categories/', name: 'Groups & Subgroups', desc: 'Browse the 13 data groups and 138+ subgroups.', method: 'GET' },
+  { path: '/api/categories/', name: 'Groups & Subgroups', desc: 'Browse the 15 data groups and 150+ subgroups.', method: 'GET' },
   { path: '/api/indicators/', name: 'Indicators Catalogue', desc: 'Search, filter and paginate the indicator catalogue.', method: 'GET' },
   { path: '/api/compare/?keys=gdp_growth,inflation', name: 'Compare Series', desc: 'Align and compare multiple indicator time-series.', method: 'GET' },
   { path: '/api/articles/', name: 'Articles & Reports', desc: 'Browse public articles, essays and research writing.', method: 'GET' },

@@ -27,7 +27,9 @@ class LegalLayerTests(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertTrue(key.startswith("jud_"))
                 self.assertTrue(item.get("labels"))
-                self.assertTrue(all(str(label).strip() for label in item["labels"]))
+                self.assertTrue(all(str(label).strip() and str(label) != "None" for label in item["labels"]))
+                self.assertEqual(len(item["labels"]), len(set(item["labels"])))
+                self.assertFalse(any(str(label).startswith('"') for label in item["labels"]))
                 values = item.get("values")
                 datasets = item.get("datasets")
                 self.assertTrue(values or datasets)

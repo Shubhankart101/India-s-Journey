@@ -18,6 +18,8 @@
 | `faith-journeys.json` | Curated journeys plus public text verse sources | `build_faith_journeys.py` | On source update | `python scripts/pull_faith_verses.py` then `python scripts/build_faith_journeys.py` |
 | `fiscal-series.json` | Union Budget and RBI fiscal datasets | `build_fiscal_layer.py` | After fiscal inputs | `python scripts/build_fiscal_layer.py` |
 | `historical-elections.json` | ECI statistical reports and detailed-result workbooks | `collect_historical_elections.py` | Monthly | `python scripts/collect_historical_elections.py` |
+| `india-canada-cepa.json` | PolityPolicy *How to Read CEPA* (DGCI&S, RBI, Statistics Canada, UN Comtrade, CBSA, USGS, WNA, IMF) | `pull_politypolicy_trade.py` | On source update | `python scripts/pull_politypolicy_trade.py` |
+| `india-us-market.json` | PolityPolicy *India in the US Market* (US Census Bureau trade API, MoSPI ASI) | `pull_politypolicy_trade.py` | On source update | `python scripts/pull_politypolicy_trade.py` |
 | `indian-matrix-latest.json` | Indian Matrix public article feed | `collect_indian_matrix.py` | Daily | `python scripts/collect_indian_matrix.py` |
 | `infrastructure_energy_snapshot.json` | MNRE, CEA, MoRTH / NHAI | `collect_energy_and_infrastructure.py` | Bi-monthly | `python scripts/collect_energy_and_infrastructure.py` |
 | `latest.json` | PolityPolicy homepage status | `check_site_status.py` | Daily | `python scripts/check_site_status.py` |
@@ -27,6 +29,7 @@
 | `market_indices_snapshot.json` | BSE, NSE, RBI, PPAC | `collect_market_and_commodity_indices.py` | Weekdays | `python scripts/collect_market_and_commodity_indices.py` |
 | `ncrb-and-analyses.json` | NCRB and Indian Matrix | `collect_ncrb_and_analyses.py` | Monthly | `python scripts/collect_ncrb_and_analyses.py` |
 | `niti-reports.json` | NITI Aayog reports and transcribed report tables | `build_niti_reports.py` | On report release | `python scripts/build_niti_reports.py` |
+| `openapi.json` | Django REST API schema (drf-spectacular) | No standalone producer; regenerated from the web app and copied to `docs/api/` by `export_static_api.mjs` | When the API changes | `cd webapp && python manage.py spectacular --file ../data/openapi.json --format openapi-json` |
 | `pew-india-reports.json` | Pew Research Center India report catalogue | `collect_pew_india_reports.py` | Weekly | `python scripts/collect_pew_india_reports.py` |
 | `pew-snapshots.json` | Pew Research Center surveys | `collect_pew_snapshots.py` | Weekly | `python scripts/collect_pew_snapshots.py` |
 | `recent-indian-elections.json` | ECI results and India Votes Data | `collect_recent_indian_elections.py` | Daily | `python scripts/collect_recent_indian_elections.py` |
@@ -106,12 +109,25 @@ Every workflow that changes chart data also runs `node scripts/export_catalog.mj
 | Judiciary & Pending Cases | `legal_fetch/njdg.py` -> `legal_layer.py` (Supreme Court, High Courts, district and subordinate courts) | Weekly Legal Data Update | Wednesday 04:30 |
 | NITI Aayog report indices (health, fiscal health, MPI, SEQI, export preparedness, innovation) | `build_niti_reports.py` (reads `scripts/niti_report_tables.json` plus scores listed in the script) -> `data/niti-reports.json` | Manual, when NITI Aayog publishes a new edition | On release |
 | Maoist / LWE insurgency indices (PIB, ORF, ICFS) | `build_lwe_insurgency.py` -> `data/lwe-insurgency.json` | Manual, when a new report is published | On release |
+| India–Canada Trade & CEPA | `pull_politypolicy_trade.py` -> `data/india-canada-cepa.json` -> `add_trade_partner_groups.py` | Monthly Data Refresh (`update_all_data.py`), or manual when PolityPolicy updates the page | On source update |
+| India in the US Market | `pull_politypolicy_trade.py` -> `data/india-us-market.json` -> `add_trade_partner_groups.py` | Monthly Data Refresh (`update_all_data.py`), or manual when PolityPolicy updates the page | On source update |
 
 Each source has its own failure handling. If a source fails, the previous series or snapshot is kept, so a broken site never empties a chart.
 
 ### Innovation and expansion layers
 
 `scripts/innovation_layer.py` publishes 131 series (keys `innov_*`) in nine Innovation & Technology subgroups: Patents & IP, Industrial Designs & IP Filings, Research & Development, Scientific Publications & Talent, High-Tech Trade & Manufacturing, IP Royalties & Technology Payments, Digital Technology Adoption, Startups & New Business, and Global Innovation Benchmarks. `scripts/expansion_layer.py` adds about 300 World Bank series as two or three new subgroups in each of the twelve non-sports groups, and `scripts/derived_groups_layer.py` derives about 130 more for Pew Research, Elections and U.S. Elections from the committed snapshots. All three run inside `generate_public_charts.py` after the RBI state layer; a failed call keeps the previously published series. Their tests live in `tests/test_innovation_layer.py`, `tests/test_expansion_layer.py` and `tests/test_derived_groups_layer.py`.
+
+### Trade-partner groups (India–Canada Trade & CEPA, India in the US Market)
+
+Both groups come from two PolityPolicy tools by Tushar Gupta: [How to Read CEPA](https://politypolicy.com/HowToReadCEPA) and [India in the US Market](https://politypolicy.com/IndiaInTheUSMarket). Each page ships its figures as JavaScript literals. `scripts/pull_politypolicy_trade.py` bracket-matches those literals, parses them as JSON and writes them to `data/india-canada-cepa.json` and `data/india-us-market.json`. Nothing is retyped by hand. It only drops the per-line scatter grids that the catalogue does not chart. To parse saved copies of the pages (`cepa.html`, `usm.html`) instead of fetching them, use `--html DIR`.
+
+`scripts/add_trade_partner_groups.py` runs inside `export_catalog.mjs` after the other group injectors. It builds 31 indicators in 6 subgroups for India–Canada and 22 in 5 for the US market, using the source pages' own formulas:
+- duty paid = calculated duty ÷ imports for consumption (Census `CAL_DUT_MO / CON_VAL_MO`);
+- a rival counts on a product only if it shipped at least US$250,000 of it in the quarter;
+- labour-intensity bands follow MoSPI's ASI 2023-24.
+
+Indicators are upserted by key, so the step is safe to re-run. Group and subgroup explainers come from `scripts/trade_partner_explainers.py` through `build_explainers.py`. The 13 illustrations (`india-canada-*.svg`, `india-us-*.svg`) are mapped to painted scenes in `SCENES` in `scripts/paint_art.py`. Tests: `tests/test_trade_partner_groups.py`.
 
 ### Judiciary & Pending Cases pipeline
 

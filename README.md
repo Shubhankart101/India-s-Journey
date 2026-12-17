@@ -4,10 +4,10 @@
 
 **India, in perspective.** A public-data atlas of India, from 1947 to today.
 
-[![11 groups](https://img.shields.io/badge/groups-11-138808?style=flat-square)](#groups)
-[![3,031 indicators](https://img.shields.io/badge/indicators-3%2C031-ff9933?style=flat-square)](#groups)
+[![15 groups](https://img.shields.io/badge/groups-15-138808?style=flat-square)](#groups)
+[![3,228 indicators](https://img.shields.io/badge/indicators-3%2C228-ff9933?style=flat-square)](#groups)
 [![10 display modes](https://img.shields.io/badge/display%20modes-10-9b1b30?style=flat-square)](#themes)
-[![Release 32](https://img.shields.io/badge/release-32-c2185b?style=flat-square)](docs/releases/32-9e65ede-india-in-maps-and-display-themes.md)
+[![Release 44](https://img.shields.io/badge/release-44-c2185b?style=flat-square)](docs/releases/44-india-canada-cepa-and-india-in-the-us-market.md)
 
 [![Static dashboard](https://img.shields.io/badge/Explore-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://indiasjourney.netlify.app)
 [![Web app](https://img.shields.io/badge/Web%20app-Azure-0078d4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://indias-journey-m5ag64.azurewebsites.net)
@@ -31,7 +31,7 @@
 | View | Open | Description |
 |---|---|---|
 | **Production Web App (Azure)** | [Open Azure App](https://indias-journey-m5ag64.azurewebsites.net) | Full containerized web app with dynamic indicator charts, state atlases and transit maps |
-| **API Health & Metrics** | [Check /api/health/](https://indias-journey-m5ag64.azurewebsites.net/api/health/) | Real-time health probe verifying 3,082 loaded indicators and Gunicorn worker health |
+| **API Health & Metrics** | [Check /api/health/](https://indias-journey-m5ag64.azurewebsites.net/api/health/) | Real-time health probe verifying 3,228 loaded indicators and Gunicorn worker health |
 | **Interactive API Explorer** | [Open API Docs](https://indias-journey-m5ag64.azurewebsites.net/api/docs/) | OpenAPI Swagger interactive API explorer and schemas |
 | **AI Roadmap** | [Read AI Blueprint](docs/AI-ROADMAP.md) | GenAI and agentic plan for Ask the Atlas, with a hard monthly spend cap |
 | Static Dashboard (Netlify) | [Explore the catalogue](https://indiasjourney.netlify.app/#/explore) | Static browser fallback always available even when backend is offline |
@@ -49,25 +49,29 @@ India's Journey is an independent dashboard for exploring long-run public indica
 
 <a id="groups"></a>
 ## Groups
-The catalogue contains **3,031 indicators across 11 groups and 133 subgroups**. Counts below are computed from `data/catalog.json` (`indicators` assigned to each category; subgroups listed on that category).
+The catalogue contains **3,228 indicators across 15 groups and 150 subgroups**. Counts below are computed from `data/catalog.json` (`indicators` assigned to each category; subgroups listed on that category).
 
 <details open>
-<summary>Show all 11 groups and catalogue counts</summary>
+<summary>Show all 15 groups and catalogue counts</summary>
 
 | Group | Subgroups | Indicators |
 |---|---:|---:|
-| Economy & Markets | 8 | 180 |
-| Public Finance & States | 6 | 148 |
-| Industry, Energy & Technology | 12 | 308 |
-| Infrastructure & Mobility | 13 | 285 |
-| People, Health & Society | 11 | 251 |
-| Environment, Agriculture & Food | 4 | 79 |
+| Economy & Markets | 8 | 200 |
+| Public Finance & States | 6 | 154 |
+| Industry, Energy & Technology | 12 | 318 |
+| Infrastructure & Mobility | 14 | 285 |
+| People, Health & Society | 11 | 308 |
+| Environment, Agriculture & Food | 4 | 87 |
 | Security, Justice & Defence | 35 | 874 |
 | Elections & Democracy | 19 | 461 |
 | Culture, Heritage & Sport | 9 | 176 |
-| Epics, Faiths & Journeys | 6 | 19 |
-| India in Maps | 10 | 250 |
-| **Total** | **133** | **3,031** |
+| Epics, Faiths & Journeys | 6 | 27 |
+| India in Maps | 13 | 262 |
+| Indus Valley Civilisation | 1 | 9 |
+| Empires of Ancient India | 1 | 14 |
+| India–Canada Trade & CEPA | 6 | 31 |
+| India in the US Market | 5 | 22 |
+| **Total** | **150** | **3,228** |
 
 </details>
 
@@ -81,6 +85,8 @@ The catalogue contains **3,031 indicators across 11 groups and 133 subgroups**. 
 - **Lok Sabha atlas (1952–2024):** explore election results by year and State/UT, including state-by-state political history.
 - **Electoral-roll explainer:** an interactive guide to SSR (Special Summary Revision) and SIR (Special Intensive Revision), timelines, eligibility and forms. It is an explainer, not an application.
 - **Fiscal views:** State Finances Matrix, GDP explorer, spending by function, state head-to-head comparisons, Union Budget anatomy and How India Borrows.
+- **India–Canada Trade & CEPA:** 31 charts in 6 subgroups from PolityPolicy's [How to Read CEPA](https://politypolicy.com/HowToReadCEPA). They cover India's and Canada's two customs ledgers side by side, where Canada ranks in India's trade among the 25 largest economies, the goods traded, the duty gap the CEPA would close, pulses, potash, crude and uranium, and Canada's critical minerals.
+- **India in the US Market:** 22 charts in 5 subgroups from PolityPolicy's [India in the US Market](https://politypolicy.com/IndiaInTheUSMarket), built from US Census Bureau customs records. They cover monthly sales and duty since January 2025, the 21 tariff-schedule categories, the duty India pays against 22 rivals, the top 20 products and their markets, and labour-intensive exports.
 - **Epic atlas:** switch between **Kingdoms**, **Allegiance** and **Route** for the Mahabharata and Ramayana.
 - **Faith and story journeys:** maps for the Vedas and Upanishads, Panchatantra, Jataka tales, Buddha, Mahavira and the ten Sikh Gurus.
 - **Jataka tales:** a two-route journey map (*Where the tales are set*: Jetavana, Benares, Takkasila, Mithila, Kusavati, Sagala, Champa, Aritthapura, Jetuttara; *Carved, painted and carried across Asia*: Bharhut, Sanchi, Amaravati, Ajanta, Anuradhapura, Kizil, Dunhuang, Borobudur, Bagan, Sukhothai). Every stop quotes a root Pali gatha (Ja 1, 12, 37, 252, 316, 407, 482, 499, 506, 514, 531, 539, 540, 547) verified against SuttaCentral's Mahasangiti edition, with an English translation. Stats charts show the 547 tales in each of the 22 books (nipatas) and a cumulative count, pulled from the SuttaCentral menu API (`scripts/pull_faith_verses.py`). The home page's Jataka showcase quotes the Mahakapi gatha, traces the tales from Bharhut to Cowell's Cambridge translation, and links to the map and the chart.
@@ -138,6 +144,7 @@ The catalogue combines public datasets and official releases, including World Ba
 - Coverage, update dates and definitions vary by publisher. A source's refresh schedule does not imply the underlying observations are equally frequent. Read the source and caveat on each card before comparing values.
 - NITI Aayog report indices (state and UT rankings, built by `scripts/build_niti_reports.py`): Health Index Round IV 2019-20, Fiscal Health Index 2025 (FY2023), National MPI Progress Review 2023, School Education Quality Index 2019, Export Preparedness Index 2022 and India Innovation Index 2021. Planning Commission Five-Year Plan series and the SDG India Index are not yet included.
 - Maoist / Left-Wing Extremism indices (`scripts/build_lwe_insurgency.py`) from the PIB backgrounder "Naxal-Free India" (Aug 2026), ORF's "Reclaiming the Heartland" and ICFS's "Closing the Red Corridor": affected districts, incidents, fatalities, civilians killed, attacks on infrastructure, surrenders, security build-up, roads, towers, banking, schooling and central funding. Unlabelled chart values and conflicting figures are omitted or flagged in each card's note.
+- India–Canada and US-market trade (`scripts/pull_politypolicy_trade.py`, `scripts/add_trade_partner_groups.py`) come from the data embedded in Tushar Gupta's PolityPolicy tools. Those draw on DGCI&S, Statistics Canada, UN Comtrade, CBSA, USGS, the US Census Bureau and MoSPI ASI. India and Canada record the same trade differently: financial or calendar year, CIF or FOB valuation, and country of consignment or of origin. Every bilateral chart therefore names its ledger. US duty is calculated duty ÷ imports for consumption, with the same formula for India and all rivals. See [Sources and limitations](docs/SOURCES-AND-LIMITATIONS.md#indiacanada-trade-and-the-us-import-market).
 
 </details>
 
@@ -219,7 +226,7 @@ Free-tier container filesystems may be ephemeral; configure persistent storage i
 <a id="release-notes"></a>
 ## Release notes
 
-See the [release index](docs/releases/README.md) for the full history and [release 32](docs/releases/32-9e65ede-india-in-maps-and-display-themes.md) for the maps, regrouping, fiscal and cultural atlases, themes and fixes in this release.
+See the [release index](docs/releases/README.md) for the full history and [release 44](docs/releases/44-india-canada-cepa-and-india-in-the-us-market.md) for the India–Canada Trade & CEPA and India in the US Market groups.
 
 <a id="documentation"></a>
 ## Documentation
@@ -240,7 +247,7 @@ Start with the [documentation index](docs/README.md), then open a focused guide:
 <a id="credits-and-licence"></a>
 ## Credits and licence
 
-This is an independent dashboard built from the public sources cited in the catalogue. Acknowledgements for [PolityPolicy](https://politypolicy.com/), [Polity and Policy on Substack](https://politypolicy.substack.com/) and [Indian Matrix](https://substack.com/@indianmatrix) are provided for attribution and public-data storytelling context; the project does not reproduce their interactive chart rendering. Thanks also to the public agencies and data publishers linked throughout the site.
+This is an independent dashboard built from the public sources cited in the catalogue. Acknowledgements for [PolityPolicy](https://politypolicy.com/), [Polity and Policy on Substack](https://politypolicy.substack.com/) and [Indian Matrix](https://substack.com/@indianmatrix) are provided for attribution and public-data storytelling context; the project does not reproduce their interactive chart rendering. The India–Canada Trade & CEPA and India in the US Market groups use the figures published in Tushar Gupta's PolityPolicy tools [How to Read CEPA](https://politypolicy.com/HowToReadCEPA) and [India in the US Market](https://politypolicy.com/IndiaInTheUSMarket). Each chart credits PolityPolicy alongside the official publisher and is redrawn with the dashboard's own charts. Thanks also to the public agencies and data publishers linked throughout the site.
 
 No `LICENSE` or `LICENCE` file is currently present in the repository; no project-code reuse licence is asserted here. Third-party data and assets remain subject to their own terms. See [docs/SOURCES-AND-LIMITATIONS.md](docs/SOURCES-AND-LIMITATIONS.md) for source notes and limitations.
 

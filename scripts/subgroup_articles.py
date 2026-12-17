@@ -7,6 +7,11 @@ from sources; every figure comes from data/catalog.json.
 import math
 import re
 
+try:
+    from scripts.trade_partner_explainers import SUBGROUP_SECTIONS as TRADE_PARTNER_SECTIONS
+except ImportError:
+    from trade_partner_explainers import SUBGROUP_SECTIONS as TRADE_PARTNER_SECTIONS
+
 MAX_CHARTS_PER_SECTION = 5
 MIN_SECTIONS = 3
 MAX_SECTIONS = 6
@@ -187,6 +192,21 @@ CUSTOM_SUBGROUP_CLUSTERS = {
          ["indian_metro_rail_networks_17_cities"]),
     ],
 }
+
+# Subgroups with hand-written section context: each section reads its charts' own "How to read it" lines.
+CUSTOM_SECTION_CONTEXT = {}
+for _subgroup, _sections in TRADE_PARTNER_SECTIONS.items():
+    CUSTOM_SUBGROUP_CLUSTERS[_subgroup] = [(title, keys) for title, keys, _ in _sections]
+    CUSTOM_SECTION_CONTEXT.update({(_subgroup, title): context for title, _, context in _sections})
+CUSTOM_CONTEXT_SUBGROUPS = {subgroup for subgroup, _ in CUSTOM_SECTION_CONTEXT}
+
+
+def read_line(indicator):
+    """The text after "How to read it —" in an indicator's details, or ""."""
+    for part in str(indicator.get("details") or "").split("\n\n"):
+        if part.startswith("How to read it"):
+            return clean(part.split("\u2014", 1)[-1])
+    return ""
 
 
 def clean(text):
@@ -381,13 +401,9 @@ def cluster_indicators(selected, subgroup_name=""):
                     merged = True
                     break
             if not merged:
-                last_two = sections[-2]["members"] + sections[-1]["members"]
-                sections.pop()
-                sections.pop()
-                sections.append({"title": None, "members": last_two[:MAX_CHARTS_PER_SECTION]})
-                if len(last_two) > MAX_CHARTS_PER_SECTION:
-                    sections.append({"title": None, "members": last_two[MAX_CHARTS_PER_SECTION:]})
-                break
+                # No adjacent pair fits in one section. The trailing sections hold charts the recipe does not
+                # name; they stay in the subgroup's full chart list but are left out of the article.
+                del sections[MAX_SECTIONS:]
         min_target = min(MIN_SECTIONS, len(selected))
         while len(sections) < min_target:
             split_idx = max(range(len(sections)), key=lambda i: len(sections[i]["members"]))
@@ -504,16 +520,29 @@ def build_subgroup_article(name, description, indicators, intro="", publishers=(
                 else f"The {len(members)} charts here follow {join_names(stems[:3])}" + (f" and {len(stems) - 3} related series." if len(stems) > 3 else "."))
         if index == 0 and intro:
             lead = f"{intro} {lead}"
-        parts = [lead] + [pair[0] for pair in pairs[:2]] + [READING_TIPS[kinds[0]]]
-        para_1 = clean(" ".join(parts))
-        para_2 = generate_section_context(name, stems, members, index, len(clusters))
+        custom_context = CUSTOM_SECTION_CONTEXT.get((name, title))
+        if custom_context:
+            titles = [re.sub(r"^The ", "the ", clean(item["title"])) for item in members]
+            lead = (f"This chart follows {titles[0]}." if len(members) == 1
+                    else f"The {len(members)} charts here follow {join_names(titles)}.")
+            if index == 0 and intro:
+                lead = f"{intro} {lead}"
+            para_1 = clean(" ".join([lead] + [line for line in map(read_line, members) if line]))
+            para_2 = custom_context
+        else:
+            parts = [lead] + [pair[0] for pair in pairs[:2]] + [READING_TIPS[kinds[0]]]
+            para_1 = clean(" ".join(parts))
+            para_2 = generate_section_context(name, stems, members, index, len(clusters))
         section_text = f"{para_1}\n\n{para_2}"
         sections.append({"title": title, "text": section_text, "keys": [item["key"] for item in members]})
 
     # Prioritize pull quote from the headline section indicators to ensure alignment with topic
     first_facts = [fact_for(item) for item in clusters[0]["members"]] if clusters else []
     first_facts = [p for p in first_facts if p[0]]
-    if first_facts:
+    first_read = read_line(clusters[0]["members"][0]) if clusters and name in CUSTOM_CONTEXT_SUBGROUPS else ""
+    if first_read:
+        pull = first_read
+    elif first_facts:
         pull = max(first_facts, key=lambda pair: pair[1])[0]
     elif facts:
         pull = max(facts, key=lambda pair: pair[1])[0]
