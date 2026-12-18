@@ -182,6 +182,13 @@ series.market_indices = {
 };
 
 const toNumber = value => (value === null || value === undefined || value === '' || Number.isNaN(Number(value)) ? null : Number(value));
+// Free text that reaches readers (notes, sources, details): no stray whitespace, doubled full stops or space before punctuation.
+const tidyText = value => String(value ?? '')
+  .replace(/[ \t]+$/gm, '')
+  .replace(/[ \t]{2,}/g, ' ')
+  .replace(/[ \t]+([,;:])(?=\s|$)/g, '$1')
+  .replace(/(?<!\.)\.\.(?!\.)/g, '.')
+  .trim();
 const normaliseSeries = (item, title, color) => {
   if (!item || item.error) return { labels: [], datasets: [], error: item?.error || 'No generated series is available yet' };
   const labels = (item.labels || []).map(String);
@@ -199,8 +206,8 @@ const normaliseSeries = (item, title, color) => {
     index_axis: item.indexAxis || 'x',
     scope: item.scope || '',
     scope_label: item.scopeLabel || '',
-    note: item.note || '',
-    source: item.source || '',
+    note: tidyText(item.note),
+    source: tidyText(item.source),
     unit: item.unit || '',
   };
 };
@@ -215,7 +222,7 @@ const indicators = definitions
     color: color || '#58a6ff',
     suffix: suffix || '',
     source_url: resolveSourceUrl(sourceUrl, series[key]?.source),
-    details: details || '',
+    details: tidyText(details),
     category: app.dashboardCategoryFor(key),
     subgroup: app.dashboardSubgroupFor(key),
     position: index,

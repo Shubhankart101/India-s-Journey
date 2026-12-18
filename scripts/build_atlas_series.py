@@ -36,7 +36,7 @@ def journey_series():
         series[journey["series_key"]] = {
             "labels": [journey["id"]], "values": [len(stops)], "chartType": "journey-map", "scope": "module",
             "source": stops[0]["quote"]["verified_from"],
-            "note": (f"{journey['subtitle']}. {len(stops)} stops across {len(journey['routes'])} route(s); press play or drag the slider to follow the "
+            "note": (f"{journey['subtitle'].rstrip('.')}. {len(stops)} stops across {len(journey['routes'])} route(s); press play or drag the slider to follow the "
                      f"journey, and click a stop for its description and a verse copied from a public text ({generic} stops show a general verse of the text, labelled as such)."),
             "meta": {"title": journey["title"], "subtitle": journey["subtitle"], "frequency": "Journey", "color": journey["color"],
                      "suffix": " stops", "category": GROUP, "subgroup": sub},

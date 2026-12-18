@@ -1,4 +1,5 @@
 import ScriptureVerse from './ScriptureVerse.jsx';
+import { SourceChips, SourceNotes, sourceName } from './SourceChips.jsx';
 import './SubgroupArticle.css';
 
 function isQuoteRelevant(quoteText, section) {
@@ -27,6 +28,7 @@ export default function SubgroupArticle({
   quote,
   verse,
   sources = [],
+  notes = [],
   className = '',
   sectionClassName = '',
   headingLevel = 1,
@@ -39,8 +41,6 @@ export default function SubgroupArticle({
   const blocks = emptySections ? [] : (sections.length ? sections : (lead ? [] : (dek ? [{ title: 'The subject', text: dek }] : [])));
   const Headline = headingLevel === 1 ? 'h1' : 'h2';
   const inlineQuote = quoteAfterSection >= 0 && quote;
-  const sourceName = source => (typeof source === 'string' ? source : source.name || source.label || source.url);
-  const chips = list => <ul className="explainer-sources">{list.map(name => <li key={name}>{name}</li>)}</ul>;
   return (
     <article className={`subgroup-article ${className}`.trim()} aria-label={headline}>
       <header className="subgroup-article-hero">
@@ -82,21 +82,19 @@ export default function SubgroupArticle({
       )}
       {quoteAfterSection >= 0 && verse && <ScriptureVerse verse={verse} className="subgroup-article-verse" />}
       {after}
-      {sources.length > 0 && <footer className="subgroup-article-sources">
+      {(sources.length > 0 || notes.length > 0) && <footer className="subgroup-article-sources">
         <h2>Sources &amp; notes</h2>
-        {chipSources ? <>
-          {chips(sources.slice(0, 5).map(sourceName))}
-          {sources.length > 5 && <details className="explainer-sources-more">
-            <summary>+{sources.length - 5} more publishers</summary>
-            {chips(sources.slice(5).map(sourceName))}
-          </details>}
-        </> : <ul>{sources.map((source, index) => {
+        {chipSources ? <SourceChips sources={sources} /> : sources.length > 0 && <ul>{sources.map((source, index) => {
           const name = sourceName(source);
           return <li key={`${name}-${index}`}>
             {source.url ? <a href={source.url} target="_blank" rel="noreferrer">{name} ↗</a> : name}
             {source.licence && <small>{source.licence}</small>}
           </li>;
         })}</ul>}
+        {notes.length > 0 && <>
+          <h3>Notes</h3>
+          <SourceNotes notes={notes} />
+        </>}
       </footer>}
     </article>
   );

@@ -2812,11 +2812,19 @@ async function main() {
   const explainerMarkup = (article, groupArticle, groupName, subgroupName = '') => {
     const paragraph = (article.paragraphs || []).filter(Boolean);
     const sourceList = article.sources || [];
-    const chip = name => `<li>${escapeHtml(name)}</li>`;
+    const chip = source => {
+      const name = typeof source === 'string' ? source : source.name;
+      const count = source.series > 1 ? `<small class="explainer-source-count">${Number(source.series).toLocaleString('en-IN')}</small>` : '';
+      const label = `${escapeHtml(name)}${count}`;
+      return `<li>${source.url ? `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${label}</a>` : label}</li>`;
+    };
     const sources = sourceList.length
       ? `<ul class="explainer-sources">${sourceList.slice(0, 5).map(chip).join('')}</ul>${sourceList.length > 5 ? `<details class="explainer-sources-more"><summary>+${sourceList.length - 5} more publishers</summary><ul class="explainer-sources">${sourceList.slice(5).map(chip).join('')}</ul></details>` : ''}`
       : '<span>Source links and notes are attached to the indicator charts.</span>';
-    const numberStrip = `<dl class="explainer-number-strip"><div><dt>indicator series</dt><dd>${Number(article.indicatorCount || 0).toLocaleString('en-IN')}</dd></div><div><dt>topic lenses</dt><dd>${Number(groupArticle.subgroupCount || 0).toLocaleString('en-IN')}</dd></div><div><dt>named sources</dt><dd>${Number((article.sources || []).length).toLocaleString('en-IN')}</dd></div></dl>`;
+    const notes = (article.notes || []).length
+      ? `<div class="explainer-sources-block explainer-notes-block"><strong>Notes</strong> <ul class="source-notes">${article.notes.map(note => `<li>${escapeHtml(note)}</li>`).join('')}</ul></div>`
+      : '';
+    const numberStrip = `<dl class="explainer-number-strip"><div><dt>indicator series</dt><dd>${Number(article.indicatorCount || 0).toLocaleString('en-IN')}</dd></div><div><dt>topic lenses</dt><dd>${Number(groupArticle.subgroupCount || 0).toLocaleString('en-IN')}</dd></div><div><dt>named sources</dt><dd>${Number(article.sourceCount ?? (article.sources || []).length).toLocaleString('en-IN')}</dd></div></dl>`;
     const siblings = groupArticle.subgroups || [];
     let body = '';
     switch (article.pattern) {
@@ -2855,7 +2863,7 @@ async function main() {
         ? window.IJScripture.pickSubgroupVerse(groupName, subgroupName, siblings.map(item => item.name))
         : window.IJScripture.pickVerse(groupName, groupName))
       : '';
-    return `<article class="pattern-${escapeHtml(article.pattern)}" aria-label="${escapeHtml(subgroupName || groupName)} explainer"><header class="explainer-heading"><p class="explainer-kicker">Topic introduction <span>· ${subgroupName ? 'Subgroup explainer' : 'Group explainer'}</span></p><h2>${escapeHtml(article.headline)}</h2><p class="explainer-dek">${escapeHtml(article.dek)}</p><figure class="explainer-epigraph"><blockquote lang="sa">${escapeHtml(verse.text)}</blockquote><figcaption><span>${escapeHtml(verse.transliteration)}</span><span>${escapeHtml(verse.meaning)}</span></figcaption></figure>${scripture}</header>${body}<div class="explainer-foot"><p><strong>What to watch</strong> ${escapeHtml(article.watch)}</p><div class="explainer-sources-block"><strong>Sources</strong> ${sources}</div></div></article>`;
+    return `<article class="pattern-${escapeHtml(article.pattern)}" aria-label="${escapeHtml(subgroupName || groupName)} explainer"><header class="explainer-heading"><p class="explainer-kicker">Topic introduction <span>· ${subgroupName ? 'Subgroup explainer' : 'Group explainer'}</span></p><h2>${escapeHtml(article.headline)}</h2><p class="explainer-dek">${escapeHtml(article.dek)}</p><figure class="explainer-epigraph"><blockquote lang="sa">${escapeHtml(verse.text)}</blockquote><figcaption><span>${escapeHtml(verse.transliteration)}</span><span>${escapeHtml(verse.meaning)}</span></figcaption></figure>${scripture}</header>${body}<div class="explainer-foot"><p><strong>What to watch</strong> ${escapeHtml(article.watch)}</p><div class="explainer-sources-block"><strong>Sources</strong> ${sources}</div>${notes}</div></article>`;
   };
 
   // Picking a group swaps the page heading and reveals the catalog-derived editorial explainer.

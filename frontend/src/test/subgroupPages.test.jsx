@@ -36,6 +36,33 @@ describe('SubgroupArticle extensions', () => {
     expect(screen.getByText('All charts')).toBeInTheDocument();
     expect(screen.getByText('03')).toBeInTheDocument();
   });
+  it('links publisher chips, shows how many series cite them and lists notes under Sources & notes', () => {
+    render(<MemoryRouter><SubgroupArticle
+      headline="Guide"
+      sources={[
+        { name: 'World Bank', url: 'https://data.worldbank.org/', series: 121 },
+        { name: 'Unlinked Body', url: '', series: 1 },
+        'Plain Name',
+      ]}
+      notes={['Labelled reporting periods run from 1960 to 2026 across all 3 series.', 'The latest year is provisional.']}
+      chipSources
+    /></MemoryRouter>);
+    const footer = screen.getByRole('heading', { name: 'Sources & notes' }).closest('footer');
+    expect(within(footer).getByRole('link', { name: /World Bank/ })).toHaveAttribute('href', 'https://data.worldbank.org/');
+    expect(within(footer).getByTitle('Cited by 121 series')).toBeInTheDocument();
+    expect(within(footer).getByText('Unlinked Body').closest('a')).toBeNull();
+    expect(within(footer).getByText('Plain Name')).toBeInTheDocument();
+    expect(within(footer).getByRole('heading', { name: 'Notes' })).toBeInTheDocument();
+    expect(within(footer).getByText('The latest year is provisional.')).toBeInTheDocument();
+  });
+  it('shows a notes-only footer and collapses publishers beyond the first five', async () => {
+    const many = Array.from({ length: 8 }, (_, index) => ({ name: `Publisher ${index + 1}`, url: '', series: 1 }));
+    const { rerender } = render(<MemoryRouter><SubgroupArticle headline="Guide" notes={['Only a note, no sources.']} chipSources /></MemoryRouter>);
+    expect(screen.getByText('Only a note, no sources.')).toBeInTheDocument();
+    rerender(<MemoryRouter><SubgroupArticle headline="Guide" sources={many} chipSources /></MemoryRouter>);
+    expect(screen.getByText('+3 more publishers')).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Notes' })).not.toBeInTheDocument();
+  });
   it('renders lead without empty section clutter when emptySections is true', () => {
     const { container } = render(<MemoryRouter><SubgroupArticle
       headline="Indus Civilisation"

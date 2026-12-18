@@ -233464,7 +233464,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better. Lower is better: 1 is the top-ranked team. ",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better: 1 is the top-ranked team.",
         "source": "https://bwfbadminton.com/rankings/",
         "unit": "rank"
       }
@@ -233532,7 +233532,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better; value is the top of the published band (1 = champion, 3 = semi-final 3/4, 5 = quarter-final 5/8, 9 = 9/12, 13 = 13/16). Published bands - Thomas: 2008 not listed, 2010 5/8, 2012 not listed, 2014 9/12, 2016 13/16, 2018 9/12, 2020 5/8, 2022 1, 2024 5/8, 2026 3/4; Uber: 2008 not listed, 2010 5/8, 2012 not listed, 2014 3/4, 2016 3/4, 2018 9/12, 2020 5/8, 2022 5/8, 2024 5/8, 2026 9/12. null = India not among teams listed on the page (2008 page lists only the top 4; India did not appear among the 12 finalists in 2012). India won the Thomas Cup in 2022. Lower is better. ",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better; value is the top of the published band (1 = champion, 3 = semi-final 3/4, 5 = quarter-final 5/8, 9 = 9/12, 13 = 13/16). Published bands - Thomas: 2008 not listed, 2010 5/8, 2012 not listed, 2014 9/12, 2016 13/16, 2018 9/12, 2020 5/8, 2022 1, 2024 5/8, 2026 3/4; Uber: 2008 not listed, 2010 5/8, 2012 not listed, 2014 3/4, 2016 3/4, 2018 9/12, 2020 5/8, 2022 5/8, 2024 5/8, 2026 9/12. null = India not among teams listed on the page (2008 page lists only the top 4; India did not appear among the 12 finalists in 2012). India won the Thomas Cup in 2022. Lower is better.",
         "source": "https://bwfthomasubercups.bwfbadminton.com/results/",
         "unit": "rank"
       }
@@ -233584,7 +233584,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better. Published placings: 2007 18, 2009 17, 2011 5/8, 2013 9/12, 2015 9/12, 2017 5/8, 2019 9/12, 2021 9/12, 2023 not listed, 2025 9/12. 2023 page lists only the top 8 (India not among them). 2007/2009 used tiered levels (overall position shown). Lower is better. ",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better. Published placings: 2007 18, 2009 17, 2011 5/8, 2013 9/12, 2015 9/12, 2017 5/8, 2019 9/12, 2021 9/12, 2023 not listed, 2025 9/12. 2023 page lists only the top 8 (India not among them). 2007/2009 used tiered levels (overall position shown). Lower is better.",
         "source": "https://bwfsudirmancup.bwfbadminton.com/results/",
         "unit": "rank"
       }
@@ -234241,7 +234241,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIDE (International Chess Federation) - ratings.fide.com (2026-11-01). Lower is better. Top-10 averages (open): 2015 2651, 2016 2657, 2017 2665, 2018 2661, 2019 2653, 2020 2657, 2021 2659, 2022 2661, 2023 2683, 2024 2701, 2025 2714, 2026 2705, Nov 2026 2706; (women): 2015 2389, 2016 2394, 2017 2401, 2018 2362, 2019 2386, 2020 2404, 2021 2403, 2022 2405, 2023 2404, 2024 2427, 2025 2418, 2026 2400, Nov 2026 2420. Rating periods are 1 January of each year; the last is 1 November 2026. Lower is better. ",
+        "note": "Official source: FIDE (International Chess Federation) - ratings.fide.com (2026-11-01). Lower is better. Top-10 averages (open): 2015 2651, 2016 2657, 2017 2665, 2018 2661, 2019 2653, 2020 2657, 2021 2659, 2022 2661, 2023 2683, 2024 2701, 2025 2714, 2026 2705, Nov 2026 2706; (women): 2015 2389, 2016 2394, 2017 2401, 2018 2362, 2019 2386, 2020 2404, 2021 2403, 2022 2405, 2023 2404, 2024 2427, 2025 2418, 2026 2400, Nov 2026 2420. Rating periods are 1 January of each year; the last is 1 November 2026. Lower is better.",
         "source": "https://ratings.fide.com/a_top_fed_list.php?list=open&period=2026-11-01",
         "unit": "rank"
       }
@@ -234289,7 +234289,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-08). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0. Lower is better. ",
+        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-08). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0. Lower is better.",
         "source": "https://chess-results.com/tnr967173.aspx?lan=1&art=63",
         "unit": "position"
       }
@@ -235514,7 +235514,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ICC (Men Test 2026-12-01; Men ODI 2026-12-07; Men T20I 2026-12-08; Women ODI 2026-10-28; Women T20I 2026-11-27). Data from the ICC rankings widget feed (assets-icc.sportz.io) used by icc-cricket.com. Lower is better: 1 is the top-ranked team. ",
+        "note": "Official source: ICC (Men Test 2026-12-01; Men ODI 2026-12-07; Men T20I 2026-12-08; Women ODI 2026-10-28; Women T20I 2026-11-27). Data from the ICC rankings widget feed (assets-icc.sportz.io) used by icc-cricket.com. Lower is better: 1 is the top-ranked team.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -236090,7 +236090,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (Test batting 2026-12-01; Test bowling 2026-12-01; Test all-rounder 2026-12-01; ODI batting 2026-12-01; ODI bowling 2026-12-01; ODI all-rounder 2026-12-01; T20I batting 2026-12-01; T20I bowling 2026-12-01; T20I all-rounder 2026-12-01). Only players ranked 25 or better are shown (30 of 75 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above.  Lower is better. ",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (Test batting 2026-12-01; Test bowling 2026-12-01; Test all-rounder 2026-12-01; ODI batting 2026-12-01; ODI bowling 2026-12-01; ODI all-rounder 2026-12-01; T20I batting 2026-12-01; T20I bowling 2026-12-01; T20I all-rounder 2026-12-01). Only players ranked 25 or better are shown (30 of 75 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. Lower is better.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -236158,7 +236158,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (ODI batting 2026-11-02; ODI bowling 2026-11-02; ODI all-rounder 2026-11-02; T20I batting 2026-11-30; T20I bowling 2026-11-30; T20I all-rounder 2026-11-30). Only players ranked 25 or better are shown (18 of 50 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings. Lower is better. ",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (ODI batting 2026-11-02; ODI bowling 2026-11-02; ODI all-rounder 2026-11-02; T20I batting 2026-11-30; T20I bowling 2026-11-30; T20I all-rounder 2026-11-30). Only players ranked 25 or better are shown (18 of 50 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings. Lower is better.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -236214,7 +236214,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2013; Rahul Dravid 1996-2012; SM Gavaskar 1971-1987; Virat Kohli 2011-2025; VVS Laxman 1996-2012; Virender Sehwag 2001-2013; SC Ganguly 1996-2008; Cheteshwar Pujara 2010-2023; DB Vengsarkar 1976-1992; Mohammad Azharuddin 1984-2000; GR Viswanath 1969-1983; Kapil Dev 1978-1994. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2013; Rahul Dravid 1996-2012; SM Gavaskar 1971-1987; Virat Kohli 2011-2025; VVS Laxman 1996-2012; Virender Sehwag 2001-2013; SC Ganguly 1996-2008; Cheteshwar Pujara 2010-2023; DB Vengsarkar 1976-1992; Mohammad Azharuddin 1984-2000; GR Viswanath 1969-1983; Kapil Dev 1978-1994. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -236270,7 +236270,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2013; Rahul Dravid 1996-2012; SM Gavaskar 1971-1987; Virat Kohli 2011-2025; VVS Laxman 1996-2012; Virender Sehwag 2001-2013; SC Ganguly 1996-2008; Cheteshwar Pujara 2010-2023; DB Vengsarkar 1976-1992; Mohammad Azharuddin 1984-2000; GR Viswanath 1969-1983; Kapil Dev 1978-1994. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2013; Rahul Dravid 1996-2012; SM Gavaskar 1971-1987; Virat Kohli 2011-2025; VVS Laxman 1996-2012; Virender Sehwag 2001-2013; SC Ganguly 1996-2008; Cheteshwar Pujara 2010-2023; DB Vengsarkar 1976-1992; Mohammad Azharuddin 1984-2000; GR Viswanath 1969-1983; Kapil Dev 1978-1994. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236326,7 +236326,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2008; Ravichandran Ashwin 2011-2024; Kapil Dev 1978-1994; Harbhajan Singh 1998-2015; Ravindra Jadeja 2012-2026; Zaheer Khan 2000-2014; Ishant Sharma 2007-2021; Bishan Bedi 1966-1979; BS Chandrasekhar 1964-1979; Jasprit Bumrah 2018-2026; J Srinath 1991-2002; Mohammed Shami 2013-2023. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2008; Ravichandran Ashwin 2011-2024; Kapil Dev 1978-1994; Harbhajan Singh 1998-2015; Ravindra Jadeja 2012-2026; Zaheer Khan 2000-2014; Ishant Sharma 2007-2021; Bishan Bedi 1966-1979; BS Chandrasekhar 1964-1979; Jasprit Bumrah 2018-2026; J Srinath 1991-2002; Mohammed Shami 2013-2023. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -236382,7 +236382,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2008; Ravichandran Ashwin 2011-2024; Kapil Dev 1978-1994; Harbhajan Singh 1998-2015; Ravindra Jadeja 2012-2026; Zaheer Khan 2000-2014; Ishant Sharma 2007-2021; Bishan Bedi 1966-1979; BS Chandrasekhar 1964-1979; Jasprit Bumrah 2018-2026; J Srinath 1991-2002; Mohammed Shami 2013-2023. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-01). Top 12 India men's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2008; Ravichandran Ashwin 2011-2024; Kapil Dev 1978-1994; Harbhajan Singh 1998-2015; Ravindra Jadeja 2012-2026; Zaheer Khan 2000-2014; Ishant Sharma 2007-2021; Bishan Bedi 1966-1979; BS Chandrasekhar 1964-1979; Jasprit Bumrah 2018-2026; J Srinath 1991-2002; Mohammed Shami 2013-2023. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236438,7 +236438,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2012; Virat Kohli 2008-2026; Rohit Sharma 2007-2026; Sourav Ganguly 1992-2007; Rahul Dravid 1996-2011; MS Dhoni 2004-2019; Mohammad Azharuddin 1985-2000; Yuvraj Singh 2000-2017; Virender Sehwag 1999-2013; Shikhar Dhawan 2010-2022; Suresh Raina 2005-2018; Ajay Jadeja 1992-2000. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2012; Virat Kohli 2008-2026; Rohit Sharma 2007-2026; Sourav Ganguly 1992-2007; Rahul Dravid 1996-2011; MS Dhoni 2004-2019; Mohammad Azharuddin 1985-2000; Yuvraj Singh 2000-2017; Virender Sehwag 1999-2013; Shikhar Dhawan 2010-2022; Suresh Raina 2005-2018; Ajay Jadeja 1992-2000. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -236494,7 +236494,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2012; Virat Kohli 2008-2026; Rohit Sharma 2007-2026; Sourav Ganguly 1992-2007; Rahul Dravid 1996-2011; MS Dhoni 2004-2019; Mohammad Azharuddin 1985-2000; Yuvraj Singh 2000-2017; Virender Sehwag 1999-2013; Shikhar Dhawan 2010-2022; Suresh Raina 2005-2018; Ajay Jadeja 1992-2000. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sachin Tendulkar 1989-2012; Virat Kohli 2008-2026; Rohit Sharma 2007-2026; Sourav Ganguly 1992-2007; Rahul Dravid 1996-2011; MS Dhoni 2004-2019; Mohammad Azharuddin 1985-2000; Yuvraj Singh 2000-2017; Virender Sehwag 1999-2013; Shikhar Dhawan 2010-2022; Suresh Raina 2005-2018; Ajay Jadeja 1992-2000. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236550,7 +236550,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2007; Javagal Srinath 1991-2003; Ajit Agarkar 1998-2007; Zaheer Khan 2000-2012; Harbhajan Singh 1998-2015; Kapil Dev 1978-1994; Ravindra Jadeja 2009-2026; Mohammed Shami 2013-2025; Kuldeep Yadav 2017-2026; Venkatesh Prasad 1994-2001; Irfan Pathan 2004-2012; Manoj Prabhakar 1984-1996. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2007; Javagal Srinath 1991-2003; Ajit Agarkar 1998-2007; Zaheer Khan 2000-2012; Harbhajan Singh 1998-2015; Kapil Dev 1978-1994; Ravindra Jadeja 2009-2026; Mohammed Shami 2013-2025; Kuldeep Yadav 2017-2026; Venkatesh Prasad 1994-2001; Irfan Pathan 2004-2012; Manoj Prabhakar 1984-1996. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -236606,7 +236606,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2007; Javagal Srinath 1991-2003; Ajit Agarkar 1998-2007; Zaheer Khan 2000-2012; Harbhajan Singh 1998-2015; Kapil Dev 1978-1994; Ravindra Jadeja 2009-2026; Mohammed Shami 2013-2025; Kuldeep Yadav 2017-2026; Venkatesh Prasad 1994-2001; Irfan Pathan 2004-2012; Manoj Prabhakar 1984-1996. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Anil Kumble 1990-2007; Javagal Srinath 1991-2003; Ajit Agarkar 1998-2007; Zaheer Khan 2000-2012; Harbhajan Singh 1998-2015; Kapil Dev 1978-1994; Ravindra Jadeja 2009-2026; Mohammed Shami 2013-2025; Kuldeep Yadav 2017-2026; Venkatesh Prasad 1994-2001; Irfan Pathan 2004-2012; Manoj Prabhakar 1984-1996. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236662,7 +236662,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Rohit Sharma 2007-2024; Virat Kohli 2010-2024; Suryakumar Yadav 2021-2026; Hardik Pandya 2016-2026; Abhishek Sharma 2024-2026; KL Rahul 2016-2022; Ishan Kishan 2021-2026; Tilak Varma 2023-2026; Sanju Samson 2015-2026; Shreyas Iyer 2017-2026; Shikhar Dhawan 2011-2021; MS Dhoni 2006-2019. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Rohit Sharma 2007-2024; Virat Kohli 2010-2024; Suryakumar Yadav 2021-2026; Hardik Pandya 2016-2026; Abhishek Sharma 2024-2026; KL Rahul 2016-2022; Ishan Kishan 2021-2026; Tilak Varma 2023-2026; Sanju Samson 2015-2026; Shreyas Iyer 2017-2026; Shikhar Dhawan 2011-2021; MS Dhoni 2006-2019. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -236718,7 +236718,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Rohit Sharma 2007-2024; Virat Kohli 2010-2024; Suryakumar Yadav 2021-2026; Hardik Pandya 2016-2026; Abhishek Sharma 2024-2026; KL Rahul 2016-2022; Ishan Kishan 2021-2026; Tilak Varma 2023-2026; Sanju Samson 2015-2026; Shreyas Iyer 2017-2026; Shikhar Dhawan 2011-2021; MS Dhoni 2006-2019. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Rohit Sharma 2007-2024; Virat Kohli 2010-2024; Suryakumar Yadav 2021-2026; Hardik Pandya 2016-2026; Abhishek Sharma 2024-2026; KL Rahul 2016-2022; Ishan Kishan 2021-2026; Tilak Varma 2023-2026; Sanju Samson 2015-2026; Shreyas Iyer 2017-2026; Shikhar Dhawan 2011-2021; MS Dhoni 2006-2019. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236774,7 +236774,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Arshdeep Singh 2022-2026; Jasprit Bumrah 2016-2026; Axar Patel 2015-2026; Hardik Pandya 2016-2026; Kuldeep Yadav 2017-2026; Yuzvendra Chahal 2016-2023; Bhuvneshwar Kumar 2012-2026; Varun Chakravarthy 2021-2026; Ravichandran Ashwin 2010-2022; Ravi Bishnoi 2022-2026; Washington Sundar 2017-2026; Ravindra Jadeja 2009-2024. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Arshdeep Singh 2022-2026; Jasprit Bumrah 2016-2026; Axar Patel 2015-2026; Hardik Pandya 2016-2026; Kuldeep Yadav 2017-2026; Yuzvendra Chahal 2016-2023; Bhuvneshwar Kumar 2012-2026; Varun Chakravarthy 2021-2026; Ravichandran Ashwin 2010-2022; Ravi Bishnoi 2022-2026; Washington Sundar 2017-2026; Ravindra Jadeja 2009-2024. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -236830,7 +236830,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Arshdeep Singh 2022-2026; Jasprit Bumrah 2016-2026; Axar Patel 2015-2026; Hardik Pandya 2016-2026; Kuldeep Yadav 2017-2026; Yuzvendra Chahal 2016-2023; Bhuvneshwar Kumar 2012-2026; Varun Chakravarthy 2021-2026; Ravichandran Ashwin 2010-2022; Ravi Bishnoi 2022-2026; Washington Sundar 2017-2026; Ravindra Jadeja 2009-2024. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India men's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Arshdeep Singh 2022-2026; Jasprit Bumrah 2016-2026; Axar Patel 2015-2026; Hardik Pandya 2016-2026; Kuldeep Yadav 2017-2026; Yuzvendra Chahal 2016-2023; Bhuvneshwar Kumar 2012-2026; Varun Chakravarthy 2021-2026; Ravichandran Ashwin 2010-2022; Ravi Bishnoi 2022-2026; Washington Sundar 2017-2026; Ravindra Jadeja 2009-2024. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236886,7 +236886,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sandhya Agarwal 1984-1995; Smriti Mandhana 2014-2026; Shantha Rangaswamy 1976-1991; Shubhangi Kulkarni 1976-1991; Mithali Raj 2002-2021; Shafali Verma 2021-2026; Gargi Banerjee 1984-1991; Sudha Shah 1976-1991; Anjum Chopra 1995-2006; Hemlata Kala 1999-2006; Shashi Gupta 1984-1991; Anju Jain 1995-2003. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sandhya Agarwal 1984-1995; Smriti Mandhana 2014-2026; Shantha Rangaswamy 1976-1991; Shubhangi Kulkarni 1976-1991; Mithali Raj 2002-2021; Shafali Verma 2021-2026; Gargi Banerjee 1984-1991; Sudha Shah 1976-1991; Anjum Chopra 1995-2006; Hemlata Kala 1999-2006; Shashi Gupta 1984-1991; Anju Jain 1995-2003. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -236942,7 +236942,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sandhya Agarwal 1984-1995; Smriti Mandhana 2014-2026; Shantha Rangaswamy 1976-1991; Shubhangi Kulkarni 1976-1991; Mithali Raj 2002-2021; Shafali Verma 2021-2026; Gargi Banerjee 1984-1991; Sudha Shah 1976-1991; Anjum Chopra 1995-2006; Hemlata Kala 1999-2006; Shashi Gupta 1984-1991; Anju Jain 1995-2003. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career runs in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Sandhya Agarwal 1984-1995; Smriti Mandhana 2014-2026; Shantha Rangaswamy 1976-1991; Shubhangi Kulkarni 1976-1991; Mithali Raj 2002-2021; Shafali Verma 2021-2026; Gargi Banerjee 1984-1991; Sudha Shah 1976-1991; Anjum Chopra 1995-2006; Hemlata Kala 1999-2006; Shashi Gupta 1984-1991; Anju Jain 1995-2003. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -236998,7 +236998,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Diana Edulji 1976-1991; Shubhangi Kulkarni 1976-1991; Jhulan Goswami 2002-2021; Neetu David 1995-2006; Sneh Rana 2021-2026; Shashi Gupta 1984-1991; Deepti Sharma 2021-2026; Shantha Rangaswamy 1976-1991; Sharmila Chakraborty 1976-1984; Purnima Rau 1995-1999; Pooja Vastrakar 2021-2024; Nooshin Al Khadeer 2003-2006. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Diana Edulji 1976-1991; Shubhangi Kulkarni 1976-1991; Jhulan Goswami 2002-2021; Neetu David 1995-2006; Sneh Rana 2021-2026; Shashi Gupta 1984-1991; Deepti Sharma 2021-2026; Shantha Rangaswamy 1976-1991; Sharmila Chakraborty 1976-1984; Purnima Rau 1995-1999; Pooja Vastrakar 2021-2024; Nooshin Al Khadeer 2003-2006. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -237054,7 +237054,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Diana Edulji 1976-1991; Shubhangi Kulkarni 1976-1991; Jhulan Goswami 2002-2021; Neetu David 1995-2006; Sneh Rana 2021-2026; Shashi Gupta 1984-1991; Deepti Sharma 2021-2026; Shantha Rangaswamy 1976-1991; Sharmila Chakraborty 1976-1984; Purnima Rau 1995-1999; Pooja Vastrakar 2021-2024; Nooshin Al Khadeer 2003-2006. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's Test players by career wickets in Statsguru. A player is marked current when their Test career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Diana Edulji 1976-1991; Shubhangi Kulkarni 1976-1991; Jhulan Goswami 2002-2021; Neetu David 1995-2006; Sneh Rana 2021-2026; Shashi Gupta 1984-1991; Deepti Sharma 2021-2026; Shantha Rangaswamy 1976-1991; Sharmila Chakraborty 1976-1984; Purnima Rau 1995-1999; Pooja Vastrakar 2021-2024; Nooshin Al Khadeer 2003-2006. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -237110,7 +237110,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Mithali Raj 1999-2022; Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Deepti Sharma 2014-2026; Anjum Chopra 1995-2012; Punam Raut 2009-2021; Jaya Sharma 2002-2008; Jemimah Rodrigues 2018-2026; Anju Jain 1993-2005; Pratika Rawal 2024-2026; Jhulan Goswami 2002-2022; Richa Ghosh 2021-2026. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Mithali Raj 1999-2022; Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Deepti Sharma 2014-2026; Anjum Chopra 1995-2012; Punam Raut 2009-2021; Jaya Sharma 2002-2008; Jemimah Rodrigues 2018-2026; Anju Jain 1993-2005; Pratika Rawal 2024-2026; Jhulan Goswami 2002-2022; Richa Ghosh 2021-2026. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -237166,7 +237166,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Mithali Raj 1999-2022; Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Deepti Sharma 2014-2026; Anjum Chopra 1995-2012; Punam Raut 2009-2021; Jaya Sharma 2002-2008; Jemimah Rodrigues 2018-2026; Anju Jain 1993-2005; Pratika Rawal 2024-2026; Jhulan Goswami 2002-2022; Richa Ghosh 2021-2026. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career runs in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Mithali Raj 1999-2022; Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Deepti Sharma 2014-2026; Anjum Chopra 1995-2012; Punam Raut 2009-2021; Jaya Sharma 2002-2008; Jemimah Rodrigues 2018-2026; Anju Jain 1993-2005; Pratika Rawal 2024-2026; Jhulan Goswami 2002-2022; Richa Ghosh 2021-2026. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -237222,7 +237222,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Jhulan Goswami 2002-2022; Deepti Sharma 2014-2026; Neetu David 1995-2008; Nooshin Al Khadeer 2002-2012; Rajeshwari Gayakwad 2014-2022; Ekta Bisht 2011-2022; Amita Sharma 2002-2014; Poonam Yadav 2013-2022; Shikha Pandey 2014-2021; Gouher Sultana 2008-2014; Rumeli Dhar 2003-2012; Deepa Marathe 1997-2005. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Jhulan Goswami 2002-2022; Deepti Sharma 2014-2026; Neetu David 1995-2008; Nooshin Al Khadeer 2002-2012; Rajeshwari Gayakwad 2014-2022; Ekta Bisht 2011-2022; Amita Sharma 2002-2014; Poonam Yadav 2013-2022; Shikha Pandey 2014-2021; Gouher Sultana 2008-2014; Rumeli Dhar 2003-2012; Deepa Marathe 1997-2005. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -237278,7 +237278,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Jhulan Goswami 2002-2022; Deepti Sharma 2014-2026; Neetu David 1995-2008; Nooshin Al Khadeer 2002-2012; Rajeshwari Gayakwad 2014-2022; Ekta Bisht 2011-2022; Amita Sharma 2002-2014; Poonam Yadav 2013-2022; Shikha Pandey 2014-2021; Gouher Sultana 2008-2014; Rumeli Dhar 2003-2012; Deepa Marathe 1997-2005. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's ODI players by career wickets in Statsguru. A player is marked current when their ODI career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Jhulan Goswami 2002-2022; Deepti Sharma 2014-2026; Neetu David 1995-2008; Nooshin Al Khadeer 2002-2012; Rajeshwari Gayakwad 2014-2022; Ekta Bisht 2011-2022; Amita Sharma 2002-2014; Poonam Yadav 2013-2022; Shikha Pandey 2014-2021; Gouher Sultana 2008-2014; Rumeli Dhar 2003-2012; Deepa Marathe 1997-2005. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -237334,7 +237334,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Shafali Verma 2019-2026; Jemimah Rodrigues 2018-2026; Mithali Raj 2006-2019; Richa Ghosh 2020-2026; Deepti Sharma 2016-2026; Veda Krishnamurthy 2011-2020; Punam Raut 2009-2014; Jhulan Goswami 2006-2018; Anuja Patil 2012-2019; Sulakshana Naik 2006-2012. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Shafali Verma 2019-2026; Jemimah Rodrigues 2018-2026; Mithali Raj 2006-2019; Richa Ghosh 2020-2026; Deepti Sharma 2016-2026; Veda Krishnamurthy 2011-2020; Punam Raut 2009-2014; Jhulan Goswami 2006-2018; Anuja Patil 2012-2019; Sulakshana Naik 2006-2012. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "runs"
       }
@@ -237390,7 +237390,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Shafali Verma 2019-2026; Jemimah Rodrigues 2018-2026; Mithali Raj 2006-2019; Richa Ghosh 2020-2026; Deepti Sharma 2016-2026; Veda Krishnamurthy 2011-2020; Punam Raut 2009-2014; Jhulan Goswami 2006-2018; Anuja Patil 2012-2019; Sulakshana Naik 2006-2012. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career runs in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Runs); the others are on different scales. Spans: Smriti Mandhana 2013-2026; Harmanpreet Kaur 2009-2026; Shafali Verma 2019-2026; Jemimah Rodrigues 2018-2026; Mithali Raj 2006-2019; Richa Ghosh 2020-2026; Deepti Sharma 2016-2026; Veda Krishnamurthy 2011-2020; Punam Raut 2009-2014; Jhulan Goswami 2006-2018; Anuja Patil 2012-2019; Sulakshana Naik 2006-2012. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -237446,7 +237446,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Deepti Sharma 2016-2026; Radha Yadav 2018-2026; Poonam Yadav 2013-2022; Renuka Singh 2021-2026; Shree Charani 2025-2026; Rajeshwari Gayakwad 2014-2023; Pooja Vastrakar 2018-2024; Jhulan Goswami 2006-2018; Ekta Bisht 2011-2019; Arundhati Reddy 2018-2026; Anuja Patil 2012-2019; Shikha Pandey 2014-2023. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Deepti Sharma 2016-2026; Radha Yadav 2018-2026; Poonam Yadav 2013-2022; Renuka Singh 2021-2026; Shree Charani 2025-2026; Rajeshwari Gayakwad 2014-2023; Pooja Vastrakar 2018-2024; Jhulan Goswami 2006-2018; Ekta Bisht 2011-2019; Arundhati Reddy 2018-2026; Anuja Patil 2012-2019; Shikha Pandey 2014-2023. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "wickets"
       }
@@ -237502,7 +237502,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Deepti Sharma 2016-2026; Radha Yadav 2018-2026; Poonam Yadav 2013-2022; Renuka Singh 2021-2026; Shree Charani 2025-2026; Rajeshwari Gayakwad 2014-2023; Pooja Vastrakar 2018-2024; Jhulan Goswami 2006-2018; Ekta Bisht 2011-2019; Arundhati Reddy 2018-2026; Anuja Patil 2012-2019; Shikha Pandey 2014-2023. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-11-01). Top 12 India women's T20I players by career wickets in Statsguru. A player is marked current when their T20I career span ends in 2025 or later, otherwise past (retired or not picked since). Chart the first dataset (Wickets); the others are on different scales. Spans: Deepti Sharma 2016-2026; Radha Yadav 2018-2026; Poonam Yadav 2013-2022; Renuka Singh 2021-2026; Shree Charani 2025-2026; Rajeshwari Gayakwad 2014-2023; Pooja Vastrakar 2018-2024; Jhulan Goswami 2006-2018; Ekta Bisht 2011-2019; Arundhati Reddy 2018-2026; Anuja Patil 2012-2019; Shikha Pandey 2014-2023. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://stats.espncricinfo.com/ci/engine/stats/index.html",
         "unit": "average"
       }
@@ -237554,7 +237554,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIH (International Hockey Federation) (12/8/2026 8:37:17 PM). India: rank 8, 3173.13 points (last match Nov 05, 2026). Data embedded in the official page as window.outdoorRanking.",
+        "note": "Official source: FIH (International Hockey Federation) (2026-12-08). India: rank 8, 3173.13 points (last match Nov 05, 2026). Data embedded in the official page as window.outdoorRanking.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "ranking points"
       }
@@ -237606,7 +237606,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIH (International Hockey Federation) (12/8/2026 8:37:20 PM). India: rank 4, 3127.43 points (last match Nov 28, 2026). Data embedded in the official page as window.outdoorRanking.",
+        "note": "Official source: FIH (International Hockey Federation) (2026-12-08). India: rank 4, 3127.43 points (last match Nov 28, 2026). Data embedded in the official page as window.outdoorRanking.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-women-hockey-rankings-35",
         "unit": "ranking points"
       }
@@ -237670,7 +237670,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)]. Lower is better. ",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)]. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237828,7 +237828,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Lower is better. ",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -238134,7 +238134,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Lower is better. ",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-08). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -238230,7 +238230,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2/23/2024 9:53:08 PM; 2021-22: feed updated 10/25/2023 5:12:45 PM; 2022-23: feed updated 6/10/2024 6:25:49 PM; 2023-24: feed updated 10/1/2024 4:43:43 AM; 2024-25: feed updated 2/25/2026 2:13:39 PM; 2025-26: feed updated 12/08/2026 07:21:39 PM). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better. ",
+        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-08). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -238322,7 +238322,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2/23/2024 9:53:08 PM; 2021-22: feed updated 10/25/2023 5:12:45 PM; 2022-23: feed updated 6/10/2024 6:25:49 PM; 2023-24: feed updated 10/1/2024 4:43:43 AM; 2024-25: feed updated 2/25/2026 2:13:39 PM; 2025-26: feed updated 12/08/2026 07:21:39 PM). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2020-21 8, 2021-22 16, 2022-23 16, 2023-24 16, 2024-25 16, 2025-26 16.",
+        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-08). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2020-21 8, 2021-22 16, 2022-23 16, 2023-24 16, 2024-25 16, 2025-26 16.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -238360,7 +238360,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2021-22: feed updated 10/25/2023 5:12:45 PM; 2023-24: feed updated 10/1/2024 4:43:43 AM; 2024-25: feed updated 3/1/2026 10:59:07 PM). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better. ",
+        "note": "Official source: FIH (official Pro League standings feed) (2021-22: feed updated 2023-10-25; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-03-01). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -238425,7 +238425,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2021-22: feed updated 10/25/2023 5:12:45 PM; 2023-24: feed updated 10/1/2024 4:43:43 AM; 2024-25: feed updated 3/1/2026 10:59:07 PM). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2021-22 16, 2023-24 16, 2024-25 16.",
+        "note": "Official source: FIH (official Pro League standings feed) (2021-22: feed updated 2023-10-25; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-03-01). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2021-22 16, 2023-24 16, 2024-25 16.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -238509,7 +238509,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (match history embedded in official ranking page) (12/8/2026 8:37:17 PM). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level). Matches played: Australia 23, Belgium 17, Japan 16, Argentina 15, Netherlands 15, Germany 14, Spain 14, Korea 12, Pakistan 10, England 10.",
+        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-08). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level). Matches played: Australia 23, Belgium 17, Japan 16, Argentina 15, Netherlands 15, Germany 14, Spain 14, Korea 12, Pakistan 10, England 10.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "matches"
       }
@@ -238577,7 +238577,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (match history embedded in official ranking page) (12/8/2026 8:37:17 PM). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level).",
+        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-08). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level).",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "goals"
       }
@@ -238633,7 +238633,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238689,7 +238689,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238745,7 +238745,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238801,7 +238801,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238857,7 +238857,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238913,7 +238913,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238969,7 +238969,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -239025,7 +239025,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-08). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-08); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -239283,7 +239283,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-07-20; fetched 2026-12-08). Current rank 138 with 1084.93 points (previous rank 138). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 138th; Highest Ranking 94th; Lowest Rank 173rd; Average Rank 129th Lower is better. ",
+        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-07-20; fetched 2026-12-08). Current rank 138 with 1084.93 points (previous rank 138). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 138th; Highest Ranking 94th; Lowest Rank 173rd; Average Rank 129th Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "rank"
       }
@@ -239423,7 +239423,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-12-07; fetched 2026-12-08). Current rank 69 with 1363.598 points (previous rank 69). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 69th; Highest Ranking 49th; Lowest Rank 70th; Average Rank 57th Lower is better. ",
+        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-12-07; fetched 2026-12-08). Current rank 69 with 1363.598 points (previous rank 69). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 69th; Highest Ranking 49th; Lowest Rank 70th; Average Rank 57th Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
         "unit": "rank"
       }
@@ -240183,7 +240183,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-09-18; fetched 2026-12-08). AFC members only, ordered by FIFA rank; India is 134 in the world and 24 of 46 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id id14870, listed 2025-09-18); newer updates return an empty table. Lower is better. ",
+        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-09-18; fetched 2026-12-08). AFC members only, ordered by FIFA rank; India is 134 in the world and 24 of 46 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id id14870, listed 2025-09-18); newer updates return an empty table. Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "rank"
       }
@@ -240237,7 +240237,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-08-07; fetched 2026-12-08). AFC members only, ordered by FIFA rank; India is 63 in the world and 12 of 40 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id ranking_20250807, listed 2025-08-07); newer updates return an empty table. Lower is better. ",
+        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-08-07; fetched 2026-12-08). AFC members only, ordered by FIFA rank; India is 63 in the world and 12 of 40 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id ranking_20250807, listed 2025-08-07); newer updates return an empty table. Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
         "unit": "rank"
       }
@@ -240289,7 +240289,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -240341,7 +240341,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "appearances"
       }
@@ -240393,7 +240393,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "appearances"
       }
@@ -240445,7 +240445,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note. ",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-08). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-08); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -240638,7 +240638,7 @@
       "color": "#1e88e5",
       "suffix": " stops",
       "source_url": "https://sanskritdocuments.org/doc_giitaa/bhagvadnew.html?lang=sa",
-      "details": "From Hastinapura through the house of lac, hiding at Ekachakra, Indraprastha, exile and the eighteen-day war at Kurukshetra, to the last walk toward Mount Meru.. 16 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (3 stops show a general verse of the text, labelled as such).",
+      "details": "From Hastinapura through the house of lac, hiding at Ekachakra, Indraprastha, exile and the eighteen-day war at Kurukshetra, to the last walk toward Mount Meru. 16 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (3 stops show a general verse of the text, labelled as such).",
       "category": "Epics, Faiths & Journeys",
       "subgroup": "Epics: Mahabharata & Ramayana",
       "position": 2865,
@@ -240659,7 +240659,7 @@
         "index_axis": "x",
         "scope": "module",
         "scope_label": "",
-        "note": "From Hastinapura through the house of lac, hiding at Ekachakra, Indraprastha, exile and the eighteen-day war at Kurukshetra, to the last walk toward Mount Meru.. 16 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (3 stops show a general verse of the text, labelled as such).",
+        "note": "From Hastinapura through the house of lac, hiding at Ekachakra, Indraprastha, exile and the eighteen-day war at Kurukshetra, to the last walk toward Mount Meru. 16 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (3 stops show a general verse of the text, labelled as such).",
         "source": "https://sanskritdocuments.org/doc_giitaa/bhagvadnew.html?lang=sa",
         "unit": ""
       }
@@ -240734,7 +240734,7 @@
       "color": "#ff9933",
       "suffix": " stops",
       "source_url": "https://www.valmikiramayan.net/utf8/baala/sarga5/balasans5.htm",
-      "details": "From Ayodhya across the Ganga and through the Dandaka forest to Panchavati, Kishkindha, the bridge to Lanka and the return.. 19 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (0 stops show a general verse of the text, labelled as such).",
+      "details": "From Ayodhya across the Ganga and through the Dandaka forest to Panchavati, Kishkindha, the bridge to Lanka and the return. 19 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (0 stops show a general verse of the text, labelled as such).",
       "category": "Epics, Faiths & Journeys",
       "subgroup": "Epics: Mahabharata & Ramayana",
       "position": 2867,
@@ -240755,7 +240755,7 @@
         "index_axis": "x",
         "scope": "module",
         "scope_label": "",
-        "note": "From Ayodhya across the Ganga and through the Dandaka forest to Panchavati, Kishkindha, the bridge to Lanka and the return.. 19 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (0 stops show a general verse of the text, labelled as such).",
+        "note": "From Ayodhya across the Ganga and through the Dandaka forest to Panchavati, Kishkindha, the bridge to Lanka and the return. 19 stops across 1 route(s); press play or drag the slider to follow the journey, and click a stop for its description and a verse copied from a public text (0 stops show a general verse of the text, labelled as such).",
         "source": "https://www.valmikiramayan.net/utf8/baala/sarga5/balasans5.htm",
         "unit": ""
       }

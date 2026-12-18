@@ -206,12 +206,17 @@ def numeric(values) -> list:
 
 
 def official_note(item: dict, extra: str = "") -> str:
-    parts = [f"Official source: {item['publisher']} ({item['as_of']})."]
+    as_of = re.sub(
+        r"\b(\d{1,2})/(\d{1,2})/(\d{4}) \d{1,2}:\d{2}:\d{2} [AP]M",
+        lambda m: f"{m[3]}-{int(m[1]):02d}-{int(m[2]):02d}",
+        str(item["as_of"]),
+    )
+    parts = [f"Official source: {item['publisher']} ({as_of})."]
     if item.get("notes"):
         parts.append(item["notes"])
     if extra:
         parts.append(extra)
-    return " ".join(parts)
+    return re.sub(r"\b(Lower is better)\. (?=Lower is better\b)", "", " ".join(parts)).strip()
 
 
 def pick(item: dict, wanted) -> list:

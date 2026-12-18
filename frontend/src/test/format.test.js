@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { changeSeries, chartModes, formatAxis, formatDate, formatMagnitude, isUsd, linearTrend, parseExplainer, seriesStats } from '../format.js';
+import { changeSeries, chartModes, formatAxis, formatDate, formatMagnitude, isUsd, linearTrend, parseExplainer, readableNote, readableSource, seriesStats } from '../format.js';
 
 describe('analysis helpers', () => {
   it('computes relative change or percentage-point change', () => {
@@ -19,6 +19,18 @@ describe('analysis helpers', () => {
   it('splits explainer paragraphs from other notes', () => {
     expect(parseExplainer('What it shows — A.\n\nWhy it matters — B.\n\nNote.')).toEqual({ explain: { what: 'A.', why: 'B.' }, paragraphs: ['Note.'] });
     expect(parseExplainer('Plain.')).toEqual({ explain: null, paragraphs: ['Plain.'] });
+  });
+
+  it('turns raw citations into readable sources and drops the repeated source-code sentence', () => {
+    expect(readableSource('Federal Election Commission candidate summary bulk files (data/us-campaign-finance.json)'))
+      .toBe('Federal Election Commission candidate summary bulk files');
+    expect(readableSource('https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf')).toBe('indiabudget.gov.in');
+    expect(readableSource('https://github.com/thecont1/india-votes-data/tree/db18da')).toBe('github.com/thecont1/india-votes-data');
+    expect(readableSource('National Judicial Data Grid (NJDG), https://njdg.ecourts.gov.in/hcnjdg_v2/ (home)'))
+      .toBe('National Judicial Data Grid (NJDG), njdg.ecourts.gov.in (home)');
+    expect(readableNote('Annual series; years without a value are omitted. Source indicator(s): IP.PAT.RESD, IP.PAT.NRES.'))
+      .toBe('Annual series; years without a value are omitted.');
+    expect(readableNote('Keep this. Source indicator(s): X.1 is quoted mid-note. More.')).toBe('Keep this. Source indicator(s): X.1 is quoted mid-note. More.');
   });
 });
 

@@ -2,6 +2,7 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import urlparse
 
 try:
     from scripts.subgroup_articles import build_subgroup_article
@@ -156,12 +157,12 @@ PUBLISHER_HOSTS = {
     "pewresearch.org": "Pew Research Center",
     "satp.org": "South Asia Terrorism Portal",
     "olympics.com": "International Olympic Committee",
+    "paralympic.org": "International Paralympic Committee",
     "thecgf.com": "Commonwealth Games Federation",
     "ocasia.org": "Olympic Council of Asia",
     "fih.hockey": "FIH (International Hockey Federation)",
     "fifa.com": "FIFA",
     "espncricinfo.com": "ESPNcricinfo",
-    "github.com": "Open data on GitHub",
     "ourworldindata.org": "Our World in Data",
     "eci.gov.in": "Election Commission of India",
     "whc.unesco.org": "UNESCO World Heritage Centre",
@@ -172,13 +173,72 @@ PUBLISHER_HOSTS = {
     "sansad.in": "Parliament of India (Sansad)",
     "civilaviation.gov.in": "Ministry of Civil Aviation",
     "archives.gov": "U.S. National Archives",
-    "siam.in": "SIAM",
+    "siam.in": "SIAM (Society of Indian Automobile Manufacturers)",
     "icc-cricket.com": "ICC",
     "fide.com": "FIDE",
     "dpiit.gov.in": "DPIIT",
     "bwfbadminton.com": "BWF",
     "wikipedia.org": "Wikipedia",
+    "indiabudget.gov.in": "Union Budget of India (Ministry of Finance)",
+    "ncrb.gov.in": "National Crime Records Bureau (NCRB)",
+    "sa.wikisource.org": "Wikisource (Sanskrit)",
+    "suttacentral.net": "SuttaCentral",
+    "sikhitothemax.org": "SikhiToTheMax",
+    "sanskritdocuments.org": "Sanskrit Documents",
+    "valmikiramayan.net": "Valmiki Ramayana (valmikiramayan.net)",
+    "chess-results.com": "Chess-Results",
+    "issf-sports.org": "ISSF (International Shooting Sport Federation)",
+    "worldathletics.org": "World Athletics",
+    "worldarchery.sport": "World Archery",
+    "billiejeankingcup.com": "Billie Jean King Cup",
+    "daviscup.com": "Davis Cup",
+    "prokabaddi.com": "Pro Kabaddi League",
+    "uww.org": "United World Wrestling",
+    "iba.sport": "International Boxing Association",
+    "iwf.sport": "International Weightlifting Federation",
 }
+
+# One display name for a publisher that series.source spells many ways; the first match wins.
+# The optional URL is the publisher's own home page, used when no indicator source page can be trusted as one.
+PUBLISHER_ALIASES = [(re.compile(pattern, re.I), name, home) for pattern, name, home in (
+    (r"^(derived from )?world bank", "World Bank", None),
+    (r"^(u\.s\. )?federal election commission", "U.S. Federal Election Commission", "https://www.fec.gov/data/browse-data/?tab=bulk-data"),
+    (r"^(calculated from )?election commission of india", "Election Commission of India", "https://www.eci.gov.in/statistical-reports"),
+    (r"^(reserve bank of india|rbi)\b", "Reserve Bank of India", "https://www.rbi.org.in/"),
+    (r"^mospi\b", "MoSPI", "https://www.mospi.gov.in/"),
+    (r"^pew research", "Pew Research Center", "https://www.pewresearch.org/global/topic/india/"),
+    (r"^derived from our world in data|^our world in data", "Our World in Data", "https://ourworldindata.org/"),
+    (r"^global terrorism database", "Global Terrorism Database (via Our World in Data)", "https://ourworldindata.org/terrorism"),
+    (r"^(union budget|ministry of finance budget|indiabudget\.gov\.in)", "Union Budget of India (Ministry of Finance)", "https://www.indiabudget.gov.in/"),
+    (r"^economic survey", "Economic Survey of India (Ministry of Finance)", "https://www.indiabudget.gov.in/economicsurvey/"),
+    (r"^ncrb", "National Crime Records Bureau (NCRB)", "https://ncrb.gov.in/"),
+    (r"^(asi\b|archaeological survey|archeological survey)", "Archaeological Survey of India", "https://asi.nic.in/"),
+    (r"^(indian bureau of mines|ibm\b)", "Indian Bureau of Mines (IBM)", "https://ibm.gov.in/"),
+    (r"^(ministry of home affairs|mha\b)", "Ministry of Home Affairs", "https://www.mha.gov.in/"),
+    (r"^(ministry of defence|india defence exports|total defence production|value of indigenous defence)",
+     "Ministry of Defence (Department of Defence Production)", "https://www.ddpmod.gov.in/"),
+    (r"^(siam\b|society of indian automobile)", "SIAM (Society of Indian Automobile Manufacturers)", "https://www.siam.in/"),
+    (r"^dpiit", "DPIIT", "https://www.dpiit.gov.in/"),
+    (r"^niti aayog", "NITI Aayog", "https://www.niti.gov.in/"),
+    (r"^(bse and nse|nse india|bse india)", "BSE India & NSE India", None),
+    (r"^indian matrix", "Indian Matrix", "https://substack.com/@indianmatrix"),
+    (r"^(sipri|stockholm international peace)", "SIPRI (Stockholm International Peace Research Institute)", "https://www.sipri.org/"),
+    (r"^tushar gupta", "PolityPolicy.com (Tushar Gupta)", "https://politypolicy.com/"),
+    (r"^cea\b", "Central Electricity Authority (CEA)", "https://cea.nic.in/"),
+    (r"^statistics canada", "Statistics Canada (via UN Comtrade)", "https://www.statcan.gc.ca/"),
+    (r"^un comtrade", "UN Comtrade", "https://comtrade.un.org/"),
+    (r"^us census bureau", "U.S. Census Bureau (International Trade API)", "https://www.census.gov/foreign-trade/index.html"),
+    (r"^dgci", "DGCI&S TRADESTAT", "https://tradestat.commerce.gov.in/"),
+    (r"^imf\b", "IMF World Economic Outlook", "https://www.imf.org/en/Publications/WEO"),
+    (r"^world nuclear association", "World Nuclear Association", "https://world-nuclear.org/"),
+    (r"^usgs", "USGS Mineral Commodity Summaries", "https://www.usgs.gov/"),
+    (r"^cbsa", "CBSA Customs Tariff", "https://www.cbsa-asfc.gc.ca/"),
+    (r"^government of canada", "Government of Canada Critical Minerals List", "https://www.canada.ca/"),
+    (r"^cameco", "Cameco", "https://www.cameco.com/"),
+    (r"^prime minister of canada", "Prime Minister of Canada", "https://www.pm.gc.ca/"),
+)]
+REGISTRY = json.loads((ROOT / "data" / "source_publishers.json").read_text(encoding="utf-8"))["publishers"]
+NON_NAME_LABELS = {"www", "com", "org", "in", "gov", "nic", "co", "net", "uk", "edu", "aero", "sport", "int", "gc", "ca"}
 
 
 def _split_top_level(raw):
@@ -206,26 +266,158 @@ def _publisher(part):
             part = before
         else:
             host = url.group(1).lower().removeprefix("www.")
+            repo = re.search(r"github\.com/([^/\s]+)/([^/\s#?]+)", part) if host == "github.com" else None
+            if repo:
+                return f"{repo[2].replace('-', ' ').title()} ({repo[1]} on GitHub)"
             return next((label for key, label in PUBLISHER_HOSTS.items() if host == key or host.endswith("." + key)), host)
-    if part.lower().startswith(("world bank", "derived from world bank")):
-        return "World Bank (World Development Indicators)"
     part = re.split(r",\s*Table\b|\s[-–]\s*Table\b", part, maxsplit=1)[0]
     part = re.sub(r"\s*\([^()]*\)\s*$", "", part).strip(" .,(")
     return part if len(part) > 3 and re.search(r"[A-Za-z]{3}", part) and "=" not in part else ""
 
 
-def publication_names(indicators):
-    """Reduce raw per-table source strings to publisher names, most-cited first."""
-    counts, labels = Counter(), {}
+def _canonical(name):
+    """The display name and optional home page for a publisher, merging the ways series.source spells it."""
+    return next(((label, home) for pattern, label, home in PUBLISHER_ALIASES if pattern.search(name)), (name, None))
+
+
+def _host_of(url):
+    return (urlparse(url).hostname or "").lower().removeprefix("www.")
+
+
+def _host_belongs(host, name):
+    """True when a source page on this host can fairly stand for the publisher: a known host, a registered one, or one named in it."""
+    if any((host == key or host.endswith("." + key)) and label == name for key, label in PUBLISHER_HOSTS.items()):
+        return True
+    if any(re.search(entry["pattern"], name, re.I) and any(host == h or host.endswith("." + h) for h in entry["hosts"]) for entry in REGISTRY):
+        return True
+    words = re.findall(r"[a-z0-9]+", name.lower())
+    initials = "".join(word[0] for word in words if word not in {"of", "and", "the", "for"})
+    labels = [label.replace("-", "") for label in host.split(".") if label not in NON_NAME_LABELS and len(label) > 2]
+    squashed = "".join(words)
+    return any(label in words or label == initials or (len(label) > 4 and label in squashed) for label in labels)
+
+
+def _publisher_link(name, home, urls):
+    """A link for the publisher: its registered home page, else the root of its most-cited source host."""
+    if home:
+        return home
+    for url, _ in urls.most_common():
+        host = _host_of(url)
+        if host and _host_belongs(host, name):
+            parsed = urlparse(url)
+            if host == "github.com":
+                return "https://github.com/" + "/".join(parsed.path.strip("/").split("/")[:2])
+            return f"{parsed.scheme}://{parsed.netloc}/"
+    return ""
+
+
+def _scan_publishers(indicators):
+    """Per publisher, the series citing it, its display name, home page and the source pages those series link to."""
+    counts, labels, homes, urls = Counter(), {}, {}, defaultdict(Counter)
     for indicator in indicators:
         raw = indicator.get("series", {}).get("source", "") or ""
+        seen = set()
         for part in _split_top_level(raw):
             name = _publisher(part.strip())
-            if name:
-                key = name.lower()
-                labels.setdefault(key, name)
-                counts[key] += 1
-    return [labels[key] for key, _ in sorted(counts.items(), key=lambda item: (-item[1], item[0]))][:30]
+            if not name:
+                continue
+            name, home = _canonical(name)
+            key = name.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            labels.setdefault(key, name)
+            homes.setdefault(key, home)
+            counts[key] += 1
+            urls[key][indicator.get("source_url", "")] += 1
+    return counts, labels, homes, urls
+
+
+def publisher_links(indicators):
+    """One link per publisher, decided across the whole catalogue so every page links a publisher to the same place."""
+    counts, labels, homes, urls = _scan_publishers(indicators)
+    return {key: _publisher_link(labels[key], homes[key], urls[key]) for key in counts}
+
+
+def publication_sources(indicators, links, limit=30):
+    """Publishers cited by a set of indicators, most-cited first: ([{name, url, series}], distinct publisher count)."""
+    counts, labels, _, _ = _scan_publishers(indicators)
+    ranked = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    return [{"name": labels[key], "url": links.get(key, ""), "series": count} for key, count in ranked][:limit], len(ranked)
+
+
+YEAR_LABEL = re.compile(r"^(?:FY\s?|Q[1-4]\s?|H[12]\s?|[A-Za-z]{3,9}\.?\s)?((?:18|19|20)\d{2})(?:[-/–]\d{2,4})?(?:[-/ ].{0,6})?$")
+CAVEAT = re.compile(
+    r"\b(provisional|revised|revision|reconstruct\w*|projected|projection|forecast\w*|approximate\w*|not comparable|not an all-time|"
+    r"omitted|not published|not reported|missing|residual|rebased|schematic|may differ|modelled|under-?count\w*|excluded)\b", re.I)
+SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[\"'‘“A-Z0-9])")
+DATA_CODE = re.compile(r"\b[A-Z]{2,}\.[A-Z0-9]{2,}\.")
+
+
+def _count(number):
+    return f"{number:,}"
+
+
+def _cadence_bucket(frequency):
+    text = (frequency or "").lower()
+    if text.startswith("annual"):
+        return "annual"
+    if text.startswith(("monthly", "daily", "weekly", "quarterly")):
+        return "monthly or more frequent"
+    return "snapshot or event-based"
+
+
+def _caveat_sentences(note):
+    for sentence in SENTENCE_SPLIT.split((note or "").strip()):
+        sentence = re.sub(r"^(\d+ of \d+ [^;.]*|India's annual series from \d{4} to \d{4}); ", "", sentence.strip())
+        sentence = sentence[:1].upper() + sentence[1:]
+        if (
+            24 <= len(sentence) <= 240
+            and CAVEAT.search(sentence)
+            and "http" not in sentence
+            and not DATA_CODE.search(sentence)
+            and not re.match(r"(Official )?source|not published for", sentence, re.I)
+        ):
+            yield sentence.rstrip(".") + "."
+
+
+def build_notes(indicators):
+    """Reader-facing notes derived only from the series themselves: coverage, update cadence and caveats their own notes state."""
+    if not indicators:
+        return []
+    notes, years, dated = [], [], 0
+    for indicator in indicators:
+        found = [int(match[1]) for label in indicator.get("series", {}).get("labels", []) if (match := YEAR_LABEL.match(str(label).strip()))]
+        if found:
+            dated += 1
+            years += found
+    if years:
+        rest = len(indicators) - dated
+        notes.append(
+            f"Labelled reporting periods run from {min(years)} to {max(years)} across "
+            + (f"all {_count(dated)} series." if not rest else f"{_count(dated)} of {_count(len(indicators))} series; the other {_count(rest)} compare categories, places or one-off snapshots.")
+        )
+    else:
+        total = len(indicators)
+        notes.append(
+            "No labelled reporting periods: " + (f"these {_count(total)} series compare" if total > 1 else "this series compares")
+            + " categories, places or one-off snapshots, so check each chart title for the period covered."
+        )
+    cadence = Counter(_cadence_bucket(indicator.get("frequency")) for indicator in indicators)
+    parts = [f"{_count(count)} {label}" for label, count in cadence.most_common()]
+    if len(parts) > 1:
+        notes.append("Update cadence: " + ", ".join(parts[:-1]) + " and " + parts[-1] + " series.")
+    elif "snapshot or event-based" not in cadence:
+        total = len(indicators)
+        notes.append(f"All {_count(total)} series are {next(iter(cadence))}." if total > 1 else f"This series is {next(iter(cadence))}.")
+    caveats = Counter()
+    for indicator in indicators:
+        caveats.update(set(_caveat_sentences(indicator.get("series", {}).get("note"))))
+    floor = 1 if len(indicators) <= 40 else 2
+    for sentence, count in sorted(caveats.items(), key=lambda item: (-item[1], len(item[0]), item[0]))[:3]:
+        if count >= floor:
+            notes.append(sentence if count == 1 else f"{sentence} (noted on {_count(count)} series)")
+    return notes
 
 
 def build_articles(catalog):
@@ -234,6 +426,7 @@ def build_articles(catalog):
     for indicator in catalog.get("indicators", []):
         indicators_by_group[indicator.get("category", "")].append(indicator)
         indicators_by_subgroup[(indicator.get("category", ""), indicator.get("subgroup", ""))].append(indicator)
+    links = publisher_links(catalog.get("indicators", []))
 
     groups = []
     for group_index, category in enumerate(sorted(catalog.get("categories", []), key=lambda item: item.get("order", 0))):
@@ -241,7 +434,7 @@ def build_articles(catalog):
         group_indicators = indicators_by_group[category["name"]]
         verse = next((v for v in VERSES if v[1] == GROUP_VERSE.get(category["name"])), VERSES[group_index % len(VERSES)])
         names = [subgroup["name"] for subgroup in subgroups]
-        sources = publication_names(group_indicators)
+        sources, source_count = publication_sources(group_indicators, links)
         group_article = {
             "pattern": PATTERNS[group_index % len(PATTERNS)],
             "headline": category.get("title") or category["name"],
@@ -252,6 +445,8 @@ def build_articles(catalog):
             ],
             "watch": "Check the period and unit on each chart, then compare related lenses without assuming their definitions or coverage are identical.",
             "sources": sources,
+            "sourceCount": source_count,
+            "notes": build_notes(group_indicators),
             "indicatorCount": len(group_indicators),
             "subgroupCount": len(subgroups),
             "verse": {"text": verse[0], "transliteration": verse[1], "meaning": verse[2]},
@@ -261,7 +456,7 @@ def build_articles(catalog):
             subgroup_indicators = indicators_by_subgroup[(category["name"], subgroup["name"])]
             if not subgroup_indicators and "metro" in subgroup["name"].lower():
                 subgroup_indicators = [item for item in catalog.get("indicators", []) if "metro" in item.get("key", "").lower()]
-            subgroup_sources = publication_names(subgroup_indicators)
+            subgroup_sources, subgroup_source_count = publication_sources(subgroup_indicators, links)
             group_article["subgroups"].append({
                 "name": subgroup["name"],
                 "headline": subgroup.get("title") or subgroup["name"],
@@ -271,6 +466,8 @@ def build_articles(catalog):
                 ),
                 "watch": "Follow each series across its reported periods and check its source note before comparing values.",
                 "sources": subgroup_sources,
+                "sourceCount": subgroup_source_count,
+                "notes": build_notes(subgroup_indicators),
                 "indicatorCount": len(subgroup_indicators),
                 "pattern": PATTERNS[(group_index + (subgroup_index % (len(PATTERNS) - 1)) + 1) % len(PATTERNS)],
                 **build_subgroup_article(
@@ -279,7 +476,7 @@ def build_articles(catalog):
                 ),
                 "keyNumbers": [
                     {"label": "Indicator series", "value": len(subgroup_indicators)},
-                    {"label": "Named publishers", "value": len(subgroup_sources)},
+                    {"label": "Named publishers", "value": subgroup_source_count},
                 ],
                 "verse": group_article["verse"],
             })

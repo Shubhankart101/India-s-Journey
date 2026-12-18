@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { api } from '../api.js';
 import { useCompare } from '../compare.jsx';
-import { changeSeries, chartModes, formatMagnitude, isRadial, linearTrend, parseExplainer, seriesStats } from '../format.js';
+import { changeSeries, chartModes, formatMagnitude, isRadial, linearTrend, parseExplainer, readableNote, readableSource, seriesStats } from '../format.js';
 import { useAsync, useDocumentTitle } from '../hooks.js';
 import IndicatorCard from '../components/IndicatorCard.jsx';
 import { ErrorState, Loading } from '../components/States.jsx';
@@ -185,11 +185,11 @@ function IndicatorView({ indicator }) {
             </div>
           )}
           {paragraphs.length ? paragraphs.map(text => <p key={text.slice(0, 40)}>{text}</p>) : !explain && <p className="muted">No additional notes.</p>}
-          {indicator.note && <p className="muted">{indicator.note}</p>}
+          {readableNote(indicator.note) && <p className="muted">{readableNote(indicator.note)}</p>}
         </div>
         <aside className="card source-card">
           <h3>Source</h3>
-          {indicator.source && <p>{indicator.source}</p>}
+          {indicator.source && <p>{readableSource(indicator.source)}</p>}
           {indicator.source_url && <a href={indicator.source_url} target="_blank" rel="noopener noreferrer">Open official source ↗</a>}
           <p className="muted small">Group: {indicator.category} · {indicator.subgroup}</p>
         </aside>

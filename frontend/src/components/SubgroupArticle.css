@@ -21,6 +21,12 @@
 .subgroup-article-sources li { min-width: 0; overflow-wrap: anywhere; color: var(--muted); }
 .subgroup-article-sources a { color: var(--link, var(--accent, var(--saffron))); }
 .subgroup-article-sources small { display: block; margin-top: 3px; color: var(--muted); line-height: 1.45; }
+.subgroup-article-sources .explainer-sources { display: flex; flex-wrap: wrap; gap: 6px; padding-left: 0; }
+.subgroup-article-sources .explainer-sources li { color: var(--ink); }
+.subgroup-article-sources .explainer-sources .explainer-source-count { display: inline; margin: 0 0 0 6px; }
+.subgroup-article-sources h3 { margin: 18px 0 0; font-size: .95rem; letter-spacing: -.01em; }
+.subgroup-article-sources .source-notes { display: block; margin: 8px 0 0; padding-left: 18px; }
+.subgroup-article-sources .source-notes li { margin: 3px 0; max-width: 84ch; }
 .subgroup-article-verse { margin: 0; }
 @media (max-width: 480px) { .subgroup-article-section { grid-template-columns: 1.75rem minmax(0, 1fr); gap: 8px; } }
 

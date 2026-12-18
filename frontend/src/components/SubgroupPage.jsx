@@ -251,6 +251,7 @@ export function SubgroupArticleView({
         lead={<>{callout}{lead}</>}
         after={(isIvc || isEmpires) ? chartsShowcase : ((sectionsFilter || isMetro) ? null : <AllCharts indicators={indicators} />)}
         sources={article?.sources || []}
+        notes={article?.notes || []}
         chipSources
         className="generated-subgroup-article"
       />
@@ -384,6 +385,7 @@ function RegionPage({ category, subgroup, indicators, geometry, slug }) {
       ]}
       verse={pickVerse(`region:${category.name}/${subgroup.name}/${name}`, category.name, pickSubgroupVerse(category.name, subgroup.name, names2).id)}
       sources={article?.sources || []}
+      notes={article?.notes || []}
       chipSources
       className="generated-subgroup-article region-article"
     />

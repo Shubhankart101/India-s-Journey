@@ -80,6 +80,21 @@ export function chartModes({ chart_type: chartType = 'line', labels = [], datase
   return { modes: [radialType, barType], initial: preferPie ? radialType : barType };
 }
 
+// A citation fit to show readers: repo paths are dropped and bare URLs become their host (GitHub keeps owner/repo).
+export function readableSource(raw) {
+  return String(raw || '')
+    .replace(/\s*\(data\/[^)]*\)/g, '')
+    .replace(/https?:\/\/(?:www\.)?([^\s,;)]+)/g, (_, rest) => {
+      const [host, ...path] = rest.split('/');
+      return host === 'github.com' && path.length > 1 ? `${host}/${path[0]}/${path[1]}` : host;
+    })
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Drops the trailing "Source indicator(s): CODE." sentence; the Source card already names the same code.
+export const readableNote = note => String(note || '').replace(/\s*Source indicator\(s\): [\w.]+(?:,\s*[\w.]+)*\s*$/, '').trim();
+
 const EXPLAINER_HEADINGS = { 'What it shows': 'what', 'How to read it': 'read', 'Why it matters': 'why' };
 
 // Splits catalog details into "What it shows / How to read it / Why it matters" parts and any remaining notes.

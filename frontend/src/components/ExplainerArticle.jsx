@@ -4,26 +4,16 @@ import ScriptureVerse from './ScriptureVerse.jsx';
 import ChartView from './ChartView.jsx';
 import { chartModes } from '../format.js';
 import SubgroupArticle from './SubgroupArticle.jsx';
+import { SourceChips, SourceNotes } from './SourceChips.jsx';
 
 function SourceList({ sources }) {
   if (!sources.length) return <span>Source links and notes are attached to the indicator charts.</span>;
-  const chips = list => <ul className="explainer-sources">{list.map(name => <li key={name}>{name}</li>)}</ul>;
-  return (
-    <>
-      {chips(sources.slice(0, 5))}
-      {sources.length > 5 && (
-        <details className="explainer-sources-more">
-          <summary>+{sources.length - 5} more publishers</summary>
-          {chips(sources.slice(5))}
-        </details>
-      )}
-    </>
-  );
+  return <SourceChips sources={sources} />;
 }
 const stats = article => [
   { value: article.indicatorCount, label: 'indicator series' },
   { value: article.subgroupCount ?? article.groupSubgroupCount, label: 'topic lenses' },
-  { value: article.sources.length, label: 'named sources' },
+  { value: article.sourceCount ?? article.sources.length, label: 'named sources' },
 ];
 
 function NumberStrip({ article }) {
@@ -101,6 +91,7 @@ export default function ExplainerArticle({ category, subgroup, indicators = [] }
       keyNumbers={subgroupArticle.keyNumbers || []}
       verse={verse}
       sources={subgroupArticle.sources}
+      notes={subgroupArticle.notes}
       kicker={`${category.name} · Data guide`}
       className="generated-subgroup-article"
       headingLevel={2}
@@ -116,7 +107,11 @@ export default function ExplainerArticle({ category, subgroup, indicators = [] }
         <ScriptureVerse verse={verse} />
       </header>
       <PatternBody article={article} groupArticle={groupArticle} group={category.name} />
-      <footer className="explainer-foot"><p><strong>What to watch</strong> {article.watch}</p><div className="explainer-sources-block"><strong>Sources</strong> <SourceList sources={article.sources} /></div></footer>
+      <footer className="explainer-foot">
+        <p><strong>What to watch</strong> {article.watch}</p>
+        <div className="explainer-sources-block"><strong>Sources</strong> <SourceList sources={article.sources} /></div>
+        {article.notes?.length > 0 && <div className="explainer-sources-block explainer-notes-block"><strong>Notes</strong> <SourceNotes notes={article.notes} /></div>}
+      </footer>
     </article>
   );
 }
