@@ -1,4 +1,4 @@
-import{r as e,t}from"./vendor-WanRA0GQ.js";import{B as n,Q as r,Y as i,ct as a,it as o,rt as s}from"./index-CZyJ447v.js";import{g as c}from"./charts-B6pdgxOd.js";var l=`<div align="center">
+import{r as e,t}from"./vendor-WanRA0GQ.js";import{B as n,Q as r,Y as i,ct as a,it as o,rt as s}from"./index-BRyfZDtQ.js";import{g as c}from"./charts-B6pdgxOd.js";var l=`<div align="center">
 
 # India's Journey
 

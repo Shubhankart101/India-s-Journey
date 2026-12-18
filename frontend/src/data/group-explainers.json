@@ -130,7 +130,7 @@
             "sections": [
               {
                 "title": "Real GDP growth and Related Measures",
-                "text": "The 5 charts here follow Real GDP growth, CPI inflation and Per capita Net National Income and 2 related series. Real GDP growth rose from 3.72% in 1961 to 7.57% in 2025, a shift of 3.84 percentage points. Its high point was 9.69% in 2021. CPI inflation rose from 1.78% in 1960 to 2.4% in 2025, a shift of 0.62 percentage points. Its high point was 28.6% in 1974. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Real GDP growth provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from World Bank API NY.GDP.MKTP.KD.ZG and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow Real GDP growth, CPI inflation and Per capita Net National Income and 2 related series. Real GDP growth rose from 3.72% in 1961 to 7.82% in 2025, a shift of 4.1 percentage points. Its high point was 9.69% in 2021. CPI inflation rose from 1.78% in 1960 to 2.4% in 2025, a shift of 0.62 percentage points. Its high point was 28.6% in 1974. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Real GDP growth provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from World Bank API NY.GDP.MKTP.KD.ZG and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "gdp_growth",
                   "cpi",
@@ -141,7 +141,7 @@
               },
               {
                 "title": "Fiscal deficit and Related Measures",
-                "text": "The 5 charts here follow Fiscal deficit, Bank credit and GDP per capita and 2 related series. Fiscal deficit rose from 4.48% GDP in 2013-14 to 4.77% GDP in 2024-25 (PA), a shift of 0.29 percentage points. Its high point was 9.16% GDP in 2020-21. Bank credit rose from 7.84% in 1960 to 44.03% in 2025, a shift of 36.19 percentage points. Its high point was 52.39% in 2013. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow Fiscal deficit, Bank credit and GDP per capita and 2 related series. Fiscal deficit rose from 4.48% GDP in 2013-14 to 4.77% GDP in 2024-25 (PA), a shift of 0.29 percentage points. Its high point was 9.16% GDP in 2020-21. Bank credit rose from 7.84% in 1960 to 44.04% in 2025, a shift of 36.2 percentage points. Its high point was 52.39% in 2013. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "fiscal_deficit",
                   "bank_credit",
@@ -152,7 +152,7 @@
               },
               {
                 "title": "Tax revenue and Related Measures",
-                "text": "The 5 charts here follow Tax revenue, Government consumption and Foreign direct investment and 2 related series. Tax revenue fell from 8.18% in 1974 to 6.93% in 2022, a shift of 1.25 percentage points. Its high point was 12.11% in 2007. Government consumption rose from 6.57% GDP in 1960 to 10.77% GDP in 2025, a shift of 4.2 percentage points. Its high point was 12.18% GDP in 1999. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Tax revenue. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Tax revenue, Government consumption and Foreign direct investment and 2 related series. Tax revenue fell from 8.18% in 1974 to 6.92% in 2022, a shift of 1.26 percentage points. Its high point was 12.11% in 2007. Government consumption rose from 6.57% GDP in 1960 to 10.77% GDP in 2025, a shift of 4.2 percentage points. Its high point was 12.18% GDP in 1999. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Tax revenue. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "tax_revenue",
                   "government_consumption",
@@ -287,7 +287,7 @@
             "sections": [
               {
                 "title": "Rupee exchange rate and Related Measures",
-                "text": "The 5 charts here follow Rupee exchange rate, Trade share of GDP and Merchandise exports and 2 related series. Rupee exchange rate rose from 75.7 INR in 2020-05 to 90.1 INR in 2025-12, a change of 19%. Trade share of GDP rose from 11.3% in 1960 to 46.27% in 2025, a shift of 34.97 percentage points. Its high point was 55.79% in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Rupee exchange rate provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow Rupee exchange rate, Trade share of GDP and Merchandise exports and 2 related series. Rupee exchange rate rose from 75.7 INR in 2020-05 to 90.1 INR in 2025-12, a change of 19%. Trade share of GDP rose from 11.3% in 1960 to 46.67% in 2025, a shift of 35.37 percentage points. Its high point was 55.79% in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Rupee exchange rate provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Economic Survey Statistical Appendix tables 9.1-9.4 across 2022-23 to latest edition and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "rupee",
                   "trade",
@@ -298,7 +298,7 @@
               },
               {
                 "title": "Exports of Goods and Services and Related Measures",
-                "text": "The 5 charts here follow Exports of Goods and Services, Imports of Goods and Services and Foreign Reserves in Months of Imports and 2 related series. Exports of Goods and Services rose from 4.46% GDP in 1960 to 22.26% GDP in 2025, a shift of 17.8 percentage points. Its high point was 25.43% GDP in 2013. Imports of Goods and Services rose from 6.83% GDP in 1960 to 24.01% GDP in 2025, a shift of 17.17 percentage points. Its high point was 31.26% GDP in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow Exports of Goods and Services, Imports of Goods and Services and Foreign Reserves in Months of Imports and 2 related series. Exports of Goods and Services rose from 4.46% GDP in 1960 to 22.21% GDP in 2025, a shift of 17.74 percentage points. Its high point was 25.43% GDP in 2013. Imports of Goods and Services rose from 6.83% GDP in 1960 to 24.01% GDP in 2025, a shift of 17.17 percentage points. Its high point was 31.26% GDP in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "exports_gdp",
                   "imports_gdp",
@@ -309,7 +309,7 @@
               },
               {
                 "title": "Imports of Goods & Services and Related Measures",
-                "text": "The 5 charts here follow Imports of Goods & Services, Merchandise Trade Openness and Current Account Balance and 1 related series. Imports of Goods & Services rose from 6.83% GDP in 1960 to 24.01% GDP in 2025, a shift of 17.17 percentage points. Its high point was 31.26% GDP in 2012. Merchandise Trade Openness rose from 9.82% GDP in 1960 to 30.3% GDP in 2025, a shift of 20.49 percentage points. Its high point was 43.03% GDP in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Imports of Goods & Services. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Imports of Goods & Services, Merchandise Trade Openness and Current Account Balance and 1 related series. Imports of Goods & Services rose from 6.83% GDP in 1960 to 24.46% GDP in 2025, a shift of 17.63 percentage points. Its high point was 31.26% GDP in 2012. Merchandise Trade Openness rose from 9.82% GDP in 1960 to 30.3% GDP in 2025, a shift of 20.49 percentage points. Its high point was 43.03% GDP in 2012. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Imports of Goods & Services. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "wb_imports_gdp",
                   "wb_merchandise_trade_gdp",
@@ -352,7 +352,7 @@
                 ]
               }
             ],
-            "pullQuote": "Trade share of GDP rose from 11.3% in 1960 to 46.27% in 2025, a shift of 34.97 percentage points. Its high point was 55.79% in 2012.",
+            "pullQuote": "Trade share of GDP rose from 11.3% in 1960 to 46.67% in 2025, a shift of 35.37 percentage points. Its high point was 55.79% in 2012.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -477,7 +477,7 @@
               },
               {
                 "title": "Industry Share of GDP & Services Share of GDP: Comparative Trends",
-                "text": "The 4 charts here follow Industry Share of GDP, Services Share of GDP and Consumer Price Index. Industry Share of GDP rose from 20.83% GDP in 1960 to 25.2% GDP in 2025, a shift of 4.37 percentage points. Its high point was 31.14% GDP in 2008. Services Share of GDP rose from 38.78% GDP in 1960 to 49.34% GDP in 2025, a shift of 10.56 percentage points. Its high point was 50.08% GDP in 2019. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Industry Share of GDP. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 4 charts here follow Industry Share of GDP, Services Share of GDP and Consumer Price Index. Industry Share of GDP rose from 20.83% GDP in 1960 to 25.24% GDP in 2025, a shift of 4.41 percentage points. Its high point was 31.14% GDP in 2008. Services Share of GDP rose from 38.78% GDP in 1960 to 49.12% GDP in 2025, a shift of 10.34 percentage points. Its high point was 50.08% GDP in 2019. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Industry Share of GDP. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "wb_industry_share_gdp",
                   "wb_services_share_gdp",
@@ -605,7 +605,7 @@
               },
               {
                 "title": "GNI per Capita & Gross Savings Rate: Comparative Trends",
-                "text": "The 4 charts here follow GNI per Capita, Gross Savings Rate and External Balance on Goods & Services. In GNI per Capita, United States leads at 89,490 int. $, ahead of Germany at 78,140 int. $; Nepal is lowest at 6,250 int. $. Gross Savings Rate rose from 14.53% in 1980 to 34.7% in 2025, a shift of 20.17 percentage points. Its high point was 37.01% in 2007. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for GNI per Capita. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 4 charts here follow GNI per Capita, Gross Savings Rate and External Balance on Goods & Services. In GNI per Capita, United States leads at 89,490 int. $, ahead of Germany at 78,140 int. $; Nepal is lowest at 6,250 int. $. Gross Savings Rate rose from 14.53% in 1980 to 34.49% in 2025, a shift of 19.96 percentage points. Its high point was 37.01% in 2007. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for GNI per Capita. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "xp_ny_gnp_pcap_pp_cd_rank",
                   "xp_ny_gns_ictr_zs_peers",
@@ -1868,7 +1868,7 @@
             "sections": [
               {
                 "title": "PM Jan Dhan accounts by state and Related Measures",
-                "text": "The 5 charts here follow PM Jan Dhan accounts by state, Ayushman Bharat cards by state and PM SVANidhi vendor credit by state and 2 related series. In PM Jan Dhan accounts by state, Uttar Pradesh leads at 10.75 Crore accounts, ahead of Bihar at 7.09 Crore accounts; Lakshadweep is lowest at 0 Crore accounts. In Ayushman Bharat cards by state, Uttar Pradesh leads at 4.85 Crore cards, ahead of Madhya Pradesh at 3.92 Crore cards; Assam is lowest at 1.62 Crore cards. Bars follow the published order; hover a bar for its exact figure.\n\nAnalyzing the trajectory of PM Jan Dhan accounts by state provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Department of Financial Services, PMJDY statewise account opening report (https://pmjdy.gov.in/statewise-statistics) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow PM Jan Dhan accounts by state, Ayushman Bharat cards by state and PM SVANidhi vendor credit by state and 2 related series. In PM Jan Dhan accounts by state, Uttar Pradesh leads at 10.75 Crore accounts, ahead of Bihar at 7.1 Crore accounts; Lakshadweep is lowest at 0 Crore accounts. In Ayushman Bharat cards by state, Uttar Pradesh leads at 4.85 Crore cards, ahead of Madhya Pradesh at 3.92 Crore cards; Assam is lowest at 1.62 Crore cards. Bars follow the published order; hover a bar for its exact figure.\n\nAnalyzing the trajectory of PM Jan Dhan accounts by state provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from Department of Financial Services, PMJDY statewise account opening report (https://pmjdy.gov.in/statewise-statistics) and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "state_pmjdy_bank_accounts",
                   "state_pmjay_health_cards",
@@ -1918,7 +1918,7 @@
                 ]
               }
             ],
-            "pullQuote": "In PM Jan Dhan accounts by state, Uttar Pradesh leads at 10.75 Crore accounts, ahead of Bihar at 7.09 Crore accounts; Lakshadweep is lowest at 0 Crore accounts.",
+            "pullQuote": "In PM Jan Dhan accounts by state, Uttar Pradesh leads at 10.75 Crore accounts, ahead of Bihar at 7.1 Crore accounts; Lakshadweep is lowest at 0 Crore accounts.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -2509,7 +2509,7 @@
               },
               {
                 "title": "Industry Value Added and Related Measures",
-                "text": "The 5 charts here follow Industry Value Added, Services Value Added and Manufacturing Value Added and 2 related series. Industry Value Added rose from 20.83% GDP in 1960 to 25.2% GDP in 2025, a shift of 4.37 percentage points. Its high point was 31.14% GDP in 2008. Services Value Added rose from 38.78% GDP in 1960 to 49.34% GDP in 2025, a shift of 10.56 percentage points. Its high point was 50.08% GDP in 2019. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Industry Value Added. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Industry Value Added, Services Value Added and Manufacturing Value Added and 2 related series. Industry Value Added rose from 20.83% GDP in 1960 to 25.2% GDP in 2025, a shift of 4.37 percentage points. Its high point was 31.14% GDP in 2008. Services Value Added rose from 38.78% GDP in 1960 to 49.12% GDP in 2025, a shift of 10.34 percentage points. Its high point was 50.08% GDP in 2019. Hover along the line to read each period's value; the axis shows the unit.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Industry Value Added. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "industry_gdp_share",
                   "services_gdp_share",
@@ -2520,7 +2520,7 @@
               },
               {
                 "title": "Manufacturing Value-Added Growth and Related Measures",
-                "text": "The 5 charts here follow Manufacturing Value-Added Growth, High-Technology Exports and ICT Goods Exports and 2 related series. Manufacturing Value-Added Growth rose from 8.54% in 1961 to 11.53% in 2025, a shift of 2.99 percentage points. Its high point was 17.79% in 2006. High-Technology Exports rose from 9.57% in 2009 to 18.57% in 2024, a shift of 9 percentage points. Hover along the line to read each period's value; the axis shows the unit.\n\nAddressing structural bottlenecks in manufacturing value-added growth remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow Manufacturing Value-Added Growth, High-Technology Exports and ICT Goods Exports and 2 related series. Manufacturing Value-Added Growth rose from 8.54% in 1961 to 8.79% in 2025, a shift of 0.25 percentage points. Its high point was 17.79% in 2006. High-Technology Exports rose from 9.57% in 2009 to 20.41% in 2025, a shift of 10.85 percentage points. Hover along the line to read each period's value; the axis shows the unit.\n\nAddressing structural bottlenecks in manufacturing value-added growth remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "wb_manufacturing_growth",
                   "wb_high_tech_exports",
@@ -2858,7 +2858,7 @@
               },
               {
                 "title": "GDP per Person Employed & Manufacturing Value Added: Core Measures",
-                "text": "The 4 charts here follow GDP per Person Employed and Manufacturing Value Added. GDP per Person Employed rose from 6,411 PPP $ per worker in 1991 to 24,842 PPP $ per worker in 2025, a change of 287%. GDP per Person Employed rose from 6,411 PPP $ per worker in 1991 to 24,842 PPP $ per worker in 2025, a change of 287%. Hover along the line to read each period's value; the axis shows the unit.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 4 charts here follow GDP per Person Employed and Manufacturing Value Added. GDP per Person Employed rose from 6,411 PPP $ per worker in 1991 to 25,006 PPP $ per worker in 2025, a change of 290%. GDP per Person Employed rose from 6,411 PPP $ per worker in 1991 to 25,006 PPP $ per worker in 2025, a change of 290%. Hover along the line to read each period's value; the axis shows the unit.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "xp_sl_gdp_pcap_em_kd_trend",
                   "xp_sl_gdp_pcap_em_kd_peers",
@@ -3741,7 +3741,7 @@
               },
               {
                 "title": "R&D Expenditure & India's Rank in R&D Expenditure: Comparative Trends",
-                "text": "The 5 charts here follow R&D Expenditure, India's Rank in R&D Expenditure and R&D Expenditure in US$. In R&D Expenditure, Israel leads at 5.83% GDP, ahead of South Korea at 4.52% GDP; Indonesia is lowest at 0.28% GDP. R&D Expenditure rose from 0.69% GDP in 1990s to 0.7% GDP in 2010s, a shift of 0.02 percentage points. Its high point was 0.78% GDP in 2000s. Bars follow the published order; hover a bar for its exact figure.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow R&D Expenditure, India's Rank in R&D Expenditure and R&D Expenditure in US$. In R&D Expenditure, Israel leads at 6.18% GDP, ahead of South Korea at 4.85% GDP; Indonesia is lowest at 0.28% GDP. R&D Expenditure rose from 0.69% GDP in 1990s to 0.76% GDP in 2020s, a shift of 0.07 percentage points. Its high point was 0.78% GDP in 2000s. Bars follow the published order; hover a bar for its exact figure.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "innov_rd_gdp_rank",
                   "innov_rd_gdp_decade",
@@ -3752,7 +3752,7 @@
               },
               {
                 "title": "R&D Expenditure in US$ & Peer-Group Share of R&D Expenditure in US$: Comparative Trends",
-                "text": "The 5 charts here follow R&D Expenditure in US$, Peer-Group Share of R&D Expenditure in US$ and Researchers in R&D. In R&D Expenditure in US$, United States leads at 730.58 billion US$, ahead of China at 353.48 billion US$; Vietnam is lowest at 1.39 billion US$. R&D Expenditure in US$ fell from 13.74% in 1997 to -7.65% in 2020, a shift of 21.39 percentage points. Its high point was 29.46% in 2007. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for R&D Expenditure in US$. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow R&D Expenditure in US$, Peer-Group Share of R&D Expenditure in US$ and Researchers in R&D. In R&D Expenditure in US$, United States leads at 906.95 billion US$, ahead of China at 456.91 billion US$; Vietnam is lowest at 1.56 billion US$. R&D Expenditure in US$ fell from 13.74% in 1997 to 1.78% in 2022, a shift of 11.96 percentage points. Its high point was 51.42% in 2021. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for R&D Expenditure in US$. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "innov_rd_usd_rank",
                   "innov_rd_usd_change",
@@ -3899,7 +3899,7 @@
               },
               {
                 "title": "Articles per US$ Billion of R&D & Tertiary Education Enrolment: Core Measures",
-                "text": "The 4 charts here follow Articles per US$ Billion of R&D and Tertiary Education Enrolment. In Articles per US$ Billion of R&D, India leads at 8,438 per US$ bn, ahead of South Africa at 7,512 per US$ bn; Israel is lowest at 558 per US$ bn. Tertiary Education Enrolment rose from 4.95% gross in 1980 to 34.45% gross in 2025, a shift of 29.5 percentage points. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Articles per US$ Billion of R&D. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 4 charts here follow Articles per US$ Billion of R&D and Tertiary Education Enrolment. In Articles per US$ Billion of R&D, India leads at 7,534 per US$ bn, ahead of Indonesia at 7,010 per US$ bn; Israel is lowest at 442 per US$ bn. Tertiary Education Enrolment rose from 4.95% gross in 1980 to 34.44% gross in 2025, a shift of 29.49 percentage points. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Articles per US$ Billion of R&D. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "innov_articles_per_rd_rank",
                   "innov_tertiary_trend",
@@ -3909,7 +3909,7 @@
               },
               {
                 "title": "Tertiary Education Enrolment & New Businesses Registered: Core Measures",
-                "text": "The 4 charts here follow Tertiary Education Enrolment and New Businesses Registered. Tertiary Education Enrolment fell from 0.21 pp in 1989 to 0.03 pp in 2025, a change of 86%. Its high point was 5.13 pp in 2011. New Businesses Registered rose from 49,721 firms in 2006 to 173,712 firms in 2024, a change of 249%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in tertiary education enrolment remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 4 charts here follow Tertiary Education Enrolment and New Businesses Registered. Tertiary Education Enrolment fell from 0.33 pp in 1987 to 0.03 pp in 2025, a change of 91%. Its high point was 4.72 pp in 2011. New Businesses Registered rose from 49,721 firms in 2006 to 173,712 firms in 2024, a change of 249%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in tertiary education enrolment remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "innov_tertiary_change",
                   "innov_new_biz_trend",
@@ -4073,7 +4073,7 @@
               },
               {
                 "title": "IP Royalty Balance & Royalty Receipts Cover of Payments: Core Measures",
-                "text": "The 5 charts here follow IP Royalty Balance and Royalty Receipts Cover of Payments. IP Royalty Balance fell from -71.1 million US$ in 1990 to -17.03 billion US$ in 2025, a change of 23,835%. Its high point was -48.9 million US$ in 1991. In IP Royalty Balance, United States leads at 133.86 billion US$, ahead of United Kingdom at 24.5 billion US$; China is lowest at -33.56 billion US$. Hover along the line to read each period's value; the axis shows the unit.\n\nLong-term policy roadmaps toward 2030 and 2047 emphasize the integration of sustainable technologies, climate resilience, and standardized governance frameworks to maximize the developmental multiplier of these indicators.",
+                "text": "The 5 charts here follow IP Royalty Balance and Royalty Receipts Cover of Payments. IP Royalty Balance fell from -71.1 million US$ in 1990 to -17.03 billion US$ in 2025, a change of 23,835%. Its high point was -48.9 million US$ in 1991. In IP Royalty Balance, United States leads at 133.86 billion US$, ahead of Germany at 20.08 billion US$; China is lowest at -33.56 billion US$. Hover along the line to read each period's value; the axis shows the unit.\n\nLong-term policy roadmaps toward 2030 and 2047 emphasize the integration of sustainable technologies, climate resilience, and standardized governance frameworks to maximize the developmental multiplier of these indicators.",
                 "keys": [
                   "innov_roy_balance_peers",
                   "innov_roy_balance_rank",
@@ -6992,7 +6992,7 @@
               },
               {
                 "title": "Secondary School Enrollment and Related Measures",
-                "text": "The 5 charts here follow Secondary School Enrollment, Tertiary School Enrollment and Government Education Spending and 2 related series. Secondary School Enrollment rose from 23.98% in 1971 to 79.59% in 2025, a shift of 55.62 percentage points. Its high point was 81.18% in 2022. Tertiary School Enrollment rose from 4.92% in 1971 to 34.45% in 2025, a shift of 29.53 percentage points. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
+                "text": "The 5 charts here follow Secondary School Enrollment, Tertiary School Enrollment and Government Education Spending and 2 related series. Secondary School Enrollment rose from 23.98% in 1971 to 79.59% in 2025, a shift of 55.61 percentage points. Its high point was 81.66% in 2022. Tertiary School Enrollment rose from 4.92% in 1971 to 34.44% in 2025, a shift of 29.53 percentage points. Hover along the line to read each period's value; the axis shows the unit.\n\nDisaggregating these trends across federal jurisdictions reveals significant state-level divergence in capacity, fiscal prioritization, and demographic transition. High-performing states often establish operational benchmarks that guide subsequent central scheme designs and national standardizations across the subcontinent.",
                 "keys": [
                   "secondary_school_enrollment",
                   "tertiary_school_enrollment",
@@ -7322,7 +7322,7 @@
             "sections": [
               {
                 "title": "Government Education Spending and Related Measures",
-                "text": "The 5 charts here follow Government Education Spending, Education in Government Spending and Primary Enrolment and 2 related series. Government Education Spending rose from 3.36% GDP in 1997 to 4.1% GDP in 2022, a shift of 0.74 percentage points. Its high point was 4.63% GDP in 2021. Education in Government Spending rose from 13.32% in 1997 to 14.16% in 2022, a shift of 0.83 percentage points. Its high point was 16.96% in 1999. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Government Education Spending provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from World Bank API SE.XPD.TOTL.GD.ZS and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
+                "text": "The 5 charts here follow Government Education Spending, Education in Government Spending and Primary Enrolment and 2 related series. Government Education Spending rose from 3.36% GDP in 1997 to 4.18% GDP in 2023, a shift of 0.82 percentage points. Its high point was 4.63% GDP in 2021. Education in Government Spending rose from 13.32% in 1997 to 14.16% in 2022, a shift of 0.83 percentage points. Its high point was 16.96% in 1999. Hover along the line to read each period's value; the axis shows the unit.\n\nAnalyzing the trajectory of Government Education Spending provides vital empirical evidence on structural policy effectiveness. Periodic methodology updates, base-year revisions by reporting agencies, and targeted central interventions have influenced these reporting cycles over time. Published data from World Bank API SE.XPD.TOTL.GD.ZS and official statutory releases substantiate these findings, providing transparent empirical foundations for academic researchers, sector analysts, and public policymakers.",
                 "keys": [
                   "wb_education_spend_gdp",
                   "wb_education_spend_govt",
@@ -7386,7 +7386,7 @@
                 ]
               }
             ],
-            "pullQuote": "Secondary Enrolment rose from 23.98% in 1971 to 79.59% in 2025, a shift of 55.62 percentage points. Its high point was 81.18% in 2022.",
+            "pullQuote": "Secondary Enrolment rose from 23.98% in 1971 to 79.59% in 2025, a shift of 55.61 percentage points. Its high point was 81.66% in 2022.",
             "mapKeys": [],
             "format": "article",
             "chartKeys": [
@@ -14826,7 +14826,7 @@
               },
               {
                 "title": "2026 Presidential Candidate Total Receipts and Related Measures",
-                "text": "The 5 charts here follow 2026 Presidential Candidate Total Receipts, 2026 Presidential Candidate Total Disbursements and 2026 Presidential Candidate Cash on Hand and 2 related series. In 2026 Presidential Candidate Total Receipts, NNE leads at 25.1 million USD, ahead of REP at 7,512,360 USD; UNK is lowest at 0 USD. In 2026 Presidential Candidate Total Disbursements, REP leads at 786.5 million USD, ahead of IND at 5,519,586 USD; NON is lowest at 0 USD. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in 2026 presidential candidate total receipts remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow 2026 Presidential Candidate Total Receipts, 2026 Presidential Candidate Total Disbursements and 2026 Presidential Candidate Cash on Hand and 2 related series. In 2026 Presidential Candidate Total Receipts, NNE leads at 25.1 million USD, ahead of REP at 7,512,360 USD; UNK is lowest at 0 USD. In 2026 Presidential Candidate Total Disbursements, REP leads at 786.5 million USD, ahead of IND at 5,520,786 USD; NON is lowest at 0 USD. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in 2026 presidential candidate total receipts remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "us_fec_2026_p_receipts",
                   "us_fec_2026_p_disbursements",
@@ -14977,7 +14977,7 @@
               },
               {
                 "title": "2024 House Candidate Debt Owed and Related Measures",
-                "text": "The 5 charts here follow 2024 House Candidate Debt Owed, 2026 House Candidate Total Receipts and 2026 House Candidate Total Disbursements and 2 related series. In 2024 House Candidate Debt Owed, MD leads at 80.6 million USD, ahead of FL at 29.9 million USD; WY is lowest at 1,460 USD. In 2026 House Candidate Total Receipts, CA leads at 282.7 million USD, ahead of NY at 261.7 million USD; VT is lowest at 1,505,000 USD. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in 2024 house candidate debt owed remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow 2024 House Candidate Debt Owed, 2026 House Candidate Total Receipts and 2026 House Candidate Total Disbursements and 2 related series. In 2024 House Candidate Debt Owed, MD leads at 80.6 million USD, ahead of FL at 29.9 million USD; WY is lowest at 1,460 USD. In 2026 House Candidate Total Receipts, CA leads at 282.8 million USD, ahead of NY at 261.7 million USD; VT is lowest at 1,505,000 USD. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in 2024 house candidate debt owed remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "us_fec_2024_h_debts_owed",
                   "us_fec_2026_h_receipts",
@@ -15200,7 +15200,7 @@
               },
               {
                 "title": "Senate Campaign Disbursements Cycle Growth and Related Measures",
-                "text": "The 5 charts here follow Senate Campaign Disbursements Cycle Growth, Senate Campaign Cash on Hand Cycle Growth and Senate Campaign Debts Owed by FEC Cycle and 2 related series. Senate Campaign Disbursements Cycle Growth fell from 93.54% change in 2018–2020 to -1.2% change in 2024–2026, a shift of 94.74 percentage points. Senate Campaign Cash on Hand Cycle Growth fell from 68.05% change in 2018–2020 to 19.32% change in 2024–2026, a shift of 48.73 percentage points. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Senate Campaign Disbursements Cycle Growth. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
+                "text": "The 5 charts here follow Senate Campaign Disbursements Cycle Growth, Senate Campaign Cash on Hand Cycle Growth and Senate Campaign Debts Owed by FEC Cycle and 2 related series. Senate Campaign Disbursements Cycle Growth fell from 93.54% change in 2018–2020 to -1.2% change in 2024–2026, a shift of 94.74 percentage points. Senate Campaign Cash on Hand Cycle Growth fell from 68.05% change in 2018–2020 to 19.31% change in 2024–2026, a shift of 48.74 percentage points. Bars follow the published order; hover a bar for its exact figure.\n\nThe transition toward digitized public registers and automated telemetry has significantly compressed measurement latency for Senate Campaign Disbursements Cycle Growth. Real-time administrative dashboards and digital compliance frameworks now provide higher-frequency visibility into underlying operational momentum.",
                 "keys": [
                   "dg_us_finance_s_disbursements_growth",
                   "dg_us_finance_s_cash_on_hand_growth",
@@ -15211,7 +15211,7 @@
               },
               {
                 "title": "House Campaign Receipts Cycle Growth and Related Measures",
-                "text": "The 5 charts here follow House Campaign Receipts Cycle Growth, House Campaign Disbursements by FEC Cycle and House Campaign Disbursements Cycle Growth and 2 related series. House Campaign Receipts Cycle Growth rose from 11.46% change in 2018–2020 to 14.15% change in 2024–2026, a shift of 2.7 percentage points. House Campaign Disbursements by FEC Cycle rose from 1.95 billion USD in 2018 to 2.67 billion USD in 2026, a change of 37%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in house campaign receipts cycle growth remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
+                "text": "The 5 charts here follow House Campaign Receipts Cycle Growth, House Campaign Disbursements by FEC Cycle and House Campaign Disbursements Cycle Growth and 2 related series. House Campaign Receipts Cycle Growth rose from 11.46% change in 2018–2020 to 14.13% change in 2024–2026, a shift of 2.68 percentage points. House Campaign Disbursements by FEC Cycle rose from 1.95 billion USD in 2018 to 2.67 billion USD in 2026, a change of 37%. Bars follow the published order; hover a bar for its exact figure.\n\nAddressing structural bottlenecks in house campaign receipts cycle growth remains critical for sustaining long-term developmental momentum. Balancing capital investments with operational maintenance while ensuring equitable access across regional and demographic cohorts frames the policy agenda.",
                 "keys": [
                   "dg_us_finance_h_receipts_growth",
                   "dg_us_finance_h_disbursements_by_cycle",
@@ -15222,7 +15222,7 @@
               },
               {
                 "title": "House Campaign Debts Owed Cycle Growth & 2018 President: Comparative Trends",
-                "text": "The 5 charts here follow House Campaign Debts Owed Cycle Growth, 2018 President and 2020 President. House Campaign Debts Owed Cycle Growth rose from 3.07% change in 2018–2020 to 37.55% change in 2024–2026, a shift of 34.49 percentage points. Its high point was 74.74% change in 2022–2024. In 2018 President, Transfers from authorized committees leads at 35.9 million USD, ahead of Individual contributions at 30 million USD, and holds 41% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
+                "text": "The 5 charts here follow House Campaign Debts Owed Cycle Growth, 2018 President and 2020 President. House Campaign Debts Owed Cycle Growth rose from 3.07% change in 2018–2020 to 37.49% change in 2024–2026, a shift of 34.42 percentage points. Its high point was 74.74% change in 2022–2024. In 2018 President, Transfers from authorized committees leads at 35.9 million USD, ahead of Individual contributions at 30 million USD, and holds 41% of the total. Bars follow the published order; hover a bar for its exact figure.\n\nInternational benchmarking against emerging market peers highlights both notable structural achievements and areas requiring accelerated reform. Deepening institutional accountability and scaling best practices across sub-national administrative units remain paramount.",
                 "keys": [
                   "dg_us_finance_h_debts_owed_growth",
                   "us_fec_2018_p_funding_mix",
