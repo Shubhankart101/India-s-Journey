@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T08:36:10+00:00",
+  "generated_at_utc": "2026-12-19T08:16:53+00:00",
   "categories": [
     {
       "name": "Economy & Markets",
@@ -4017,10 +4017,10 @@
               11.0026755133718,
               11.6124524106018,
               10.4763782400684,
-              11.0688036450937,
-              10.6054981056988,
-              10.6747047439734,
-              10.769509367472
+              11.208541424592,
+              10.7350345387385,
+              10.8349042600244,
+              10.8826914520692
             ]
           }
         ],
@@ -4427,37 +4427,37 @@
             "label": "Real household consumption per capita",
             "color": "#3fb950",
             "values": [
-              268.758126280002,
-              266.867479975342,
-              264.007434463761,
-              267.478906590497,
-              276.897333416666,
-              270.973236276123,
-              268.68398314914,
-              277.855143078046,
-              279.09290374263,
-              283.40605536932,
-              286.597341282083,
-              285.770100713758,
-              281.438503713204,
-              281.928706267436,
-              275.310340562082,
-              284.154209428788,
-              283.081330343135,
-              299.026800972565,
-              310.079563493439,
-              296.156762730191,
-              315.206030073321,
-              321.274509456244,
-              317.001928600946,
-              333.70326510047,
-              335.361429798876,
-              341.322048977455,
-              344.058848727548,
-              347.826609534787,
-              361.313474071986,
-              370.862366652244,
-              378.946808616305,
+              268.758126280329,
+              266.867479975271,
+              264.007434463524,
+              267.478906599194,
+              276.897333403915,
+              270.973236279652,
+              268.683983151155,
+              277.855143066246,
+              279.092903746019,
+              283.406055366527,
+              286.59734127266,
+              285.770100715452,
+              281.438503705634,
+              281.928706261186,
+              275.310340557945,
+              284.15420942487,
+              283.08133034377,
+              299.026800977025,
+              310.079563488671,
+              296.156762723372,
+              315.206030078069,
+              321.27450945275,
+              317.001928607048,
+              333.703265094856,
+              335.36142979839,
+              341.32204897654,
+              344.058848723656,
+              347.826609540591,
+              361.313474071291,
+              370.862366645224,
+              378.946808612688,
               378.820044827657,
               380.399687757717,
               388.687191921221,
@@ -4489,10 +4489,10 @@
               1156.16158300344,
               1084.39939055664,
               1201.10046879969,
-              1280.66908900788,
-              1342.7691367373,
-              1407.97197372321,
-              1502.63961820116
+              1282.04420844943,
+              1350.0833615153,
+              1424.13693252365,
+              1513.28477036111
             ]
           }
         ],
@@ -4561,42 +4561,42 @@
             "label": "GDP at Purchasing Power Parity",
             "color": "#58a6ff",
             "values": [
-              1018201654221.48,
-              1063759893890.46,
-              1147649979839.65,
-              1230667649856.65,
-              1340643848951.56,
-              1472429056459.55,
-              1612582227699.73,
-              1706823240212.44,
-              1832749005587.47,
-              2023098863535.49,
-              2148393266128.54,
-              2302739788368.96,
-              2427481126569.03,
-              2669983695863.29,
-              2959011538142.67,
-              3293596463654.88,
-              3668840820878.9,
-              4056917038441.3,
-              4262719550006.73,
-              4626208473420.32,
-              5080323638425.33,
-              5456905664597.58,
-              5985633819024.47,
-              6310995047939.01,
-              6617003628047.92,
-              6997517448587.87,
-              7571476761271.26,
-              8114591591644.64,
-              8965491923245.94,
-              9647375432521.55,
-              9490197151332.14,
-              11057175215742.4,
-              12744841181382.3,
-              14169361699611.9,
-              15551990799136.2,
-              17197369286822
+              1018201654222.85,
+              1063759893879.52,
+              1147649979827.84,
+              1230667649844,
+              1340643848937.78,
+              1472429056444.41,
+              1612582227683.15,
+              1706823240194.89,
+              1832749005568.62,
+              2023098863514.7,
+              2148393266106.45,
+              2302739788345.28,
+              2427481126544.08,
+              2669983695835.84,
+              2959011538112.26,
+              3293596463621.02,
+              3668840820841.17,
+              4056917038399.6,
+              4262719549962.91,
+              4626208473372.76,
+              5080323638373.1,
+              5456905664541.48,
+              5985633818962.94,
+              6310995047874.12,
+              6617003627979.89,
+              6997517448515.89,
+              7571476761193.42,
+              8114591591561.2,
+              8965491923153.73,
+              9647375432422.34,
+              9490197151234.6,
+              11057175215628.7,
+              12773814659695.7,
+              14216722315376,
+              15617753328224.1,
+              17310574713734.1
             ]
           }
         ],
@@ -4694,37 +4694,37 @@
             "label": "GDP Deflator Inflation",
             "color": "#ff9933",
             "values": [
-              2.14542764749895,
-              4.40561672819551,
-              8.35362388797338,
-              8.55167696530259,
-              8.3003694072501,
-              13.2707065578568,
-              8.61620471097953,
-              2.4153835854182,
-              3.34336434106307,
-              1.5622434841201,
-              5.32484105082047,
-              10.8396027011866,
-              17.8297156455608,
-              16.6675157276954,
-              -1.64868155033096,
-              5.98185934265747,
-              5.63722933950773,
-              2.46028231978093,
-              15.7280432051187,
-              11.5083208083201,
-              10.8275819817826,
-              8.09586309998333,
-              8.55285960407363,
-              7.92323284836516,
-              7.19378544433076,
-              6.78940045150875,
-              9.32789330694088,
-              8.23251536498285,
-              8.43680887272953,
-              10.6683038481873,
-              13.7518189431316,
+              2.14542765236676,
+              4.40561672715485,
+              8.35362388465965,
+              8.55167696747831,
+              8.30036940551599,
+              13.2707065592258,
+              8.61620471077642,
+              2.41538358588829,
+              3.34336434058378,
+              1.5622434838148,
+              5.32484104929101,
+              10.8396027061703,
+              17.8297156445872,
+              16.6675157265637,
+              -1.64868155111412,
+              5.98185934382005,
+              5.63722933791971,
+              2.4602823224636,
+              15.7280432024171,
+              11.5083208102019,
+              10.8275819816238,
+              8.09586309921289,
+              8.55285960166545,
+              7.92323284876879,
+              7.19378544735574,
+              6.78940045120986,
+              9.32789330471854,
+              8.23251536454133,
+              8.43680887421631,
+              10.6683038467315,
+              13.7518189444545,
               8.96515236042936,
               9.86178285285506,
               9.98004477183127,
@@ -4756,9 +4756,9 @@
               4.81485791893965,
               8.35490771482719,
               2.85360507817299,
-              3.51112810294656,
-              2.46685658180814,
-              0.973566848768186
+              3.48443122881204,
+              2.03352953402329,
+              0.735021765187753
             ]
           }
         ],
@@ -4870,24 +4870,24 @@
               15.5361588781618,
               16.5857004538559,
               17.0524331665995,
-              15.9072851413591,
-              16.6044279898112,
-              17.7147108391135,
-              18.4889478328566,
-              18.7901926326154,
-              19.3925362346407,
+              15.9072851407642,
+              16.6044279901891,
+              17.7147108393482,
+              18.4889478332923,
+              18.7901926328077,
+              19.3925362342857,
               20.3543140219657,
-              19.676240167639,
-              19.8672538705789,
-              21.0145131265752,
-              20.569067756807,
-              20.8504284661898,
-              21.8032977678815,
-              22.9009149864675,
-              24.4436232619651,
-              23.5719788859803,
-              24.5768135640715,
-              26.0821701661635,
+              19.676240167707,
+              19.867253870521,
+              21.0145131268339,
+              20.5690677568958,
+              20.8504284663484,
+              21.803297767987,
+              22.9009149863419,
+              24.4436232619927,
+              23.5719788870749,
+              24.5768135639904,
+              26.0821701662156,
               24.584333789586,
               25.0894998917615,
               23.6677562948176,
@@ -4919,10 +4919,10 @@
               28.4545443348195,
               27.3243213738562,
               29.5780345158487,
-              32.3670520604315,
-              31.8996031813541,
-              31.6434415327216,
-              31.6790977460161
+              32.2915318781913,
+              31.8015728478193,
+              31.6522216621128,
+              31.6547572716837
             ]
           }
         ],
@@ -5083,10 +5083,10 @@
               60.91128763805,
               61.0981287103106,
               60.9503796335733,
-              57.1369993648568,
-              56.5031601585809,
-              56.4983628240569,
-              56.670997869197
+              57.0686133518846,
+              56.462644474107,
+              56.8517309487733,
+              56.8030840410781
             ]
           }
         ],
@@ -5217,10 +5217,10 @@
               29.7022005792949,
               28.6796821131572,
               29.8661330649563,
-              33.3708439169242,
-              34.3807561586625,
-              34.7497448494797,
-              34.6967494989384
+              33.2959160106962,
+              34.2871566353784,
+              34.2372891504646,
+              34.4927236486163
             ]
           }
         ],
@@ -5347,10 +5347,10 @@
             "label": "GDP Sector Composition",
             "color": "#ff9933",
             "values": [
-              16.23,
-              25.2,
+              16.54,
+              25.24,
               49.12,
-              9.45
+              9.1
             ]
           }
         ],
@@ -5663,42 +5663,42 @@
             "label": "GDP per Capita (PPP)",
             "color": "#ff9933",
             "values": [
-              2139.82749174123,
-              2116.06939249228,
-              2185.04046180678,
-              2241.28535932488,
-              2342.15609263829,
-              2469.3516292637,
-              2603.24632974171,
-              2655.92939429507,
-              2766.110488608,
-              2954.0688560393,
-              3010.42156148397,
-              3097.16224022342,
-              3157.26903770593,
-              3346.8882902915,
-              3551.04731213773,
-              3770.39653173829,
-              4011.08647585805,
-              4253.82139046739,
-              4322.48378983546,
-              4595.37990753812,
-              4913.87639723705,
-              5098.67458775444,
-              5303.50197767655,
-              5567.49439418718,
-              5905.10618204633,
-              6301.67346968236,
-              6741.14883185347,
-              7116.03659185396,
-              7492.62576755145,
-              7702.17634811957,
-              7186.86447099679,
-              7818.65701757504,
-              8347.38478647086,
-              8870.55027609345,
-              9416.05137044735,
-              10039.0708910587
+              2139.82749174412,
+              2116.06939247053,
+              2185.04046178432,
+              2241.28535930184,
+              2342.15609261422,
+              2469.35162923832,
+              2603.24632971495,
+              2655.92939426777,
+              2766.11048857956,
+              2954.06885600894,
+              3010.42156145303,
+              3097.16224019158,
+              3157.26903767347,
+              3346.88829025709,
+              3551.04731210122,
+              3770.39653169953,
+              4011.08647581681,
+              4253.82139042366,
+              4322.48378979103,
+              4595.37990749088,
+              4913.87639718654,
+              5098.67458770203,
+              5303.50197762203,
+              5567.49439412995,
+              5905.10618198563,
+              6301.67346961758,
+              6741.14883178417,
+              7116.03659178081,
+              7492.62576747443,
+              7702.1763480404,
+              7186.86447092291,
+              7818.65701749467,
+              8366.36130949241,
+              8900.19979257477,
+              9455.8677103707,
+              10105.155260538
             ]
           }
         ],
@@ -7137,10 +7137,10 @@
               21.2411386333872,
               19.0756283996012,
               24.0239304534931,
-              26.6577666392086,
-              23.9681500915008,
-              23.8527091324349,
-              24.0051596190103
+              26.5973039175471,
+              23.8944648185332,
+              23.8596921905198,
+              24.4609370007594
             ]
           }
         ],
@@ -7408,7 +7408,7 @@
               7.00951210544359,
               7.97237314389747,
               7.52136088188696,
-              7.85087469673437
+              7.85087469673438
             ]
           }
         ],
@@ -7489,7 +7489,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -7537,20 +7538,21 @@
               2.59909766161628,
               1.23889459625915,
               1.47271485113113,
-              1.62038919564452,
-              1.68674506539626,
-              2.11299315604172,
-              4.60624170250368,
-              2.38856458537453,
-              3.39347044179142,
-              1.95306263787674,
-              2.38022646268921,
-              1.82517493462647,
-              2.8938509435016,
-              1.66395504956966,
-              2.05079380726187,
-              2.38826323630764,
-              2.46786451306233
+              1.62040133582159,
+              1.68678248157151,
+              2.11305044504997,
+              4.60630244771161,
+              2.38861640408263,
+              3.39351869082756,
+              1.95310540978613,
+              2.38028309588821,
+              1.82521423126595,
+              2.89396275816655,
+              1.66405825408406,
+              2.04616679343161,
+              2.38090318937881,
+              2.46945373822298,
+              2.31736697024518
             ]
           }
         ],
@@ -8288,7 +8290,7 @@
               720441000000,
               673929000000,
               718284000000,
-              753481000000
+              755326000000
             ]
           }
         ],
@@ -12106,37 +12108,37 @@
             "label": "Agriculture Value-Added Growth",
             "color": "#3fb950",
             "values": [
-              0.0842074432057416,
-              -1.98909882391675,
-              2.3392522230827,
-              9.22427469501636,
-              -11.0421970866896,
-              -1.4225792224612,
-              14.8708722430059,
-              -0.158278985357185,
-              6.42751614349042,
-              7.09216539547369,
-              -1.8773667346349,
-              -5.01847976132123,
-              7.20190654789776,
-              -1.52335692471357,
-              12.8897836529567,
-              -5.77818281952773,
-              10.0362538184801,
-              2.30250676649871,
-              -12.774690461325,
-              12.8882253291294,
-              4.60167330115517,
-              -0.280834935458586,
-              10.1209740845158,
-              1.58509236688076,
-              0.314273271348981,
-              -0.409484449306817,
-              -1.58779659757651,
-              15.6396474783352,
-              1.18915474256045,
-              4.01509580472022,
-              -1.9524882348332,
+              0.0842074435857683,
+              -1.98909882377035,
+              2.33925222308669,
+              9.2242746947913,
+              -11.0421970865639,
+              -1.42257922263886,
+              14.8708722430243,
+              -0.158278985520283,
+              6.4275161438086,
+              7.09216539117324,
+              -1.87736672865675,
+              -5.01847976313069,
+              7.20190655076038,
+              -1.5233569266956,
+              12.8897836544033,
+              -5.77818282585173,
+              10.0362538202639,
+              2.30250676644302,
+              -12.7746904576944,
+              12.8882253315501,
+              4.6016733000227,
+              -0.280834938203029,
+              10.1209740854934,
+              1.58509236999301,
+              0.314273269405916,
+              -0.409484452561259,
+              -1.58779659626899,
+              15.639647480984,
+              1.18915474268195,
+              4.01509580011393,
+              -1.95248823251674,
               6.65100678380274,
               3.32270683111244,
               4.71598013519909,
@@ -12167,10 +12169,10 @@
               6.160309154232,
               4.00569391833636,
               4.6231556295693,
-              6.26103611002335,
-              2.6372399929441,
-              4.17701728689246,
-              2.42388035785608
+              6.00098618324819,
+              2.69119289401978,
+              4.14498293183844,
+              3.27204343830074
             ]
           }
         ],
@@ -12268,37 +12270,37 @@
             "label": "Services Value-Added Growth",
             "color": "#58a6ff",
             "values": [
-              4.90166464321695,
-              5.39081476918865,
-              5.51606111685771,
-              5.35196837765501,
-              2.89010701191441,
-              3.1353565559787,
-              3.67412025059275,
-              4.41719590712285,
-              4.96113934091514,
-              4.72812920501362,
-              3.87723388768654,
-              3.08609695713085,
-              3.30072194291249,
-              3.76513454457724,
-              6.09882460822308,
-              4.6019534812273,
-              4.65068033434551,
-              6.29602640729048,
-              2.59334464543444,
-              3.45005111159634,
-              5.67664301723299,
-              7.4952875933362,
-              6.41267007251972,
-              6.57613378820776,
-              7.83198952572693,
-              8.05021069137611,
-              6.8808790999521,
-              7.36289091567369,
-              8.74602312093636,
-              5.54961176477747,
-              5.42777872546387,
+              4.90166464609749,
+              5.39081476769002,
+              5.51606111744314,
+              5.35196837753205,
+              2.89010701126206,
+              3.13535655538466,
+              3.67412025141537,
+              4.41719590703909,
+              4.96113934120763,
+              4.72812920415966,
+              3.87723388739832,
+              3.0860969572732,
+              3.30072194428406,
+              3.76513454398193,
+              6.09882460837396,
+              4.60195348015262,
+              4.65068033487267,
+              6.29602640696343,
+              2.59334464674235,
+              3.45005111131771,
+              5.67664301658762,
+              7.49528759379339,
+              6.41267007239503,
+              6.57613378855375,
+              7.83198952533954,
+              8.05021069190911,
+              6.88087909717801,
+              7.36289092153667,
+              8.7460231132831,
+              5.54961176837652,
+              5.42777872563266,
               5.87550266034553,
               7.74914067134237,
               5.05222776464159,
@@ -12329,10 +12331,10 @@
               6.42950757931671,
               -8.35157298549055,
               9.17549916633733,
-              10.3270810086201,
-              7.02481436883889,
-              7.87443023335979,
-              8.96761310387507
+              10.9140399350827,
+              8.00186820224475,
+              7.49200661042593,
+              9.71199438572717
             ]
           }
         ],
@@ -13399,7 +13401,7 @@
       "color": "#58a6ff",
       "suffix": " LCU per int. $",
       "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP?locations=IN",
-      "details": "What it shows \u2014 How many rupees are needed to buy what one international dollar buys in the United States. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 20.09 LCU per int. $ in 2025. A rising line means the rupee's domestic purchasing power is falling relative to the dollar's.\n\nWhy it matters \u2014 It is the basis for converting India's GDP into internationally comparable PPP terms.",
+      "details": "What it shows \u2014 How many rupees are needed to buy what one international dollar buys in the United States. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 19.95 LCU per int. $ in 2025. A rising line means the rupee's domestic purchasing power is falling relative to the dollar's.\n\nWhy it matters \u2014 It is the basis for converting India's GDP into internationally comparable PPP terms.",
       "category": "Economy & Markets",
       "subgroup": "Prices, Markets & Commodities",
       "position": 84,
@@ -13480,9 +13482,9 @@
               20.32,
               20.73,
               20.49,
-              20.46,
               20.45,
-              20.09
+              20.36,
+              19.95
             ]
           }
         ],
@@ -13490,7 +13492,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "PPP Conversion Factor: India's annual series, 1990 to 2025; the latest value is 20.09 LCU per int. $. Source: World Bank API PA.NUS.PPP (IMF / World Bank price statistics); latest year with data: 2025.",
+        "note": "PPP Conversion Factor: India's annual series, 1990 to 2025; the latest value is 19.95 LCU per int. $. Source: World Bank API PA.NUS.PPP (IMF / World Bank price statistics); latest year with data: 2025.",
         "source": "World Bank API PA.NUS.PPP",
         "unit": "LCU per int. $"
       }
@@ -13859,7 +13861,7 @@
       "color": "#58a6ff",
       "suffix": "x",
       "source_url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=IN",
-      "details": "What it shows \u2014 Private-consumption PPP divided by the market exchange rate; values below 1 mean prices are lower than in the US. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 14 of 15 (1 = highest value). Lower bars mean everyday goods and services are cheaper in dollar terms.\n\nWhy it matters \u2014 A low price level helps household affordability but also depresses dollar-measured GDP.",
+      "details": "What it shows \u2014 Private-consumption PPP divided by the market exchange rate; values below 1 mean prices are lower than in the US. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 13 of 14 (1 = highest value). Lower bars mean everyday goods and services are cheaper in dollar terms.\n\nWhy it matters \u2014 A low price level helps household affordability but also depresses dollar-measured GDP.",
       "category": "Economy & Markets",
       "subgroup": "Prices, Markets & Commodities",
       "position": 86,
@@ -13877,7 +13879,6 @@
           "Indonesia",
           "Bangladesh",
           "Sri Lanka",
-          "Nepal",
           "India",
           "Pakistan"
         ],
@@ -13898,7 +13899,6 @@
               0.31,
               0.29,
               0.27,
-              0.25,
               0.23,
               0.23
             ]
@@ -13908,7 +13908,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Comparative Price Level of Consumption, 2025: India ranks 14 of 15 (1 = highest value). Source: World Bank API PA.NUS.PRVT.PP, PA.NUS.FCRF (IMF / World Bank price statistics); latest year with data: 2025.",
+        "note": "Comparative Price Level of Consumption, 2025: India ranks 13 of 14 (1 = highest value). Source: World Bank API PA.NUS.PRVT.PP, PA.NUS.FCRF (IMF / World Bank price statistics); latest year with data: 2025.",
         "source": "World Bank API PA.NUS.PRVT.PP, PA.NUS.FCRF",
         "unit": "x"
       }
@@ -14411,7 +14411,7 @@
       "color": "#ff9933",
       "suffix": "%",
       "source_url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=IN",
-      "details": "What it shows \u2014 Gross capital formation is the share of GDP spent on new fixed assets and inventory build-up. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 34.6% in 2025. A higher share means the economy is channelling more output into future capacity.\n\nWhy it matters \u2014 Investment is the engine of medium-term growth; India's rate shows how much of its growth is capital-led.",
+      "details": "What it shows \u2014 Gross capital formation is the share of GDP spent on new fixed assets and inventory build-up. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 34.91% in 2025. A higher share means the economy is channelling more output into future capacity.\n\nWhy it matters \u2014 Investment is the engine of medium-term growth; India's rate shows how much of its growth is capital-led.",
       "category": "Economy & Markets",
       "subgroup": "Savings, Investment & Media",
       "position": 93,
@@ -14511,10 +14511,10 @@
               30.1,
               28.92,
               32.12,
+              34.33,
               34.41,
-              34.5,
-              34.35,
-              34.6
+              34.43,
+              34.91
             ]
           }
         ],
@@ -14522,7 +14522,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Gross Capital Formation: India's annual series, 1980 to 2025; the latest value is 34.6%. Source: World Bank API NE.GDI.TOTL.ZS (IMF / World Bank national accounts); latest year with data: 2025.",
+        "note": "Gross Capital Formation: India's annual series, 1980 to 2025; the latest value is 34.91%. Source: World Bank API NE.GDI.TOTL.ZS (IMF / World Bank national accounts); latest year with data: 2025.",
         "source": "World Bank API NE.GDI.TOTL.ZS",
         "unit": "%"
       }
@@ -14635,10 +14635,10 @@
               30.1,
               28.92,
               32.12,
+              34.33,
               34.41,
-              34.5,
-              34.35,
-              34.6
+              34.43,
+              34.91
             ]
           },
           {
@@ -14690,7 +14690,7 @@
               42.36,
               41.13,
               40.48,
-              null
+              38.93
             ]
           },
           {
@@ -14832,21 +14832,21 @@
               20.89,
               18.01,
               19.53,
-              21.27,
+              21.26,
+              19.46,
+              19.78,
+              20.1,
               19.47,
-              19.79,
-              20.14,
-              19.5,
-              19.71,
-              20.69,
-              21.65,
-              21.38,
-              21.73,
-              22.67,
-              23.28,
-              21.99,
-              21.5,
-              21.93
+              19.64,
+              20.6,
+              21.51,
+              21.21,
+              21.54,
+              22.43,
+              22.99,
+              21.78,
+              20.9,
+              21.36
             ]
           },
           {
@@ -14971,12 +14971,13 @@
       "color": "#ff9933",
       "suffix": "%",
       "source_url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=IN",
-      "details": "What it shows \u2014 Gross capital formation is the share of GDP spent on new fixed assets and inventory build-up. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 1 of 12 (1 = highest value). A higher share means the economy is channelling more output into future capacity.\n\nWhy it matters \u2014 Investment is the engine of medium-term growth; India's rate shows how much of its growth is capital-led.",
+      "details": "What it shows \u2014 Gross capital formation is the share of GDP spent on new fixed assets and inventory build-up. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 2 of 13 (1 = highest value). A higher share means the economy is channelling more output into future capacity.\n\nWhy it matters \u2014 Investment is the engine of medium-term growth; India's rate shows how much of its growth is capital-led.",
       "category": "Economy & Markets",
       "subgroup": "Savings, Investment & Media",
       "position": 95,
       "series": {
         "labels": [
+          "China",
           "India",
           "Indonesia",
           "Sri Lanka",
@@ -14995,18 +14996,19 @@
             "label": "Gross Capital Formation: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              34.6,
+              38.93,
+              34.91,
               30.62,
               29.65,
               29.4,
               28.54,
               25.89,
-              21.94,
-              21.93,
-              19.69,
+              22.41,
+              21.36,
+              19.57,
               17.08,
-              14.28,
-              13.87
+              14.38,
+              13.37
             ]
           }
         ],
@@ -15014,7 +15016,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Gross Capital Formation, 2025: India ranks 1 of 12 (1 = highest value). Source: World Bank API NE.GDI.TOTL.ZS (IMF / World Bank national accounts); latest year with data: 2025.",
+        "note": "Gross Capital Formation, 2025: India ranks 2 of 13 (1 = highest value). Source: World Bank API NE.GDI.TOTL.ZS (IMF / World Bank national accounts); latest year with data: 2025.",
         "source": "World Bank API NE.GDI.TOTL.ZS",
         "unit": "%"
       }
@@ -15027,7 +15029,7 @@
       "color": "#ff9933",
       "suffix": " int. $",
       "source_url": "https://data.worldbank.org/indicator/NY.GNP.PCAP.PP.CD?locations=IN",
-      "details": "What it shows \u2014 Gross national income per person converted at purchasing-power-parity so prices are comparable across countries. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 11,600 int. $ in 2025. Higher means more income per resident after adjusting for local price levels.\n\nWhy it matters \u2014 PPP income shows real living standards better than market exchange rates do.",
+      "details": "What it shows \u2014 Gross national income per person converted at purchasing-power-parity so prices are comparable across countries. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 11,680 int. $ in 2025. Higher means more income per resident after adjusting for local price levels.\n\nWhy it matters \u2014 PPP income shows real living standards better than market exchange rates do.",
       "category": "Economy & Markets",
       "subgroup": "Savings, Investment & Media",
       "position": 96,
@@ -15107,10 +15109,10 @@
               6880,
               6670,
               7720,
-              8810,
-              9710,
-              10580,
-              11600
+              8830,
+              9750,
+              10630,
+              11680
             ]
           }
         ],
@@ -15118,7 +15120,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "GNI per Capita (PPP): India's annual series, 1990 to 2025; the latest value is 11,600 int. $. Source: World Bank API NY.GNP.PCAP.PP.CD (IMF / World Bank national accounts); latest year with data: 2025.",
+        "note": "GNI per Capita (PPP): India's annual series, 1990 to 2025; the latest value is 11,680 int. $. Source: World Bank API NY.GNP.PCAP.PP.CD (IMF / World Bank national accounts); latest year with data: 2025.",
         "source": "World Bank API NY.GNP.PCAP.PP.CD",
         "unit": "int. $"
       }
@@ -15158,20 +15160,20 @@
             "label": "GNI per Capita (PPP): Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              89490,
-              78140,
-              65110,
-              64210,
-              58920,
+              89890,
+              78110,
+              65080,
+              63940,
+              59050,
               49220,
-              29160,
-              22670,
+              29170,
+              22710,
               17190,
               16750,
-              15600,
-              11600,
+              16240,
+              11680,
               10710,
-              6430,
+              6440,
               6250
             ]
           }
@@ -17411,13 +17413,13 @@
     },
     {
       "key": "connectivity_mix",
-      "title": "Mobile vs Fixed Broadband Subscriptions (2024)",
+      "title": "Mobile vs Fixed Broadband Subscriptions (2025)",
       "subtitle": "Subscriptions per 100 people",
       "frequency": "Derived from annual data",
       "color": "#ff9933",
       "suffix": " per 100 people",
       "source_url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=IN",
-      "details": "Latest year reported for every slice (2024). Each slice is the corresponding dashboard series.",
+      "details": "Latest year reported for every slice (2025). Each slice is the corresponding dashboard series.",
       "category": "Economy & Markets",
       "subgroup": "UPI, Cards & Digital Payments",
       "position": 122,
@@ -17428,11 +17430,11 @@
         ],
         "datasets": [
           {
-            "label": "Mobile vs Fixed Broadband Subscriptions (2024)",
+            "label": "Mobile vs Fixed Broadband Subscriptions (2025)",
             "color": "#ff9933",
             "values": [
-              79.35,
-              3.15
+              84.99,
+              4.1
             ]
           }
         ],
@@ -17440,7 +17442,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest year reported for every slice (2024). Each slice is the corresponding dashboard series.",
+        "note": "Latest year reported for every slice (2025). Each slice is the corresponding dashboard series.",
         "source": "World Bank API IT.CEL.SETS.P2; World Bank API IT.NET.BBND.P2",
         "unit": "per 100 people"
       }
@@ -37933,33 +37935,33 @@
               41.0924821982676,
               39.0659687962891,
               39.825351677532,
-              41.3437167110651,
-              39.3846972550148,
-              40.3516512369392,
-              42.7515580248472,
-              42.0860273767475,
-              41.5849235838776,
-              40.2896134622547,
-              38.6333911913009,
-              38.6268263019613,
-              41.6038246201552,
-              38.8780587034235,
-              35.9969148408834,
-              34.3120367117561,
-              35.777144264307,
-              34.2739627109778,
-              32.8255300200485,
-              34.4088678062413,
-              33.2976974188253,
-              32.3267496865056,
-              32.6065348775622,
-              31.3805304117853,
-              29.7181383564993,
+              41.3437167095778,
+              39.384697253957,
+              40.3516512375621,
+              42.7515580240494,
+              42.0860273764964,
+              41.5849235834214,
+              40.2896134618275,
+              38.6333911905028,
+              38.6268263014182,
+              41.603824619709,
+              38.8780587030456,
+              35.9969148405313,
+              34.3120367116472,
+              35.7771442645954,
+              34.2739627111553,
+              32.8255300202913,
+              34.4088678065813,
+              33.2976974186517,
+              32.3267496863504,
+              32.6065348776066,
+              31.3805304116663,
+              29.7181383566399,
               28.6411462697276,
-              27.9723784011745,
-              28.7698223693608,
-              27.8396057996888,
-              27.5848881365411,
+              27.9723784007048,
+              28.7698223699896,
+              27.8396058004997,
+              27.5848881364022,
               27.6627054102247,
               26.8969194477949,
               27.0545587671255,
@@ -37991,10 +37993,10 @@
               16.7555683032837,
               18.6685376603727,
               17.3725615260314,
-              18.2106659929942,
-              17.6565389328245,
-              17.5735799524173,
-              16.2342483910129
+              18.1248952722369,
+              17.5609748459808,
+              17.5376363762046,
+              16.5435987397818
             ]
           }
         ],
@@ -38155,10 +38157,10 @@
               24.5914753075066,
               25.1229058078344,
               26.466523606501,
-              25.6040259797277,
-              25.5525555206094,
-              25.1722625905927,
-              25.2049600095376
+              25.5668379686619,
+              25.4758978640946,
+              25.2041533689031,
+              25.2398599304029
             ]
           }
         ],
@@ -46094,10 +46096,10 @@
               13.46,
               14.12,
               14.38,
-              13.33,
-              13.31,
-              13.14,
-              13.47
+              13.3,
+              13.27,
+              13.16,
+              13.52
             ]
           },
           {
@@ -46173,34 +46175,34 @@
               null,
               null,
               null,
-              16.09,
-              15.77,
-              15.46,
-              15.12,
-              13.92,
-              13.45,
-              13.32,
-              13.17,
-              12.98,
-              12.99,
-              12.77,
-              12.22,
-              11.7,
-              11.91,
-              11.95,
-              11.86,
-              11.77,
-              11.62,
-              11.61,
-              11.16,
-              11.18,
-              11.28,
-              10.98,
-              10.47,
+              16.05,
+              15.73,
+              15.42,
+              15.07,
+              13.88,
+              13.41,
+              13.27,
+              13.14,
+              12.95,
+              12.96,
+              12.74,
+              12.17,
+              11.64,
+              11.8,
+              11.85,
+              11.74,
+              11.59,
+              11.35,
+              11.27,
+              10.8,
+              10.73,
+              10.93,
               10.53,
-              null,
-              null,
-              null,
+              10.1,
+              10.19,
+              10.25,
+              10.16,
+              9.88,
               null
             ]
           },
@@ -46292,20 +46294,20 @@
               17.34,
               19.43,
               20.12,
-              20.05,
-              19.76,
-              20.11,
-              20.14,
-              20.41,
+              20.04,
+              19.74,
+              20.07,
               20.09,
-              19.81,
-              19.31,
-              18.53,
-              18.57,
-              18.32,
-              18.94,
-              18.01,
-              17.61
+              20.35,
+              20.02,
+              19.71,
+              19.2,
+              18.4,
+              18.44,
+              18.25,
+              18.62,
+              18.08,
+              17.38
             ]
           },
           {
@@ -46444,8 +46446,8 @@
           "Russia",
           "India",
           "Pakistan",
-          "South Africa",
           "Brazil",
+          "South Africa",
           "France",
           "United Kingdom",
           "Nepal"
@@ -46458,15 +46460,15 @@
               24.73,
               22.44,
               19.07,
-              17.61,
+              17.38,
               17.12,
               13.66,
-              13.47,
-              13.02,
-              12.25,
+              13.52,
+              12.98,
               11.77,
-              9.49,
-              7.68,
+              11.44,
+              9.45,
+              7.67,
               4.98
             ]
           }
@@ -72700,7 +72702,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -72722,6 +72725,7 @@
               10,
               10,
               10,
+              9,
               9
             ]
           }
@@ -72730,61 +72734,59 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Rank 1 = highest value among countries reporting in each year (at least 10 reporting); latest 2024: rank 9. Source indicator(s): TX.VAL.TECH.CD.",
+        "note": "Rank 1 = highest value among countries reporting in each year (at least 10 reporting); latest 2025: rank 9. Source indicator(s): TX.VAL.TECH.CD.",
         "source": "World Bank API TX.VAL.TECH.CD",
         "unit": ""
       }
     },
     {
       "key": "innov_tech_usd_share",
-      "title": "Peer-Group Share of High-Tech Exports in US$ (2024)",
-      "subtitle": "How high-tech exports in us$ is split across 15 economies",
+      "title": "Peer-Group Share of High-Tech Exports in US$ (2025)",
+      "subtitle": "How high-tech exports in us$ is split across 14 economies",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.CD?locations=IN",
-      "details": "What it shows \u2014 Each country's slice of the combined high-tech exports in us$ of the peer group.\n\nHow to read it \u2014 India's slice is 2.3% of the group total; compare it with its share of population or GDP.\n\nWhy it matters \u2014 Share of global output is a direct measure of whether India is gaining weight in innovation.",
+      "details": "What it shows \u2014 Each country's slice of the combined high-tech exports in us$ of the peer group.\n\nHow to read it \u2014 India's slice is 2.5% of the group total; compare it with its share of population or GDP.\n\nWhy it matters \u2014 Share of global output is a direct measure of whether India is gaining weight in innovation.",
       "category": "Industry, Energy & Technology",
       "subgroup": "R&D & Global Innovation",
       "position": 585,
       "series": {
         "labels": [
           "China",
+          "Singapore",
           "Germany",
           "United States",
-          "Singapore",
           "South Korea",
-          "Vietnam",
           "France",
-          "Japan",
+          "Vietnam",
           "United Kingdom",
+          "Japan",
           "India",
           "Israel",
-          "Russia",
           "Indonesia",
           "Brazil",
           "South Africa"
         ],
         "datasets": [
           {
-            "label": "Peer-Group Share of High-Tech Exports in US$ (2024)",
+            "label": "Peer-Group Share of High-Tech Exports in US$ (2025)",
             "color": "#ff9933",
             "values": [
-              856764726389,
-              246637611895,
-              232906639404,
-              223592699065,
-              216203069107,
+              913953896393,
+              285334594515,
+              278099031444,
+              256030171708,
+              249294203536,
+              136532454093,
               132776576635,
-              116591262278,
-              102451366263,
-              84767727807,
-              54140883629,
-              19428780000,
-              10598637533,
-              10407239550,
-              8694667841,
-              2453906343
+              108964601758,
+              108472119773,
+              63799074596,
+              20632299000,
+              14088459924,
+              9325223473,
+              2313600893
             ]
           }
         ],
@@ -72792,7 +72794,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value within three years of 2024; India holds 2.3% of this peer-group total. Source indicator(s): TX.VAL.TECH.CD.",
+        "note": "Latest value within three years of 2025; India holds 2.5% of this peer-group total. Source indicator(s): TX.VAL.TECH.CD.",
         "source": "World Bank API TX.VAL.TECH.CD",
         "unit": ""
       }
@@ -72908,9 +72910,9 @@
       "series": {
         "labels": [
           "United States",
-          "United Kingdom",
           "Japan",
           "Germany",
+          "United Kingdom",
           "France",
           "Singapore",
           "China",
@@ -72928,9 +72930,9 @@
             "color": "#ff9933",
             "values": [
               195270000000,
-              54639771170.81,
               54528374130.33,
               50227662041.69,
+              40420758214.35,
               22060062442.21,
               15680446671,
               13069938163.36,
@@ -73000,7 +73002,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -73040,7 +73043,8 @@
               15,
               15,
               15,
-              15
+              15,
+              10
             ]
           }
         ],
@@ -73048,7 +73052,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Rank 1 = highest value among countries reporting in each year (at least 10 reporting); latest 2024: rank 15. Source indicator(s): IT.NET.USER.ZS.",
+        "note": "Rank 1 = highest value among countries reporting in each year (at least 10 reporting); latest 2025: rank 10. Source indicator(s): IT.NET.USER.ZS.",
         "source": "World Bank API IT.NET.USER.ZS",
         "unit": ""
       }
@@ -76375,7 +76379,7 @@
       "color": "#ff9933",
       "suffix": "% GDP",
       "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Net foreign direct investment inflows as a share of GDP.\n\nHow to read it \u2014 The line plots India's own history from 1980 to 2025; the last point is 1.03% GDP.\n\nWhy it matters \u2014 FDI brings capital, technology and management know-how to new ventures.",
+      "details": "What it shows \u2014 Net foreign direct investment inflows as a share of GDP.\n\nHow to read it \u2014 The line plots India's own history from 1980 to 2025; the last point is 1.04% GDP.\n\nWhy it matters \u2014 FDI brings capital, technology and management know-how to new ventures.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Research Talent & Startups",
       "position": 618,
@@ -76475,10 +76479,10 @@
               1.78,
               2.41,
               1.41,
-              1.54,
-              0.8023,
-              0.7216,
-              1.03
+              1.53,
+              0.7998,
+              0.7218,
+              1.04
             ]
           }
         ],
@@ -76579,10 +76583,10 @@
               1.78,
               2.41,
               1.41,
-              1.54,
-              0.8023,
-              0.7216,
-              1.03
+              1.53,
+              0.7998,
+              0.7218,
+              1.04
             ]
           },
           {
@@ -76746,11 +76750,11 @@
               0.6678,
               0.5502,
               0.5026,
-              1.14,
+              1.13,
               1.39,
               1.03,
-              0.6859,
-              0.8441
+              0.6839,
+              0.8399
             ]
           },
           {
@@ -76780,19 +76784,19 @@
               2.48,
               2.55,
               1.82,
-              1.77,
-              0.4378,
+              1.76,
+              0.4372,
               1.82,
               1.64,
-              2.89,
-              4,
-              1.91,
-              4.49,
-              2.93,
-              1.82,
-              1.99,
-              1.34,
-              1.88
+              2.88,
+              3.98,
+              1.89,
+              4.45,
+              2.91,
+              1.81,
+              1.98,
+              1.32,
+              1.86
             ]
           },
           {
@@ -76832,9 +76836,9 @@
               2.59,
               2.78,
               3.87,
-              2.86,
+              2.97,
               3.39,
-              3.41
+              3.73
             ]
           }
         ],
@@ -76855,21 +76859,21 @@
       "color": "#ff9933",
       "suffix": "% GDP",
       "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Net foreign direct investment inflows as a share of GDP.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 9 of 15 at 1.03% GDP.\n\nWhy it matters \u2014 FDI brings capital, technology and management know-how to new ventures.",
+      "details": "What it shows \u2014 Net foreign direct investment inflows as a share of GDP.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 8 of 15 at 1.04% GDP.\n\nWhy it matters \u2014 FDI brings capital, technology and management know-how to new ventures.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Research Talent & Startups",
       "position": 620,
       "series": {
         "labels": [
           "Singapore",
-          "Israel",
           "Vietnam",
+          "Israel",
           "Brazil",
           "Germany",
           "France",
           "Indonesia",
-          "Japan",
           "India",
+          "Japan",
           "United States",
           "United Kingdom",
           "South Korea",
@@ -76883,20 +76887,20 @@
             "color": "#ff9933",
             "values": [
               26.34,
-              4.3,
               4.27,
-              3.41,
-              1.88,
+              4.18,
+              3.73,
+              1.86,
               1.81,
               1.57,
-              1.03,
+              1.04,
               1.03,
               0.9978,
-              0.9391,
-              0.8441,
+              0.9377,
+              0.8399,
               0.4348,
               0.4102,
-              -0.5058
+              -0.4805
             ]
           }
         ],
@@ -76904,7 +76908,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 9 of 15 in this peer group. Source indicator(s): BX.KLT.DINV.WD.GD.ZS.",
+        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 8 of 15 in this peer group. Source indicator(s): BX.KLT.DINV.WD.GD.ZS.",
         "source": "World Bank API BX.KLT.DINV.WD.GD.ZS",
         "unit": "% GDP"
       }
@@ -76988,7 +76992,7 @@
               0.12,
               -0.73,
               -0.08,
-              0.31
+              0.32
             ]
           }
         ],
@@ -77009,7 +77013,7 @@
       "color": "#ff9933",
       "suffix": "% mfg exports",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS?locations=IN",
-      "details": "What it shows \u2014 High-technology exports (aerospace, computers, pharmaceuticals, instruments, electrical machinery) as a share of manufactured exports.\n\nHow to read it \u2014 The line plots India's own history from 2009 to 2024; the last point is 18.57% mfg exports.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
+      "details": "What it shows \u2014 High-technology exports (aerospace, computers, pharmaceuticals, instruments, electrical machinery) as a share of manufactured exports.\n\nHow to read it \u2014 The line plots India's own history from 2009 to 2025; the last point is 20.41% mfg exports.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
       "category": "Industry, Energy & Technology",
       "subgroup": "High-Tech Trade & IP Payments",
       "position": 622,
@@ -77030,7 +77034,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -77052,7 +77057,8 @@
               10.21,
               12.68,
               14.93,
-              18.57
+              18.57,
+              20.41
             ]
           }
         ],
@@ -77060,7 +77066,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "India's annual series from 2009 to 2024; years without a reported value are omitted. Source indicator(s): TX.VAL.TECH.MF.ZS.",
+        "note": "India's annual series from 2009 to 2025; years without a reported value are omitted. Source indicator(s): TX.VAL.TECH.MF.ZS.",
         "source": "World Bank API TX.VAL.TECH.MF.ZS",
         "unit": "% mfg exports"
       }
@@ -77096,7 +77102,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -77120,7 +77127,8 @@
               10.21,
               12.68,
               14.93,
-              18.57
+              18.57,
+              20.41
             ]
           },
           {
@@ -77144,7 +77152,8 @@
               30.22,
               27.77,
               26.57,
-              26.28
+              26.28,
+              26.73
             ]
           },
           {
@@ -77168,7 +77177,8 @@
               19.9,
               20.58,
               21.85,
-              24.32
+              24.32,
+              26.5
             ]
           },
           {
@@ -77191,8 +77201,9 @@
               18.63,
               18,
               18.26,
-              17.12,
-              17.55
+              17.1,
+              17.55,
+              18.23
             ]
           },
           {
@@ -77216,7 +77227,8 @@
               36.01,
               36.12,
               30.28,
-              36.26
+              36.26,
+              39.98
             ]
           },
           {
@@ -77239,8 +77251,9 @@
               15.5,
               15.39,
               17.5,
-              17.92,
-              17.98
+              17.77,
+              17.95,
+              18.81
             ]
           },
           {
@@ -77264,7 +77277,8 @@
               9,
               9.11,
               9.85,
-              11.11
+              11.11,
+              11.22
             ]
           }
         ],
@@ -77279,13 +77293,13 @@
     },
     {
       "key": "innov_tech_share_rank",
-      "title": "High-Tech Exports: Peer Ranking (2024)",
-      "subtitle": "High-Tech Exports, India against 15 peer economies",
+      "title": "High-Tech Exports: Peer Ranking (2025)",
+      "subtitle": "High-Tech Exports, India against 14 peer economies",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": "% mfg exports",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS?locations=IN",
-      "details": "What it shows \u2014 High-technology exports (aerospace, computers, pharmaceuticals, instruments, electrical machinery) as a share of manufactured exports.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 9 of 15 at 18.57% mfg exports.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
+      "details": "What it shows \u2014 High-technology exports (aerospace, computers, pharmaceuticals, instruments, electrical machinery) as a share of manufactured exports.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 9 of 14 at 20.41% mfg exports.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
       "category": "Industry, Energy & Technology",
       "subgroup": "High-Tech Trade & IP Payments",
       "position": 624,
@@ -77303,30 +77317,28 @@
           "Germany",
           "Japan",
           "Brazil",
-          "Russia",
           "Indonesia",
           "South Africa"
         ],
         "datasets": [
           {
-            "label": "High-Tech Exports: Peer Ranking (2024)",
+            "label": "High-Tech Exports: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              59.43,
+              64.46,
               44.26,
-              37.23,
-              36.26,
-              29.23,
-              26.28,
-              24.32,
-              23.14,
-              18.57,
-              17.98,
-              17.55,
-              11.11,
-              9.73,
-              8.71,
-              5.71
+              40.6,
+              39.98,
+              35.31,
+              26.73,
+              26.5,
+              25.23,
+              20.41,
+              18.81,
+              18.23,
+              11.22,
+              10.54,
+              5.22
             ]
           }
         ],
@@ -77334,7 +77346,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value per country within three years of India's 2024 observation (WB data). India ranks 9 of 15 in this peer group. Source indicator(s): TX.VAL.TECH.MF.ZS.",
+        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 9 of 14 in this peer group. Source indicator(s): TX.VAL.TECH.MF.ZS.",
         "source": "World Bank API TX.VAL.TECH.MF.ZS",
         "unit": "% mfg exports"
       }
@@ -77347,7 +77359,7 @@
       "color": "#ff9933",
       "suffix": "pp",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS?locations=IN",
-      "details": "What it shows \u2014 Annual change in India's high-tech exports.\n\nHow to read it \u2014 Bars above zero are increases; the latest change is +3.6pp in 2024.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
+      "details": "What it shows \u2014 Annual change in India's high-tech exports.\n\nHow to read it \u2014 Bars above zero are increases; the latest change is +1.8pp in 2025.\n\nWhy it matters \u2014 It shows whether India's export basket is climbing from basic goods toward technology-intensive products.",
       "category": "Industry, Energy & Technology",
       "subgroup": "High-Tech Trade & IP Payments",
       "position": 625,
@@ -77367,7 +77379,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -77388,7 +77401,8 @@
               -0.82,
               2.47,
               2.25,
-              3.64
+              3.64,
+              1.84
             ]
           }
         ],
@@ -77409,7 +77423,7 @@
       "color": "#ff9933",
       "suffix": " US$",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.CD?locations=IN",
-      "details": "What it shows \u2014 Value of high-technology exports in current US dollars.\n\nHow to read it \u2014 The line plots India's own history from 2009 to 2024; the last point is 54,140,883,629 US$.\n\nWhy it matters \u2014 Absolute value reflects how much foreign exchange India earns from advanced products.",
+      "details": "What it shows \u2014 Value of high-technology exports in current US dollars.\n\nHow to read it \u2014 The line plots India's own history from 2009 to 2025; the last point is 63,799,074,596 US$.\n\nWhy it matters \u2014 Absolute value reflects how much foreign exchange India earns from advanced products.",
       "category": "Industry, Energy & Technology",
       "subgroup": "High-Tech Trade & IP Payments",
       "position": 626,
@@ -77430,7 +77444,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -77452,7 +77467,8 @@
               27447578528,
               35784973166,
               40942449667,
-              54140883629
+              54140883629,
+              63799074596
             ]
           }
         ],
@@ -77460,7 +77476,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "India's annual series from 2009 to 2024; years without a reported value are omitted. Source indicator(s): TX.VAL.TECH.CD.",
+        "note": "India's annual series from 2009 to 2025; years without a reported value are omitted. Source indicator(s): TX.VAL.TECH.CD.",
         "source": "World Bank API TX.VAL.TECH.CD",
         "unit": "US$"
       }
@@ -77494,7 +77510,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -77516,7 +77533,8 @@
               244.6,
               319,
               364.9,
-              482.6
+              482.6,
+              568.6
             ]
           },
           {
@@ -77538,7 +77556,8 @@
               260.3,
               257,
               229.4,
-              238.2
+              238.2,
+              254.1
             ]
           },
           {
@@ -77560,7 +77579,8 @@
               112.1,
               127.1,
               138.1,
-              154.3
+              154.3,
+              169.6
             ]
           },
           {
@@ -77581,8 +77601,9 @@
               99,
               112.3,
               109.2,
-              98.7,
-              98.6
+              98.6,
+              98.6,
+              104.4
             ]
           },
           {
@@ -77604,7 +77625,8 @@
               196.6,
               202,
               158.7,
-              208.4
+              208.4,
+              240.2
             ]
           },
           {
@@ -77625,8 +77647,9 @@
               114.9,
               133.5,
               155,
-              163.8,
-              155.4
+              162.5,
+              160.4,
+              175.2
             ]
           },
           {
@@ -77648,7 +77671,8 @@
               75.1,
               91.1,
               95.3,
-              102.8
+              102.8,
+              110.2
             ]
           }
         ],
@@ -77663,54 +77687,52 @@
     },
     {
       "key": "innov_tech_usd_rank",
-      "title": "High-Tech Exports in US$: Peer Ranking (2024)",
-      "subtitle": "High-Tech Exports in US$, India against 15 peer economies",
+      "title": "High-Tech Exports in US$: Peer Ranking (2025)",
+      "subtitle": "High-Tech Exports in US$, India against 14 peer economies",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": " US$",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.TECH.CD?locations=IN",
-      "details": "What it shows \u2014 Value of high-technology exports in current US dollars.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 10 of 15 at 54,140,883,629 US$.\n\nWhy it matters \u2014 Absolute value reflects how much foreign exchange India earns from advanced products.",
+      "details": "What it shows \u2014 Value of high-technology exports in current US dollars.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 10 of 14 at 63,799,074,596 US$.\n\nWhy it matters \u2014 Absolute value reflects how much foreign exchange India earns from advanced products.",
       "category": "Industry, Energy & Technology",
       "subgroup": "High-Tech Trade & IP Payments",
       "position": 628,
       "series": {
         "labels": [
           "China",
+          "Singapore",
           "Germany",
           "United States",
-          "Singapore",
           "South Korea",
-          "Vietnam",
           "France",
-          "Japan",
+          "Vietnam",
           "United Kingdom",
+          "Japan",
           "India",
           "Israel",
-          "Russia",
           "Indonesia",
           "Brazil",
           "South Africa"
         ],
         "datasets": [
           {
-            "label": "High-Tech Exports in US$: Peer Ranking (2024)",
+            "label": "High-Tech Exports in US$: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              856764726389,
-              246637611895,
-              232906639404,
-              223592699065,
-              216203069107,
+              913953896393,
+              285334594515,
+              278099031444,
+              256030171708,
+              249294203536,
+              136532454093,
               132776576635,
-              116591262278,
-              102451366263,
-              84767727807,
-              54140883629,
-              19428780000,
-              10598637533,
-              10407239550,
-              8694667841,
-              2453906343
+              108964601758,
+              108472119773,
+              63799074596,
+              20632299000,
+              14088459924,
+              9325223473,
+              2313600893
             ]
           }
         ],
@@ -77718,7 +77740,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value per country within three years of India's 2024 observation (WB data). India ranks 10 of 15 in this peer group. Source indicator(s): TX.VAL.TECH.CD.",
+        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 10 of 14 in this peer group. Source indicator(s): TX.VAL.TECH.CD.",
         "source": "World Bank API TX.VAL.TECH.CD",
         "unit": "US$"
       }
@@ -78666,14 +78688,14 @@
               175210497000,
               127007738000,
               76276564000,
-              54015487600,
+              54015258400,
               25288790600,
               18959332800,
               17983009800,
               10641033000,
-              7041179600,
+              7089671400,
               2470805000,
-              979676400,
+              991646900,
               775205800
             ]
           }
@@ -79204,9 +79226,9 @@
       "series": {
         "labels": [
           "United States",
-          "United Kingdom",
           "Japan",
           "Germany",
+          "United Kingdom",
           "France",
           "Singapore",
           "China",
@@ -79224,9 +79246,9 @@
             "color": "#ff9933",
             "values": [
               195270000000,
-              54639771170.81,
               54528374130.33,
               50227662041.69,
+              40420758214.35,
               22060062442.21,
               15680446671,
               13069938163.36,
@@ -79794,7 +79816,7 @@
               768.7,
               671.4,
               1029.4,
-              1298.5
+              1349.5
             ]
           }
         ],
@@ -79824,8 +79846,8 @@
           "United States",
           "China",
           "Japan",
-          "Germany",
           "United Kingdom",
+          "Germany",
           "Singapore",
           "India",
           "France",
@@ -79844,13 +79866,13 @@
               61408000000,
               46629335623.43,
               34780573547.29,
+              33465142597.53,
               30145537080.78,
-              30136994540,
               20692034112.2,
               18764908516.91,
               17667330139.7,
               14142900000,
-              12330577067.63,
+              12814618036.64,
               3669200000,
               2485828176.67,
               2456030000,
@@ -81098,7 +81120,7 @@
               0.0463,
               0.0708,
               0.139,
-              0.273,
+              0.2732,
               0.5275,
               0.6601,
               1.54,
@@ -81202,7 +81224,7 @@
               0.0463,
               0.0708,
               0.139,
-              0.273,
+              0.2732,
               0.5275,
               0.6601,
               1.54,
@@ -81243,8 +81265,8 @@
               0.005,
               0.0131,
               0.0324,
-              0.169,
-              0.708,
+              0.1685,
+              0.7082,
               1.78,
               2.64,
               4.6,
@@ -81268,25 +81290,25 @@
               70.05,
               73.05,
               75.61,
-              90.6,
+              77.48,
               92,
-              91.6
+              91.8
             ]
           },
           {
             "label": "United States",
             "color": "#4c8dff",
             "values": [
-              0.785,
+              0.7847,
               1.16,
               1.72,
               2.27,
               4.86,
               9.24,
-              16.4,
-              21.6,
-              30.1,
-              35.8,
+              16.42,
+              21.62,
+              30.09,
+              35.85,
               43.08,
               49.08,
               58.79,
@@ -81322,13 +81344,13 @@
               0.0203,
               0.0404,
               0.0967,
-              0.401,
-              0.8,
+              0.4013,
+              0.7997,
               1.59,
               4.37,
               9.16,
-              13.4,
-              21.4,
+              13.41,
+              21.39,
               29.99,
               38.53,
               46.59,
@@ -81364,13 +81386,13 @@
               0.0233,
               0.0461,
               0.0984,
-              0.25,
-              0.311,
-              0.82,
+              0.2499,
+              0.3114,
+              0.8197,
               1.62,
               3.6,
               6.78,
-              23.6,
+              23.55,
               44.7,
               56.6,
               59.4,
@@ -81396,23 +81418,23 @@
               97.17,
               97.42,
               97.9,
-              null
+              96.09
             ]
           },
           {
             "label": "Germany",
             "color": "#f2c94c",
             "values": [
-              0.126,
-              0.25,
-              0.435,
-              0.464,
-              0.923,
+              0.1259,
+              0.2503,
+              0.4353,
+              0.4636,
+              0.9225,
               1.84,
               3.05,
               6.71,
               9.88,
-              20.8,
+              20.85,
               30.22,
               31.65,
               48.82,
@@ -81438,7 +81460,7 @@
               91.63,
               92.48,
               93.5,
-              null
+              94.58
             ]
           },
           {
@@ -81450,9 +81472,9 @@
               0.0129,
               0.0255,
               0.0377,
-              0.105,
-              0.451,
-              0.786,
+              0.1051,
+              0.4508,
+              0.7861,
               1.48,
               2.04,
               2.87,
@@ -81480,7 +81502,7 @@
               80.53,
               84.15,
               84.46,
-              null
+              84.92
             ]
           }
         ],
@@ -81507,18 +81529,18 @@
       "position": 654,
       "series": {
         "labels": [
+          "Singapore",
           "South Korea",
+          "Russia",
           "United Kingdom",
           "United States",
-          "Singapore",
-          "Russia",
           "Germany",
           "China",
           "France",
           "Israel",
+          "Vietnam",
           "Japan",
           "Brazil",
-          "Vietnam",
           "South Africa",
           "Indonesia",
           "India"
@@ -81528,20 +81550,20 @@
             "label": "Internet Users: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              97.9,
+              97.37,
+              96.09,
+              95.57,
               95.47,
               94.69,
-              94.38,
-              94.36,
-              93.5,
-              91.6,
-              88.65,
+              94.58,
+              91.8,
+              89.59,
               88.18,
+              87.12,
               85.54,
-              84.46,
-              84.15,
+              84.92,
               78.36,
-              72.78,
+              77.63,
               70
             ]
           }
@@ -81655,7 +81677,7 @@
       "color": "#ff9933",
       "suffix": " per 100",
       "source_url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=IN",
-      "details": "What it shows \u2014 Mobile cellular subscriptions per 100 people (ITU).\n\nHow to read it \u2014 The line plots India's own history from 1980 to 2024; the last point is 79.35 per 100.\n\nWhy it matters \u2014 Mobile connectivity is how most Indians reach digital public infrastructure and apps.",
+      "details": "What it shows \u2014 Mobile cellular subscriptions per 100 people (ITU).\n\nHow to read it \u2014 The line plots India's own history from 1980 to 2025; the last point is 84.99 per 100.\n\nWhy it matters \u2014 Mobile connectivity is how most Indians reach digital public infrastructure and apps.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Digital Technology Adoption",
       "position": 656,
@@ -81705,7 +81727,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -81728,10 +81751,10 @@
               0,
               0,
               0.008,
-              0.0334,
-              0.088,
-              0.117,
-              0.1811,
+              0.0335,
+              0.0883,
+              0.1173,
+              0.1815,
               0.3381,
               0.6067,
               1.18,
@@ -81756,7 +81779,8 @@
               81.6,
               80.18,
               80.56,
-              79.35
+              79.35,
+              84.99
             ]
           }
         ],
@@ -81764,7 +81788,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "India's annual series from 1980 to 2024; years without a reported value are omitted. Source indicator(s): IT.CEL.SETS.P2.",
+        "note": "India's annual series from 1980 to 2025; years without a reported value are omitted. Source indicator(s): IT.CEL.SETS.P2.",
         "source": "World Bank API IT.CEL.SETS.P2",
         "unit": "per 100"
       }
@@ -81817,7 +81841,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -81825,40 +81850,41 @@
             "color": "#e5484d",
             "values": [
               100,
-              255.8,
-              941.3,
-              3360,
-              8179.5,
-              18762.1,
-              35137.4,
-              67328.7,
-              120533.7,
-              217193.5,
-              422938.8,
-              713253.8,
-              1008177.2,
-              1313327.4,
-              1619440,
-              1891269.4,
-              2203002.9,
-              2599803.1,
-              3027744,
-              3505226.4,
-              4002686.5,
-              4566275.4,
-              5114337.5,
-              5613293.2,
-              5835669,
-              5828043.2,
-              6122389.8,
-              6554378.9,
-              7319942.8,
-              7725604.4,
-              7588709.4,
-              7651385.9,
-              7821637.7,
-              8076812.1,
-              8297672.7
+              255.7,
+              940.6,
+              3355.5,
+              8167.1,
+              18729.5,
+              35058.2,
+              67140.5,
+              120134.5,
+              216353.2,
+              422894.3,
+              713178.7,
+              1008071,
+              1313189.1,
+              1619269.4,
+              1891070.3,
+              2202770.9,
+              2599529.4,
+              3027425.2,
+              3504857.3,
+              4002265,
+              4565794.6,
+              5113798.9,
+              5612702.1,
+              5835054.5,
+              5827429.5,
+              6121745.1,
+              6553688.8,
+              7319172,
+              7724790.9,
+              7587910.3,
+              7650580.2,
+              7820814.1,
+              8075961.6,
+              8296798.9,
+              8313376.9
             ]
           },
           {
@@ -81866,40 +81892,41 @@
             "color": "#4c8dff",
             "values": [
               100,
-              141.1,
-              203,
-              290.5,
-              432.1,
-              597.2,
-              768.9,
-              953.5,
-              1178.2,
-              1447.3,
-              1826.4,
-              2122.6,
-              2319.4,
-              2601.9,
-              2964.2,
-              3234.7,
-              3609.2,
-              3878.4,
-              4023.4,
-              4181.5,
-              4304.2,
-              4446.2,
-              4514,
-              4557.8,
-              4688.3,
-              4781.9,
-              4825.1,
-              4807.6,
-              4880.6,
-              4945.7,
-              4876.9,
-              4992.8,
-              5108.4,
-              5278.6,
-              5315.2
+              141.3,
+              203.8,
+              292.3,
+              436,
+              604.1,
+              779.8,
+              970,
+              1202.1,
+              1480.3,
+              1865.3,
+              2167.9,
+              2368.9,
+              2657.4,
+              3027.4,
+              3303.6,
+              3686.1,
+              3961.1,
+              4109.2,
+              4270.6,
+              4395.9,
+              4541,
+              4610.3,
+              4654.9,
+              4788.3,
+              4883.8,
+              4927.9,
+              4910.1,
+              4984.7,
+              5051.1,
+              4980.9,
+              5099.3,
+              5217.3,
+              5391.2,
+              5428.6,
+              5482.2
             ]
           },
           {
@@ -81907,40 +81934,41 @@
             "color": "#b07cff",
             "values": [
               100,
-              158.3,
-              196.1,
-              243.4,
-              493.2,
-              1330.4,
-              3049.3,
-              4324.9,
-              5336.6,
-              6400,
-              7491,
-              8376.9,
-              9066.2,
-              9670.8,
-              10197.1,
-              10747.4,
-              11112.4,
-              11940.2,
-              12273.6,
-              12926,
-              13703.8,
-              14767.2,
-              15718.6,
-              16497.7,
-              17642.5,
-              17974.4,
-              18695.9,
-              19375.7,
-              20193.9,
-              20974.9,
-              22004,
-              22728.3,
-              24023,
-              25423.6,
-              null
+              158.1,
+              195.7,
+              242.7,
+              491.4,
+              1324.8,
+              3036.2,
+              4306.7,
+              5314.1,
+              6372.8,
+              7473.6,
+              8357.5,
+              9045.2,
+              9648.4,
+              10173.5,
+              10722.5,
+              11086.6,
+              11912.6,
+              12245.2,
+              12896,
+              13672.1,
+              14732.9,
+              15682.2,
+              16459.5,
+              17601.7,
+              17932.7,
+              18652.6,
+              19330.8,
+              20147.1,
+              20926.3,
+              21953,
+              22675.7,
+              23967.4,
+              25364.7,
+              null,
+              27035.5
             ]
           },
           {
@@ -81948,40 +81976,41 @@
             "color": "#2bb5a0",
             "values": [
               100,
-              205.9,
-              335.4,
-              579,
-              1172.5,
-              1993.9,
-              3841.9,
-              8253.3,
-              16715.1,
-              27789.6,
-              31621.5,
-              34048.6,
-              37708.5,
-              38987.8,
-              42300.2,
-              44187.6,
-              46175.7,
-              50786.7,
-              52011,
-              54462.2,
-              57405.8,
-              58939.8,
-              59621.6,
-              60223.5,
-              62513.4,
-              63747,
-              65894.4,
-              68184.4,
-              70860.4,
-              73389,
-              74984.6,
-              77490,
-              81994,
-              89400.2,
-              95139.1
+              206,
+              335.5,
+              579.1,
+              1172.3,
+              1993.3,
+              3840.3,
+              8249.8,
+              16707.5,
+              27777.3,
+              31593.9,
+              34018.8,
+              37675.5,
+              38953.7,
+              42263.2,
+              44148.9,
+              46135.3,
+              50742.3,
+              51965.5,
+              54414.6,
+              57355.5,
+              58888.2,
+              59569.4,
+              60170.8,
+              62458.7,
+              63691.2,
+              65836.7,
+              68124.7,
+              70798.4,
+              73324.8,
+              74919,
+              77422.2,
+              81922.2,
+              89321.9,
+              95055.8,
+              99574.9
             ]
           },
           {
@@ -81989,40 +82018,41 @@
             "color": "#f2c94c",
             "values": [
               100,
-              194.2,
-              352.8,
-              641.2,
-              896.5,
-              1336.9,
-              1973.9,
-              2958.8,
-              4968.8,
-              8370,
-              17157.1,
-              19944.3,
-              20976.6,
-              22976.7,
-              25295.1,
-              28130,
-              30522.7,
-              34463.4,
-              37877.9,
-              37771.9,
-              31841.4,
-              32731,
-              33247,
-              35938.3,
-              35610.2,
-              34181.4,
-              36400.8,
-              38432.8,
-              37542.5,
-              37352.3,
-              37390.9,
-              37012.5,
-              36148.7,
-              36295.5,
-              37602.3
+              193.8,
+              351.1,
+              636.7,
+              890.5,
+              1327.9,
+              1959.1,
+              2937,
+              4960.3,
+              8393.1,
+              17230.1,
+              20029.1,
+              21065.9,
+              23074.5,
+              25402.7,
+              28249.7,
+              30652.5,
+              34610.1,
+              38039.1,
+              37932.6,
+              31976.9,
+              32870.3,
+              33388.5,
+              36091.2,
+              35761.7,
+              34326.8,
+              36555.7,
+              38596.3,
+              37702.3,
+              37511.3,
+              37550,
+              37170,
+              36302.5,
+              36450,
+              37762.3,
+              37002.9
             ]
           },
           {
@@ -82030,40 +82060,41 @@
             "color": "#7fbf4d",
             "values": [
               100,
-              987.3,
-              4637.8,
-              25954.4,
-              80566,
-              177636,
-              339954.1,
-              609954.4,
-              973355.6,
-              1957843.8,
-              3010772,
-              3684044.8,
-              4415176.1,
-              5800983.6,
-              8114536.9,
-              10546944.8,
-              12095322.8,
-              14497339.9,
-              17879618.6,
-              19925107,
-              22971224.2,
-              27115450.7,
-              28499117.2,
-              30861882.9,
-              31701397.6,
-              28884177.2,
-              27136481.3,
-              24423173.6,
-              22956753.8,
-              22001513.3,
-              22288665.1,
-              23684814.8,
-              22876092.8,
-              22825206.6,
-              23030047.9
+              987.4,
+              4638,
+              25954.8,
+              80589,
+              177728.4,
+              340186.4,
+              610454.6,
+              973965,
+              1958358.6,
+              2979540.6,
+              3645829.4,
+              4369376.5,
+              5740808.7,
+              8030362.9,
+              10437539,
+              11969855.3,
+              14346955.8,
+              17694149.3,
+              19718419.4,
+              22732938.5,
+              26834176.1,
+              28203489.4,
+              30541745.7,
+              31372551.9,
+              28584555.1,
+              26854988.5,
+              24169826.5,
+              22718618.3,
+              21773286.7,
+              22057459.8,
+              23439126.9,
+              22638793.9,
+              22588435.6,
+              22791152,
+              22742466.1
             ]
           }
         ],
@@ -82078,54 +82109,54 @@
     },
     {
       "key": "innov_mobile_rank",
-      "title": "Mobile Cellular Subscriptions: Peer Ranking (2024)",
+      "title": "Mobile Cellular Subscriptions: Peer Ranking (2025)",
       "subtitle": "Mobile Cellular Subscriptions, India against 15 peer economies",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": " per 100",
       "source_url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=IN",
-      "details": "What it shows \u2014 Mobile cellular subscriptions per 100 people (ITU).\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 15 of 15 at 79.35 per 100.\n\nWhy it matters \u2014 Mobile connectivity is how most Indians reach digital public infrastructure and apps.",
+      "details": "What it shows \u2014 Mobile cellular subscriptions per 100 people (ITU).\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 15 of 15 at 84.99 per 100.\n\nWhy it matters \u2014 Mobile connectivity is how most Indians reach digital public infrastructure and apps.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Digital Technology Adoption",
       "position": 658,
       "series": {
         "labels": [
           "Russia",
-          "South Africa",
           "Japan",
           "Israel",
+          "South Africa",
           "South Korea",
           "Singapore",
           "China",
           "Germany",
-          "Vietnam",
-          "Indonesia",
           "United Kingdom",
+          "Vietnam",
           "France",
           "United States",
+          "Indonesia",
           "Brazil",
           "India"
         ],
         "datasets": [
           {
-            "label": "Mobile Cellular Subscriptions: Peer Ranking (2024)",
+            "label": "Mobile Cellular Subscriptions: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              186.1,
-              179.34,
-              178.43,
-              177.39,
-              172.52,
-              170.78,
-              131.75,
-              129.15,
-              127.61,
-              122.51,
-              121.64,
-              116.69,
-              113.19,
-              101.93,
-              79.35
+              193.02,
+              190.19,
+              187.2,
+              181.19,
+              180.72,
+              167.47,
+              132.02,
+              126.55,
+              123.24,
+              121.34,
+              116.78,
+              114.31,
+              112.98,
+              101.71,
+              84.99
             ]
           }
         ],
@@ -82133,7 +82164,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value per country within three years of India's 2024 observation (WB data). India ranks 15 of 15 in this peer group. Source indicator(s): IT.CEL.SETS.P2.",
+        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 15 of 15 in this peer group. Source indicator(s): IT.CEL.SETS.P2.",
         "source": "World Bank API IT.CEL.SETS.P2",
         "unit": "per 100"
       }
@@ -82164,10 +82195,10 @@
             "color": "#ff9933",
             "values": [
               0,
-              0.0427,
+              0.0429,
               12.29,
               75.3,
-              80.79
+              81.49
             ]
           }
         ],
@@ -82188,7 +82219,7 @@
       "color": "#ff9933",
       "suffix": " per 100",
       "source_url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2?locations=IN",
-      "details": "What it shows \u2014 Fixed broadband subscriptions per 100 people.\n\nHow to read it \u2014 The line plots India's own history from 2001 to 2024; the last point is 3.15 per 100.\n\nWhy it matters \u2014 Fixed broadband supports high-quality remote work, cloud services and enterprise use.",
+      "details": "What it shows \u2014 Fixed broadband subscriptions per 100 people.\n\nHow to read it \u2014 The line plots India's own history from 2001 to 2025; the last point is 4.10 per 100.\n\nWhy it matters \u2014 Fixed broadband supports high-quality remote work, cloud services and enterprise use.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Digital Technology Adoption",
       "position": 660,
@@ -82217,7 +82248,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -82247,7 +82279,8 @@
               1.95,
               2.35,
               2.75,
-              3.15
+              3.15,
+              4.1
             ]
           }
         ],
@@ -82255,7 +82288,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "India's annual series from 2001 to 2024; years without a reported value are omitted. Source indicator(s): IT.NET.BBND.P2.",
+        "note": "India's annual series from 2001 to 2025; years without a reported value are omitted. Source indicator(s): IT.NET.BBND.P2.",
         "source": "World Bank API IT.NET.BBND.P2",
         "unit": "per 100"
       }
@@ -82297,7 +82330,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -82327,7 +82361,8 @@
               42012.2,
               50711.2,
               59184.1,
-              67917.6
+              67917.6,
+              88488.8
             ]
           },
           {
@@ -82357,7 +82392,8 @@
               142828.6,
               157325.7,
               170084.3,
-              179455.7
+              179455.7,
+              185501.7
             ]
           },
           {
@@ -82387,7 +82423,8 @@
               822.4,
               833.1,
               846.5,
-              863.5
+              863.5,
+              869
             ]
           },
           {
@@ -82417,6 +82454,7 @@
               1192.6,
               1222.5,
               1281.9,
+              null,
               null
             ]
           },
@@ -82447,7 +82485,8 @@
               266.3,
               273.5,
               280.2,
-              287.6
+              287.6,
+              293.9
             ]
           },
           {
@@ -82477,7 +82516,8 @@
               1719.2,
               1740.8,
               1770.6,
-              1779.4
+              1779.4,
+              1799.7
             ]
           },
           {
@@ -82507,7 +82547,8 @@
               10565.5,
               11160.5,
               11941.2,
-              12825.4
+              12876.9,
+              13566.5
             ]
           }
         ],
@@ -82522,13 +82563,13 @@
     },
     {
       "key": "innov_broadband_rank",
-      "title": "Fixed Broadband Subscriptions: Peer Ranking (2024)",
+      "title": "Fixed Broadband Subscriptions: Peer Ranking (2025)",
       "subtitle": "Fixed Broadband Subscriptions, India against 15 peer economies",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": " per 100",
       "source_url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2?locations=IN",
-      "details": "What it shows \u2014 Fixed broadband subscriptions per 100 people.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 15 of 15 at 3.15 per 100.\n\nWhy it matters \u2014 Fixed broadband supports high-quality remote work, cloud services and enterprise use.",
+      "details": "What it shows \u2014 Fixed broadband subscriptions per 100 people.\n\nHow to read it \u2014 Bars are sorted from highest to lowest; India ranks 15 of 15 at 4.10 per 100.\n\nWhy it matters \u2014 Fixed broadband supports high-quality remote work, cloud services and enterprise use.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Digital Technology Adoption",
       "position": 662,
@@ -82546,30 +82587,30 @@
           "Russia",
           "Brazil",
           "Vietnam",
-          "South Africa",
           "Indonesia",
+          "South Africa",
           "India"
         ],
         "datasets": [
           {
-            "label": "Fixed Broadband Subscriptions: Peer Ranking (2024)",
+            "label": "Fixed Broadband Subscriptions: Peer Ranking (2025)",
             "color": "#ff9933",
             "values": [
-              48.93,
-              47.8,
-              47.19,
-              45.61,
+              49.45,
+              48.84,
+              48.78,
+              46.13,
               42.16,
-              38.86,
+              39.11,
               38.63,
-              29.18,
-              27.81,
-              27.13,
-              24.08,
-              23.71,
-              5.35,
-              4.92,
-              3.15
+              31.2,
+              27.45,
+              26.83,
+              25.47,
+              24.36,
+              6.72,
+              5.43,
+              4.1
             ]
           }
         ],
@@ -82577,7 +82618,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Latest value per country within three years of India's 2024 observation (WB data). India ranks 15 of 15 in this peer group. Source indicator(s): IT.NET.BBND.P2.",
+        "note": "Latest value per country within three years of India's 2025 observation (WB data). India ranks 15 of 15 in this peer group. Source indicator(s): IT.NET.BBND.P2.",
         "source": "World Bank API IT.NET.BBND.P2",
         "unit": "per 100"
       }
@@ -98168,7 +98209,7 @@
       "color": "#58a6ff",
       "suffix": " USD bn",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT?locations=IN",
-      "details": "What it shows \u2014 Value of goods exported, in current US dollars. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 445.28 USD bn in 2025. Higher bars show larger goods-trading nations; India's slice shows its share of the group's exports.\n\nWhy it matters \u2014 Goods exports reflect industrial competitiveness and supply-chain integration.",
+      "details": "What it shows \u2014 Value of goods exported, in current US dollars. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 445.04 USD bn in 2025. Higher bars show larger goods-trading nations; India's slice shows its share of the group's exports.\n\nWhy it matters \u2014 Goods exports reflect industrial competitiveness and supply-chain integration.",
       "category": "Infrastructure & Mobility",
       "subgroup": "Road & Rail Freight Logistics",
       "position": 900,
@@ -98271,7 +98312,7 @@
               453.42,
               431.56,
               442.89,
-              445.28
+              445.04
             ]
           }
         ],
@@ -98279,7 +98320,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Merchandise Exports: India's annual series, 1980 to 2025; the latest value is 445.28 USD bn. Source: World Bank API TX.VAL.MRCH.CD.WT (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
+        "note": "Merchandise Exports: India's annual series, 1980 to 2025; the latest value is 445.04 USD bn. Source: World Bank API TX.VAL.MRCH.CD.WT (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TX.VAL.MRCH.CD.WT",
         "unit": "USD bn"
       }
@@ -98319,17 +98360,17 @@
             "label": "Merchandise Exports: Peer Ranking (2025)",
             "color": "#58a6ff",
             "values": [
-              3771.84,
-              2185.22,
-              1764.19,
-              738.34,
-              683.1,
-              555.83,
-              445.28,
-              419.4,
+              3770.54,
+              2179.89,
+              1765.03,
+              738.04,
+              684.99,
+              554.98,
+              445.04,
+              422.07,
               348.28,
               282.91,
-              116.4,
+              116.38,
               48.17,
               30.55,
               13.58,
@@ -98381,17 +98422,17 @@
             "label": "Merchandise Exports: Share Among Peers (2025)",
             "color": "#58a6ff",
             "values": [
-              3771.84,
-              2185.22,
-              1764.19,
-              738.34,
-              683.1,
-              555.83,
-              445.28,
-              419.4,
+              3770.54,
+              2179.89,
+              1765.03,
+              738.04,
+              684.99,
+              554.98,
+              445.04,
+              422.07,
               348.28,
               282.91,
-              116.4,
+              116.38,
               48.17,
               30.55,
               13.58,
@@ -98597,12 +98638,12 @@
     {
       "key": "xp_tx_qty_mrch_xd_wd_trend",
       "title": "Export Volume Index (2015 = 100)",
-      "subtitle": "India, 2005-2024",
+      "subtitle": "India, 2005-2025",
       "frequency": "Annual",
       "color": "#58a6ff",
       "suffix": " index",
       "source_url": "https://data.worldbank.org/indicator/TX.QTY.MRCH.XD.WD?locations=IN",
-      "details": "What it shows \u2014 Quantity of goods exported, stripped of price effects, with 2015 set to 100. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 138.1 index in 2024. A steeper rise means the physical volume of exports is growing faster.\n\nWhy it matters \u2014 Volume shows real export capacity independent of commodity-price swings.",
+      "details": "What it shows \u2014 Quantity of goods exported, stripped of price effects, with 2015 set to 100. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 141.6 index in 2025. A steeper rise means the physical volume of exports is growing faster.\n\nWhy it matters \u2014 Volume shows real export capacity independent of commodity-price swings.",
       "category": "Infrastructure & Mobility",
       "subgroup": "Road & Rail Freight Logistics",
       "position": 905,
@@ -98627,7 +98668,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -98653,7 +98695,8 @@
               129.2,
               130.2,
               133.5,
-              138.1
+              138.1,
+              141.6
             ]
           }
         ],
@@ -98661,7 +98704,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Export Volume Index (2015 = 100): India's annual series, 2005 to 2024; the latest value is 138.1 index. Source: World Bank API TX.QTY.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2024.",
+        "note": "Export Volume Index (2015 = 100): India's annual series, 2005 to 2025; the latest value is 141.6 index. Source: World Bank API TX.QTY.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TX.QTY.MRCH.XD.WD",
         "unit": "index"
       }
@@ -98699,7 +98742,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -98725,7 +98769,8 @@
               129.2,
               130.2,
               133.5,
-              138.1
+              138.1,
+              141.6
             ]
           },
           {
@@ -98750,8 +98795,9 @@
               118.5,
               139,
               136.1,
-              140.2,
-              158.9
+              140.1,
+              158.8,
+              173.5
             ]
           },
           {
@@ -98777,7 +98823,8 @@
               103.8,
               108.1,
               111.6,
-              114.6
+              114.4,
+              117.6
             ]
           },
           {
@@ -98803,7 +98850,8 @@
               112.3,
               114.4,
               112.9,
-              112.6
+              112,
+              116.2
             ]
           },
           {
@@ -98812,7 +98860,7 @@
             "values": [
               91.1,
               99,
-              104,
+              104.1,
               102.9,
               83.7,
               95.3,
@@ -98822,66 +98870,69 @@
               98.5,
               100,
               99.4,
-              101,
+              101.1,
               100.9,
               97.2,
               86.8,
               91.4,
               90.8,
-              87.9,
-              86.4
+              88,
+              86,
+              84.6
             ]
           },
           {
             "label": "Brazil",
             "color": "#f6c344",
             "values": [
-              87.1,
-              89.9,
-              94.5,
+              86.9,
+              89.7,
+              94.3,
+              91.5,
+              82,
+              89.8,
+              92.1,
               91.7,
-              82.2,
-              89.9,
-              92.3,
-              91.9,
-              91.9,
-              92.2,
+              91.8,
+              92.1,
               100,
               103,
-              111.9,
+              111.8,
               114.6,
-              113.6,
-              115.2,
-              119.4,
-              125,
-              136,
-              139.5
+              113.4,
+              115,
+              119.3,
+              124.9,
+              135.8,
+              139.2,
+              147.4
             ]
           },
           {
             "label": "Bangladesh",
             "color": "#39c5bb",
             "values": [
-              35.1,
-              44.6,
-              46.5,
-              55,
-              54.7,
-              68.2,
-              76.5,
-              74.6,
-              89.1,
-              91.9,
+              35.9,
+              44.9,
+              50,
+              56.6,
+              57.5,
+              69.7,
+              77.7,
+              74.2,
+              90.9,
+              93,
               100,
-              108.5,
-              112.2,
-              122.3,
-              122.5,
-              100.7,
-              132.2,
-              148.9,
-              129.2,
-              137.3
+              110.1,
+              126.8,
+              127.6,
+              127.8,
+              105.5,
+              138.5,
+              155.6,
+              134.7,
+              143,
+              144.2
             ]
           }
         ],
@@ -98889,7 +98940,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Export Volume Index (2015 = 100): India against 6 comparison countries; gaps are years without a reported value. Source: World Bank API TX.QTY.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2024.",
+        "note": "Export Volume Index (2015 = 100): India against 6 comparison countries; gaps are years without a reported value. Source: World Bank API TX.QTY.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TX.QTY.MRCH.XD.WD",
         "unit": "index"
       }
@@ -116244,7 +116295,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -116255,16 +116307,17 @@
               48.2200012207031,
               61.0099983215332,
               62.75,
-              68.325817300837,
+              68.3258209228516,
               69.3000030517578,
-              69.8279300354369,
-              73.6883524760717,
-              74.8938629973395,
-              75.5270629470344,
-              76.0596617430205,
+              69.8279266357422,
+              73.6883544921875,
+              74.8938598632812,
+              75.5279922485352,
+              76.0596618652344,
               76.3199996948242,
               81.6999969482422,
-              78.1625330351403
+              78.1625366210938,
+              78.1665420532227
             ]
           }
         ],
@@ -116454,7 +116507,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -116483,8 +116537,9 @@
               1.63622632751685,
               1.9487996093033,
               2.35231555917724,
-              2.74534696441771,
-              3.15046250037677
+              2.7453469644177,
+              3.15046250037676,
+              4.10469172023161
             ]
           }
         ],
@@ -116544,19 +116599,19 @@
               58.6993789672852,
               64.5084762573242,
               69.8714370727539,
-              78.9787047633292,
-              82.4575020623288,
-              86.9745843147787,
-              86.1211897637251,
-              86.2597112438317,
-              85.9737227202048,
+              77.37501154,
+              81.76408359,
+              85.85027116,
+              85.63903182,
+              86.57061308,
+              86.49988252,
               86.7525787353516,
               88.7661819458008,
-              90.2341568239864,
-              90.0373294435214,
-              85.477406853637,
-              87.2821389864812,
-              87.9890735130602
+              90.20194984,
+              90.74530332,
+              85.99823548,
+              87.28213899,
+              87.98325612
             ]
           }
         ],
@@ -218502,7 +218557,7 @@
               22777396.1,
               87858940.3,
               282756644.76,
-              71090028.46,
+              71095718.81,
               15758286.02,
               3966689.78,
               5772720.83,
@@ -218520,19 +218575,19 @@
               71663406.43,
               17391174.68,
               94061681.24,
-              50173576.05,
+              50175468.45,
               35111720.83,
               7324766.08,
               19529474.38,
               64254097.45,
               3983006.24,
-              20541175.05,
+              20541450.05,
               53318455.98,
               72261903.9,
               21846957.98,
               41072782.3,
-              261706271.65,
-              65707426.27,
+              261706507.4,
+              65728926.27,
               23377307.56,
               15123799.63,
               98589243.92,
@@ -218635,8 +218690,8 @@
               23878913.75,
               24569819.14,
               87210769.84,
-              259838570.23,
-              66740789.75,
+              259898057.51,
+              66750839.91,
               14802255.61,
               3749861.16,
               3901055.49,
@@ -218654,7 +218709,7 @@
               68114221.15,
               17389401.84,
               94132374.86,
-              45954567.11,
+              45969555.32,
               32183661.75,
               7181058.06,
               18533145.47,
@@ -218665,8 +218720,8 @@
               75628619.34,
               20875953.16,
               39358100.78,
-              239185339.31,
-              71691919.26,
+              239203369.83,
+              71700919.26,
               22608813.92,
               12220404.84,
               97711721.36,
@@ -218769,8 +218824,8 @@
               8088870.41,
               12642272.75,
               8255522.36,
-              110343216.47,
-              10067809.12,
+              110283729.19,
+              10063449.31,
               4939181.84,
               253308.32,
               2203405.4,
@@ -218788,19 +218843,19 @@
               12828327.17,
               593113.65,
               25521948.94,
-              9177938.34,
+              9149750.22,
               14584361.41,
               3097203.29,
               3985930.36,
               12535985.48,
               2718444.53,
-              1914882.48,
+              1915157.48,
               2132303.7,
               26748708.5,
               3403841.24,
               4766528.55,
-              69983412.74,
-              18440601.04,
+              69965617.97,
+              18453101.04,
               8609478.51,
               5195639.99,
               22048602.24,
@@ -218904,7 +218959,7 @@
               282806.37,
               18599716.38,
               41850767.46,
-              2597823.8,
+              1964861.82,
               932942.19,
               277580.38,
               154787,
@@ -218922,7 +218977,7 @@
               51354287.6,
               620984.04,
               19617292.29,
-              844836.73,
+              833756.73,
               3261872,
               1166535.22,
               3590988.42,
@@ -218933,7 +218988,7 @@
               5904177.79,
               504607.77,
               23534623.47,
-              37273529.03,
+              35603529.03,
               9556090.53,
               10988859.44,
               4026919.23,
@@ -222287,7 +222342,7 @@
               2200558746.96,
               2228957388.96,
               2397807939.48,
-              2736733507.55
+              2736763101.05
             ]
           }
         ],
@@ -222327,7 +222382,7 @@
               11.455190337474018,
               1.2905196027705124,
               7.5753153181085775,
-              14.134808818069944
+              14.136043007827714
             ]
           }
         ],
@@ -222369,7 +222424,7 @@
               2050402223.99,
               2199331713.83,
               2269973431.55,
-              2668953628.53
+              2669065184.7
             ]
           }
         ],
@@ -222409,7 +222464,7 @@
               5.238904069147843,
               7.263428028779106,
               3.211962855615913,
-              17.57642584863055
+              17.581340274872236
             ]
           }
         ],
@@ -222451,7 +222506,7 @@
               509710666.66,
               471118036.52,
               576360151.87,
-              624425990.47
+              624328935.49
             ]
           }
         ],
@@ -222491,7 +222546,7 @@
               58.68654186178988,
               -7.571477833274987,
               22.33879987431393,
-              8.33954922873319
+              8.32270993481512
             ]
           }
         ],
@@ -222533,7 +222588,7 @@
               121252536.74,
               195874572.73,
               342281012.4,
-              470588125.06
+              468274083.08
             ]
           }
         ],
@@ -222573,7 +222628,7 @@
               3.065979924962714,
               61.54265963936978,
               74.74499503915268,
-              37.48589843191665
+              36.80983347471249
             ]
           }
         ],
@@ -223326,7 +223381,7 @@
             "color": "#bc8cff",
             "values": [
               282756644.76,
-              261706271.65,
+              261706507.4,
               226939966.49,
               191212553.89,
               98589243.92,
@@ -223336,10 +223391,10 @@
               82526475.22,
               72261903.9,
               71663406.43,
-              71090028.46,
+              71095718.81,
               67950570.69,
               66734672.32,
-              65707426.27
+              65728926.27
             ]
           }
         ],
@@ -223635,8 +223690,8 @@
             "label": "2026 House Campaign Disbursements by State",
             "color": "#bc8cff",
             "values": [
-              259838570.23,
-              239185339.31,
+              259898057.51,
+              239203369.83,
               222323678.57,
               188319034.76,
               97711721.36,
@@ -223645,10 +223700,10 @@
               87210769.84,
               81983025.69,
               75628619.34,
-              71691919.26,
+              71700919.26,
               68114221.15,
               67858990.97,
-              66740789.75,
+              66750839.91,
               66401102.56
             ]
           }
@@ -223945,15 +224000,15 @@
             "label": "2026 House Campaign Cash on Hand by State",
             "color": "#bc8cff",
             "values": [
-              110343216.47,
-              69983412.74,
+              110283729.19,
+              69965617.97,
               40325074.07,
               26748708.5,
               25521948.94,
               24356218.92,
               23167471.21,
               22048602.24,
-              18440601.04,
+              18453101.04,
               17241406.02,
               17001884.56,
               14584361.41,
@@ -224258,7 +224313,7 @@
               75627757.59,
               51354287.6,
               41850767.46,
-              37273529.03,
+              35603529.03,
               27784800.22,
               23534623.47,
               19617292.29,
@@ -226244,8 +226299,8 @@
             "label": "2026 House: Receipts by Party",
             "color": "#58a6ff",
             "values": [
-              1499397549.39,
-              1199635598.7,
+              1499403475.49,
+              1199659266.1,
               29474956.71,
               9964327.29,
               452478.73,
@@ -226285,9 +226340,9 @@
             "label": "2026 House: Receipts: Incumbents vs Challengers",
             "color": "#58a6ff",
             "values": [
-              1453386361.93,
-              782210700.34,
-              503391365.16
+              1453408136.93,
+              782218283.09,
+              503391600.91
             ]
           }
         ],
@@ -226328,13 +226383,13 @@
             "label": "2026 House: Where the Money Came From",
             "color": "#58a6ff",
             "values": [
-              1586241645.47,
-              467563093.07,
+              1586242990.97,
+              467574985.47,
               345731315.78,
               249078644.29,
-              44709582.83,
-              41855567.12,
-              3168334.86,
+              44720046.95,
+              41861029.1,
+              3168764.36,
               2210080.45
             ]
           }
