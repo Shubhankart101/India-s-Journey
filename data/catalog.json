@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T08:16:53+00:00",
+  "generated_at_utc": "2026-12-20T08:32:53+00:00",
   "categories": [
     {
       "name": "Economy & Markets",
@@ -4325,10 +4325,10 @@
               28.0860368485782,
               27.2894188790877,
               28.5732421263582,
-              31.7228452235234,
-              32.8023209871546,
-              32.3133647912023,
-              32.3142245068528
+              31.7941969900494,
+              32.8913417357203,
+              32.8269324325985,
+              32.559492763302
             ]
           }
         ],
@@ -5217,10 +5217,10 @@
               29.7022005792949,
               28.6796821131572,
               29.8661330649563,
-              33.2959160106962,
-              34.2871566353784,
-              34.2372891504646,
-              34.4927236486163
+              33.3708439169242,
+              34.3807561586625,
+              34.7497448494797,
+              34.6967494989384
             ]
           }
         ],
@@ -8123,10 +8123,10 @@
               28.5793910253128,
               24.2859082425461,
               30.5789468347666,
-              36.1193297314605,
-              31.577197169054,
-              30.8755009815831,
-              30.3017862164399
+              36.0374041164989,
+              31.4801221905022,
+              30.8840304999049,
+              30.7079382714877
             ]
           }
         ],
@@ -8558,7 +8558,7 @@
               767643055702.075,
               773177224117.866,
               822141191860.488,
-              861717685264.327
+              861717685264.326
             ]
           }
         ],
@@ -8958,7 +8958,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -8984,7 +8985,8 @@
               147.6,
               169.2,
               161.1,
-              165.2
+              165.3,
+              166.1
             ]
           }
         ],
@@ -11457,10 +11459,10 @@
               2.836,
               2.675,
               3.167,
-              3.25,
-              3.501,
-              3.761,
-              3.956
+              3.257,
+              3.512,
+              3.76,
+              3.909
             ]
           },
           {
@@ -11573,20 +11575,20 @@
               3.479,
               3.467,
               3.824,
-              3.596,
-              3.807,
-              3.965,
-              3.425,
-              3.537,
-              3.765,
-              4.055,
-              3.96,
-              3.941,
-              4.355,
-              4.201,
-              4.562,
-              4.686,
-              5.051
+              3.598,
+              3.811,
+              3.97,
+              3.433,
+              3.547,
+              3.78,
+              4.075,
+              3.983,
+              3.972,
+              4.392,
+              4.223,
+              4.601,
+              4.748,
+              5.118
             ]
           },
           {
@@ -11640,37 +11642,37 @@
               1.18,
               1.061,
               1.14,
-              1.349,
-              1.425,
-              1.569,
-              1.661,
-              1.693,
-              1.672,
-              1.656,
-              1.791,
-              2.061,
-              2.43,
-              2.551,
-              2.72,
-              3.105,
-              2.945,
-              2.429,
-              2.497,
-              2.676,
-              2.72,
-              2.797,
-              3.085,
-              2.946,
-              2.707,
-              2.699,
-              2.897,
-              2.876,
-              2.724,
-              3.195,
-              3.181,
-              3.421,
-              3.696,
-              4.003
+              1.344,
+              1.419,
+              1.562,
+              1.654,
+              1.686,
+              1.665,
+              1.649,
+              1.783,
+              2.053,
+              2.42,
+              2.541,
+              2.709,
+              3.094,
+              2.937,
+              2.425,
+              2.496,
+              2.677,
+              2.722,
+              2.802,
+              3.089,
+              2.947,
+              2.708,
+              2.706,
+              2.906,
+              2.889,
+              2.733,
+              3.209,
+              3.193,
+              3.439,
+              3.713,
+              4.009
             ]
           }
         ],
@@ -11989,7 +11991,7 @@
               2.93,
               2.47,
               2.1,
-              2.23,
+              2.22,
               2.56,
               2.77,
               2.51,
@@ -17108,7 +17110,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -17138,7 +17141,8 @@
               27560000,
               33530452,
               39480000,
-              45711188
+              45711188,
+              60087167
             ]
           }
         ],
@@ -17229,7 +17233,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -17266,16 +17271,16 @@
               0.465969212,
               0.50067523,
               0.538587294,
-              0.587,
-              0.657,
-              0.753,
-              0.87,
-              1.04,
-              1.25,
-              1.48,
-              1.78,
-              2.12,
-              2.55,
+              0.586693292199958,
+              0.657285619319953,
+              0.752721056827209,
+              0.870342258992391,
+              1.04076509779196,
+              1.24731719025393,
+              1.48443102747085,
+              1.78171298749486,
+              2.11980232011094,
+              2.55352394562816,
               3.0660210796321,
               3.57512180587121,
               3.77368674015947,
@@ -17299,8 +17304,9 @@
               1.42962419991429,
               1.68106954500994,
               1.92608249738534,
-              2.15102127783251,
-              2.70417879573832
+              2.1510212778325,
+              2.70417879573831,
+              4.23135185180346
             ]
           }
         ],
@@ -20607,7 +20613,7 @@
       "color": "#ff9933",
       "suffix": "% of GDP",
       "source_url": "https://data.worldbank.org/indicator/FD.AST.PRVT.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Financial resources banks provide to the private sector (loans, securities, trade credit), as a share of GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 44.03% of GDP in 2025. Higher means deeper bank financing; India's gap shows room for credit expansion.\n\nWhy it matters \u2014 Credit depth supports investment and household consumption.",
+      "details": "What it shows \u2014 Financial resources banks provide to the private sector (loans, securities, trade credit), as a share of GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 44.04% of GDP in 2025. Higher means deeper bank financing; India's gap shows room for credit expansion.\n\nWhy it matters \u2014 Credit depth supports investment and household consumption.",
       "category": "Economy & Markets",
       "subgroup": "Rural Banking & Financial Inclusion",
       "position": 167,
@@ -20707,10 +20713,10 @@
               38.74,
               40.79,
               36.89,
-              38.19,
-              40.89,
-              41.61,
-              44.03
+              38.1,
+              40.77,
+              41.62,
+              44.04
             ]
           }
         ],
@@ -20718,7 +20724,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Domestic Credit to Private Sector by Banks: India's annual series, 1980 to 2025; the latest value is 44.03% of GDP. Source: World Bank API FD.AST.PRVT.GD.ZS (World Bank Global Findex / IMF); latest year with data: 2025.",
+        "note": "Domestic Credit to Private Sector by Banks: India's annual series, 1980 to 2025; the latest value is 44.04% of GDP. Source: World Bank API FD.AST.PRVT.GD.ZS (World Bank Global Findex / IMF); latest year with data: 2025.",
         "source": "World Bank API FD.AST.PRVT.GD.ZS",
         "unit": "% of GDP"
       }
@@ -20831,10 +20837,10 @@
               38.74,
               40.79,
               36.89,
-              38.19,
-              40.89,
-              41.61,
-              44.03
+              38.1,
+              40.77,
+              41.62,
+              44.04
             ]
           },
           {
@@ -21028,19 +21034,19 @@
               95.4,
               96.86,
               86.77,
-              83.25,
-              82.19,
-              80.68,
-              77.78,
-              76.58,
-              75.84,
-              75.62,
-              76.16,
-              77.5,
-              82.92,
-              81.67,
-              80.18,
-              76.38,
+              83.24,
+              82.15,
+              80.59,
+              77.68,
+              76.4,
+              75.61,
+              75.33,
+              75.79,
+              77.06,
+              82.28,
+              81,
+              79.75,
+              75.74,
               null,
               null
             ]
@@ -21167,13 +21173,14 @@
       "color": "#ff9933",
       "suffix": "% of GDP",
       "source_url": "https://data.worldbank.org/indicator/FD.AST.PRVT.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Financial resources banks provide to the private sector (loans, securities, trade credit), as a share of GDP. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 6 of 9 (1 = highest value). Higher means deeper bank financing; India's gap shows room for credit expansion.\n\nWhy it matters \u2014 Credit depth supports investment and household consumption.",
+      "details": "What it shows \u2014 Financial resources banks provide to the private sector (loans, securities, trade credit), as a share of GDP. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2025; India ranks 7 of 10 (1 = highest value). Higher means deeper bank financing; India's gap shows room for credit expansion.\n\nWhy it matters \u2014 Credit depth supports investment and household consumption.",
       "category": "Economy & Markets",
       "subgroup": "Rural Banking & Financial Inclusion",
       "position": 169,
       "series": {
         "labels": [
           "Japan",
+          "France",
           "Nepal",
           "Brazil",
           "South Africa",
@@ -21189,14 +21196,15 @@
             "color": "#ff9933",
             "values": [
               114.38,
+              102.81,
               90.4,
               75.1,
-              59.19,
+              56.24,
               44.51,
-              44.03,
+              44.04,
               34.41,
               31.78,
-              10.68
+              10.65
             ]
           }
         ],
@@ -21204,7 +21212,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Domestic Credit to Private Sector by Banks, 2025: India ranks 6 of 9 (1 = highest value). Source: World Bank API FD.AST.PRVT.GD.ZS (World Bank Global Findex / IMF); latest year with data: 2025.",
+        "note": "Domestic Credit to Private Sector by Banks, 2025: India ranks 7 of 10 (1 = highest value). Source: World Bank API FD.AST.PRVT.GD.ZS (World Bank Global Findex / IMF); latest year with data: 2025.",
         "source": "World Bank API FD.AST.PRVT.GD.ZS",
         "unit": "% of GDP"
       }
@@ -22399,7 +22407,7 @@
       "color": "#58a6ff",
       "suffix": "% of GDP",
       "source_url": "https://data.worldbank.org/indicator/CM.MKT.LCAP.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Market value of all listed domestic companies as a share of GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 266.92% of GDP in 2025. Higher shows a deeper equity market relative to the economy.\n\nWhy it matters \u2014 Market depth indicates how easily firms can raise equity.",
+      "details": "What it shows \u2014 Market value of all listed domestic companies as a share of GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 270.14% of GDP in 2025. Higher shows a deeper equity market relative to the economy.\n\nWhy it matters \u2014 Market depth indicates how easily firms can raise equity.",
       "category": "Economy & Markets",
       "subgroup": "Insurance, Pensions & Capital Markets",
       "position": 186,
@@ -22459,10 +22467,10 @@
               76.27,
               95.42,
               112.02,
-              104.23,
-              123.97,
-              136.44,
-              266.92
+              103.99,
+              123.59,
+              136.48,
+              270.14
             ]
           }
         ],
@@ -22470,7 +22478,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Stock Market Capitalisation: India's annual series, 2000 to 2025; the latest value is 266.92% of GDP. Source: World Bank API CM.MKT.LCAP.GD.ZS (World Bank Financial Development / IMF BoP); latest year with data: 2025.",
+        "note": "Stock Market Capitalisation: India's annual series, 2000 to 2025; the latest value is 270.14% of GDP. Source: World Bank API CM.MKT.LCAP.GD.ZS (World Bank Financial Development / IMF BoP); latest year with data: 2025.",
         "source": "World Bank API CM.MKT.LCAP.GD.ZS",
         "unit": "% of GDP"
       }
@@ -22583,10 +22591,10 @@
               76.27,
               95.42,
               112.02,
-              104.23,
-              123.97,
-              136.44,
-              266.92
+              103.99,
+              123.59,
+              136.48,
+              270.14
             ]
           },
           {
@@ -22781,20 +22789,20 @@
               37.15,
               41.24,
               30.98,
-              41.33,
-              50.86,
-              43.85,
-              50.09,
-              48.52,
-              60.08,
-              43.28,
-              52.99,
-              57.95,
-              57.47,
-              44.98,
-              47.74,
-              43.63,
-              57.39
+              41.31,
+              50.8,
+              43.79,
+              49.98,
+              48.37,
+              59.85,
+              43.07,
+              52.68,
+              57.5,
+              57,
+              44.74,
+              47.34,
+              43.05,
+              56.63
             ]
           },
           {
@@ -22942,16 +22950,16 @@
             "label": "Stock Market Capitalisation: Peer Ranking (2025)",
             "color": "#58a6ff",
             "values": [
-              327.24,
-              266.92,
+              310.89,
+              270.14,
               224.04,
               171.6,
               79.54,
               65.69,
-              57.39,
+              56.63,
               38.22,
               24,
-              17.26,
+              17.2,
               5.75
             ]
           }
@@ -22973,7 +22981,7 @@
       "color": "#58a6ff",
       "suffix": "% of GDP",
       "source_url": "https://data.worldbank.org/indicator/CM.MKT.TRAD.GD.ZS?locations=IN",
-      "details": "What it shows \u2014 Total value of shares traded in a year relative to GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 72.66% of GDP in 2025. Higher means a more actively traded, liquid market.\n\nWhy it matters \u2014 Liquidity lowers the cost of capital and attracts investors.",
+      "details": "What it shows \u2014 Total value of shares traded in a year relative to GDP. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 73.53% of GDP in 2025. Higher means a more actively traded, liquid market.\n\nWhy it matters \u2014 Liquidity lowers the cost of capital and attracts investors.",
       "category": "Economy & Markets",
       "subgroup": "Insurance, Pensions & Capital Markets",
       "position": 189,
@@ -23033,10 +23041,10 @@
               42.58,
               68.88,
               72.61,
-              51.92,
-              55.56,
-              89.01,
-              72.66
+              51.8,
+              55.39,
+              89.03,
+              73.53
             ]
           }
         ],
@@ -23044,7 +23052,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Stocks Traded: India's annual series, 2000 to 2025; the latest value is 72.66% of GDP. Source: World Bank API CM.MKT.TRAD.GD.ZS (World Bank Financial Development / IMF BoP); latest year with data: 2025.",
+        "note": "Stocks Traded: India's annual series, 2000 to 2025; the latest value is 73.53% of GDP. Source: World Bank API CM.MKT.TRAD.GD.ZS (World Bank Financial Development / IMF BoP); latest year with data: 2025.",
         "source": "World Bank API CM.MKT.TRAD.GD.ZS",
         "unit": "% of GDP"
       }
@@ -23083,12 +23091,12 @@
               303.71,
               187.93,
               180.26,
-              72.66,
-              66.52,
+              73.53,
+              63.19,
               45.31,
-              29.4,
+              29.01,
               14.92,
-              7.59,
+              7.57,
               2.89,
               2.16
             ]
@@ -23925,8 +23933,8 @@
           "Pakistan",
           "South Africa",
           "Indonesia",
-          "Russia",
           "Brazil",
+          "Russia",
           "Germany",
           "India"
         ],
@@ -23937,7 +23945,7 @@
             "values": [
               748.76,
               57.42,
-              46.3,
+              46.24,
               35.76,
               11.52,
               -0.01,
@@ -23945,8 +23953,8 @@
               -0.36,
               -1.16,
               -1.59,
+              -2.9,
               -3.76,
-              -4.95,
               -18.32,
               -18.54
             ]
@@ -24332,7 +24340,7 @@
               5.75,
               4.87,
               5.7,
-              5.61
+              5.62
             ]
           },
           {
@@ -24432,18 +24440,18 @@
             "label": "Insurance & Financial Services Exports: Peer Ranking (2025)",
             "color": "#58a6ff",
             "values": [
-              25.07,
+              25.06,
               20.05,
               14,
               11.16,
               9.67,
               7.37,
-              5.61,
+              5.62,
               5.51,
               3.94,
               2.75,
               2.34,
-              1.85,
+              1.84,
               1.46,
               1.05,
               0.96
@@ -26710,7 +26718,7 @@
               15.2719500252316,
               15.6141099220983,
               15.6631319151388,
-              13.7280694252264
+              13.6969315126942
             ]
           }
         ],
@@ -26834,7 +26842,7 @@
               -2.41851614428797,
               -2.55426517252434,
               -2.30328908296065,
-              -5.2600268875823
+              -5.24809613081899
             ]
           }
         ],
@@ -26995,10 +27003,10 @@
               20.3456544384784,
               22.8518153842452,
               20.3620372651445,
-              20.0657369089469,
-              19.6554193452549,
-              19.3158172301494,
-              20.0232537099583
+              20.0202239426724,
+              19.5949944316328,
+              19.3211533254913,
+              20.0292608179395
             ]
           }
         ],
@@ -35098,9 +35106,9 @@
             "values": [
               42.22,
               32.53,
-              20.94,
+              20.86,
               17.92,
-              17,
+              16.99,
               15.6,
               14.55,
               12.25,
@@ -35566,7 +35574,7 @@
               9.69,
               9.7,
               9.7,
-              9.72
+              9.71
             ]
           },
           {
@@ -35722,14 +35730,14 @@
               44.31,
               36.07,
               32.71,
-              27.42,
+              27.41,
               23.93,
-              23.09,
+              23,
               20.08,
               17.25,
               16.96,
               14.42,
-              9.72,
+              9.71,
               5.65
             ]
           }
@@ -36062,7 +36070,7 @@
               0.17,
               0.27,
               0.42,
-              0.11
+              0.15
             ]
           },
           {
@@ -36222,10 +36230,10 @@
               0.7,
               0.61,
               0.51,
-              0.39,
-              0.3,
+              0.42,
+              0.38,
               0.23,
-              0.11,
+              0.15,
               0.08,
               0.01,
               -0.37
@@ -36906,10 +36914,10 @@
               113.87,
               107.99,
               100.88,
-              68.58,
+              68.6,
               58.4,
-              57.9,
-              54.18,
+              57.91,
+              54.4,
               41.32,
               19.84,
               4.45
@@ -45206,7 +45214,7 @@
       "color": "#ff9933",
       "suffix": "%",
       "source_url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.CD?locations=IN",
-      "details": "What it shows \u2014 India's value added split across agriculture, industry (including construction and mining) and services.\n\nHow to read it \u2014 Larger slices dominate output; services typically lead as an economy matures. In 2025, Services is the largest slice at 54.4%.\n\nWhy it matters \u2014 The split shows how far India's structural transformation has progressed.",
+      "details": "What it shows \u2014 India's value added split across agriculture, industry (including construction and mining) and services.\n\nHow to read it \u2014 Larger slices dominate output; services typically lead as an economy matures. In 2025, Services is the largest slice at 54.0%.\n\nWhy it matters \u2014 The split shows how far India's structural transformation has progressed.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Heavy Industry, Infrastructure & Productivity",
       "position": 426,
@@ -45221,9 +45229,9 @@
             "label": "India: Sector Composition of Value Added (2025)",
             "color": "#ff9933",
             "values": [
-              54.35,
+              54.03,
               27.77,
-              17.88
+              18.2
             ]
           }
         ],
@@ -45231,7 +45239,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "India: Sector Composition of Value Added, 2025: Services is the largest slice at 54.4%. Source: World Bank API NV.AGR.TOTL.CD, NV.IND.TOTL.CD, NV.SRV.TOTL.CD (World Bank national accounts / ILO); latest year with data: 2025.",
+        "note": "India: Sector Composition of Value Added, 2025: Services is the largest slice at 54.0%. Source: World Bank API NV.AGR.TOTL.CD, NV.IND.TOTL.CD, NV.SRV.TOTL.CD (World Bank national accounts / ILO); latest year with data: 2025.",
         "source": "World Bank API NV.AGR.TOTL.CD, NV.IND.TOTL.CD, NV.SRV.TOTL.CD",
         "unit": "%"
       }
@@ -62837,7 +62845,7 @@
       "color": "#ff7b72",
       "suffix": " kg oil eq per $1,000",
       "source_url": "https://data.worldbank.org/indicator/EG.USE.COMM.GD.PP.KD?locations=IN",
-      "details": "What it shows \u2014 Energy use per 1,000 dollars of GDP at PPP, a measure of how efficiently an economy uses energy. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 82.47 kg oil eq per $1,000 in 2024. A falling line means India squeezes more output from each unit of energy.\n\nWhy it matters \u2014 Lower energy intensity reduces import bills and emissions for every rupee of growth.",
+      "details": "What it shows \u2014 Energy use per 1,000 dollars of GDP at PPP, a measure of how efficiently an economy uses energy. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 82.12 kg oil eq per $1,000 in 2024. A falling line means India squeezes more output from each unit of energy.\n\nWhy it matters \u2014 Lower energy intensity reduces import bills and emissions for every rupee of growth.",
       "category": "Industry, Energy & Technology",
       "subgroup": "Energy Use & Resource Rents",
       "position": 514,
@@ -62916,9 +62924,9 @@
               86.17,
               87.37,
               86.62,
-              86.96,
-              86.21,
-              82.47
+              86.76,
+              85.93,
+              82.12
             ]
           }
         ],
@@ -62926,7 +62934,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Energy Intensity of GDP: India's annual series, 1990 to 2024; the latest value is 82.47 kg oil eq per $1,000. Source: World Bank API EG.USE.COMM.GD.PP.KD (IEA / World Bank energy statistics); latest year with data: 2024.",
+        "note": "Energy Intensity of GDP: India's annual series, 1990 to 2024; the latest value is 82.12 kg oil eq per $1,000. Source: World Bank API EG.USE.COMM.GD.PP.KD (IEA / World Bank energy statistics); latest year with data: 2024.",
         "source": "World Bank API EG.USE.COMM.GD.PP.KD",
         "unit": "kg oil eq per $1,000"
       }
@@ -63018,9 +63026,9 @@
               86.17,
               87.37,
               86.62,
-              86.96,
-              86.21,
-              82.47
+              86.76,
+              85.93,
+              82.12
             ]
           },
           {
@@ -63150,41 +63158,41 @@
             "label": "Germany",
             "color": "#ff7b72",
             "values": [
-              104.4,
-              97.37,
-              93.67,
-              93.67,
-              90.86,
-              90.45,
-              92.56,
-              90.07,
-              87.69,
-              83.91,
-              81.96,
-              83.06,
-              81.38,
-              81.62,
-              81.35,
-              80.17,
-              79.46,
-              73.26,
-              73.53,
-              72.7,
-              73.5,
-              67.16,
-              67.34,
-              68.51,
-              64.09,
-              63.36,
-              62.23,
-              60.73,
-              58.57,
-              56.73,
-              55.54,
-              55.36,
-              51.13,
-              46.37,
-              45.88
+              104.38,
+              97.35,
+              93.65,
+              93.66,
+              90.85,
+              90.43,
+              92.54,
+              90.05,
+              87.67,
+              83.89,
+              81.94,
+              83.04,
+              81.36,
+              81.6,
+              81.33,
+              80.15,
+              79.45,
+              73.25,
+              73.51,
+              72.69,
+              73.49,
+              67.13,
+              67.3,
+              68.42,
+              63.97,
+              63.17,
+              62,
+              60.45,
+              58.23,
+              56.34,
+              55.11,
+              54.9,
+              50.68,
+              46.03,
+              45.31
             ]
           },
           {
@@ -63314,19 +63322,19 @@
             "label": "Energy Intensity of GDP: Peer Ranking (2024)",
             "color": "#ff7b72",
             "values": [
-              140.23,
+              134.63,
               134.41,
               123.6,
               89.28,
               85.25,
-              82.47,
+              82.12,
               77.76,
-              70.65,
+              70.64,
               70.48,
               63.27,
-              58.08,
-              45.88,
-              39.23,
+              57.79,
+              45.31,
+              39.07,
               33.97,
               31.83
             ]
@@ -88867,7 +88875,7 @@
               173.58,
               96.62,
               96.29,
-              94.55,
+              94.3,
               68.74,
               45.18,
               43.89,
@@ -95158,7 +95166,7 @@
               12246.15,
               7874.46,
               7835.23,
-              7280.63,
+              7261.47,
               5450.11,
               3748.79,
               3479.9,
@@ -98457,7 +98465,7 @@
       "color": "#58a6ff",
       "suffix": " USD bn",
       "source_url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT?locations=IN",
-      "details": "What it shows \u2014 Merchandise exports minus merchandise imports, in US dollars. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at -308.2 USD bn in 2025. Negative values are trade deficits; positive are surpluses.\n\nWhy it matters \u2014 India's chronic goods deficit shapes the current account and the rupee.",
+      "details": "What it shows \u2014 Merchandise exports minus merchandise imports, in US dollars. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at -310.29 USD bn in 2025. Negative values are trade deficits; positive are surpluses.\n\nWhy it matters \u2014 India's chronic goods deficit shapes the current account and the rupee.",
       "category": "Infrastructure & Mobility",
       "subgroup": "Road & Rail Freight Logistics",
       "position": 903,
@@ -98560,7 +98568,7 @@
               -267.03,
               -242.37,
               -275.4,
-              -308.2
+              -310.29
             ]
           }
         ],
@@ -98568,7 +98576,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Merchandise Trade Balance: India's annual series, 1980 to 2025; the latest value is -308.2 USD bn. Source: World Bank API TX.VAL.MRCH.CD.WT, TM.VAL.MRCH.CD.WT (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
+        "note": "Merchandise Trade Balance: India's annual series, 1980 to 2025; the latest value is -310.29 USD bn. Source: World Bank API TX.VAL.MRCH.CD.WT, TM.VAL.MRCH.CD.WT (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TX.VAL.MRCH.CD.WT, TM.VAL.MRCH.CD.WT",
         "unit": "USD bn"
       }
@@ -98593,8 +98601,8 @@
           "Brazil",
           "Indonesia",
           "Sri Lanka",
-          "South Africa",
           "Nepal",
+          "South Africa",
           "Japan",
           "Bangladesh",
           "Pakistan",
@@ -98608,21 +98616,21 @@
             "label": "Merchandise Trade Balance: Peer Ranking (2025)",
             "color": "#58a6ff",
             "values": [
-              1188.95,
-              221.39,
-              116.69,
+              1182.77,
+              226.83,
+              117.1,
               54.58,
               41.05,
               -7.9,
-              -11.68,
-              -12.09,
-              -17.22,
-              -21.21,
-              -35.3,
-              -103.34,
-              -308.2,
-              -392.81,
-              -1321.33
+              -11.51,
+              -11.98,
+              -19.11,
+              -21.61,
+              -36.81,
+              -105.53,
+              -310.29,
+              -393.99,
+              -1325.3
             ]
           }
         ],
@@ -98948,12 +98956,12 @@
     {
       "key": "xp_tt_pri_mrch_xd_wd_trend",
       "title": "Net Barter Terms of Trade (2015 = 100)",
-      "subtitle": "India, 2005-2024",
+      "subtitle": "India, 2005-2025",
       "frequency": "Annual",
       "color": "#58a6ff",
       "suffix": " index",
       "source_url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD?locations=IN",
-      "details": "What it shows \u2014 Export prices relative to import prices; higher means each unit of exports buys more imports. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 91.3 index in 2024. A falling line means imports are getting dearer relative to exports.\n\nWhy it matters \u2014 Terms of trade drive real income gains and losses from trade.",
+      "details": "What it shows \u2014 Export prices relative to import prices; higher means each unit of exports buys more imports. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 92.5 index in 2025. A falling line means imports are getting dearer relative to exports.\n\nWhy it matters \u2014 Terms of trade drive real income gains and losses from trade.",
       "category": "Infrastructure & Mobility",
       "subgroup": "Road & Rail Freight Logistics",
       "position": 907,
@@ -98978,7 +98986,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -99004,7 +99013,8 @@
               91,
               81.4,
               87.5,
-              91.3
+              91.3,
+              92.5
             ]
           }
         ],
@@ -99012,7 +99022,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Net Barter Terms of Trade (2015 = 100): India's annual series, 2005 to 2024; the latest value is 91.3 index. Source: World Bank API TT.PRI.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2024.",
+        "note": "Net Barter Terms of Trade (2015 = 100): India's annual series, 2005 to 2025; the latest value is 92.5 index. Source: World Bank API TT.PRI.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TT.PRI.MRCH.XD.WD",
         "unit": "index"
       }
@@ -99050,7 +99060,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -99076,7 +99087,8 @@
               91,
               81.4,
               87.5,
-              91.3
+              91.3,
+              92.5
             ]
           },
           {
@@ -99101,8 +99113,9 @@
               98.5,
               89.2,
               89.5,
-              90.2,
-              84.7
+              90.3,
+              84.8,
+              82.1
             ]
           },
           {
@@ -99128,7 +99141,8 @@
               104.7,
               109,
               106.5,
-              105.4
+              105.4,
+              108.1
             ]
           },
           {
@@ -99154,14 +99168,15 @@
               94.8,
               79.3,
               86.5,
-              89.6
+              90.1,
+              93.7
             ]
           },
           {
             "label": "Germany",
             "color": "#ff7b72",
             "values": [
-              98.8,
+              98.7,
               95.4,
               95.7,
               93.9,
@@ -99180,59 +99195,62 @@
               99.1,
               96.4,
               101.9,
-              102.1
+              102,
+              103.7
             ]
           },
           {
             "label": "Brazil",
             "color": "#f6c344",
             "values": [
-              92.9,
-              97.8,
-              101.4,
-              104.9,
-              101.7,
-              118.5,
-              127.3,
+              93.1,
+              98,
+              101.5,
+              105.1,
+              101.8,
+              118.6,
+              127.4,
               120.4,
-              117.1,
+              117.2,
               113.2,
               100,
               102.4,
-              108.2,
-              106.9,
+              108.3,
               107,
-              107.7,
-              123.2,
-              114.5,
-              117.2,
-              120.8
+              107.2,
+              107.9,
+              123.5,
+              114.7,
+              117.6,
+              121.2,
+              119
             ]
           },
           {
             "label": "Bangladesh",
             "color": "#39c5bb",
             "values": [
-              108.9,
-              101.2,
-              93.1,
-              81.7,
-              91.4,
-              81,
+              109.2,
+              101.4,
+              93.2,
+              81.8,
+              91.6,
+              81.1,
               76.8,
-              86.7,
-              86.8,
-              89.3,
+              87,
+              87,
+              89.1,
               100,
-              99.4,
-              94.5,
-              91.1,
-              96.9,
-              101.3,
-              83.7,
-              73.9,
-              80.9,
-              83.7
+              99.6,
+              94,
+              90.5,
+              96.1,
+              100.7,
+              82.2,
+              72.4,
+              80.8,
+              83.8,
+              84.4
             ]
           }
         ],
@@ -99240,7 +99258,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Net Barter Terms of Trade (2015 = 100): India against 6 comparison countries; gaps are years without a reported value. Source: World Bank API TT.PRI.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2024.",
+        "note": "Net Barter Terms of Trade (2015 = 100): India against 6 comparison countries; gaps are years without a reported value. Source: World Bank API TT.PRI.MRCH.XD.WD (World Bank / WTO / UNCTAD trade statistics); latest year with data: 2025.",
         "source": "World Bank API TT.PRI.MRCH.XD.WD",
         "unit": "index"
       }
@@ -103424,13 +103442,13 @@
     },
     {
       "key": "wb_causes_of_death",
-      "title": "Causes of Death (2021)",
+      "title": "Causes of Death (2023)",
       "subtitle": "Share of total deaths (WHO)",
       "frequency": "Annual",
       "color": "#ff9933",
       "suffix": "%",
       "source_url": "https://data.worldbank.org/indicator/SH.DTH.COMM.ZS?locations=IN",
-      "details": "Share of total deaths (WHO), latest year with every component reported (2021). World Bank indicators SH.DTH.COMM.ZS, SH.DTH.NCOM.ZS, SH.DTH.INJR.ZS.",
+      "details": "Share of total deaths (WHO), latest year with every component reported (2023). World Bank indicators SH.DTH.COMM.ZS, SH.DTH.NCOM.ZS, SH.DTH.INJR.ZS.",
       "category": "People, Health & Society",
       "subgroup": "Health Spending & Disease Burden",
       "position": 982,
@@ -103442,12 +103460,12 @@
         ],
         "datasets": [
           {
-            "label": "Causes of Death (2021)",
+            "label": "Causes of Death (2023)",
             "color": "#ff9933",
             "values": [
-              38.38,
-              49.08,
-              7.04
+              18.74,
+              71.1,
+              10.16
             ]
           }
         ],
@@ -103455,7 +103473,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Share of total deaths (WHO), latest year with every component reported (2021). World Bank indicators SH.DTH.COMM.ZS, SH.DTH.NCOM.ZS, SH.DTH.INJR.ZS.",
+        "note": "Share of total deaths (WHO), latest year with every component reported (2023). World Bank indicators SH.DTH.COMM.ZS, SH.DTH.NCOM.ZS, SH.DTH.INJR.ZS.",
         "source": "World Bank API SH.DTH.COMM.ZS, SH.DTH.NCOM.ZS, SH.DTH.INJR.ZS",
         "unit": "%"
       }
@@ -116948,8 +116966,6 @@
           "1988",
           "1995",
           "1999",
-          "2000",
-          "2001",
           "2002",
           "2003",
           "2008",
@@ -116963,6 +116979,7 @@
           "2019",
           "2020",
           "2021",
+          "2022",
           "2023",
           "2024",
           "2025"
@@ -116978,24 +116995,23 @@
               63.8644981384277,
               70.7761611938477,
               68.1259231567383,
-              75.279411315918,
-              74.7691879272461,
               77.9369201660156,
               82.5344009399414,
               97.7276763916016,
               98.8512878417969,
-              95.8912340766036,
-              96.9724810288294,
-              99.0281030972801,
-              99.9040031261847,
-              99.3136774343373,
-              98.5887118701809,
+              93.30295765,
+              97.3933396,
+              99.55592072,
+              100.7154522,
+              100.4384335,
+              99.36640681,
               96.2056732177734,
               98.1474685668945,
-              99.085491664945,
-              93.4889604461665,
-              94.4876304742988,
-              90.2563989745259
+              99.41081114,
+              115.2881185,
+              93.81873271,
+              94.48763047,
+              90.25010884
             ]
           }
         ],
@@ -119711,8 +119727,6 @@
       "series": {
         "labels": [
           "1990",
-          "2000",
-          "2001",
           "2002",
           "2003",
           "2007",
@@ -119739,8 +119753,6 @@
             "color": "#f6c344",
             "values": [
               23.39,
-              12.11,
-              13.72,
               13.99,
               8.97,
               0.89,
@@ -119750,14 +119762,14 @@
               2.73,
               0.69,
               0.43,
-              4.11,
-              6.03,
-              6.38,
-              7.37,
-              4.06,
-              2.31,
-              0.15,
+              3.73,
+              5.67,
+              6.06,
+              6.99,
+              3.35,
               1.47,
+              0.09,
+              0.47,
               0.1,
               0.12
             ]
@@ -119780,20 +119792,25 @@
       "color": "#f6c344",
       "suffix": "%",
       "source_url": "https://data.worldbank.org/indicator/SE.PRM.UNER.ZS?locations=IN",
-      "details": "What it shows \u2014 Share of primary-school-age children who are not enrolled in school. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2024; India ranks 8 of 8 (1 = highest value). Lower is better; spikes show enrolment shocks.\n\nWhy it matters \u2014 Out-of-school children are the clearest measure of unfinished universal education.",
+      "details": "What it shows \u2014 Share of primary-school-age children who are not enrolled in school. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2024; India ranks 12 of 13 (1 = highest value). Lower is better; spikes show enrolment shocks.\n\nWhy it matters \u2014 Out-of-school children are the clearest measure of unfinished universal education.",
       "category": "People, Health & Society",
       "subgroup": "Jobs, Poverty & Youth",
       "position": 1147,
       "series": {
         "labels": [
           "Pakistan",
+          "Sri Lanka",
           "Bangladesh",
+          "South Africa",
+          "United States",
           "Brazil",
           "Nepal",
           "Indonesia",
+          "United Kingdom",
           "Germany",
           "France",
-          "India"
+          "India",
+          "Japan"
         ],
         "datasets": [
           {
@@ -119801,12 +119818,17 @@
             "color": "#f6c344",
             "values": [
               17.93,
+              6.71,
               5.86,
+              5.82,
+              5.01,
               2.19,
               2.03,
               1.07,
+              0.79,
               0.27,
-              0.2,
+              0.18,
+              0.1,
               0.1
             ]
           }
@@ -119815,7 +119837,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Out-of-School Children of Primary Age, 2024: India ranks 8 of 8 (1 = highest value). Source: World Bank API SE.PRM.UNER.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2024.",
+        "note": "Out-of-School Children of Primary Age, 2024: India ranks 12 of 13 (1 = highest value). Source: World Bank API SE.PRM.UNER.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2024.",
         "source": "World Bank API SE.PRM.UNER.ZS",
         "unit": "%"
       }
@@ -120357,12 +120379,12 @@
     {
       "key": "xp_se_prm_enrl_tc_zs_trend",
       "title": "Pupils per Primary Teacher",
-      "subtitle": "India, 1999-2017",
+      "subtitle": "India, 1999-2025",
       "frequency": "Annual",
       "color": "#f6c344",
       "suffix": " pupils",
       "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IN",
-      "details": "What it shows \u2014 Number of pupils per teacher in primary school. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 32.75 pupils in 2017. Lower ratios mean more teacher attention per child.\n\nWhy it matters \u2014 Class size influences learning quality.",
+      "details": "What it shows \u2014 Number of pupils per teacher in primary school. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 24.3 pupils in 2025. Lower ratios mean more teacher attention per child.\n\nWhy it matters \u2014 Class size influences learning quality.",
       "category": "People, Health & Society",
       "subgroup": "Jobs, Poverty & Youth",
       "position": 1151,
@@ -120377,8 +120399,14 @@
           "2013",
           "2014",
           "2015",
-          "2016",
-          "2017"
+          "2017",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -120391,11 +120419,17 @@
               40.66,
               41.33,
               35.15,
-              32.32,
-              31.29,
-              31.49,
-              35.22,
-              32.75
+              30.23,
+              29.04,
+              29.06,
+              28.31,
+              27.66,
+              26.46,
+              26.25,
+              28.21,
+              27.21,
+              27.56,
+              24.3
             ]
           }
         ],
@@ -120403,20 +120437,20 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Pupils per Primary Teacher: India's annual series, 1999 to 2017; the latest value is 32.75 pupils. Source: World Bank API SE.PRM.ENRL.TC.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2017.",
+        "note": "Pupils per Primary Teacher: India's annual series, 1999 to 2025; the latest value is 24.3 pupils. Source: World Bank API SE.PRM.ENRL.TC.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2025.",
         "source": "World Bank API SE.PRM.ENRL.TC.ZS",
         "unit": "pupils"
       }
     },
     {
       "key": "xp_se_prm_enrl_tc_zs_rank",
-      "title": "Pupils per Primary Teacher: Peer Ranking (2017)",
-      "subtitle": "Countries ranked highest to lowest, 2017",
+      "title": "Pupils per Primary Teacher: Peer Ranking (2024)",
+      "subtitle": "Countries ranked highest to lowest, 2024",
       "frequency": "Annual",
       "color": "#f6c344",
       "suffix": " pupils",
       "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IN",
-      "details": "What it shows \u2014 Number of pupils per teacher in primary school. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2017; India ranks 2 of 13 (1 = highest value). Lower ratios mean more teacher attention per child.\n\nWhy it matters \u2014 Class size influences learning quality.",
+      "details": "What it shows \u2014 Number of pupils per teacher in primary school. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2024; India ranks 2 of 12 (1 = highest value). Lower ratios mean more teacher attention per child.\n\nWhy it matters \u2014 Class size influences learning quality.",
       "category": "People, Health & Society",
       "subgroup": "Jobs, Poverty & Youth",
       "position": 1152,
@@ -120424,36 +120458,34 @@
         "labels": [
           "Pakistan",
           "India",
-          "Bangladesh",
-          "Sri Lanka",
-          "Russia",
+          "South Africa",
+          "United Kingdom",
           "Nepal",
           "Brazil",
-          "China",
+          "Sri Lanka",
           "Indonesia",
+          "China",
           "Japan",
-          "United Kingdom",
           "United States",
           "Germany"
         ],
         "datasets": [
           {
-            "label": "Pupils per Primary Teacher: Peer Ranking (2017)",
+            "label": "Pupils per Primary Teacher: Peer Ranking (2024)",
             "color": "#f6c344",
             "values": [
-              44.78,
-              32.75,
-              30.05,
-              22.93,
-              21.26,
-              20.91,
-              20.22,
-              16.59,
-              16.06,
-              15.66,
-              15.13,
-              14.2,
-              12.3
+              56.72,
+              27.56,
+              25.66,
+              23.84,
+              21.89,
+              21.68,
+              20.14,
+              19.52,
+              16.11,
+              13.82,
+              13.23,
+              11.23
             ]
           }
         ],
@@ -120461,7 +120493,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Pupils per Primary Teacher, 2017: India ranks 2 of 13 (1 = highest value). Source: World Bank API SE.PRM.ENRL.TC.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2017.",
+        "note": "Pupils per Primary Teacher, 2024: India ranks 2 of 12 (1 = highest value). Source: World Bank API SE.PRM.ENRL.TC.ZS (UNESCO UIS / ILO / UNICEF via World Bank); latest year with data: 2024.",
         "source": "World Bank API SE.PRM.ENRL.TC.ZS",
         "unit": "pupils"
       }
@@ -121002,8 +121034,8 @@
               16.66,
               13.86,
               11.79,
-              11.59,
-              11.15,
+              11.6,
+              11.19,
               8.31,
               4.72
             ]
@@ -121443,7 +121475,8 @@
           "2019",
           "2020",
           "2021",
-          "2022"
+          "2022",
+          "2023"
         ],
         "datasets": [
           {
@@ -121457,21 +121490,22 @@
               12.4107999801636,
               11.1968603134155,
               11.208459854126,
-              11.6937103271484,
-              11.1912002563477,
-              11.8336801528931,
-              13.5649099349976,
-              13.9921197891235,
-              14.0501804351807,
-              15.7181539700745,
-              15.6922197341919,
+              12.0756702423096,
+              11.5967102050781,
+              12.0199604034424,
+              13.6944704055786,
+              14.156439781189,
+              14.179949760437,
+              15.71815397,
+              15.826979637146,
               15.7215003967285,
               15.8097696304321,
               16.6353797912598,
               14.8238201141357,
               15.9926099777222,
               14.924599647522,
-              14.1554744728238
+              14.15547447,
+              14.63663382
             ]
           }
         ],
@@ -121825,12 +121859,12 @@
           "2012",
           "2016",
           "2018",
-          "2019",
           "2020",
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -121841,17 +121875,17 @@
               61.9000015258789,
               76.4300003051758,
               81.129997253418,
-              87.9337411825546,
+              87.9337387084961,
               86.1399993896484,
-              89.965757814331,
+              89.9657592773438,
               90.2900009155273,
-              94.6062793409244,
-              94.7674702180886,
-              95.675096052413,
-              95.8899228556846,
+              94.6062774658203,
+              94.6,
+              95.8899230957031,
               96.5400009155273,
               97.0400009155273,
-              97.3386000977043
+              97.3386001586914,
+              96.5716018676758
             ]
           }
         ],
@@ -121891,7 +121925,8 @@
           "2021",
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2025"
         ],
         "datasets": [
           {
@@ -121902,16 +121937,17 @@
               33.7299995422363,
               47.8400001525879,
               50.8199996948242,
-              57.6517318985171,
+              57.6517333984375,
               59.2799987792969,
-              59.9377489448701,
-              65.2235287519263,
-              66.9856882300986,
-              67.5732651200292,
-              68.2001669604087,
+              59.9377479553223,
+              65.2235260009766,
+              66.9856872558594,
+              67.5732650756836,
+              68.2001647949219,
               69.0999984741211,
               74.8600006103516,
-              70.7386770919019
+              70.7386779785156,
+              70.9468078613281
             ]
           }
         ],
@@ -121940,8 +121976,6 @@
         "labels": [
           "1971",
           "1990",
-          "2000",
-          "2001",
           "2002",
           "2003",
           "2007",
@@ -121968,9 +122002,7 @@
             "color": "#ff7b72",
             "values": [
               28438088,
-              25053380,
-              13922653,
-              16117290,
+              25053381,
               16538593,
               10658014,
               1084266,
@@ -121980,16 +122012,16 @@
               3417578,
               864367,
               532655,
-              5010197,
-              7328295,
-              7721150,
-              8894878,
-              4873048,
-              2758325,
-              180672.097974539,
-              1722439.06792694,
-              119748.74500455,
-              134967.051573232
+              4527728,
+              6862825,
+              7314981,
+              8400290,
+              3989763,
+              1734551,
+              103701.2743,
+              548703.0679,
+              119748.745,
+              140148.4899
             ]
           }
         ],
@@ -122182,7 +122214,9 @@
           "2017",
           "2018",
           "2019",
-          "2020"
+          "2020",
+          "2021",
+          "2022"
         ],
         "datasets": [
           {
@@ -122191,7 +122225,7 @@
             "values": [
               0.63905,
               0.68669,
-              0.70378,
+              0.70379,
               0.72413,
               0.75699,
               0.73591,
@@ -122207,13 +122241,15 @@
               0.75502,
               0.74399,
               0.70642,
-              0.70158,
+              0.70159,
               0.6931,
               0.66984,
               0.66603,
               0.66001,
               0.65942,
-              0.64558
+              0.64558,
+              0.82556,
+              0.81699
             ]
           }
         ],
@@ -124173,8 +124209,6 @@
           "1995",
           "1996",
           "1997",
-          "2000",
-          "2001",
           "2002",
           "2003",
           "2004",
@@ -124219,8 +124253,6 @@
               0.57,
               0.61,
               0.62,
-              0.66,
-              0.68,
               0.7,
               0.68,
               0.67,
@@ -124228,12 +124260,12 @@
               0.72,
               0.7,
               0.7,
-              0.72,
-              0.78,
+              0.73,
+              0.77,
               0.86,
               0.92,
-              0.96,
               0.97,
+              0.98,
               0.99,
               1.01,
               1.04,
@@ -124282,6 +124314,7 @@
           "1989",
           "1990",
           "1991",
+          "1992",
           "1993",
           "1994",
           "1995",
@@ -124335,13 +124368,14 @@
               0.53,
               null,
               null,
+              null,
               0.57,
               0.61,
               0.62,
               null,
               null,
-              0.66,
-              0.68,
+              null,
+              null,
               0.7,
               0.68,
               0.67,
@@ -124350,12 +124384,12 @@
               0.7,
               null,
               0.7,
-              0.72,
-              0.78,
+              0.73,
+              0.77,
               0.86,
               0.92,
-              0.96,
               0.97,
+              0.98,
               0.99,
               1.01,
               1.04,
@@ -124373,6 +124407,7 @@
             "color": "#58a6ff",
             "values": [
               0.33,
+              null,
               null,
               null,
               null,
@@ -124416,7 +124451,7 @@
               1.15,
               1.14,
               1.14,
-              null
+              1.13
             ]
           },
           {
@@ -124435,13 +124470,14 @@
               1.2,
               1.21,
               1.22,
+              null,
               1.23,
               1.24,
               1.25,
               1.25,
               null,
-              1.26,
-              1.26,
+              null,
+              null,
               null,
               null,
               null,
@@ -124466,7 +124502,7 @@
               1.32,
               1.32,
               null,
-              null,
+              1.3,
               null
             ]
           },
@@ -124474,6 +124510,26 @@
             "label": "Japan",
             "color": "#bc8cff",
             "values": [
+              0.51,
+              0.52,
+              0.52,
+              0.53,
+              0.54,
+              0.55,
+              0.56,
+              0.59,
+              0.63,
+              0.65,
+              0.67,
+              0.67,
+              0.72,
+              null,
+              0.82,
+              0.82,
+              null,
+              null,
+              0.84,
+              0.84,
               null,
               null,
               null,
@@ -124487,26 +124543,7 @@
               null,
               null,
               null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              0.91,
+              0.92,
               0.93,
               0.94,
               0.95,
@@ -124514,10 +124551,10 @@
               0.97,
               0.98,
               0.98,
+              0.97,
+              0.97,
               0.98,
-              0.97,
-              0.97,
-              null,
+              0.98,
               null
             ]
           },
@@ -124537,11 +124574,12 @@
               null,
               null,
               null,
-              null,
-              null,
-              null,
-              null,
-              null,
+              0.74,
+              0.77,
+              0.77,
+              0.8,
+              0.84,
+              0.88,
               null,
               null,
               null,
@@ -124576,6 +124614,7 @@
             "label": "Brazil",
             "color": "#f6c344",
             "values": [
+              null,
               null,
               null,
               null,
@@ -124645,6 +124684,7 @@
               null,
               null,
               null,
+              null,
               0.48,
               0.48,
               0.51,
@@ -124671,7 +124711,7 @@
               0.71,
               0.74,
               0.77,
-              null
+              0.82
             ]
           }
         ],
@@ -124692,20 +124732,25 @@
       "color": "#bc8cff",
       "suffix": " F/M ratio",
       "source_url": "https://data.worldbank.org/indicator/SE.ENR.TERT.FM.ZS?locations=IN",
-      "details": "What it shows \u2014 Female-to-male ratio of gross tertiary enrolment; 1 is parity. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2024; India ranks 7 of 9 (1 = highest value). Above 1 means more women than men are in higher education.\n\nWhy it matters \u2014 Parity in universities shows women's access to skilled careers.",
+      "details": "What it shows \u2014 Female-to-male ratio of gross tertiary enrolment; 1 is parity. Fifteen countries are ranked on the latest year with broad coverage.\n\nHow to read it \u2014 Bars run from highest to lowest in 2024; India ranks 11 of 14 (1 = highest value). Above 1 means more women than men are in higher education.\n\nWhy it matters \u2014 Parity in universities shows women's access to skilled careers.",
       "category": "People, Health & Society",
       "subgroup": "Gender & Population",
       "position": 1203,
       "series": {
         "labels": [
+          "South Africa",
           "Brazil",
+          "United States",
+          "United Kingdom",
           "France",
+          "Indonesia",
           "Nepal",
           "China",
           "Germany",
           "Russia",
           "India",
           "Pakistan",
+          "Japan",
           "Bangladesh"
         ],
         "datasets": [
@@ -124713,14 +124758,19 @@
             "label": "Gender Parity in Tertiary Enrolment: Peer Ranking (2024)",
             "color": "#bc8cff",
             "values": [
+              1.44,
               1.36,
+              1.3,
+              1.27,
               1.25,
+              1.22,
               1.22,
               1.14,
               1.1,
-              1.07,
+              1.08,
               1.05,
               1.03,
+              0.98,
               0.77
             ]
           }
@@ -124729,7 +124779,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Gender Parity in Tertiary Enrolment, 2024: India ranks 7 of 9 (1 = highest value). Source: World Bank API SE.ENR.TERT.FM.ZS (UNESCO / ILO / World Bank); latest year with data: 2024.",
+        "note": "Gender Parity in Tertiary Enrolment, 2024: India ranks 11 of 14 (1 = highest value). Source: World Bank API SE.ENR.TERT.FM.ZS (UNESCO / ILO / World Bank); latest year with data: 2024.",
         "source": "World Bank API SE.ENR.TERT.FM.ZS",
         "unit": "F/M ratio"
       }
@@ -131873,7 +131923,7 @@
               7239.88,
               6669.93,
               3436.56,
-              2933.22,
+              2929.81,
               2380.42,
               2143.83,
               1991.89,
@@ -131902,7 +131952,7 @@
       "color": "#58a6ff",
       "suffix": " GDP $ per m3",
       "source_url": "https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD?locations=IN",
-      "details": "What it shows \u2014 Constant GDP produced per cubic metre of freshwater withdrawn. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 4.62 GDP $ per m3 in 2022. A rising line means more output per drop of water.\n\nWhy it matters \u2014 Water productivity measures efficiency gains in a water-scarce country.",
+      "details": "What it shows \u2014 Constant GDP produced per cubic metre of freshwater withdrawn. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 4.63 GDP $ per m3 in 2022. A rising line means more output per drop of water.\n\nWhy it matters \u2014 Water productivity measures efficiency gains in a water-scarce country.",
       "category": "Environment, Agriculture & Food",
       "subgroup": "Climate, Water & Forests",
       "position": 1291,
@@ -131999,7 +132049,7 @@
               4.15,
               3.91,
               4.29,
-              4.62
+              4.63
             ]
           }
         ],
@@ -132007,7 +132057,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Water Productivity: India's annual series, 1980 to 2022; the latest value is 4.62 GDP $ per m3. Source: World Bank API ER.GDP.FWTL.M3.KD (FAO AQUASTAT via World Bank); latest year with data: 2022.",
+        "note": "Water Productivity: India's annual series, 1980 to 2022; the latest value is 4.63 GDP $ per m3. Source: World Bank API ER.GDP.FWTL.M3.KD (FAO AQUASTAT via World Bank); latest year with data: 2022.",
         "source": "World Bank API ER.GDP.FWTL.M3.KD",
         "unit": "GDP $ per m3"
       }
@@ -132117,7 +132167,7 @@
               4.15,
               3.91,
               4.29,
-              4.62
+              4.63
             ]
           },
           {
@@ -132282,38 +132332,38 @@
               null,
               null,
               null,
-              53.7,
-              50.75,
-              50.67,
-              52.35,
-              53.54,
-              55.3,
-              56.78,
-              59.96,
-              61.83,
-              64.29,
-              65.58,
-              65.83,
-              67.78,
-              70.88,
-              73.65,
-              77.66,
-              98.43,
-              82.41,
-              76.23,
-              95.5,
-              89.75,
-              97.61,
-              130.19,
-              107.61,
-              114.81,
-              143.24,
-              129.71,
-              135.21,
-              142.51,
-              136.62,
-              141.96,
-              144.53
+              53.67,
+              50.72,
+              50.64,
+              52.32,
+              53.51,
+              55.27,
+              56.75,
+              59.93,
+              61.8,
+              64.26,
+              65.55,
+              65.79,
+              67.74,
+              70.84,
+              73.61,
+              77.62,
+              98.37,
+              82.36,
+              76.18,
+              95.44,
+              89.72,
+              97.6,
+              130.27,
+              107.74,
+              115.07,
+              143.66,
+              130.22,
+              135.88,
+              143.37,
+              137.59,
+              143.04,
+              145.71
             ]
           },
           {
@@ -133266,7 +133316,7 @@
       "color": "#ff7b72",
       "suffix": " kg CO2 per $ GDP",
       "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.RT.GDP.KD?locations=IN",
-      "details": "What it shows \u2014 Kilograms of CO2 emitted per dollar of GDP in constant prices. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 0.92 kg CO2 per $ GDP in 2024. A falling line means growth is decoupling from emissions.\n\nWhy it matters \u2014 Intensity is the metric behind India's climate pledge.",
+      "details": "What it shows \u2014 Kilograms of CO2 emitted per dollar of GDP in constant prices. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 0.91 kg CO2 per $ GDP in 2024. A falling line means growth is decoupling from emissions.\n\nWhy it matters \u2014 Intensity is the metric behind India's climate pledge.",
       "category": "Environment, Agriculture & Food",
       "subgroup": "Air Quality, Pollution & Waste",
       "position": 1304,
@@ -133367,7 +133417,7 @@
               0.93,
               0.94,
               0.94,
-              0.92
+              0.91
             ]
           }
         ],
@@ -133375,7 +133425,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Carbon Intensity of GDP: India's annual series, 1980 to 2024; the latest value is 0.92 kg CO2 per $ GDP. Source: World Bank API EN.GHG.CO2.RT.GDP.KD (EDGAR / CAIT / World Bank climate data); latest year with data: 2024.",
+        "note": "Carbon Intensity of GDP: India's annual series, 1980 to 2024; the latest value is 0.91 kg CO2 per $ GDP. Source: World Bank API EN.GHG.CO2.RT.GDP.KD (EDGAR / CAIT / World Bank climate data); latest year with data: 2024.",
         "source": "World Bank API EN.GHG.CO2.RT.GDP.KD",
         "unit": "kg CO2 per $ GDP"
       }
@@ -133489,7 +133539,7 @@
               0.93,
               0.94,
               0.94,
-              0.92
+              0.91
             ]
           },
           {
@@ -133685,9 +133735,9 @@
               0.25,
               0.23,
               0.23,
-              0.23,
               0.22,
               0.21,
+              0.2,
               0.19,
               0.18,
               0.18,
@@ -133844,8 +133894,8 @@
             "color": "#ff7b72",
             "values": [
               1.24,
-              1.2,
-              0.92,
+              1.22,
+              0.91,
               0.71,
               0.66,
               0.5,
@@ -138535,7 +138585,7 @@
             "values": [
               1338.18,
               838.03,
-              781.21,
+              778.67,
               655.57,
               466.68,
               462.29,
@@ -138568,7 +138618,7 @@
       "color": "#3fb950",
       "suffix": " USD bn (2015 prices)",
       "source_url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.KD?locations=IN",
-      "details": "What it shows \u2014 Real value added by agriculture, forestry and fishing. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 531.67 USD bn (2015 prices) in 2025. A rising line is real growth in farm sector output.\n\nWhy it matters \u2014 It shows how much farm output is expanding in real terms.",
+      "details": "What it shows \u2014 Real value added by agriculture, forestry and fishing. This chart follows India's annual series.\n\nHow to read it \u2014 The line ends at 534.88 USD bn (2015 prices) in 2025. A rising line is real growth in farm sector output.\n\nWhy it matters \u2014 It shows how much farm output is expanding in real terms.",
       "category": "Environment, Agriculture & Food",
       "subgroup": "Farm Inputs, Yields & Livestock",
       "position": 1338,
@@ -138668,10 +138718,10 @@
               419.86,
               436.68,
               456.87,
-              485.47,
-              498.28,
-              519.09,
-              531.67
+              484.29,
+              497.32,
+              517.93,
+              534.88
             ]
           }
         ],
@@ -138679,7 +138729,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Agriculture Value Added: India's annual series, 1980 to 2025; the latest value is 531.67 USD bn (2015 prices). Source: World Bank API NV.AGR.TOTL.KD (FAO / World Bank); latest year with data: 2025.",
+        "note": "Agriculture Value Added: India's annual series, 1980 to 2025; the latest value is 534.88 USD bn (2015 prices). Source: World Bank API NV.AGR.TOTL.KD (FAO / World Bank); latest year with data: 2025.",
         "source": "World Bank API NV.AGR.TOTL.KD",
         "unit": "USD bn (2015 prices)"
       }
@@ -138718,16 +138768,16 @@
             "color": "#3fb950",
             "values": [
               1370.75,
-              531.67,
+              534.88,
               152.94,
               110.35,
-              92.96,
+              92.77,
               61.08,
               39.35,
               30.58,
               26.79,
-              19.95,
-              10.57,
+              19.93,
+              10.53,
               8.65,
               6.84
             ]
@@ -139182,7 +139232,7 @@
               5.5,
               5.69,
               5.99,
-              6.26,
+              6.27,
               6.59
             ]
           },
@@ -139337,7 +139387,7 @@
               22.92,
               18.15,
               13.37,
-              12.76,
+              12.8,
               11.86,
               8.98,
               6.71,
@@ -139674,7 +139724,7 @@
               7.77,
               7.4,
               8.39,
-              9.16,
+              9.15,
               9.62
             ]
           },
@@ -139832,7 +139882,7 @@
               9.79,
               9.62,
               8.01,
-              7.16,
+              7.26,
               6.7,
               5.53,
               4.99
@@ -221504,7 +221554,7 @@
               2079503.98,
               6264823.53,
               18478249.41,
-              10477957.53,
+              10480190.54,
               8180336.02,
               1557938.6,
               6834689.8,
@@ -222178,7 +222228,7 @@
               411070470.17,
               351621949.35,
               345944955.96,
-              412731918.66
+              412734151.67
             ]
           }
         ],
@@ -222218,7 +222268,7 @@
               68.0475974160828,
               -14.461880658908633,
               -1.6145162156385284,
-              19.305661652058404
+              19.30630713335868
             ]
           }
         ],
@@ -225251,7 +225301,7 @@
               13051450.73,
               12126278.49,
               11139534.18,
-              10477957.53,
+              10480190.54,
               9763547.2,
               9491836.88,
               8891073.47
@@ -229347,7 +229397,7 @@
               8.85,
               5.34,
               2.6,
-              2.57,
+              2.58,
               1.98,
               1.47,
               1.12,
@@ -229397,7 +229447,7 @@
               19.88,
               16.31,
               9.38,
-              8.16,
+              8.41,
               7.99,
               5.8,
               5.44,
@@ -231808,7 +231858,7 @@
               173.58,
               96.62,
               96.29,
-              94.55,
+              94.3,
               68.74,
               45.18,
               43.89,
