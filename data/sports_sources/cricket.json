@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-08T15:29:32+00:00",
+ "fetched_at_utc": "2026-12-22T11:33:54+00:00",
  "fetcher": "scripts/sports_fetch/cricket.py",
  "series": [
   {
@@ -17,7 +17,7 @@
      "label": "Matches",
      "values": [
       603,
-      1089,
+      1092,
       303
      ]
     },
@@ -25,7 +25,7 @@
      "label": "Won",
      "values": [
       187,
-      580,
+      582,
       201
      ]
     },
@@ -33,7 +33,7 @@
      "label": "Lost",
      "values": [
       188,
-      454,
+      455,
       85
      ]
     },
@@ -65,8 +65,8 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html?class=1;template=results;type=team | https://stats.espncricinfo.com/ci/engine/team/6.html?class=2;template=results;type=team | https://stats.espncricinfo.com/ci/engine/team/6.html?class=3;template=results;type=team",
    "publisher": "ESPNcricinfo Statsguru (ESPN; cricket record-of-match database)",
-   "as_of": "fetched 2026-12-08",
-   "notes": "Spans: Test: 1932-2026, ODI: 1974-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(603, 603), (1089, 1089), (303, 303)].",
+   "as_of": "fetched 2026-12-22",
+   "notes": "Spans: Test: 1932-2026, ODI: 1974-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(603, 603), (1092, 1092), (303, 303)].",
    "producer": "cricket_men_alltime_results"
   },
   {
@@ -83,8 +83,8 @@
     {
      "label": "Matches",
      "values": [
-      43,
-      348,
+      44,
+      351,
       236
      ]
     },
@@ -92,7 +92,7 @@
      "label": "Won",
      "values": [
       9,
-      191,
+      193,
       134
      ]
     },
@@ -115,7 +115,7 @@
     {
      "label": "Draw",
      "values": [
-      27,
+      28,
       0,
       0
      ]
@@ -132,8 +132,8 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/team/1812.html?class=8;template=results;type=team | https://stats.espncricinfo.com/ci/engine/team/1812.html?class=9;template=results;type=team | https://stats.espncricinfo.com/ci/engine/team/1812.html?class=10;template=results;type=team",
    "publisher": "ESPNcricinfo Statsguru (ESPN; cricket record-of-match database)",
-   "as_of": "fetched 2026-12-08",
-   "notes": "Spans: Test: 1976-2026, ODI: 1978-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(43, 43), (348, 348), (236, 236)].",
+   "as_of": "fetched 2026-12-22",
+   "notes": "Spans: Test: 1976-2026, ODI: 1978-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(44, 44), (351, 350), (236, 236)]. Statsguru lists India women ODI 351 matches but W+L+T+Draw/NR=350 (1 match(es) unaccounted in the source; figures shown as published).",
    "producer": "cricket_women_alltime_results"
   },
   {
@@ -233,7 +233,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html?class=1;template=results;type=team",
    "publisher": "ESPNcricinfo Statsguru",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Spans per opponent: England 1932-2025; Australia 1947-2025; West Indies 1948-2025; New Zealand 1955-2026; Pakistan 1952-2007; Sri Lanka 1982-2026; South Africa 1992-2025; Bangladesh 2000-2024; Zimbabwe 1992-2005; Afghanistan 2018-2026. Rows failing played=W+L+T+Draw: none.",
    "producer": "cricket_men_test_by_opposition"
   },
@@ -258,7 +258,7 @@
     {
      "label": "Matches",
      "values": [
-      171,
+      174,
       155,
       145,
       136,
@@ -273,7 +273,7 @@
     {
      "label": "Won",
      "values": [
-      99,
+      101,
       59,
       74,
       58,
@@ -288,7 +288,7 @@
     {
      "label": "Lost",
      "values": [
-      59,
+      60,
       86,
       65,
       73,
@@ -334,8 +334,8 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html?class=2;template=results;type=team",
    "publisher": "ESPNcricinfo Statsguru",
-   "as_of": "fetched 2026-12-08",
-   "notes": "Spans per opponent: Sri Lanka 1979-2024; Australia 1980-2025; West Indies 1979-2026; Pakistan 1978-2025; New Zealand 1975-2026; England 1974-2026; South Africa 1991-2025; Zimbabwe 1983-2022; Bangladesh 1988-2025; Kenya 1996-2004. Rows failing played=W+L+T+No result: none.",
+   "as_of": "fetched 2026-12-22",
+   "notes": "Spans per opponent: Sri Lanka 1979-2026; Australia 1980-2025; West Indies 1979-2026; Pakistan 1978-2025; New Zealand 1975-2026; England 1974-2026; South Africa 1991-2025; Zimbabwe 1983-2022; Bangladesh 1988-2025; Kenya 1996-2004. Rows failing played=W+L+T+No result: none.",
    "producer": "cricket_men_odi_by_opposition"
   },
   {
@@ -435,7 +435,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html?class=3;template=results;type=team",
    "publisher": "ESPNcricinfo Statsguru",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Spans per opponent: Australia 2007-2025; New Zealand 2007-2026; South Africa 2006-2026; West Indies 2009-2026; England 2007-2026; Sri Lanka 2009-2026; Bangladesh 2009-2025; Pakistan 2007-2026; Zimbabwe 2010-2026; Afghanistan 2010-2026. Rows failing played=W+L+T+No result: none.",
    "producer": "cricket_men_t20i_by_opposition"
   },
@@ -522,8 +522,8 @@
     "Pakistan",
     "Australia",
     "England",
-    "Afghanistan",
     "Sri Lanka",
+    "Afghanistan",
     "West Indies",
     "Bangladesh"
    ],
@@ -546,14 +546,14 @@
     {
      "label": "Points",
      "values": [
-      4653,
+      4988,
       4172,
       3937,
       3838,
       3796,
       3886,
+      4440,
       2926,
-      4144,
       2924,
       3469
      ]
@@ -561,14 +561,14 @@
     {
      "label": "Matches",
      "values": [
-      40,
+      43,
       39,
       37,
       37,
       38,
       41,
+      47,
       31,
-      44,
       37,
       44
      ]
@@ -577,8 +577,8 @@
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=odi&type=team (feed behind https://www.icc-cricket.com/rankings/team-rankings/mens/odi)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "2026-12-07",
-   "notes": "India: rank 1, rating 116, points 4653, matches 40.",
+   "as_of": "2026-12-20",
+   "notes": "India: rank 1, rating 116, points 4988, matches 43.",
    "producer": "icc_rank_men_odi_top10"
   },
   {
@@ -606,7 +606,7 @@
       267,
       260,
       248,
-      243,
+      244,
       240,
       236,
       222,
@@ -621,10 +621,10 @@
       20268,
       11161,
       13638,
-      12881,
+      13153,
       14883,
       14155,
-      12220,
+      12413,
       11489,
       9679
      ]
@@ -636,10 +636,10 @@
       76,
       43,
       55,
-      53,
+      54,
       62,
       60,
-      55,
+      56,
       52,
       44
      ]
@@ -648,7 +648,7 @@
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=t20&type=team (feed behind https://www.icc-cricket.com/rankings/team-rankings/mens/t20i)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-22",
    "notes": "India: rank 2, rating 267, points 20268, matches 76.",
    "producer": "icc_rank_men_t20i_top10"
   },
@@ -656,11 +656,11 @@
    "key": "icc_rank_women_odi_top10",
    "sport": "Cricket",
    "title": "ICC Women ODI team rankings: top 10 ratings",
-   "description": "Official ICC Women ODI team ratings (top 10); India ranked #3 with 125 rating points.",
+   "description": "Official ICC Women ODI team ratings (top 10); India ranked #2 with 126 rating points.",
    "labels": [
     "Australia",
-    "England",
     "India",
+    "England",
     "South Africa",
     "New Zealand",
     "Sri Lanka",
@@ -673,45 +673,45 @@
     {
      "label": "Rating",
      "values": [
-      164,
+      165,
       126,
-      125,
-      100,
-      96,
-      89,
-      73,
-      72,
-      72,
+      126,
+      99,
+      98,
+      88,
+      75,
+      71,
+      70,
       45
      ]
     },
     {
      "label": "Points",
      "values": [
-      5085,
+      5433,
+      4414,
       3653,
-      4114,
-      3614,
-      2312,
-      2133,
-      1902,
-      2085,
-      1725,
+      3764,
+      2555,
+      2290,
+      2166,
+      2256,
+      1818,
       1120
      ]
     },
     {
      "label": "Matches",
      "values": [
-      31,
-      29,
       33,
-      36,
-      24,
-      24,
+      35,
+      29,
+      38,
+      26,
       26,
       29,
-      24,
+      32,
+      26,
       25
      ]
     }
@@ -719,8 +719,8 @@
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=odiw&type=team (feed behind https://www.icc-cricket.com/rankings/team-rankings/womens/odi)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "2026-10-28",
-   "notes": "India: rank 3, rating 125, points 4114, matches 33.",
+   "as_of": "2026-12-21",
+   "notes": "India: rank 2, rating 126, points 4414, matches 35.",
    "producer": "icc_rank_women_odi_top10"
   },
   {
@@ -747,11 +747,11 @@
       292,
       276,
       265,
-      248,
+      249,
       246,
       240,
-      238,
-      209,
+      237,
+      210,
       203,
       192
      ]
@@ -762,13 +762,13 @@
       8753,
       10504,
       13779,
-      8444,
+      9220,
       10588,
       12711,
-      8572,
-      10046,
+      9250,
+      10710,
       10129,
-      9043
+      9589
      ]
     },
     {
@@ -777,20 +777,20 @@
       30,
       38,
       52,
-      34,
+      37,
       43,
       53,
-      36,
-      48,
+      39,
+      51,
       50,
-      47
+      50
      ]
     }
    ],
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=t20w&type=team (feed behind https://www.icc-cricket.com/rankings/team-rankings/womens/t20i)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-15",
    "notes": "India: rank 3, rating 265, points 13779, matches 52.",
    "producer": "icc_rank_women_t20i_top10"
   },
@@ -813,7 +813,7 @@
       4,
       1,
       2,
-      3,
+      2,
       3
      ]
     },
@@ -823,7 +823,7 @@
       105,
       116,
       267,
-      125,
+      126,
       265
      ]
     },
@@ -831,9 +831,9 @@
      "label": "Points",
      "values": [
       3360,
-      4653,
+      4988,
       20268,
-      4114,
+      4414,
       13779
      ]
     },
@@ -841,9 +841,9 @@
      "label": "Matches",
      "values": [
       32,
-      40,
+      43,
       76,
-      33,
+      35,
       52
      ]
     }
@@ -851,7 +851,7 @@
    "chart": "bar",
    "source_url": "https://www.icc-cricket.com/rankings/team-rankings/{mens|womens}/{test|odi|t20i}",
    "publisher": "ICC",
-   "as_of": "Men Test 2026-12-01; Men ODI 2026-12-07; Men T20I 2026-12-08; Women ODI 2026-10-28; Women T20I 2026-11-27",
+   "as_of": "Men Test 2026-12-01; Men ODI 2026-12-20; Men T20I 2026-12-22; Women ODI 2026-12-21; Women T20I 2026-12-15",
    "notes": "Data from the ICC rankings widget feed (assets-icc.sportz.io) used by icc-cricket.com.",
    "producer": "icc_rank_india_summary"
   },
@@ -970,7 +970,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=12;type=trophy",
    "publisher": "ESPNcricinfo Statsguru (match results by tournament)",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Titles (final won): ['1983', '2011'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1975: Did not play the final; 1979: Did not play the final; 1983: Champions; 1987: Did not play the final; 1992: Did not play the final; 1996: Did not play the final; 1999: Did not play the final; 2003: Runner-up; 2007: Did not play the final; 2011: Champions; 2015: Did not play the final; 2019: Did not play the final; 2023: Runner-up. Exact exit round for non-finalists not read. Totals: {'m': 96, 'w': 63, 'l': 30, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
    "producer": "icc_mens_odi_world_cup_india"
   },
@@ -1065,7 +1065,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=44;type=trophy",
    "publisher": "ESPNcricinfo Statsguru (match results by tournament)",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Titles (final won): ['2013', '2025'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1998: Did not play the final; 2000: Runner-up; 2002: Final: no result; 2004: Did not play the final; 2006: Did not play the final; 2009: Did not play the final; 2013: Champions; 2017: Runner-up; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 34, 'w': 23, 'l': 8, 't': 0, 'nr': 3}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
    "producer": "icc_champions_trophy_india"
   },
@@ -1166,7 +1166,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=3;id=89;type=trophy",
    "publisher": "ESPNcricinfo Statsguru (match results by tournament)",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Titles (final won): ['2007', '2024', '2026'] (3). Finish by edition, derived from whether India played/won the last match of the edition in the source: 2007: Champions; 2009: Did not play the final; 2010: Did not play the final; 2012: Did not play the final; 2014: Runner-up; 2016: Did not play the final; 2021: Did not play the final; 2022: Did not play the final; 2024: Champions; 2026: Champions. Exact exit round for non-finalists not read. Totals: {'m': 62, 'w': 43, 'l': 16, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
    "producer": "icc_mens_t20_world_cup_india"
   },
@@ -1273,7 +1273,7 @@
    "chart": "bar",
    "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=9;id=68;type=trophy",
    "publisher": "ESPNcricinfo Statsguru (match results by tournament)",
-   "as_of": "fetched 2026-12-08",
+   "as_of": "fetched 2026-12-22",
    "notes": "Titles (final won): ['2025'] (1). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1978: Did not play the final; 1982: Did not play the final; 1993: Did not play the final; 1997: Did not play the final; 2000: Did not play the final; 2005: Runner-up; 2009: Did not play the final; 2013: Did not play the final; 2017: Runner-up; 2022: Did not play the final; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 81, 'w': 42, 'l': 34, 't': 1, 'nr': 4}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
    "producer": "icc_womens_odi_world_cup_india"
   },
@@ -2520,11 +2520,11 @@
     "Axar Patel (ODI bowling)",
     "Arshdeep Singh (ODI bowling)",
     "Axar Patel (ODI all-rounder)",
-    "Ravindra Jadeja (ODI all-rounder)",
     "Abhishek Sharma (T20I batting)",
     "Ishan Kishan (T20I batting)",
     "Shreyas Iyer (T20I batting)",
     "Tilak Varma (T20I batting)",
+    "Sanju Samson (T20I batting)",
     "Axar Patel (T20I bowling)",
     "Arshdeep Singh (T20I bowling)",
     "Hardik Pandya (T20I all-rounder)",
@@ -2546,20 +2546,20 @@
       406,
       238,
       182,
-      806,
-      757,
-      732,
-      644,
-      595,
-      580,
-      567,
-      567,
-      232,
-      148,
+      794,
+      778,
+      745,
+      635,
+      589,
+      566,
+      561,
+      558,
+      227,
       889,
       862,
       777,
       710,
+      613,
       631,
       624,
       177,
@@ -2571,32 +2571,32 @@
      "label": "World rank",
      "values": [
       6,
-      9,
-      12,
-      19,
+      7,
+      13,
+      20,
       4,
-      17,
       18,
-      23,
+      19,
+      24,
+      3,
+      8,
+      16,
+      1,
+      2,
+      6,
+      12,
+      22,
+      15,
+      17,
+      20,
+      9,
+      1,
       3,
       7,
-      17,
-      1,
-      3,
-      6,
-      11,
-      21,
-      13,
-      18,
-      18,
-      9,
-      25,
-      1,
-      3,
-      6,
       12,
-      13,
-      16,
+      25,
+      12,
+      15,
       15,
       18,
       24
@@ -2606,7 +2606,7 @@
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=test&type={bat|bowl|allrounder} | https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=odi&type={bat|bowl|allrounder} | https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=t20&type={bat|bowl|allrounder} (feed behind https://www.icc-cricket.com/rankings/mens)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "Test batting 2026-12-01; Test bowling 2026-12-01; Test all-rounder 2026-12-01; ODI batting 2026-12-01; ODI bowling 2026-12-01; ODI all-rounder 2026-12-01; T20I batting 2026-12-01; T20I bowling 2026-12-01; T20I all-rounder 2026-12-01",
+   "as_of": "Test batting 2026-12-15; Test bowling 2026-12-15; Test all-rounder 2026-12-15; ODI batting 2026-12-15; ODI bowling 2026-12-15; ODI all-rounder 2026-12-15; T20I batting 2026-12-15; T20I bowling 2026-12-15; T20I all-rounder 2026-12-15",
    "notes": "Only players ranked 25 or better are shown (30 of 75 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. ",
    "producer": "cricket_icc_player_rankings_india_men"
   },
@@ -2626,7 +2626,7 @@
     "Renuka Singh (ODI bowling)",
     "Kranti Gaud (ODI bowling)",
     "Deepti Sharma (ODI all-rounder)",
-    "Sneh Rana (ODI all-rounder)",
+    "Kranti Gaud (ODI all-rounder)",
     "Shafali Verma (T20I batting)",
     "Smriti Mandhana (T20I batting)",
     "Harmanpreet Kaur (T20I batting)",
@@ -2639,16 +2639,16 @@
     {
      "label": "Rating",
      "values": [
-      762,
-      676,
-      616,
-      613,
-      587,
-      638,
-      530,
-      526,
-      505,
-      374,
+      761,
+      704,
+      608,
+      592,
+      585,
+      610,
+      539,
+      515,
+      500,
+      356,
       137,
       759,
       753,
@@ -2662,17 +2662,17 @@
     {
      "label": "World rank",
      "values": [
-      2,
-      8,
-      16,
-      18,
-      23,
-      8,
+      1,
+      6,
+      17,
       21,
-      22,
-      24,
-      4,
       23,
+      9,
+      18,
+      22,
+      23,
+      6,
+      24,
       3,
       4,
       10,
@@ -2686,8 +2686,8 @@
    "chart": "bar",
    "source_url": "https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=odiw&type={bat|bowl|allrounder} | https://assets-icc.sportz.io/cricket/v1/ranking?comp_type=t20w&type={bat|bowl|allrounder} (feed behind https://www.icc-cricket.com/rankings/womens)",
    "publisher": "ICC (International Cricket Council) rankings feed",
-   "as_of": "ODI batting 2026-11-02; ODI bowling 2026-11-02; ODI all-rounder 2026-11-02; T20I batting 2026-11-30; T20I bowling 2026-11-30; T20I all-rounder 2026-11-30",
-   "notes": "Only players ranked 25 or better are shown (18 of 50 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings.",
+   "as_of": "ODI batting 2026-12-21; ODI bowling 2026-12-21; ODI all-rounder 2026-12-21; T20I batting 2026-12-21; T20I bowling 2026-12-21; T20I all-rounder 2026-12-21",
+   "notes": "Only players ranked 25 or better are shown (18 of 48 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings.",
    "producer": "cricket_icc_player_rankings_india_women"
   }
  ],
@@ -2706,6 +2706,13 @@
   }
  ],
  "stale": [
+  {
+   "producer": "icc_womens_t20_world_cup_india",
+   "error": "RuntimeError: https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=10;id=136;type=trophy: HTTP Error 429: Too Many Requests",
+   "kept_series": [
+    "icc_womens_t20_world_cup_india"
+   ]
+  },
   {
    "producer": "cricket_players_men_test_batting",
    "error": "RuntimeError: https://stats.espncricinfo.com/ci/engine/stats/index.html?class=1;team=6;template=results;type=batting;orderby=runs: HTTP Error 403: Forbidden",
