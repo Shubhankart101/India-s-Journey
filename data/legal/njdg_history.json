@@ -1442,6 +1442,211 @@
           }
         }
       }
+    },
+    {
+      "fetched_at": "2026-12-23T11:49:01+00:00",
+      "pendency": {
+        "supreme_court": {
+          "landing_metrics": {
+            "Pending Civil Cases": 66945,
+            "Pending Criminal Cases": 20570,
+            "Total Pending Cases": 87515
+          },
+          "pending_age_profiles": {
+            "Total": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                19854,
+                2246,
+                524,
+                723,
+                17,
+                0,
+                0
+              ]
+            },
+            "Civil": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                15681,
+                2025,
+                487,
+                663,
+                6,
+                0,
+                0
+              ]
+            },
+            "Criminal": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                4173,
+                221,
+                37,
+                60,
+                11,
+                0,
+                0
+              ]
+            }
+          },
+          "stale": true
+        },
+        "high_courts": {
+          "landing_metrics": {},
+          "pending_age_profiles": {
+            "Total": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                2063727,
+                1111528,
+                666587,
+                1254693,
+                1047071,
+                330310,
+                71603
+              ]
+            },
+            "Civil": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                1391734,
+                775840,
+                489820,
+                910199,
+                681013,
+                231199,
+                49215
+              ]
+            },
+            "Criminal": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                671993,
+                335688,
+                176767,
+                344494,
+                366058,
+                99111,
+                22388
+              ]
+            }
+          }
+        },
+        "lower_courts": {
+          "landing_metrics": {},
+          "pending_age_profiles": {
+            "Total": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                23675474,
+                10835526,
+                6396677,
+                7951871,
+                4015972,
+                537640,
+                67027
+              ]
+            },
+            "Civil": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                4992032,
+                2567419,
+                1414214,
+                1504678,
+                675529,
+                89857,
+                23978
+              ]
+            },
+            "Criminal": {
+              "labels": [
+                "0 to 1 Years",
+                "1 to 3 Years",
+                "3 to 5 Years",
+                "5 to 10 Years",
+                "10 to 20 Years",
+                "20 to 30 Years",
+                "Above 30 Years"
+              ],
+              "values": [
+                18683442,
+                8268107,
+                4982463,
+                6447193,
+                3340443,
+                447783,
+                43049
+              ]
+            }
+          }
+        }
+      }
     }
   ]
 }
