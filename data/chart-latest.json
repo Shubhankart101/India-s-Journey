@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T11:21:05+00:00",
+  "generated_at_utc": "2026-12-26T08:53:24+00:00",
   "series": {
     "gst": {
       "labels": [
@@ -2768,31 +2768,31 @@
         "China",
         "Russia",
         "Iraq",
-        "Switzerland",
-        "Indonesia",
-        "United Arab Emirates",
         "Saudi Arabia",
+        "United Arab Emirates",
         "South Korea",
+        "Indonesia",
         "Japan",
         "Germany",
+        "United Kingdom",
         "Netherlands",
         "United States"
       ],
       "values": [
-        -112.06,
-        -62.31,
-        -26.59,
-        -20.02,
-        -19.12,
-        -18.63,
-        -18.54,
-        -15.64,
-        -14.17,
-        -7.72,
-        21.83,
-        40.46
+        -131.41,
+        -58.37,
+        -23.95,
+        -20.47,
+        -17.13,
+        -17.05,
+        -16.88,
+        -16.06,
+        -9.12,
+        7.19,
+        15.96,
+        45.36
       ],
-      "source": "UN Comtrade API, India merchandise trade by partner (2024); exports FOB minus imports CIF, top partners by trade value"
+      "source": "UN Comtrade API, India merchandise trade by partner (2025); exports FOB minus imports CIF, top partners by trade value"
     },
     "ncrb_crime": {
       "source": "https://en.wikipedia.org/wiki/Crime_in_India",
@@ -130399,7 +130399,7 @@
         2200558746.96,
         2229134375.42,
         2397799555.29,
-        2736975251.93
+        2736984651.93
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130432,7 +130432,7 @@
         11.455190337474018,
         1.2985623991850437,
         7.566398048041445,
-        14.14528983007417
+        14.145681856170732
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130467,7 +130467,7 @@
         2050402223.99,
         2199411228.21,
         2269974534.73,
-        2669391188.94
+        2669401813.89
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130500,7 +130500,7 @@
         5.238904069147843,
         7.2673060181350335,
         3.2082816353278476,
-        17.595644713146896
+        17.596112777869077
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130535,7 +130535,7 @@
         509710666.66,
         471231056.21,
         576463684.19,
-        624316638.83
+        624315413.88
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130568,7 +130568,7 @@
         58.68654186178988,
         -7.549304530381285,
         22.331428837980518,
-        8.301122161275277
+        8.300909667403822
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130603,7 +130603,7 @@
         121252536.74,
         195874572.73,
         342281012.4,
-        460795359.21999997
+        460760441.65999997
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130636,7 +130636,7 @@
         3.065979924962714,
         61.54265963936978,
         74.74499503915268,
-        34.62486744122999
+        34.614666010611586
       ],
       "chartType": "bar",
       "scope": "category",
@@ -132592,7 +132592,7 @@
         18453101.04,
         17241406.02,
         17001884.56,
-        14566969.41,
+        14565744.46,
         14466082.79,
         14430943.87,
         12828327.17
