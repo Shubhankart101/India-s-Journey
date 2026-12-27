@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T08:53:24+00:00",
+  "generated_at_utc": "2026-12-27T09:09:17+00:00",
   "series": {
     "gst": {
       "labels": [
@@ -2768,31 +2768,31 @@
         "China",
         "Russia",
         "Iraq",
-        "Saudi Arabia",
-        "United Arab Emirates",
-        "South Korea",
+        "Switzerland",
         "Indonesia",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "South Korea",
         "Japan",
         "Germany",
-        "United Kingdom",
         "Netherlands",
         "United States"
       ],
       "values": [
-        -131.41,
-        -58.37,
-        -23.95,
-        -20.47,
-        -17.13,
-        -17.05,
-        -16.88,
-        -16.06,
-        -9.12,
-        7.19,
-        15.96,
-        45.36
+        -112.06,
+        -62.31,
+        -26.59,
+        -20.02,
+        -19.12,
+        -18.63,
+        -18.54,
+        -15.64,
+        -14.17,
+        -7.72,
+        21.83,
+        40.46
       ],
-      "source": "UN Comtrade API, India merchandise trade by partner (2025); exports FOB minus imports CIF, top partners by trade value"
+      "source": "UN Comtrade API, India merchandise trade by partner (2024); exports FOB minus imports CIF, top partners by trade value"
     },
     "ncrb_crime": {
       "source": "https://en.wikipedia.org/wiki/Crime_in_India",
@@ -130603,7 +130603,7 @@
         121252536.74,
         195874572.73,
         342281012.4,
-        460760441.65999997
+        460725473.65999997
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130636,7 +130636,7 @@
         3.065979924962714,
         61.54265963936978,
         74.74499503915268,
-        34.614666010611586
+        34.60444984356368
       ],
       "chartType": "bar",
       "scope": "category",
@@ -132863,7 +132863,7 @@
       "values": [
         75590061.59,
         51354287.6,
-        41877889.3,
+        41842921.3,
         28505826.72,
         27784800.22,
         23534623.47,
