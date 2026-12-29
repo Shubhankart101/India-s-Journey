@@ -232706,7 +232706,7 @@
       "key": "sports_athletics_world_championships_medals",
       "title": "India at the World Athletics Championships",
       "subtitle": "Medals won by India at each World Athletics Championships edition where India reached the podium (1983-2025).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://worldathletics.org/competitions/world-athletics-championships/budapest23/medaltable",
@@ -232753,7 +232753,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: World Athletics (2026-12-22). Only editions with an India medal shown; editions checked: 1983, 1987, 1991, 1993, 1995, 1997, 1999, 2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017, 2019, 2022, 2023, 2025. Totals G1 S1 B1 = 3. Medallists: 2003: Bronze - Anju Bobby George (W) Long Jump 6.70; 2022: Silver - Neeraj CHOPRA (M) Javelin Throw 88.13; 2023: Gold - Neeraj CHOPRA (M) Javelin Throw 88.17",
+        "note": "Official source: World Athletics (2026-12-29). Only editions with an India medal shown; editions checked: 1983, 1987, 1991, 1993, 1995, 1997, 1999, 2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017, 2019, 2022, 2023, 2025. Totals G1 S1 B1 = 3. Medallists: 2003: Bronze - Anju Bobby George (W) Long Jump 6.70; 2022: Silver - Neeraj CHOPRA (M) Javelin Throw 88.13; 2023: Gold - Neeraj CHOPRA (M) Javelin Throw 88.17",
         "source": "https://worldathletics.org/competitions/world-athletics-championships/budapest23/medaltable",
         "unit": "medals"
       }
@@ -232762,7 +232762,7 @@
       "key": "sports_athletics_world_u20_championships_medals",
       "title": "India at the World Athletics U20 Championships",
       "subtitle": "Medals won by India at World Athletics U20 (formerly World Junior) Championships editions where India medalled (1986-2026).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://worldathletics.org/competitions/world-athletics-u20-championships",
@@ -232829,7 +232829,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: World Athletics (2026-12-22). Only editions with an India medal shown; editions checked: 1986, 1988, 1990, 1992, 1994, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2021, 2022, 2024, 2026. Totals G2 S6 B6 = 14. Medallists: 2002: Bronze - Seema PUNIA (W) Discus Throw 55.83; 2014: Bronze - Navjeet Kaur Dhillon (W) Discus Throw 56.36; 2016: Gold - Neeraj CHOPRA (M) Javelin Throw 86.48; 2018: Gold - Hima DAS (W) 400 Metres 51.46; 2021: Silver - . AMIT (M) 10,000 Metres Race Walk 42:17.94; 2021: Silver - Shaili SINGH (W) Long Jump 6.59; 2021: Bronze - India U20 (X) 4x400 Metres Relay 3:20.60; 2022: Silver - Selva P. THIRUMARAN (M) Triple Jump 16.15; 2022: Silver - India U20 (X) 4x400 Metres Relay 3:17.76; 2022: Bronze - RUPAL (W) 400 Metres 51.85; 2024: Bronze - . AARTI (W) 10,000 Metres Race Walk 44:39.39; 2026: Silver - . BASANT (M) High Jump 2.21; 2026: Silver - Ashish YADAV (M) Javelin Throw 74.09; 2026: Bronze - Shahnavaz KHAN (M) Long Jump 7.84",
+        "note": "Official source: World Athletics (2026-12-29). Only editions with an India medal shown; editions checked: 1986, 1988, 1990, 1992, 1994, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2021, 2022, 2024, 2026. Totals G2 S6 B6 = 14. Medallists: 2002: Bronze - Seema PUNIA (W) Discus Throw 55.83; 2014: Bronze - Navjeet Kaur Dhillon (W) Discus Throw 56.36; 2016: Gold - Neeraj CHOPRA (M) Javelin Throw 86.48; 2018: Gold - Hima DAS (W) 400 Metres 51.46; 2021: Silver - . AMIT (M) 10,000 Metres Race Walk 42:17.94; 2021: Silver - Shaili SINGH (W) Long Jump 6.59; 2021: Bronze - India U20 (X) 4x400 Metres Relay 3:20.60; 2022: Silver - Selva P. THIRUMARAN (M) Triple Jump 16.15; 2022: Silver - India U20 (X) 4x400 Metres Relay 3:17.76; 2022: Bronze - RUPAL (W) 400 Metres 51.85; 2024: Bronze - . AARTI (W) 10,000 Metres Race Walk 44:39.39; 2026: Silver - . BASANT (M) High Jump 2.21; 2026: Silver - Ashish YADAV (M) Javelin Throw 74.09; 2026: Bronze - Shahnavaz KHAN (M) Long Jump 7.84",
         "source": "https://worldathletics.org/competitions/world-athletics-u20-championships",
         "unit": "medals"
       }
@@ -232838,7 +232838,7 @@
       "key": "sports_badminton_bwf_world_championships_medals",
       "title": "India at the BWF World Championships - medals by edition",
       "subtitle": "Gold, silver and bronze medals won by Indian players at each BWF World Championships, read from the official BWF podium pages.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://bwfworldchampionships.bwfbadminton.com/results/6144/bwf-world-championships-2027/podium",
@@ -232921,16 +232921,16 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-22). Totals G1 S4 B10 across 26 editions checked (1989-2027); editions with no Indian medal omitted (1989-2010 had none). Pre-1989 editions are not in the BWF results selector. Medals: 2011: B: Women's Doubles - Jwala GUTTA / Ashwini PONNAPPA | 2013: B: Women's Singles - PUSARLA V. Sindhu | 2014: B: Women's Singles - PUSARLA V. Sindhu | 2015: S: Women's Singles - Saina NEHWAL | 2017: S: Women's Singles - PUSARLA V. Sindhu; B: Women's Singles - Saina NEHWAL | 2018: S: Women's Singles - PUSARLA V. Sindhu | 2019: B: Men's Singles - SAI PRANEETH B.; G: Women's Singles - PUSARLA V. Sindhu | 2021: S: Men's Singles - KIDAMBI Srikanth; B: Men's Singles - Lakshya SEN | 2022: B: Men's Doubles - Satwiksairaj RANKIREDDY / Chirag SHETTY | 2023: B: Men's Singles - PRANNOY H. S. | 2025: B: Men's Doubles - Satwiksairaj RANKIREDDY / Chirag SHETTY | 2026: B: Women's Doubles - Treesa JOLLY / GAYATRI GOPICHA PULLELA",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-29). Totals G1 S4 B10 across 26 editions checked (1989-2027); editions with no Indian medal omitted (1989-2010 had none). Pre-1989 editions are not in the BWF results selector. Medals: 2011: B: Women's Doubles - Jwala GUTTA / Ashwini PONNAPPA | 2013: B: Women's Singles - PUSARLA V. Sindhu | 2014: B: Women's Singles - PUSARLA V. Sindhu | 2015: S: Women's Singles - Saina NEHWAL | 2017: S: Women's Singles - PUSARLA V. Sindhu; B: Women's Singles - Saina NEHWAL | 2018: S: Women's Singles - PUSARLA V. Sindhu | 2019: B: Men's Singles - SAI PRANEETH B.; G: Women's Singles - PUSARLA V. Sindhu | 2021: S: Men's Singles - KIDAMBI Srikanth; B: Men's Singles - Lakshya SEN | 2022: B: Men's Doubles - Satwiksairaj RANKIREDDY / Chirag SHETTY | 2023: B: Men's Singles - PRANNOY H. S. | 2025: B: Men's Doubles - Satwiksairaj RANKIREDDY / Chirag SHETTY | 2026: B: Women's Doubles - Treesa JOLLY / GAYATRI GOPICHA PULLELA",
         "source": "https://bwfworldchampionships.bwfbadminton.com/results/6144/bwf-world-championships-2027/podium",
         "unit": "medals"
       }
     },
     {
       "key": "sports_badminton_bwf_world_ranking_indians_by_discipline",
-      "title": "Indian players/pairs in the BWF World Rankings (week 50, 2026)",
+      "title": "Indian players/pairs in the BWF World Rankings (week 53, 2026)",
       "subtitle": "Number of Indian singles players or doubles pairs ranked in the BWF world top 20, top 50 and top 100 in each discipline.",
-      "frequency": "As of 2026-12-08",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://bwfbadminton.com/rankings/",
@@ -232964,7 +232964,7 @@
             "values": [
               5,
               9,
-              2,
+              3,
               3,
               3
             ]
@@ -232974,10 +232974,10 @@
             "color": "#3fb950",
             "values": [
               11,
-              15,
+              16,
               6,
               6,
-              6
+              7
             ]
           }
         ],
@@ -232985,16 +232985,16 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). BWF World Rankings publication 2026 week 50 (8 Dec 2026). Best-ranked Indian per discipline: Men's singles: #11 Lakshya SEN; Women's singles: #6 PUSARLA V. Sindhu; Men's doubles: #6 Satwiksairaj RANKIREDDY / Chirag SHETTY; Women's doubles: #20 Treesa JOLLY / GAYATRI GOPICHAND PULLELA; Mixed doubles: #24 DHRUV KAPILA / Tanisha CRASTO.",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-29). BWF World Rankings publication 2026 week 53 (29 Dec 2026). Best-ranked Indian per discipline: Men's singles: #9 Lakshya SEN; Women's singles: #5 PUSARLA V. Sindhu; Men's doubles: #6 Satwiksairaj RANKIREDDY / Chirag SHETTY; Women's doubles: #20 Treesa JOLLY / GAYATRI GOPICHAND PULLELA; Mixed doubles: #23 DHRUV KAPILA / Tanisha CRASTO.",
         "source": "https://bwfbadminton.com/rankings/",
         "unit": "count"
       }
     },
     {
       "key": "sports_badminton_bwf_best_indian_world_rank",
-      "title": "Best-ranked Indian in each BWF discipline (week 50, 2026)",
+      "title": "Best-ranked Indian in each BWF discipline (week 53, 2026)",
       "subtitle": "World ranking position of the highest-ranked Indian singles player or doubles pair in each discipline.",
-      "frequency": "As of 2026-12-08",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://bwfbadminton.com/rankings/",
@@ -233012,14 +233012,14 @@
         ],
         "datasets": [
           {
-            "label": "Best-ranked Indian in each BWF discipline (week 50, 2026)",
+            "label": "Best-ranked Indian in each BWF discipline (week 53, 2026)",
             "color": "#58a6ff",
             "values": [
-              11,
-              6,
+              9,
+              5,
               6,
               20,
-              24
+              23
             ]
           }
         ],
@@ -233027,7 +233027,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-08). Lower is better: 1 is the top-ranked team.",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-29). Lower is better: 1 is the top-ranked team.",
         "source": "https://bwfbadminton.com/rankings/",
         "unit": "rank"
       }
@@ -233036,7 +233036,7 @@
       "key": "sports_badminton_thomas_uber_cup_india_finish",
       "title": "India at the Thomas & Uber Cup Finals - final placing",
       "subtitle": "India's final placing band at each Thomas Cup (men) and Uber Cup (women) Finals, from BWF results pages.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://bwfthomasubercups.bwfbadminton.com/results/",
@@ -233095,7 +233095,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-22). Lower is better; value is the top of the published band (1 = champion, 3 = semi-final 3/4, 5 = quarter-final 5/8, 9 = 9/12, 13 = 13/16). Published bands - Thomas: 2008 not listed, 2010 5/8, 2012 not listed, 2014 9/12, 2016 13/16, 2018 9/12, 2020 5/8, 2022 1, 2024 5/8, 2026 3/4; Uber: 2008 not listed, 2010 5/8, 2012 not listed, 2014 3/4, 2016 3/4, 2018 9/12, 2020 5/8, 2022 5/8, 2024 5/8, 2026 9/12. null = India not among teams listed on the page (2008 page lists only the top 4; India did not appear among the 12 finalists in 2012). India won the Thomas Cup in 2022. Lower is better.",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-29). Lower is better; value is the top of the published band (1 = champion, 3 = semi-final 3/4, 5 = quarter-final 5/8, 9 = 9/12, 13 = 13/16). Published bands - Thomas: 2008 not listed, 2010 5/8, 2012 not listed, 2014 9/12, 2016 13/16, 2018 9/12, 2020 5/8, 2022 1, 2024 5/8, 2026 3/4; Uber: 2008 not listed, 2010 5/8, 2012 not listed, 2014 3/4, 2016 3/4, 2018 9/12, 2020 5/8, 2022 5/8, 2024 5/8, 2026 9/12. null = India not among teams listed on the page (2008 page lists only the top 4; India did not appear among the 12 finalists in 2012). India won the Thomas Cup in 2022. Lower is better.",
         "source": "https://bwfthomasubercups.bwfbadminton.com/results/",
         "unit": "rank"
       }
@@ -233104,7 +233104,7 @@
       "key": "sports_badminton_sudirman_cup_india_finish",
       "title": "India at the Sudirman Cup (mixed team) - final placing",
       "subtitle": "India's final placing at each BWF Sudirman Cup since 2007, from BWF results pages.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://bwfsudirmancup.bwfbadminton.com/results/",
@@ -233147,7 +233147,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Badminton World Federation (BWF) (2026-12-22). Lower is better. Published placings: 2007 18, 2009 17, 2011 5/8, 2013 9/12, 2015 9/12, 2017 5/8, 2019 9/12, 2021 9/12, 2023 not listed, 2025 9/12. 2023 page lists only the top 8 (India not among them). 2007/2009 used tiered levels (overall position shown). Lower is better.",
+        "note": "Official source: Badminton World Federation (BWF) (2026-12-29). Lower is better. Published placings: 2007 18, 2009 17, 2011 5/8, 2013 9/12, 2015 9/12, 2017 5/8, 2019 9/12, 2021 9/12, 2023 not listed, 2025 9/12. 2023 page lists only the top 8 (India not among them). 2007/2009 used tiered levels (overall position shown). Lower is better.",
         "source": "https://bwfsudirmancup.bwfbadminton.com/results/",
         "unit": "rank"
       }
@@ -233156,7 +233156,7 @@
       "key": "sports_shooting_issf_world_championships_medals",
       "title": "India at ISSF World Championships (2022-2026)",
       "subtitle": "India's gold, silver and bronze medals at each ISSF World Championship since 2022, from the ISSF official medal standings (senior and junior events combined as published).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://www.issf-sports.org/competitions",
@@ -233215,7 +233215,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ISSF (International Shooting Sport Federation) (2026-12-22). ISSF publishes medal standings online only from 2022; World Championships with zero India medals omitted. ISSF medal standings at World Championships include junior events. Totals G24 S23 B32 = 79. 2022 Chateauroux id 3081: IND rank None, event total medals 36; 2022 Osijek id 3073: IND rank 5, event total medals 64; 2022 Cairo id 3074: IND rank 2, event total medals 209; 2023 Baku id 3085: IND rank 3, event total medals 192; 2025 Athens id 3332: IND rank 9, event total medals 27; 2025 Cairo id 3275: IND rank 3, event total medals 114; 2026 Tallinn id 3499: IND rank None, event total medals 51; 2026 Cairo id 3576: IND rank None, event total medals 15; 2026 Doha id 3421: IND rank 3, event total medals 123",
+        "note": "Official source: ISSF (International Shooting Sport Federation) (2026-12-29). ISSF publishes medal standings online only from 2022; World Championships with zero India medals omitted. ISSF medal standings at World Championships include junior events. Totals G24 S23 B32 = 79. 2022 Chateauroux id 3081: IND rank None, event total medals 36; 2022 Osijek id 3073: IND rank 5, event total medals 64; 2022 Cairo id 3074: IND rank 2, event total medals 209; 2023 Baku id 3085: IND rank 3, event total medals 192; 2025 Athens id 3332: IND rank 9, event total medals 27; 2025 Cairo id 3275: IND rank 3, event total medals 114; 2026 Tallinn id 3499: IND rank None, event total medals 51; 2026 Cairo id 3576: IND rank None, event total medals 15; 2026 Doha id 3421: IND rank 3, event total medals 123",
         "source": "https://www.issf-sports.org/competitions",
         "unit": "medals"
       }
@@ -233224,7 +233224,7 @@
       "key": "sports_shooting_issf_world_cup_medals_by_year",
       "title": "India's ISSF World Cup medals by year (2022-2026)",
       "subtitle": "Total gold, silver and bronze medals won by India across all senior ISSF World Cup stages (Rifle/Pistol/Shotgun) in each year.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://www.issf-sports.org/competitions",
@@ -233279,7 +233279,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ISSF (2026-12-22). Sum of ISSF medal standings for India per World Cup stage (Junior World Cups, Target Sprint and World Cup Finals excluded). Stages counted per year: 2022: 7 stages with standings - Cairo(3024):4-2-1, Nicosia(3023):0-1-0, Lima(3026):0-0-1, Rio de Janeiro(3080):0-0-0, Lonato(3028):0-1-0, Baku(3032):2-3-0, Changwon(3034):5-6-4 | 2023: 12 stages with standings - Rabat(3105):0-0-0, Jakarta(3104):0-0-0, Cairo(3107):4-0-3, Doha(3108):0-0-1, Bhopal(3112):1-1-5, Larnaca(3110):0-0-0, Las Palmas, Lima(3120):0-0-0, Cairo(3113):1-0-0, Baku(3114):1-2-1, Almaty(3119):0-1-1, Lonato(3115):0-0-1, Rio de Janeiro(3123):1-1-0 | 2024: 5 stages with standings - Cairo(3207):2-3-1, Rabat(3166):0-0-0, Baku(3203):0-0-0, Munich(3201):1-0-1, Lonato(3204):0-0-0 | 2025: 6 stages with standings - Buenos Aires(3268):4-2-2, Lima(3274):2-4-1, Nicosia(3269):0-0-1, Munich(3271):2-0-2, Lonato(3272):0-0-0, Ningbo(3273):1-0-1 | 2026: 7 stages with standings - Tangier(3279):0-0-0, Granada(3280):1-0-0, Almaty(3281):0-0-1, Munich(3284):2-2-0, Lonato(3285):1-0-0, Hangzhou(3574):1-1-2, Cairo(3289):1-0-0. 2026 season counts stages completed by Dec 2026. World Cup Final: 2023: Doha(3202):0-0-1 | 2024: New Delhi(3326):0-2-2 | 2025: Doha(3393):2-3-1 | 2026: Rome(3518):0-1-1",
+        "note": "Official source: ISSF (2026-12-29). Sum of ISSF medal standings for India per World Cup stage (Junior World Cups, Target Sprint and World Cup Finals excluded). Stages counted per year: 2022: 7 stages with standings - Cairo(3024):4-2-1, Nicosia(3023):0-1-0, Lima(3026):0-0-1, Rio de Janeiro(3080):0-0-0, Lonato(3028):0-1-0, Baku(3032):2-3-0, Changwon(3034):5-6-4 | 2023: 12 stages with standings - Rabat(3105):0-0-0, Jakarta(3104):0-0-0, Cairo(3107):4-0-3, Doha(3108):0-0-1, Bhopal(3112):1-1-5, Larnaca(3110):0-0-0, Las Palmas, Lima(3120):0-0-0, Cairo(3113):1-0-0, Baku(3114):1-2-1, Almaty(3119):0-1-1, Lonato(3115):0-0-1, Rio de Janeiro(3123):1-1-0 | 2024: 5 stages with standings - Cairo(3207):2-3-1, Rabat(3166):0-0-0, Baku(3203):0-0-0, Munich(3201):1-0-1, Lonato(3204):0-0-0 | 2025: 6 stages with standings - Buenos Aires(3268):4-2-2, Lima(3274):2-4-1, Nicosia(3269):0-0-1, Munich(3271):2-0-2, Lonato(3272):0-0-0, Ningbo(3273):1-0-1 | 2026: 7 stages with standings - Tangier(3279):0-0-0, Granada(3280):1-0-0, Almaty(3281):0-0-1, Munich(3284):2-2-0, Lonato(3285):1-0-0, Hangzhou(3574):1-1-2, Cairo(3289):1-0-0. 2026 season counts stages completed by Dec 2026. World Cup Final: 2023: Doha(3202):0-0-1 | 2024: New Delhi(3326):0-2-2 | 2025: Doha(3393):2-3-1 | 2026: Rome(3518):0-1-1",
         "source": "https://www.issf-sports.org/competitions",
         "unit": "medals"
       }
@@ -233288,7 +233288,7 @@
       "key": "sports_wrestling_uww_senior_world_championships_medals",
       "title": "India at UWW Senior World Championships (2025-2026)",
       "subtitle": "India's medals at the last two Senior World Wrestling Championships, read from UWW's official per-weight final rankings.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://uww.org/events/senior-world-championships",
@@ -233331,7 +233331,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: United World Wrestling (UWW) (2026-12-22). Counted ranks 1-3 for team IND in all senior weight categories (FS, GR, WW) per edition; wrestling awards two bronzes per category. Totals G1 S2 B2 = 5. 2025 Zagreb: Bronze - Antim ANTIM (Senior Ww 53Kg); 2026 Astana: Silver - Neelam NEELAM (Senior Ww 50Kg); 2026 Astana: Gold - Manisha MANISHA (Senior Ww 59Kg); 2026 Astana: Bronze - Tanu SHARMA (Senior Ww 72Kg); 2026 Astana: Silver - Kajal KAJAL (Senior Ww 76Kg). Earlier editions are not exposed on the new uww.org results platform.",
+        "note": "Official source: United World Wrestling (UWW) (2026-12-29). Counted ranks 1-3 for team IND in all senior weight categories (FS, GR, WW) per edition; wrestling awards two bronzes per category. Totals G1 S2 B2 = 5. 2025 Zagreb: Bronze - Antim ANTIM (Senior Ww 53Kg); 2026 Astana: Silver - Neelam NEELAM (Senior Ww 50Kg); 2026 Astana: Gold - Manisha MANISHA (Senior Ww 59Kg); 2026 Astana: Bronze - Tanu SHARMA (Senior Ww 72Kg); 2026 Astana: Silver - Kajal KAJAL (Senior Ww 76Kg). Earlier editions are not exposed on the new uww.org results platform.",
         "source": "https://uww.org/events/senior-world-championships",
         "unit": "medals"
       }
@@ -233813,7 +233813,7 @@
       "key": "sports_chess_olympiad_india_match_record_position",
       "title": "India at the Chess Olympiad: match wins, draws and losses (2022, 2024) \u2014 final rank",
       "subtitle": "Final rank by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://chess-results.com/tnr967173.aspx?lan=1&art=63",
@@ -233852,7 +233852,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-22). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0. Lower is better.",
+        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-29). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0. Lower is better.",
         "source": "https://chess-results.com/tnr967173.aspx?lan=1&art=63",
         "unit": "position"
       }
@@ -233861,7 +233861,7 @@
       "key": "sports_chess_olympiad_india_match_record_record",
       "title": "India at the Chess Olympiad: match wins, draws and losses (2022, 2024)",
       "subtitle": "Match results over 11 rounds and final placing of Indian teams at the 44th (Chennai 2022) and 45th (Budapest 2024) Chess Olympiads.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://chess-results.com/tnr967173.aspx?lan=1&art=63",
@@ -233928,7 +233928,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-22). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0.",
+        "note": "Official source: Chess-Results.com (official results server for the FIDE Chess Olympiad, linked from chessolympiad2024.fide.com) (2026-12-29). W/D/L derived from each round match score on the final ranking crosstable (4 boards: >2 win, 2 draw, <2 loss); verified that 2W+D equals the published match points (21,19,17,18,14,17,16,15). Final rank 1 = gold. Game points: 2024 Budapest Open (India): 35.0, 2024 Budapest Women (India): 31.0, 2022 Chennai Open (India 1): 29.0, 2022 Chennai Open (India 2): 32.5, 2022 Chennai Open (India 3): 26.0, 2022 Chennai Women (India 1): 29.0, 2022 Chennai Women (India 2): 30.0, 2022 Chennai Women (India 3): 27.0.",
         "source": "https://chess-results.com/tnr967173.aspx?lan=1&art=63",
         "unit": "matches"
       }
@@ -234132,7 +234132,7 @@
       "key": "sports_archery_world_championships_medals",
       "title": "India at the World Archery Championships (outdoor) - medals by edition",
       "subtitle": "Gold, silver and bronze medals won by Indian archers at each outdoor World Archery Championships, from World Archery competition medal tables.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://www.worldarchery.sport/events",
@@ -234199,7 +234199,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: World Archery Federation (worldarchery.sport results API) (2026-12-22). Totals G4 S10 B3; only editions with an Indian medal are listed; 53 editions checked (1931-2025). Team medals count once, as in the official medal table. Per edition (G-S-B): 2005: Madrid 2005 World Archery Championships 0-1-0 | 2011: Turin 2011 World Archery Championships 0-1-0 | 2015: Copenhagen 2015 World Archery Championships 0-2-0 | 2017: Mexico City 2017 Hyundai World Archery Championships 0-1-0 | 2019: \u2019s-Hertogenbosch 2019 Hyundai World Archery Championships + OG QT World Ranking Event 0-1-2 | 2021: Yankton 2021 Hyundai World Archery Championships 0-3-0 | 2023: Berlin 2023 Hyundai World Archery Championships 3-0-1 | 2025: Gwangju 2025 Hyundai World Archery Championships 1-1-0",
+        "note": "Official source: World Archery Federation (worldarchery.sport results API) (2026-12-29). Totals G4 S10 B3; only editions with an Indian medal are listed; 53 editions checked (1931-2025). Team medals count once, as in the official medal table. Per edition (G-S-B): 2005: Madrid 2005 World Archery Championships 0-1-0 | 2011: Turin 2011 World Archery Championships 0-1-0 | 2015: Copenhagen 2015 World Archery Championships 0-2-0 | 2017: Mexico City 2017 Hyundai World Archery Championships 0-1-0 | 2019: \u2019s-Hertogenbosch 2019 Hyundai World Archery Championships + OG QT World Ranking Event 0-1-2 | 2021: Yankton 2021 Hyundai World Archery Championships 0-3-0 | 2023: Berlin 2023 Hyundai World Archery Championships 3-0-1 | 2025: Gwangju 2025 Hyundai World Archery Championships 1-1-0",
         "source": "https://www.worldarchery.sport/events",
         "unit": "medals"
       }
@@ -234208,7 +234208,7 @@
       "key": "sports_archery_world_cup_medals_by_year",
       "title": "India at the Archery World Cup (outdoor stages + Final) - medals by year",
       "subtitle": "Gold, silver and bronze medals won by Indian archers across outdoor Archery World Cup stages and the World Cup Final each season.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#e3b341",
       "suffix": " medals",
       "source_url": "https://www.worldarchery.sport/events",
@@ -234327,7 +234327,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: World Archery Federation (worldarchery.sport results API) (2026-12-22). Totals 2006-2026: G50 S52 B54 (of which World Cup Final: G2 S9 B3). Recurve and compound, individual/team/mixed; team medals count once, as in each competition's official medal table. No World Cup stage or Final is listed by World Archery for 2020.",
+        "note": "Official source: World Archery Federation (worldarchery.sport results API) (2026-12-29). Totals 2006-2026: G50 S52 B54 (of which World Cup Final: G2 S9 B3). Recurve and compound, individual/team/mixed; team medals count once, as in each competition's official medal table. No World Cup stage or Final is listed by World Archery for 2020.",
         "source": "https://www.worldarchery.sport/events",
         "unit": "medals"
       }
@@ -234336,7 +234336,7 @@
       "key": "cricket_men_alltime_results",
       "title": "India men: all-time results by format",
       "subtitle": "India men lifetime Test, ODI and T20I match results from the ESPNcricinfo Statsguru record database.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html",
@@ -234357,7 +234357,7 @@
             "values": [
               187,
               582,
-              201
+              204
             ]
           },
           {
@@ -234401,7 +234401,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (ESPN; cricket record-of-match database) (fetched 2026-12-22). Spans: Test: 1932-2026, ODI: 1974-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(603, 603), (1092, 1092), (303, 303)]. Matches played: Test 603, ODI 1092, T20I 303.",
+        "note": "Official source: ESPNcricinfo Statsguru (ESPN; cricket record-of-match database) (fetched 2026-12-29). Spans: Test: 1932-2026, ODI: 1974-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(603, 603), (1092, 1092), (306, 306)]. Matches played: Test 603, ODI 1092, T20I 306.",
         "source": "https://stats.espncricinfo.com/ci/engine/team/6.html",
         "unit": "matches"
       }
@@ -234410,7 +234410,7 @@
       "key": "cricket_women_alltime_results",
       "title": "India women: all-time results by format",
       "subtitle": "India women lifetime Test, ODI and T20I match results from the ESPNcricinfo Statsguru record database.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/team/1812.html",
@@ -234430,8 +234430,8 @@
             "color": "#3fb950",
             "values": [
               9,
-              193,
-              134
+              194,
+              135
             ]
           },
           {
@@ -234475,7 +234475,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (ESPN; cricket record-of-match database) (fetched 2026-12-22). Spans: Test: 1976-2026, ODI: 1978-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(44, 44), (351, 350), (236, 236)]. Statsguru lists India women ODI 351 matches but W+L+T+Draw/NR=350 (1 match(es) unaccounted in the source; figures shown as published). Matches played: Test 44, ODI 351, T20I 236.",
+        "note": "Official source: ESPNcricinfo Statsguru (ESPN; cricket record-of-match database) (fetched 2026-12-29). Spans: Test: 1976-2026, ODI: 1978-2026, T20I: 2006-2026. Consistency (matches vs W+L+T+Draw/NR): [(44, 44), (351, 351), (237, 237)]. Matches played: Test 44, ODI 351, T20I 237.",
         "source": "https://stats.espncricinfo.com/ci/engine/team/1812.html",
         "unit": "matches"
       }
@@ -234484,7 +234484,7 @@
       "key": "cricket_men_test_by_opposition",
       "title": "India men Test: results by opposition (top 10 by matches)",
       "subtitle": "India men's all-time Test record against their ten most-played opponents.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html",
@@ -234575,7 +234575,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-22). Spans per opponent: England 1932-2025; Australia 1947-2025; West Indies 1948-2025; New Zealand 1955-2026; Pakistan 1952-2007; Sri Lanka 1982-2026; South Africa 1992-2025; Bangladesh 2000-2024; Zimbabwe 1992-2005; Afghanistan 2018-2026. Rows failing played=W+L+T+Draw: none. Matches played: England 141, Australia 112, West Indies 102, New Zealand 67, Pakistan 59, Sri Lanka 48, South Africa 46, Bangladesh 15, Zimbabwe 11, Afghanistan 2.",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-29). Spans per opponent: England 1932-2025; Australia 1947-2025; West Indies 1948-2025; New Zealand 1955-2026; Pakistan 1952-2007; Sri Lanka 1982-2026; South Africa 1992-2025; Bangladesh 2000-2024; Zimbabwe 1992-2005; Afghanistan 2018-2026. Rows failing played=W+L+T+Draw: none. Matches played: England 141, Australia 112, West Indies 102, New Zealand 67, Pakistan 59, Sri Lanka 48, South Africa 46, Bangladesh 15, Zimbabwe 11, Afghanistan 2.",
         "source": "https://stats.espncricinfo.com/ci/engine/team/6.html",
         "unit": "matches"
       }
@@ -234584,7 +234584,7 @@
       "key": "cricket_men_odi_by_opposition",
       "title": "India men ODI: results by opposition (top 10 by matches)",
       "subtitle": "India men's all-time ODI record against their ten most-played opponents.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html",
@@ -234675,7 +234675,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-22). Spans per opponent: Sri Lanka 1979-2026; Australia 1980-2025; West Indies 1979-2026; Pakistan 1978-2025; New Zealand 1975-2026; England 1974-2026; South Africa 1991-2025; Zimbabwe 1983-2022; Bangladesh 1988-2025; Kenya 1996-2004. Rows failing played=W+L+T+No result: none. Matches played: Sri Lanka 174, Australia 155, West Indies 145, Pakistan 136, New Zealand 128, England 113, South Africa 97, Zimbabwe 66, Bangladesh 42, Kenya 13.",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-29). Spans per opponent: Sri Lanka 1979-2026; Australia 1980-2025; West Indies 1979-2026; Pakistan 1978-2025; New Zealand 1975-2026; England 1974-2026; South Africa 1991-2025; Zimbabwe 1983-2022; Bangladesh 1988-2025; Kenya 1996-2004. Rows failing played=W+L+T+No result: none. Matches played: Sri Lanka 174, Australia 155, West Indies 145, Pakistan 136, New Zealand 128, England 113, South Africa 97, Zimbabwe 66, Bangladesh 42, Kenya 13.",
         "source": "https://stats.espncricinfo.com/ci/engine/team/6.html",
         "unit": "matches"
       }
@@ -234684,7 +234684,7 @@
       "key": "cricket_men_t20i_by_opposition",
       "title": "India men T20I: results by opposition (top 10 by matches)",
       "subtitle": "India men's all-time T20I record against their ten most-played opponents.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/team/6.html",
@@ -234695,11 +234695,11 @@
       "series": {
         "labels": [
           "Australia",
+          "Sri Lanka",
           "New Zealand",
           "South Africa",
           "West Indies",
           "England",
-          "Sri Lanka",
           "Bangladesh",
           "Pakistan",
           "Zimbabwe",
@@ -234711,11 +234711,11 @@
             "color": "#3fb950",
             "values": [
               22,
+              25,
               20,
               21,
               22,
               18,
-              22,
               17,
               14,
               14,
@@ -234727,11 +234727,11 @@
             "color": "#ff7b72",
             "values": [
               12,
+              9,
               13,
               14,
               12,
               16,
-              9,
               1,
               3,
               3,
@@ -234743,11 +234743,11 @@
             "color": "#f6c344",
             "values": [
               0,
+              2,
               3,
               0,
               0,
               0,
-              2,
               0,
               1,
               0,
@@ -234759,10 +234759,10 @@
             "color": "#58a6ff",
             "values": [
               3,
+              1,
               0,
               1,
               2,
-              1,
               1,
               0,
               0,
@@ -234775,7 +234775,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-22). Spans per opponent: Australia 2007-2025; New Zealand 2007-2026; South Africa 2006-2026; West Indies 2009-2026; England 2007-2026; Sri Lanka 2009-2026; Bangladesh 2009-2025; Pakistan 2007-2026; Zimbabwe 2010-2026; Afghanistan 2010-2026. Rows failing played=W+L+T+No result: none. Matches played: Australia 37, New Zealand 36, South Africa 36, West Indies 36, England 35, Sri Lanka 34, Bangladesh 18, Pakistan 18, Zimbabwe 17, Afghanistan 12.",
+        "note": "Official source: ESPNcricinfo Statsguru (fetched 2026-12-29). Spans per opponent: Australia 2007-2025; Sri Lanka 2009-2026; New Zealand 2007-2026; South Africa 2006-2026; West Indies 2009-2026; England 2007-2026; Bangladesh 2009-2025; Pakistan 2007-2026; Zimbabwe 2010-2026; Afghanistan 2010-2026. Rows failing played=W+L+T+No result: none. Matches played: Australia 37, Sri Lanka 37, New Zealand 36, South Africa 36, West Indies 36, England 35, Bangladesh 18, Pakistan 18, Zimbabwe 17, Afghanistan 12.",
         "source": "https://stats.espncricinfo.com/ci/engine/team/6.html",
         "unit": "matches"
       }
@@ -234888,7 +234888,7 @@
       "key": "cricket_icc_rank_men_t20i_top10",
       "title": "ICC Men T20I team rankings: top 10 ratings",
       "subtitle": "Official ICC Men T20I team ratings (top 10); India ranked #2 with 267 rating points.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-27",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings/team-rankings/mens/t20i",
@@ -234922,7 +234922,7 @@
               240,
               236,
               222,
-              221,
+              220,
               220
             ]
           }
@@ -234931,7 +234931,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-22). India: rank 2, rating 267, points 20268, matches 76.",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-27). India: rank 2, rating 267, points 21099, matches 79.",
         "source": "https://www.icc-cricket.com/rankings/team-rankings/mens/t20i",
         "unit": "rating"
       }
@@ -234939,12 +234939,12 @@
     {
       "key": "cricket_icc_rank_women_odi_top10",
       "title": "ICC Women ODI team rankings: top 10 ratings",
-      "subtitle": "Official ICC Women ODI team ratings (top 10); India ranked #2 with 126 rating points.",
-      "frequency": "As of 2026-12-21",
+      "subtitle": "Official ICC Women ODI team ratings (top 10); India ranked #2 with 127 rating points.",
+      "frequency": "As of 2026-12-23",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings/team-rankings/womens/odi",
-      "details": "What it shows \u2014 Official ICC Women ODI team ratings (top 10); India ranked #2 with 126 rating points.\n\nHow to read it \u2014 Bars show rating; India's bar is the one to compare against the leaders.\n\nWhy it matters \u2014 Current women's ODI pecking order.",
+      "details": "What it shows \u2014 Official ICC Women ODI team ratings (top 10); India ranked #2 with 127 rating points.\n\nHow to read it \u2014 Bars show rating; India's bar is the one to compare against the leaders.\n\nWhy it matters \u2014 Current women's ODI pecking order.",
       "category": "Culture, Heritage & Sport",
       "subgroup": "Cricket: Teams, Rankings & Tournaments",
       "position": 2786,
@@ -234953,8 +234953,8 @@
           "Australia",
           "India",
           "England",
-          "South Africa",
           "New Zealand",
+          "South Africa",
           "Sri Lanka",
           "Pakistan",
           "West Indies",
@@ -234967,14 +234967,14 @@
             "color": "#58a6ff",
             "values": [
               165,
-              126,
+              127,
               126,
               99,
               98,
               88,
               75,
               71,
-              70,
+              69,
               45
             ]
           }
@@ -234983,7 +234983,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-21). India: rank 2, rating 126, points 4414, matches 35.",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-23). India: rank 2, rating 127, points 4563, matches 36.",
         "source": "https://www.icc-cricket.com/rankings/team-rankings/womens/odi",
         "unit": "rating"
       }
@@ -234991,12 +234991,12 @@
     {
       "key": "cricket_icc_rank_women_t20i_top10",
       "title": "ICC Women T20I team rankings: top 10 ratings",
-      "subtitle": "Official ICC Women T20I team ratings (top 10); India ranked #3 with 265 rating points.",
-      "frequency": "As of 2026-12-15",
+      "subtitle": "Official ICC Women T20I team ratings (top 10); India ranked #3 with 266 rating points.",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings/team-rankings/womens/t20i",
-      "details": "What it shows \u2014 Official ICC Women T20I team ratings (top 10); India ranked #3 with 265 rating points.\n\nHow to read it \u2014 Bars show rating; India's bar is the one to compare against the leaders.\n\nWhy it matters \u2014 Current women's T20I pecking order.",
+      "details": "What it shows \u2014 Official ICC Women T20I team ratings (top 10); India ranked #3 with 266 rating points.\n\nHow to read it \u2014 Bars show rating; India's bar is the one to compare against the leaders.\n\nWhy it matters \u2014 Current women's T20I pecking order.",
       "category": "Culture, Heritage & Sport",
       "subgroup": "Cricket: Teams, Rankings & Tournaments",
       "position": 2787,
@@ -235020,7 +235020,7 @@
             "values": [
               292,
               276,
-              265,
+              266,
               249,
               246,
               240,
@@ -235035,7 +235035,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-15). India: rank 3, rating 265, points 13779, matches 52.",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (2026-12-29). India: rank 3, rating 266, points 14075, matches 53.",
         "source": "https://www.icc-cricket.com/rankings/team-rankings/womens/t20i",
         "unit": "rating"
       }
@@ -235044,7 +235044,7 @@
       "key": "cricket_icc_rank_india_summary",
       "title": "India's current ICC team rankings (all formats)",
       "subtitle": "India's rank and rating in each ICC team ranking (no official women's Test ranking exists).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings",
@@ -235077,7 +235077,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: ICC (Men Test 2026-12-01; Men ODI 2026-12-20; Men T20I 2026-12-22; Women ODI 2026-12-21; Women T20I 2026-12-15). Data from the ICC rankings widget feed (assets-icc.sportz.io) used by icc-cricket.com. Lower is better: 1 is the top-ranked team.",
+        "note": "Official source: ICC (Men Test 2026-12-01; Men ODI 2026-12-20; Men T20I 2026-12-27; Women ODI 2026-12-23; Women T20I 2026-12-29). Data from the ICC rankings widget feed (assets-icc.sportz.io) used by icc-cricket.com. Lower is better: 1 is the top-ranked team.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -235086,7 +235086,7 @@
       "key": "cricket_icc_mens_odi_world_cup_india",
       "title": "India at the Men's ODI World Cup: record by edition",
       "subtitle": "India's results in each Men's ODI World Cup edition entered; totals 96 played, 63 won, 30 lost, 1 tied, 2 no result.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=12;type=trophy",
@@ -235192,7 +235192,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-22). Titles (final won): ['1983', '2011'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1975: Did not play the final; 1979: Did not play the final; 1983: Champions; 1987: Did not play the final; 1992: Did not play the final; 1996: Did not play the final; 1999: Did not play the final; 2003: Runner-up; 2007: Did not play the final; 2011: Champions; 2015: Did not play the final; 2019: Did not play the final; 2023: Runner-up. Exact exit round for non-finalists not read. Totals: {'m': 96, 'w': 63, 'l': 30, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
+        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-29). Titles (final won): ['1983', '2011'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1975: Did not play the final; 1979: Did not play the final; 1983: Champions; 1987: Did not play the final; 1992: Did not play the final; 1996: Did not play the final; 1999: Did not play the final; 2003: Runner-up; 2007: Did not play the final; 2011: Champions; 2015: Did not play the final; 2019: Did not play the final; 2023: Runner-up. Exact exit round for non-finalists not read. Totals: {'m': 96, 'w': 63, 'l': 30, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR.",
         "source": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=12;type=trophy",
         "unit": "matches"
       }
@@ -235201,7 +235201,7 @@
       "key": "cricket_icc_champions_trophy_india",
       "title": "India at the ICC Champions Trophy (men's ODI): record by edition",
       "subtitle": "India's results in each ICC Champions Trophy (men's ODI) edition entered; totals 34 played, 23 won, 8 lost, 0 tied, 3 no result.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=44;type=trophy",
@@ -235272,7 +235272,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-22). Titles (final won): ['2013', '2025'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1998: Did not play the final; 2000: Runner-up; 2002: Final: no result; 2004: Did not play the final; 2006: Did not play the final; 2009: Did not play the final; 2013: Champions; 2017: Runner-up; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 34, 'w': 23, 'l': 8, 't': 0, 'nr': 3}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 1998 2, 2000 4, 2002 5, 2004 2, 2006 3, 2009 3, 2013 5, 2017 5, 2025 5.",
+        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-29). Titles (final won): ['2013', '2025'] (2). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1998: Did not play the final; 2000: Runner-up; 2002: Final: no result; 2004: Did not play the final; 2006: Did not play the final; 2009: Did not play the final; 2013: Champions; 2017: Runner-up; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 34, 'w': 23, 'l': 8, 't': 0, 'nr': 3}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 1998 2, 2000 4, 2002 5, 2004 2, 2006 3, 2009 3, 2013 5, 2017 5, 2025 5.",
         "source": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=44;type=trophy",
         "unit": "matches"
       }
@@ -235281,7 +235281,7 @@
       "key": "cricket_icc_mens_t20_world_cup_india",
       "title": "India at the Men's T20 World Cup: record by edition",
       "subtitle": "India's results in each Men's T20 World Cup edition entered; totals 62 played, 43 won, 16 lost, 1 tied, 2 no result.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=3;id=89;type=trophy",
@@ -235372,7 +235372,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-22). Titles (final won): ['2007', '2024', '2026'] (3). Finish by edition, derived from whether India played/won the last match of the edition in the source: 2007: Champions; 2009: Did not play the final; 2010: Did not play the final; 2012: Did not play the final; 2014: Runner-up; 2016: Did not play the final; 2021: Did not play the final; 2022: Did not play the final; 2024: Champions; 2026: Champions. Exact exit round for non-finalists not read. Totals: {'m': 62, 'w': 43, 'l': 16, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 2007 7, 2009 5, 2010 5, 2012 5, 2014 6, 2016 5, 2021 5, 2022 6, 2024 9, 2026 9.",
+        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-29). Titles (final won): ['2007', '2024', '2026'] (3). Finish by edition, derived from whether India played/won the last match of the edition in the source: 2007: Champions; 2009: Did not play the final; 2010: Did not play the final; 2012: Did not play the final; 2014: Runner-up; 2016: Did not play the final; 2021: Did not play the final; 2022: Did not play the final; 2024: Champions; 2026: Champions. Exact exit round for non-finalists not read. Totals: {'m': 62, 'w': 43, 'l': 16, 't': 1, 'nr': 2}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 2007 7, 2009 5, 2010 5, 2012 5, 2014 6, 2016 5, 2021 5, 2022 6, 2024 9, 2026 9.",
         "source": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=3;id=89;type=trophy",
         "unit": "matches"
       }
@@ -235381,7 +235381,7 @@
       "key": "cricket_icc_womens_odi_world_cup_india",
       "title": "India at the Women's ODI World Cup: record by edition",
       "subtitle": "India's results in each Women's ODI World Cup edition entered; totals 81 played, 42 won, 34 lost, 1 tied, 4 no result.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=9;id=68;type=trophy",
@@ -235477,7 +235477,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-22). Titles (final won): ['2025'] (1). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1978: Did not play the final; 1982: Did not play the final; 1993: Did not play the final; 1997: Did not play the final; 2000: Did not play the final; 2005: Runner-up; 2009: Did not play the final; 2013: Did not play the final; 2017: Runner-up; 2022: Did not play the final; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 81, 'w': 42, 'l': 34, 't': 1, 'nr': 4}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 1978 3, 1982 12, 1993 7, 1997 6, 2000 8, 2005 9, 2009 7, 2013 4, 2017 9, 2022 7, 2025 9.",
+        "note": "Official source: ESPNcricinfo Statsguru (match results by tournament) (fetched 2026-12-29). Titles (final won): ['2025'] (1). Finish by edition, derived from whether India played/won the last match of the edition in the source: 1978: Did not play the final; 1982: Did not play the final; 1993: Did not play the final; 1997: Did not play the final; 2000: Did not play the final; 2005: Runner-up; 2009: Did not play the final; 2013: Did not play the final; 2017: Runner-up; 2022: Did not play the final; 2025: Champions. Exact exit round for non-finalists not read. Totals: {'m': 81, 'w': 42, 'l': 34, 't': 1, 'nr': 4}. Editions grouped by calendar year of match date; each edition checked played=W+L+T+NR. Matches played: 1978 3, 1982 12, 1993 7, 1997 6, 2000 8, 2005 9, 2009 7, 2013 4, 2017 9, 2022 7, 2025 9.",
         "source": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=9;id=68;type=trophy",
         "unit": "matches"
       }
@@ -235570,7 +235570,7 @@
       "key": "cricket_icc_player_rankings_india_men",
       "title": "India's players in the ICC men's player rankings (world top 25)",
       "subtitle": "Indian players currently in the world top 25 of the ICC men's batting, bowling and all-rounder rankings, with their rating points.",
-      "frequency": "As of 2026-12-15",
+      "frequency": "As of 2026-12-22",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings",
@@ -235587,7 +235587,6 @@
           "Jasprit Bumrah (Test bowling)",
           "Mohammed Siraj (Test bowling)",
           "Ravindra Jadeja (Test bowling)",
-          "Kuldeep Yadav (Test bowling)",
           "Ravindra Jadeja (Test all-rounder)",
           "Washington Sundar (Test all-rounder)",
           "Axar Patel (Test all-rounder)",
@@ -235595,11 +235594,12 @@
           "Virat Kohli (ODI batting)",
           "Rohit Sharma (ODI batting)",
           "KL Rahul (ODI batting)",
-          "Shreyas Iyer (ODI batting)",
           "Kuldeep Yadav (ODI bowling)",
           "Axar Patel (ODI bowling)",
           "Arshdeep Singh (ODI bowling)",
+          "Jasprit Bumrah (ODI bowling)",
           "Axar Patel (ODI all-rounder)",
+          "Ravindra Jadeja (ODI all-rounder)",
           "Abhishek Sharma (T20I batting)",
           "Ishan Kishan (T20I batting)",
           "Shreyas Iyer (T20I batting)",
@@ -235607,8 +235607,9 @@
           "Sanju Samson (T20I batting)",
           "Axar Patel (T20I bowling)",
           "Arshdeep Singh (T20I bowling)",
-          "Hardik Pandya (T20I all-rounder)",
+          "Varun Chakaravarthy (T20I bowling)",
           "Abhishek Sharma (T20I all-rounder)",
+          "Hardik Pandya (T20I all-rounder)",
           "Axar Patel (T20I all-rounder)"
         ],
         "datasets": [
@@ -235617,35 +235618,36 @@
             "color": "#58a6ff",
             "values": [
               6,
-              7,
-              13,
-              20,
-              4,
-              18,
-              19,
-              24,
-              3,
               8,
-              16,
+              14,
+              19,
+              3,
+              19,
+              20,
+              2,
+              7,
+              17,
               1,
               2,
-              6,
-              12,
-              22,
-              15,
-              17,
+              4,
+              13,
+              19,
               20,
+              21,
+              24,
               9,
+              21,
               1,
               3,
-              7,
+              9,
               12,
               25,
-              12,
+              9,
+              14,
+              17,
               15,
-              15,
-              18,
-              24
+              16,
+              22
             ]
           }
         ],
@@ -235653,7 +235655,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (Test batting 2026-12-15; Test bowling 2026-12-15; Test all-rounder 2026-12-15; ODI batting 2026-12-15; ODI bowling 2026-12-15; ODI all-rounder 2026-12-15; T20I batting 2026-12-15; T20I bowling 2026-12-15; T20I all-rounder 2026-12-15). Only players ranked 25 or better are shown (30 of 75 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. Lower is better.",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (Test batting 2026-12-22; Test bowling 2026-12-22; Test all-rounder 2026-12-22; ODI batting 2026-12-22; ODI bowling 2026-12-22; ODI all-rounder 2026-12-22; T20I batting 2026-12-22; T20I bowling 2026-12-22; T20I all-rounder 2026-12-22). Only players ranked 25 or better are shown (31 of 75 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. Lower is better.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -235662,7 +235664,7 @@
       "key": "cricket_icc_player_rankings_india_women",
       "title": "India's players in the ICC women's player rankings (world top 25)",
       "subtitle": "Indian players currently in the world top 25 of the ICC women's batting, bowling and all-rounder rankings, with their rating points.",
-      "frequency": "As of 2026-12-21",
+      "frequency": "As of 2026-12-28",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.icc-cricket.com/rankings",
@@ -235675,8 +235677,8 @@
           "Smriti Mandhana (ODI batting)",
           "Harmanpreet Kaur (ODI batting)",
           "Jemimah Rodrigues (ODI batting)",
-          "Pratika Rawal (ODI batting)",
           "Deepti Sharma (ODI batting)",
+          "Pratika Rawal (ODI batting)",
           "Deepti Sharma (ODI bowling)",
           "Sree Charani (ODI bowling)",
           "Renuka Singh (ODI bowling)",
@@ -235697,17 +235699,17 @@
             "color": "#58a6ff",
             "values": [
               1,
-              6,
-              17,
-              21,
+              7,
+              15,
+              20,
               23,
               9,
               18,
               22,
-              23,
-              6,
               24,
-              3,
+              6,
+              25,
+              2,
               4,
               10,
               1,
@@ -235721,7 +235723,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: ICC (International Cricket Council) rankings feed (ODI batting 2026-12-21; ODI bowling 2026-12-21; ODI all-rounder 2026-12-21; T20I batting 2026-12-21; T20I bowling 2026-12-21; T20I all-rounder 2026-12-21). Only players ranked 25 or better are shown (18 of 48 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings. Lower is better.",
+        "note": "Official source: ICC (International Cricket Council) rankings feed (ODI batting 2026-12-28; ODI bowling 2026-12-28; ODI all-rounder 2026-12-28; T20I batting 2026-12-28; T20I bowling 2026-12-28; T20I all-rounder 2026-12-28). Only players ranked 25 or better are shown (18 of 51 Indian entries in the published top 100 lists). Tied ranks ('=') take the rank of the player above. The ICC publishes no women's Test player rankings. Lower is better.",
         "source": "https://www.icc-cricket.com/rankings",
         "unit": "rank"
       }
@@ -237074,7 +237076,7 @@
       "key": "hockey_fih_rank_men_top10",
       "title": "FIH Outdoor World Ranking - men's top 10",
       "subtitle": "FIH outdoor world ranking points for the top 10 men's teams; India is 8th with 3173.13 points.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
@@ -237088,8 +237090,8 @@
           "Germany",
           "Australia",
           "Argentina",
-          "England",
           "Spain",
+          "England",
           "Netherlands",
           "India",
           "New Zealand",
@@ -237100,13 +237102,13 @@
             "label": "FIH Outdoor World Ranking - men's top 10",
             "color": "#58a6ff",
             "values": [
-              3806.19,
-              3715.94,
+              3738.67,
+              3682.78,
               3583.25,
               3527.81,
+              3523.44,
               3485.13,
-              3455.92,
-              3389.63,
+              3422.79,
               3173.13,
               2965.89,
               2751.87
@@ -237117,7 +237119,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIH (International Hockey Federation) (2026-12-22). India: rank 8, 3173.13 points (last match Nov 05, 2026). Data embedded in the official page as window.outdoorRanking.",
+        "note": "Official source: FIH (International Hockey Federation) (2026-12-29). India: rank 8, 3173.13 points (last match Nov 05, 2026). Data embedded in the official page as window.outdoorRanking.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "ranking points"
       }
@@ -237126,7 +237128,7 @@
       "key": "hockey_fih_rank_women_top10",
       "title": "FIH Outdoor World Ranking - women's top 10",
       "subtitle": "FIH outdoor world ranking points for the top 10 women's teams; India is 4th with 3127.43 points.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/outdoor-rankings/india-women-hockey-rankings-35",
@@ -237152,13 +237154,13 @@
             "label": "FIH Outdoor World Ranking - women's top 10",
             "color": "#58a6ff",
             "values": [
-              3857.1,
+              3868.94,
               3782.99,
-              3708.68,
+              3726.8,
               3127.43,
               3123.15,
-              3094,
-              3071.24,
+              3082.16,
+              3053.12,
               2894.37,
               2812.79,
               2612.48
@@ -237169,7 +237171,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIH (International Hockey Federation) (2026-12-22). India: rank 4, 3127.43 points (last match Nov 28, 2026). Data embedded in the official page as window.outdoorRanking.",
+        "note": "Official source: FIH (International Hockey Federation) (2026-12-29). India: rank 4, 3127.43 points (last match Nov 28, 2026). Data embedded in the official page as window.outdoorRanking.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-women-hockey-rankings-35",
         "unit": "ranking points"
       }
@@ -237178,7 +237180,7 @@
       "key": "hockey_fih_world_cup_india_men_positions_position",
       "title": "India men at the FIH Hockey World Cup: final position by edition \u2014 final position",
       "subtitle": "Final position by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -237233,7 +237235,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)]. Lower is better.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)]. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237242,7 +237244,7 @@
       "key": "hockey_fih_world_cup_india_men_positions_record",
       "title": "India men at the FIH Hockey World Cup: final position by edition",
       "subtitle": "India men's final tournament position (1 = champions) at each World Cup edition in the FIH feed, with played/won/drawn/lost.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/events",
@@ -237341,7 +237343,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)].",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1971=13, 1973=16, 1975=18, 1978=22, 1981=31, 1986=41, 1990=49, 1994=61, 1998=69, 2002=84, 2006=107, 2010=136, 2014=285, 2018=798, 2023=1389, 2026=1866. Rows failing GP=W+D+L: [('2002', 9, 8)].",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -237350,7 +237352,7 @@
       "key": "hockey_fih_world_cup_india_women_positions_position",
       "title": "India women at the FIH Hockey World Cup: final position by edition \u2014 final position",
       "subtitle": "Final position by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -237391,7 +237393,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Lower is better.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237400,7 +237402,7 @@
       "key": "hockey_fih_world_cup_india_women_positions_record",
       "title": "India women at the FIH Hockey World Cup: final position by edition",
       "subtitle": "India women's final tournament position (1 = champions) at each World Cup edition in the FIH feed, with played/won/drawn/lost.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/events",
@@ -237471,7 +237473,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Matches played: 1974 6, 1978 6, 1983 7, 1998 7, 2006 7, 2010 6, 2018 5, 2022 6, 2026 6.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1974=17, 1978=23, 1983=33, 1998=70, 2006=108, 2010=139, 2018=869, 2022=1388, 2026=1867. Rows failing GP=W+D+L: none. 2026 women: final_standings has no played/won/drawn/lost, so they are counted from FIH match records (shootouts count as draws). Matches played: 1974 6, 1978 6, 1983 7, 1998 7, 2006 7, 2010 6, 2018 5, 2022 6, 2026 6.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -237480,7 +237482,7 @@
       "key": "hockey_fih_olympics_india_men_positions_position",
       "title": "India men at the Olympic Games: final position by edition \u2014 final position",
       "subtitle": "Final position by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -237541,7 +237543,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1928=3, 1936=5, 1948=6, 1956=8, 1960=9, 1964=10, 1968=11, 1972=15, 1976=21, 1984=35, 1988=45, 1992=56, 1996=64, 2000=78, 2004=98, 2012=155, 2016=433, 2021=1175, 2024=1530. Rows failing GP=W+D+L: none. 2024 Olympic men: the FIH final_standings feed is empty; position 3 (bronze) is inferred from the FIH match results (India won the bronze-medal match against Spain 2-1), and played/won/drawn/lost are counted from FIH match records (shootouts count as draws). Editions with India in the listing but no standings data from the feed: ['1932 (1932 Mens Olympic Games)', '1952 (1952 Mens Olympic Games)', '1980 (1980 Mens Olympic Games)']. Lower is better. 1932, 1952 and 1980 (all gold medals) are missing from the FIH standings feed; see the Olympic medals series in the Sports group.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1928=3, 1936=5, 1948=6, 1956=8, 1960=9, 1964=10, 1968=11, 1972=15, 1976=21, 1984=35, 1988=45, 1992=56, 1996=64, 2000=78, 2004=98, 2012=155, 2016=433, 2021=1175, 2024=1530. Rows failing GP=W+D+L: none. 2024 Olympic men: the FIH final_standings feed is empty; position 3 (bronze) is inferred from the FIH match results (India won the bronze-medal match against Spain 2-1), and played/won/drawn/lost are counted from FIH match records (shootouts count as draws). Editions with India in the listing but no standings data from the feed: ['1932 (1932 Mens Olympic Games)', '1952 (1952 Mens Olympic Games)', '1980 (1980 Mens Olympic Games)']. Lower is better. 1932, 1952 and 1980 (all gold medals) are missing from the FIH standings feed; see the Olympic medals series in the Sports group.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237550,7 +237552,7 @@
       "key": "hockey_fih_olympics_india_men_positions_record",
       "title": "India men at the Olympic Games: final position by edition",
       "subtitle": "India men's final tournament position (1 = champions) at each Olympic Games edition in the FIH feed, with played/won/drawn/lost.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/events",
@@ -237661,7 +237663,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 1928=3, 1936=5, 1948=6, 1956=8, 1960=9, 1964=10, 1968=11, 1972=15, 1976=21, 1984=35, 1988=45, 1992=56, 1996=64, 2000=78, 2004=98, 2012=155, 2016=433, 2021=1175, 2024=1530. Rows failing GP=W+D+L: none. 2024 Olympic men: the FIH final_standings feed is empty; position 3 (bronze) is inferred from the FIH match results (India won the bronze-medal match against Spain 2-1), and played/won/drawn/lost are counted from FIH match records (shootouts count as draws). Editions with India in the listing but no standings data from the feed: ['1932 (1932 Mens Olympic Games)', '1952 (1952 Mens Olympic Games)', '1980 (1980 Mens Olympic Games)']. 1932, 1952 and 1980 (all gold medals) are missing from the FIH standings feed; see the Olympic medals series in the Sports group.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 1928=3, 1936=5, 1948=6, 1956=8, 1960=9, 1964=10, 1968=11, 1972=15, 1976=21, 1984=35, 1988=45, 1992=56, 1996=64, 2000=78, 2004=98, 2012=155, 2016=433, 2021=1175, 2024=1530. Rows failing GP=W+D+L: none. 2024 Olympic men: the FIH final_standings feed is empty; position 3 (bronze) is inferred from the FIH match results (India won the bronze-medal match against Spain 2-1), and played/won/drawn/lost are counted from FIH match records (shootouts count as draws). Editions with India in the listing but no standings data from the feed: ['1932 (1932 Mens Olympic Games)', '1952 (1952 Mens Olympic Games)', '1980 (1980 Mens Olympic Games)']. 1932, 1952 and 1980 (all gold medals) are missing from the FIH standings feed; see the Olympic medals series in the Sports group.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -237670,7 +237672,7 @@
       "key": "hockey_fih_olympics_india_women_positions_position",
       "title": "India women at the Olympic Games: final position by edition \u2014 final position",
       "subtitle": "Final position by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -237697,7 +237699,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Lower is better.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237706,7 +237708,7 @@
       "key": "hockey_fih_olympics_india_women_positions_record",
       "title": "India women at the Olympic Games: final position by edition",
       "subtitle": "India women's final tournament position (1 = champions) at each Olympic Games edition in the FIH feed, with played/won/drawn/lost.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/events",
@@ -237749,7 +237751,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-22). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Matches played: 2016 5, 2021 8.",
+        "note": "Official source: FIH (official data feeds on fih.hockey) (fetched 2026-12-29). Lower position is better. W/D/L as in final_standings. Series ids: 2016=432, 2021=1176. Rows failing GP=W+D+L: none. Editions with India in the listing but no standings data from the feed: ['1980 (1980 Womens Olympic Games)']. Matches played: 2016 5, 2021 8.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -237758,7 +237760,7 @@
       "key": "hockey_fih_pro_league_india_men_standings_position",
       "title": "FIH Pro League - India men: league standing by season \u2014 position",
       "subtitle": "Position by edition (1 = top)",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -237793,7 +237795,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-22). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better.",
+        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-29). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Lower is better.",
         "source": "https://www.fih.hockey/events",
         "unit": "position"
       }
@@ -237802,7 +237804,7 @@
       "key": "hockey_fih_pro_league_india_men_standings_record",
       "title": "FIH Pro League - India men: league standing by season",
       "subtitle": "India men's FIH Pro League position, record and points per season in the FIH feed.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/events",
@@ -237885,7 +237887,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-22). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2020-21 8, 2021-22 16, 2022-23 16, 2023-24 16, 2024-25 16, 2025-26 16.",
+        "note": "Official source: FIH (official Pro League standings feed) (2020-21: feed updated 2024-02-23; 2021-22: feed updated 2023-10-25; 2022-23: feed updated 2024-06-10; 2023-24: feed updated 2024-10-01; 2024-25: feed updated 2026-02-25; 2025-26: feed updated 2026-12-29). Lower position is better (9 teams, 16 matches each in a full season). Pro League points: 3 regulation win, 2 shootout win, 1 shootout loss. The feed's Won/Drawn/Lost and shootout columns are not consistent across seasons (e.g. men 2025-26: 4W+5D+7L=16 with 2 shootout wins and 19 pts; men 2023-24: 5W+0D+5L plus 3 SO wins and 3 SO losses), so Position/Played/Points are authoritative. 2020-21 men played only 8 matches (COVID-affected). Seasons in which India is absent from the FIH feed are skipped. Matches played: 2020-21 8, 2021-22 16, 2022-23 16, 2023-24 16, 2024-25 16, 2025-26 16.",
         "source": "https://www.fih.hockey/events",
         "unit": "matches"
       }
@@ -237996,12 +237998,12 @@
     {
       "key": "hockey_fih_india_men_head_to_head_2020_2026",
       "title": "India men vs major opponents: head-to-head (FIH match records, 2020-2026)",
-      "subtitle": "India men's W/D/L and goals against the ten most-played opponents in FIH's ranking match history (2020 - 12/22/2026).",
-      "frequency": "As of 2026-12-22",
+      "subtitle": "India men's W/D/L and goals against the ten most-played opponents in FIH's ranking match history (2020 - 12/29/2026).",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
-      "details": "What it shows \u2014 India men's W/D/L and goals against the ten most-played opponents in FIH's ranking match history (2020 - 12/22/2026).\n\nHow to read it \u2014 Compare the green (won) and red (lost) bars for each row; hover for exact counts.\n\nWhy it matters \u2014 Recent head-to-heads show how India fares against the top European and Oceanian sides.",
+      "details": "What it shows \u2014 India men's W/D/L and goals against the ten most-played opponents in FIH's ranking match history (2020 - 12/29/2026).\n\nHow to read it \u2014 Compare the green (won) and red (lost) bars for each row; hover for exact counts.\n\nWhy it matters \u2014 Recent head-to-heads show how India fares against the top European and Oceanian sides.",
       "category": "Culture, Heritage & Sport",
       "subgroup": "Hockey",
       "position": 2834,
@@ -238072,7 +238074,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-22). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level). Matches played: Australia 23, Belgium 17, Japan 16, Argentina 15, Netherlands 15, Germany 14, Spain 14, Korea 12, Pakistan 10, England 10.",
+        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-29). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level). Matches played: Australia 23, Belgium 17, Japan 16, Argentina 15, Netherlands 15, Germany 14, Spain 14, Korea 12, Pakistan 10, England 10.",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "matches"
       }
@@ -238081,7 +238083,7 @@
       "key": "hockey_fih_india_men_head_to_head_2020_2026_goals",
       "title": "India men vs major opponents: head-to-head (FIH match records, 2020-2026) \u2014 goals",
       "subtitle": "Goals scored and conceded",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " goals",
       "source_url": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
@@ -238140,7 +238142,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-22). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level).",
+        "note": "Official source: FIH (match history embedded in official ranking page) (2026-12-29). Not an all-time table: aggregated from the match history FIH lists for India's ranking window (2020 to the latest match; Pro League, Olympics, World Cups, Asian events, Test series). Drawn includes matches decided by shootout (regulation score level).",
         "source": "https://www.fih.hockey/outdoor-rankings/india-men-hockey-rankings-35",
         "unit": "goals"
       }
@@ -238149,7 +238151,7 @@
       "key": "hockey_players_men_top_scorers",
       "title": "India men hockey: top scorers, current vs past players (goals in FIH-recorded matches)",
       "subtitle": "The 6 highest goal-scorers among India men players still in the national squad and the 6 among those who have moved on, using career totals on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238196,7 +238198,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238205,7 +238207,7 @@
       "key": "hockey_players_men_top_scorers_caps",
       "title": "India men hockey: top scorers, current vs past players (goals in FIH-recorded matches) \u2014 caps",
       "subtitle": "The 6 highest goal-scorers among India men players still in the national squad and the 6 among those who have moved on, using career totals on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238252,7 +238254,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238261,7 +238263,7 @@
       "key": "hockey_players_women_top_scorers",
       "title": "India women hockey: top scorers, current vs past players (goals in FIH-recorded matches)",
       "subtitle": "The 6 highest goal-scorers among India women players still in the national squad and the 6 among those who have moved on, using career totals on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238308,7 +238310,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238317,7 +238319,7 @@
       "key": "hockey_players_women_top_scorers_caps",
       "title": "India women hockey: top scorers, current vs past players (goals in FIH-recorded matches) \u2014 caps",
       "subtitle": "The 6 highest goal-scorers among India women players still in the national squad and the 6 among those who have moved on, using career totals on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238364,7 +238366,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by goals; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238373,7 +238375,7 @@
       "key": "hockey_players_men_most_capped",
       "title": "India men hockey: most-capped players, current vs past (FIH-listed caps)",
       "subtitle": "The 6 most-capped India men players still in the national squad and the 6 among those who have moved on, using senior caps on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238420,7 +238422,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238429,7 +238431,7 @@
       "key": "hockey_players_men_most_capped_goals",
       "title": "India men hockey: most-capped players, current vs past (FIH-listed caps) \u2014 goals",
       "subtitle": "The 6 most-capped India men players still in the national squad and the 6 among those who have moved on, using senior caps on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238476,7 +238478,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238485,7 +238487,7 @@
       "key": "hockey_players_women_most_capped",
       "title": "India women hockey: most-capped players, current vs past (FIH-listed caps)",
       "subtitle": "The 6 most-capped India women players still in the national squad and the 6 among those who have moved on, using senior caps on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238532,7 +238534,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "caps"
       }
@@ -238541,7 +238543,7 @@
       "key": "hockey_players_women_most_capped_goals",
       "title": "India women hockey: most-capped players, current vs past (FIH-listed caps) \u2014 goals",
       "subtitle": "The 6 most-capped India women players still in the national squad and the 6 among those who have moved on, using senior caps on their FIH player profiles.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238588,7 +238590,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-22); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Current = the player has India appearances recorded in an FIH competition that ended in the last 24 months (since 2024-12-28); past = anyone else who was in an India squad for a Pro League, World Cup, Olympic Games or 2026 Asian/qualifier event listed in the FIH feeds. Goals are the career total on the FIH player profile (competitions FIH has recorded, mainly since the 2010s) so they understate the full careers of older players. Caps are senior caps from the same profile. Only players who appeared in squads of those FIH events are considered, so players who retired before the FIH squad feeds start are not covered. Ranked by international caps; the second dataset is shown for context. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238597,7 +238599,7 @@
       "key": "hockey_pro_league_india_men_top_scorers_by_season",
       "title": "FIH Pro League: India men's top scorer each season",
       "subtitle": "Goals by India men's leading scorer in each FIH Pro League season, with the player's name.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238630,7 +238632,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Goals by the highest-scoring India player in the FIH Pro League player-goals leaderboard of each season in the FIH feed. Seasons where India is absent from the feed, or where FIH published no player leaderboard (e.g. men 2024-25), are skipped.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Goals by the highest-scoring India player in the FIH Pro League player-goals leaderboard of each season in the FIH feed. Seasons where India is absent from the feed, or where FIH published no player leaderboard (e.g. men 2024-25), are skipped.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238639,7 +238641,7 @@
       "key": "hockey_pro_league_india_women_top_scorers_by_season",
       "title": "FIH Pro League: India women's top scorer each season",
       "subtitle": "Goals by India women's leading scorer in each FIH Pro League season, with the player's name.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://www.fih.hockey/events",
@@ -238666,7 +238668,7 @@
         "index_axis": "x",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-22). Goals by the highest-scoring India player in the FIH Pro League player-goals leaderboard of each season in the FIH feed. Seasons where India is absent from the feed, or where FIH published no player leaderboard (e.g. men 2024-25), are skipped.",
+        "note": "Official source: International Hockey Federation (FIH) (fetched 2026-12-29). Goals by the highest-scoring India player in the FIH Pro League player-goals leaderboard of each season in the FIH feed. Seasons where India is absent from the feed, or where FIH published no player leaderboard (e.g. men 2024-25), are skipped.",
         "source": "https://www.fih.hockey/events",
         "unit": "goals"
       }
@@ -238675,7 +238677,7 @@
       "key": "football_fifa_rank_history_india_men",
       "title": "India men's FIFA ranking: year-end, best and worst rank",
       "subtitle": "India men's FIFA World Ranking by year (final, best and worst rank during the year).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -238758,7 +238760,7 @@
               102,
               126,
               142,
-              138
+              141
             ]
           },
           {
@@ -238846,7 +238848,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-07-20; fetched 2026-12-22). Current rank 138 with 1084.93 points (previous rank 138). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 138th; Highest Ranking 94th; Lowest Rank 173rd; Average Rank 129th Lower is better.",
+        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-07-20; fetched 2026-12-29). Current rank 138 with 1084.93 points (previous rank 138). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 141st; Highest Ranking 94th; Lowest Rank 173rd; Average Rank 129th Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "rank"
       }
@@ -238855,7 +238857,7 @@
       "key": "football_fifa_rank_history_india_women",
       "title": "India women's FIFA ranking: year-end, best and worst rank",
       "subtitle": "India women's FIFA World Ranking by year (final, best and worst rank during the year).",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
@@ -238871,7 +238873,6 @@
           "2006",
           "2007",
           "2008",
-          "2009",
           "2010",
           "2011",
           "2012",
@@ -238901,7 +238902,6 @@
               55,
               56,
               52,
-              50,
               56,
               53,
               52,
@@ -238931,7 +238931,6 @@
               55,
               55,
               52,
-              50,
               55,
               53,
               52,
@@ -238961,7 +238960,6 @@
               56,
               57,
               55,
-              50,
               56,
               54,
               54,
@@ -238977,7 +238975,7 @@
               61,
               65,
               69,
-              70,
+              69,
               69
             ]
           }
@@ -238986,7 +238984,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-12-07; fetched 2026-12-22). Current rank 69 with 1363.598 points (previous rank 69). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 69th; Highest Ranking 49th; Lowest Rank 70th; Average Rank 57th Lower is better.",
+        "note": "Official source: FIFA (inside.fifa.com) (ranking updated 2026-12-07; fetched 2026-12-29). Current rank 69 with 1363.598 points (previous rank 69). Lower number is better. 2026 row is year-to-date. Page highlights: Current rank 69th; Highest Ranking 49th; Lowest Rank 69th; Average Rank 56th Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
         "unit": "rank"
       }
@@ -238995,7 +238993,7 @@
       "key": "football_fifa_india_men_results_by_competition",
       "title": "India men: results by competition, 2018-2026 (FIFA-listed matches)",
       "subtitle": "W/D/L and goals for India men in FIFA-listed matches from 2018 to 2026, grouped by competition/season.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239066,7 +239064,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 61 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India men played, so treat as FIFA-listed matches only. 'Asian Nations Cup 2027 Prel. Comp.' is FIFA's label for the AFC Asian Cup 2027 qualifiers. Matches played: Asian Cup Qualification 2019 UAE 1, AFC Asian Cup 2019 UAE 3, Preliminary Competition for the 2022 FWC Asian Zone 8, Friendlies 26, SAFF Championship 2021 Maldives 5, Asian Cup Qualification 2023 China PR 3, FIFA World Cup 2026 AFC Qualifiers 6, AFC Asian Cup 2023 Qatar 3, Asian Nations Cup 2027 Prel. Comp. 6.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 61 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India men played, so treat as FIFA-listed matches only. 'Asian Nations Cup 2027 Prel. Comp.' is FIFA's label for the AFC Asian Cup 2027 qualifiers. Matches played: Asian Cup Qualification 2019 UAE 1, AFC Asian Cup 2019 UAE 3, Preliminary Competition for the 2022 FWC Asian Zone 8, Friendlies 26, SAFF Championship 2021 Maldives 5, Asian Cup Qualification 2023 China PR 3, FIFA World Cup 2026 AFC Qualifiers 6, AFC Asian Cup 2023 Qatar 3, Asian Nations Cup 2027 Prel. Comp. 6.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "matches"
       }
@@ -239075,7 +239073,7 @@
       "key": "football_fifa_india_men_results_by_competition_goals",
       "title": "India men: results by competition, 2018-2026 (FIFA-listed matches) \u2014 goals",
       "subtitle": "Goals scored and conceded",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " goals",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239131,7 +239129,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 61 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India men played, so treat as FIFA-listed matches only. 'Asian Nations Cup 2027 Prel. Comp.' is FIFA's label for the AFC Asian Cup 2027 qualifiers.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 61 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India men played, so treat as FIFA-listed matches only. 'Asian Nations Cup 2027 Prel. Comp.' is FIFA's label for the AFC Asian Cup 2027 qualifiers.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -239140,7 +239138,7 @@
       "key": "football_fifa_india_women_results_by_competition",
       "title": "India women: results by competition, 1997-2026 (FIFA-listed matches)",
       "subtitle": "W/D/L and goals for India women in FIFA-listed matches from 1997 to 2026, grouped by competition/season.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239243,7 +239241,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 71 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India women played, so treat as FIFA-listed matches only.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 71 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India women played, so treat as FIFA-listed matches only.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "matches"
       }
@@ -239252,7 +239250,7 @@
       "key": "football_fifa_india_women_results_by_competition_goals",
       "title": "India women: results by competition, 1997-2026 (FIFA-listed matches) \u2014 goals",
       "subtitle": "Goals scored and conceded",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " goals",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239332,7 +239330,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 71 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India women played, so treat as FIFA-listed matches only.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 71 completed matches returned by the FIFA calendar; regular-time scores. The feed does not list every match India women played, so treat as FIFA-listed matches only.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -239341,7 +239339,7 @@
       "key": "football_fifa_india_men_results_by_year",
       "title": "India men: results by year, 1993-2026 (FIFA-listed matches)",
       "subtitle": "Matches played, won, drawn and lost, with goals for and against, for India men in each calendar year FIFA lists matches.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239444,7 +239442,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 105 completed matches in 17 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 105 completed matches in 17 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "matches"
       }
@@ -239453,7 +239451,7 @@
       "key": "football_fifa_india_men_results_by_year_goals",
       "title": "India men: results by year, 1993-2026 (FIFA-listed matches) \u2014 goals",
       "subtitle": "Goals scored and conceded",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " goals",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239533,7 +239531,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 105 completed matches in 17 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 105 completed matches in 17 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -239542,7 +239540,7 @@
       "key": "football_fifa_india_women_results_by_year",
       "title": "India women: results by year, 1997-2026 (FIFA-listed matches)",
       "subtitle": "Matches played, won, drawn and lost, with goals for and against, for India women in each calendar year FIFA lists matches.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " matches",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239621,7 +239619,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 71 completed matches in 11 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete. Matches played: 1997 3, 2003 3, 2005 3, 2013 3, 2017 4, 2021 10, 2022 2, 2023 7, 2024 5, 2025 16, 2026 15.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 71 completed matches in 11 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete. Matches played: 1997 3, 2003 3, 2005 3, 2013 3, 2017 4, 2021 10, 2022 2, 2023 7, 2024 5, 2025 16, 2026 15.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "matches"
       }
@@ -239630,7 +239628,7 @@
       "key": "football_fifa_india_women_results_by_year_goals",
       "title": "India women: results by year, 1997-2026 (FIFA-listed matches) \u2014 goals",
       "subtitle": "Goals scored and conceded",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#3fb950",
       "suffix": " goals",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239692,7 +239690,7 @@
         "index_axis": "y",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). 71 completed matches in 11 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). 71 completed matches in 11 calendar years; years with no FIFA-listed match are omitted. Regular-time scores. FIFA's feed does not list every match, so early years are incomplete.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -239701,7 +239699,7 @@
       "key": "football_fifa_current_rank_asia_top10_men",
       "title": "FIFA men's ranking: top 10 Asian teams and India (2025-09-18 update)",
       "subtitle": "Ranking points of the ten highest-ranked AFC men's teams and India in the FIFA World Ranking, with each team's world rank.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239746,7 +239744,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-09-18; fetched 2026-12-22). AFC members only, ordered by FIFA rank; India is 134 in the world and 24 of 46 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id id14870, listed 2025-09-18); newer updates return an empty table. Lower is better.",
+        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-09-18; fetched 2026-12-29). AFC members only, ordered by FIFA rank; India is 134 in the world and 24 of 46 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id id14870, listed 2025-09-18); newer updates return an empty table. Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "rank"
       }
@@ -239755,7 +239753,7 @@
       "key": "football_fifa_current_rank_asia_top10_women",
       "title": "FIFA women's ranking: top 10 Asian teams and India (2025-08-07 update)",
       "subtitle": "Ranking points of the ten highest-ranked AFC women's teams and India in the FIFA World Ranking, with each team's world rank.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
@@ -239800,7 +239798,7 @@
         "index_axis": "x",
         "scope": "",
         "scope_label": "",
-        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-08-07; fetched 2026-12-22). AFC members only, ordered by FIFA rank; India is 63 in the world and 12 of 40 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id ranking_20250807, listed 2025-08-07); newer updates return an empty table. Lower is better.",
+        "note": "Official source: FIFA (inside.fifa.com ranking-overview) (ranking update of 2025-08-07; fetched 2026-12-29). AFC members only, ordered by FIFA rank; India is 63 in the world and 12 of 40 ranked AFC teams. This is the latest full table FIFA's ranking-overview feed serves (id ranking_20250807, listed 2025-08-07); newer updates return an empty table. Lower is better.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=women",
         "unit": "rank"
       }
@@ -239809,7 +239807,7 @@
       "key": "football_players_men_top_scorers",
       "title": "India men: top scorers, past and current players (FIFA match records since 1993)",
       "subtitle": "The ten India men players with the most goals in international matches FIFA has line-up records for since 1993, marked as past or current players.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239852,7 +239850,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-22); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-29); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
@@ -239861,7 +239859,7 @@
       "key": "football_players_men_top_scorers_appearances",
       "title": "India men: top scorers, past and current players (FIFA match records since 1993) \u2014 appearances",
       "subtitle": "The ten India men players with the most goals in international matches FIFA has line-up records for since 1993, marked as past or current players.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239904,7 +239902,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-22); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-29); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "appearances"
       }
@@ -239913,7 +239911,7 @@
       "key": "football_players_men_most_appearances",
       "title": "India men: most appearances, past and current players (FIFA match records since 1993)",
       "subtitle": "The ten India men players with the most appearances in international matches FIFA has line-up records for since 1993, marked as past or current players.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#ff9933",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -239956,7 +239954,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-22); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-29); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "appearances"
       }
@@ -239965,7 +239963,7 @@
       "key": "football_players_men_most_appearances_goals",
       "title": "India men: most appearances, past and current players (FIFA match records since 1993) \u2014 goals",
       "subtitle": "The ten India men players with the most appearances in international matches FIFA has line-up records for since 1993, marked as past or current players.",
-      "frequency": "As of 2026-12-22",
+      "frequency": "As of 2026-12-29",
       "color": "#58a6ff",
       "suffix": "",
       "source_url": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
@@ -240008,7 +240006,7 @@
         "index_axis": "y",
         "scope": "category",
         "scope_label": "",
-        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-22). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-22); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
+        "note": "Official source: FIFA (api.fifa.com v3 calendar and match data; data source of inside.fifa.com) (fetched 2026-12-29). Counted from the line-ups and goal events of 102 of the 105 completed India men matches in FIFA's feed (1993 onwards); a player counts as an appearance if he or she started or came on as a substitute. Own goals and shoot-out penalties are excluded. 'Current' means the player featured in a FIFA-listed match in the last 2 years (since 2024-12-29); everyone else is 'past'. Goal events matched the final score in 93 of those matches. These are totals within FIFA's coverage, not official career caps, so players who also played earlier or in unlisted matches have higher career figures. Players are marked (current) or (past) using the rule in this note.",
         "source": "https://inside.fifa.com/fifa-rankings/world-ranking/IND?gender=men",
         "unit": "goals"
       }
