@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T09:42:23+00:00",
+  "generated_at_utc": "2027-01-02T09:27:03+00:00",
   "series": {
     "gst": {
       "labels": [
@@ -5985,48 +5985,48 @@
         "Lakshadweep"
       ],
       "values": [
-        10.7734696,
-        7.100949,
-        5.8083259,
-        4.8114376,
-        3.911196,
-        3.9075501,
-        2.5847225,
-        2.4523676,
-        2.2507293,
-        2.0909673,
-        2.0304909,
-        1.9864667,
-        1.8987064,
-        1.7546569,
-        1.365927,
-        1.1417366,
-        1.0201852,
-        0.7912304,
-        0.7206636,
-        0.4206334,
-        0.2523025,
-        0.2000612,
-        0.1185999,
-        0.109774,
-        0.0941191,
-        0.0471492,
-        0.0459914,
-        0.0410978,
-        0.0346956,
-        0.0306678,
-        0.0250081,
-        0.0246318,
-        0.0113238,
-        0.0066945,
-        0.002298,
-        0.0011106
+        10.8014768,
+        7.1064567,
+        5.8151113,
+        4.8136754,
+        3.9143774,
+        3.9085383,
+        2.5858016,
+        2.455206,
+        2.2540907,
+        2.0919403,
+        2.0313772,
+        1.9902528,
+        1.8991177,
+        1.7552737,
+        1.3667526,
+        1.1425068,
+        1.0208192,
+        0.7924408,
+        0.7209811,
+        0.4210742,
+        0.2507567,
+        0.2001417,
+        0.1186886,
+        0.1097907,
+        0.0941624,
+        0.0471279,
+        0.0460207,
+        0.0410793,
+        0.0347022,
+        0.0307689,
+        0.025012,
+        0.0246768,
+        0.0113589,
+        0.0066998,
+        0.0022982,
+        0.0011108
       ],
       "chartType": "bar",
       "indexAxis": "y",
       "scope": "state",
       "source": "Department of Financial Services, PMJDY statewise account opening report (https://pmjdy.gov.in/statewise-statistics)",
-      "note": "Report dated 16/12/2026. 36 of 36 States/UTs reported. Values are total beneficiary accounts in crore."
+      "note": "Report dated 23/12/2026. 36 of 36 States/UTs reported. Values are total beneficiary accounts in crore."
     },
     "state_pmjay_health_cards": {
       "labels": [
@@ -11761,6 +11761,21 @@
     },
     "labor_force_participation": {
       "labels": [
+        "1990",
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
         "2005",
         "2006",
         "2007",
@@ -11784,6 +11799,21 @@
         "2025"
       ],
       "values": [
+        57.937,
+        57.966,
+        57.997,
+        58.027,
+        58.063,
+        58.395,
+        58.729,
+        59.066,
+        59.404,
+        59.743,
+        60.079,
+        59.923,
+        59.765,
+        59.606,
+        59.445,
         59.289,
         58.345,
         57.418,
@@ -25969,6 +25999,21 @@
     },
     "wb_labour_participation": {
       "labels": [
+        "1990",
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
         "2005",
         "2006",
         "2007",
@@ -25992,6 +26037,21 @@
         "2025"
       ],
       "values": [
+        57.937,
+        57.966,
+        57.997,
+        58.027,
+        58.063,
+        58.395,
+        58.729,
+        59.066,
+        59.404,
+        59.743,
+        60.079,
+        59.923,
+        59.765,
+        59.606,
+        59.445,
         59.289,
         58.345,
         57.418,
@@ -57165,187 +57225,6 @@
         "subgroup": "Pensions & Social Security"
       }
     },
-    "rbi_state_nps_enrolments_gender_mix": {
-      "labels": [
-        "Female",
-        "Male",
-        "Transgender"
-      ],
-      "values": [
-        283642,
-        668091,
-        348
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 179: State-wise Gender-wise Subscribers of National Pension System (NPS) All Citizen",
-      "note": "Sum of State/UT rows by gender as published by PFRDA.",
-      "meta": {
-        "title": "NPS (All Citizen) enrolments by gender (2024-25)",
-        "subtitle": "All States/UTs combined",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#58a6ff",
-        "suffix": " enrolments",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_nps_enrolments_women_share": {
-      "labels": [
-        "Karnataka",
-        "Sikkim",
-        "Meghalaya",
-        "Kerala",
-        "Nagaland",
-        "Arunachal Pradesh",
-        "Manipur",
-        "Goa",
-        "Tamil Nadu",
-        "Puducherry",
-        "Assam",
-        "Chandigarh",
-        "Haryana",
-        "Maharashtra",
-        "Mizoram",
-        "Andaman & Nicobar Islands",
-        "Telangana",
-        "Andhra Pradesh",
-        "Tripura",
-        "Punjab",
-        "Uttarakhand",
-        "West Bengal",
-        "Himachal Pradesh",
-        "Odisha",
-        "Jharkhand",
-        "Chhattisgarh",
-        "Jammu & Kashmir",
-        "Madhya Pradesh",
-        "Gujarat",
-        "Rajasthan",
-        "Uttar Pradesh",
-        "Dadra & Nagar Haveli and Daman & Diu",
-        "Bihar"
-      ],
-      "values": [
-        48.1,
-        42.3,
-        42.2,
-        41.4,
-        40.9,
-        39.4,
-        36.3,
-        34.2,
-        32.9,
-        32.6,
-        31.1,
-        31.0,
-        30.9,
-        30.7,
-        30.5,
-        30.4,
-        30.0,
-        29.7,
-        28.3,
-        28.1,
-        27.0,
-        26.6,
-        25.5,
-        24.8,
-        24.8,
-        23.9,
-        23.1,
-        22.6,
-        22.2,
-        22.1,
-        21.9,
-        20.6,
-        20.0
-      ],
-      "chartType": "bar",
-      "indexAxis": "y",
-      "scope": "state",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 179: State-wise Gender-wise Subscribers of National Pension System (NPS) All Citizen",
-      "note": "States/UTs with fewer than 50 enrolments are omitted. 33 of 36 States/UTs reported. Not published for: Delhi, Ladakh, Lakshadweep.",
-      "meta": {
-        "title": "Women's share of NPS (All Citizen) enrolments (2024-25)",
-        "subtitle": "Female enrolments as % of the State/UT total",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#f778ba",
-        "suffix": "%",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_nps_enrolments_region_share": {
-      "labels": [
-        "South",
-        "West",
-        "East",
-        "Central",
-        "North",
-        "North-East"
-      ],
-      "values": [
-        306379,
-        250100,
-        149576,
-        135479,
-        88504,
-        22043
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 179: State-wise Gender-wise Subscribers of National Pension System (NPS) All Citizen",
-      "note": "Sum of State/UT enrolments by region.",
-      "meta": {
-        "title": "NPS (All Citizen) enrolments: regional share (2024-25)",
-        "subtitle": "Share of enrolments by region",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#58a6ff",
-        "suffix": " enrolments",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_nps_enrolments_national_trend": {
-      "labels": [
-        "2014-15",
-        "2015-16",
-        "2016-17",
-        "2017-18",
-        "2018-19",
-        "2019-20",
-        "2020-21",
-        "2021-22",
-        "2022-23",
-        "2023-24",
-        "2024-25"
-      ],
-      "values": [
-        9348,
-        117647,
-        211986,
-        275047,
-        276901,
-        378780,
-        449828,
-        807841,
-        800849,
-        759346,
-        952081
-      ],
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 179: State-wise Gender-wise Subscribers of National Pension System (NPS) All Citizen",
-      "note": "Sum of all State/UT rows each year.",
-      "meta": {
-        "title": "NPS (All Citizen) enrolments: national trend",
-        "subtitle": "New enrolments per year, all States/UTs",
-        "frequency": "Annual",
-        "color": "#58a6ff",
-        "suffix": " enrolments",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
     "rbi_state_apy_enrolments": {
       "labels": [
         "Uttar Pradesh",
@@ -57432,189 +57311,6 @@
         "frequency": "Annual (latest RBI handbook)",
         "color": "#3fb950",
         "suffix": " '000",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_apy_enrolments_gender_mix": {
-      "labels": [
-        "Female",
-        "Male",
-        "Transgender"
-      ],
-      "values": [
-        6413206,
-        5318666,
-        4614
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 180: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
-      "note": "Sum of State/UT rows by gender as published by PFRDA.",
-      "meta": {
-        "title": "Atal Pension Yojana enrolments by gender (2024-25)",
-        "subtitle": "All States/UTs combined",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#3fb950",
-        "suffix": " enrolments",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_apy_enrolments_women_share": {
-      "labels": [
-        "Sikkim",
-        "Jharkhand",
-        "Odisha",
-        "Chhattisgarh",
-        "Bihar",
-        "Assam",
-        "West Bengal",
-        "Andhra Pradesh",
-        "Tripura",
-        "Madhya Pradesh",
-        "Meghalaya",
-        "Puducherry",
-        "Tamil Nadu",
-        "Telangana",
-        "Maharashtra",
-        "Karnataka",
-        "Kerala",
-        "Manipur",
-        "Nagaland",
-        "Mizoram",
-        "Dadra & Nagar Haveli and Daman & Diu",
-        "Lakshadweep",
-        "Arunachal Pradesh",
-        "Haryana",
-        "Andaman & Nicobar Islands",
-        "Uttar Pradesh",
-        "Delhi",
-        "Uttarakhand",
-        "Himachal Pradesh",
-        "Punjab",
-        "Chandigarh",
-        "Rajasthan",
-        "Goa",
-        "Jammu & Kashmir",
-        "Gujarat"
-      ],
-      "values": [
-        69.9,
-        67.7,
-        67.1,
-        64.9,
-        63.6,
-        62.3,
-        61.9,
-        60.6,
-        60.2,
-        60.0,
-        59.1,
-        57.9,
-        57.7,
-        56.5,
-        54.8,
-        54.0,
-        53.3,
-        52.7,
-        51.9,
-        51.1,
-        49.1,
-        48.1,
-        47.9,
-        46.7,
-        46.6,
-        46.0,
-        45.6,
-        45.6,
-        44.4,
-        44.0,
-        40.6,
-        39.8,
-        38.6,
-        37.7,
-        35.5
-      ],
-      "chartType": "bar",
-      "indexAxis": "y",
-      "scope": "state",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 180: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
-      "note": "States/UTs with fewer than 50 enrolments are omitted. 35 of 36 States/UTs reported. Not published for: Ladakh.",
-      "meta": {
-        "title": "Women's share of Atal Pension Yojana enrolments (2024-25)",
-        "subtitle": "Female enrolments as % of the State/UT total",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#f778ba",
-        "suffix": "%",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_apy_enrolments_region_share": {
-      "labels": [
-        "East",
-        "Central",
-        "South",
-        "West",
-        "North",
-        "North-East"
-      ],
-      "values": [
-        2938651,
-        2896338,
-        2473709,
-        2041280,
-        983927,
-        402581
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 180: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
-      "note": "Sum of State/UT enrolments by region.",
-      "meta": {
-        "title": "Atal Pension Yojana enrolments: regional share (2024-25)",
-        "subtitle": "Share of enrolments by region",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#3fb950",
-        "suffix": " enrolments",
-        "category": "Payments & Digital Banking",
-        "subgroup": "Pensions & Social Security"
-      }
-    },
-    "rbi_state_apy_enrolments_national_trend": {
-      "labels": [
-        "2015-16",
-        "2016-17",
-        "2017-18",
-        "2018-19",
-        "2019-20",
-        "2020-21",
-        "2021-22",
-        "2022-23",
-        "2023-24",
-        "2024-25"
-      ],
-      "values": [
-        2484743,
-        2398859,
-        4820970,
-        5712366,
-        6882603,
-        7913449,
-        9910936,
-        11930820,
-        12292772,
-        11736486
-      ],
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 180: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
-      "note": "Sum of all State/UT rows each year.",
-      "meta": {
-        "title": "Atal Pension Yojana enrolments: national trend",
-        "subtitle": "New enrolments per year, all States/UTs",
-        "frequency": "Annual",
-        "color": "#3fb950",
-        "suffix": " enrolments",
         "category": "Payments & Digital Banking",
         "subgroup": "Pensions & Social Security"
       }
@@ -58179,33 +57875,6 @@
         "subgroup": "Education"
       }
     },
-    "rbi_state_ger_secondary_distribution": {
-      "labels": [
-        "Below 50%",
-        "50\u201370%",
-        "70\u201390%",
-        "90% and above"
-      ],
-      "values": [
-        1,
-        14,
-        15,
-        6
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 1: State-wise Gross Enrolment Ratio",
-      "note": "Count of the 36 reporting States/UTs falling in each band of secondary gross enrolment ratio.",
-      "meta": {
-        "title": "Secondary gross enrolment ratio: States/UTs by band",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#58a6ff",
-        "suffix": " States/UTs",
-        "category": "Social",
-        "subgroup": "Education"
-      }
-    },
     "rbi_state_ger_middle": {
       "labels": [
         "Chandigarh",
@@ -58294,33 +57963,6 @@
         "frequency": "Annual (latest RBI handbook)",
         "color": "#79c0ff",
         "suffix": "%",
-        "category": "Social",
-        "subgroup": "Education"
-      }
-    },
-    "rbi_state_ger_middle_distribution": {
-      "labels": [
-        "Below 70%",
-        "70\u201385%",
-        "85\u2013100%",
-        "100% and above"
-      ],
-      "values": [
-        1,
-        8,
-        13,
-        14
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 1: State-wise Gross Enrolment Ratio",
-      "note": "Count of the 36 reporting States/UTs falling in each band of middle-school gross enrolment ratio.",
-      "meta": {
-        "title": "Middle-school gross enrolment ratio: States/UTs by band",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#79c0ff",
-        "suffix": " States/UTs",
         "category": "Social",
         "subgroup": "Education"
       }
@@ -58547,35 +58189,6 @@
         "subgroup": "State Financial Health & GSDP"
       }
     },
-    "rbi_state_fiscal_deficit_gsdp_distribution": {
-      "labels": [
-        "Below 2% GSDP",
-        "2\u20133% GSDP",
-        "3\u20134% GSDP",
-        "4\u20135% GSDP",
-        "5% GSDP and above"
-      ],
-      "values": [
-        8,
-        7,
-        6,
-        6,
-        4
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 164: State-wise Gross Fiscal Deficit; RBI Handbook of Statistics on Indian States 2024-25, Table 21: Gross State Domestic Product (Current Prices)",
-      "note": "Count of the 31 States/UTs in each band.",
-      "meta": {
-        "title": "Gross fiscal deficit as % of GSDP: States/UTs by band (2022-23)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#ff7b72",
-        "suffix": " States/UTs",
-        "category": "State Performance & Regional Health",
-        "subgroup": "State Financial Health & GSDP"
-      }
-    },
     "rbi_state_own_tax_gsdp": {
       "labels": [
         "Puducherry",
@@ -58654,33 +58267,6 @@
         "frequency": "Annual (latest RBI handbook)",
         "color": "#58a6ff",
         "suffix": "% GSDP",
-        "category": "State Performance & Regional Health",
-        "subgroup": "State Financial Health & GSDP"
-      }
-    },
-    "rbi_state_own_tax_gsdp_distribution": {
-      "labels": [
-        "Below 4% GSDP",
-        "4\u20136% GSDP",
-        "6\u20138% GSDP",
-        "8% GSDP and above"
-      ],
-      "values": [
-        3,
-        13,
-        12,
-        3
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 168: State-wise Own Tax Revenue; RBI Handbook of Statistics on Indian States 2024-25, Table 21: Gross State Domestic Product (Current Prices)",
-      "note": "Count of the 31 States/UTs in each band.",
-      "meta": {
-        "title": "Own tax revenue as % of GSDP: States/UTs by band (2022-23)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#58a6ff",
-        "suffix": " States/UTs",
         "category": "State Performance & Regional Health",
         "subgroup": "State Financial Health & GSDP"
       }
@@ -58767,35 +58353,6 @@
         "frequency": "Annual (latest RBI handbook)",
         "color": "#ff9933",
         "suffix": "% GSDP",
-        "category": "State Performance & Regional Health",
-        "subgroup": "State Economy & Industry"
-      }
-    },
-    "state_manufacturing_gsdp_share_distribution": {
-      "labels": [
-        "Below 5% GSDP",
-        "5\u201310% GSDP",
-        "10\u201320% GSDP",
-        "20\u201330% GSDP",
-        "30% GSDP and above"
-      ],
-      "values": [
-        9,
-        8,
-        11,
-        3,
-        2
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 33: Gross State Value Added by Economic Activity - Manufacturing (Current Prices); RBI Handbook of Statistics on Indian States 2024-25, Table 21: Gross State Domestic Product (Current Prices)",
-      "note": "Count of the 33 States/UTs in each band.",
-      "meta": {
-        "title": "Manufacturing share of GSDP: States/UTs by band (2023-24)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#ff9933",
-        "suffix": " States/UTs",
         "category": "State Performance & Regional Health",
         "subgroup": "State Economy & Industry"
       }
@@ -58892,33 +58449,6 @@
         "subgroup": "State Banking & Credit"
       }
     },
-    "rbi_state_credit_per_office_distribution": {
-      "labels": [
-        "Below 50 INR cr",
-        "50\u2013100 INR cr",
-        "100\u2013200 INR cr",
-        "200 INR cr and above"
-      ],
-      "values": [
-        13,
-        14,
-        6,
-        3
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 156: State-wise Credit by Scheduled Commercial Banks in India; RBI Handbook of Statistics on Indian States 2024-25, Table 152: State-wise Distribution of Offices of Scheduled Commercial Banks",
-      "note": "Count of the 36 States/UTs in each band.",
-      "meta": {
-        "title": "Bank credit per office: States/UTs by band (2025)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#56d364",
-        "suffix": " States/UTs",
-        "category": "Payments & Digital Banking",
-        "subgroup": "State Banking & Credit"
-      }
-    },
     "rbi_state_deposits_per_office": {
       "labels": [
         "Delhi",
@@ -59011,31 +58541,6 @@
         "subgroup": "State Banking & Credit"
       }
     },
-    "rbi_state_deposits_per_office_distribution": {
-      "labels": [
-        "50\u2013100 INR cr",
-        "100\u2013200 INR cr",
-        "200 INR cr and above"
-      ],
-      "values": [
-        19,
-        14,
-        3
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 155: State-wise Deposits by Scheduled Commercial Banks in India; RBI Handbook of Statistics on Indian States 2024-25, Table 152: State-wise Distribution of Offices of Scheduled Commercial Banks",
-      "note": "Count of the 36 States/UTs in each band.",
-      "meta": {
-        "title": "Bank deposits per office: States/UTs by band (2025)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#3fb950",
-        "suffix": " States/UTs",
-        "category": "Payments & Digital Banking",
-        "subgroup": "State Banking & Credit"
-      }
-    },
     "rbi_state_health_spend_share": {
       "labels": [
         "Arunachal Pradesh",
@@ -59114,33 +58619,6 @@
         "frequency": "Annual (latest RBI handbook)",
         "color": "#3fb950",
         "suffix": "% GSDP",
-        "category": "Public Health & Epidemiology",
-        "subgroup": "State Health Infrastructure"
-      }
-    },
-    "rbi_state_health_spend_share_distribution": {
-      "labels": [
-        "0.5\u20131% GSDP",
-        "1\u20131.5% GSDP",
-        "1.5\u20132% GSDP",
-        "2% GSDP and above"
-      ],
-      "values": [
-        12,
-        10,
-        4,
-        5
-      ],
-      "chartType": "doughnut",
-      "scope": "category",
-      "source": "RBI Handbook of Statistics on Indian States 2024-25, Table 18: State-wise Public Expenditure on Health; RBI Handbook of Statistics on Indian States 2024-25, Table 21: Gross State Domestic Product (Current Prices)",
-      "note": "Count of the 31 States/UTs in each band.",
-      "meta": {
-        "title": "Public health spending as % of GSDP: States/UTs by band (2019-20)",
-        "subtitle": "Number of States/UTs in each range",
-        "frequency": "Annual (latest RBI handbook)",
-        "color": "#3fb950",
-        "suffix": " States/UTs",
         "category": "Public Health & Epidemiology",
         "subgroup": "State Health Infrastructure"
       }
@@ -129795,7 +129273,7 @@
         9460873892.05,
         407366738.54,
         2718134792.01,
-        41208595.49
+        41211990.49
       ],
       "chartType": "bar",
       "scope": "category",
@@ -129828,7 +129306,7 @@
         10778.442948502143,
         -95.69419544972149,
         567.2451466587034,
-        -98.48393848564342
+        -98.483813583817
       ],
       "chartType": "bar",
       "scope": "category",
@@ -129863,7 +129341,7 @@
         8486228057.83,
         406818691.65,
         3038350897.2599998,
-        796379285.56
+        796381390.53
       ],
       "chartType": "bar",
       "scope": "category",
@@ -129896,7 +129374,7 @@
         10725.229646980431,
         -95.20613058148207,
         646.8562678221277,
-        -73.78909439728707
+        -73.78902511727065
       ],
       "chartType": "bar",
       "scope": "category",
@@ -129931,7 +129409,7 @@
         9812760200.699999,
         12185967.5,
         794150951.42,
-        -691725681.56
+        -691724391.53
       ],
       "chartType": "bar",
       "scope": "category",
@@ -129964,7 +129442,7 @@
         35213.81834362637,
         -99.87581508922301,
         6416.929832776921,
-        -187.10254395882092
+        -187.1023815174113
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130067,7 +129545,7 @@
         2231191105.79,
         1908577489.68,
         1724212300.11,
-        1793887549.65
+        1793890674.05
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130100,7 +129578,7 @@
         94.01671651938446,
         -14.459255205563027,
         -9.659822069939194,
-        4.040990168992242
+        4.041171376376029
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130135,7 +129613,7 @@
         2128606214.15,
         1892409507.4,
         1748776542.07,
-        1729508309.01
+        1729533200.59
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130168,7 +129646,7 @@
         93.53812452634016,
         -11.096308240569453,
         -7.589951581216637,
-        -1.101812186775586
+        -1.1003888156700614
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130203,7 +129681,7 @@
         411070470.17,
         351621949.35,
         345944955.96,
-        413057291.09
+        413036979.19
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130236,7 +129714,7 @@
         68.0475974160828,
         -14.461880658908633,
         -1.6145162156385284,
-        19.39971488925536
+        19.393843463859483
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130339,7 +129817,7 @@
         2200558746.96,
         2229134375.42,
         2396961571.15,
-        2735649271.2
+        2735652425.67
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130372,7 +129850,7 @@
         11.455190337474018,
         1.2985623991850437,
         7.528805691598528,
-        14.129876095072568
+        14.130007697933378
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130407,7 +129885,7 @@
         2050402223.99,
         2199411228.21,
         2269244083.31,
-        2668374240.73
+        2670153048.4700003
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130440,7 +129918,7 @@
         5.238904069147843,
         7.2673060181350335,
         3.1750704099493765,
-        17.588683401470618
+        17.667071079247698
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130475,7 +129953,7 @@
         509710666.66,
         471231056.21,
         576356151.47,
-        623899973.59
+        623833345.83
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130508,7 +129986,7 @@
         58.68654186178988,
         -7.549304530381285,
         22.308609306334006,
-        8.24903525341738
+        8.237475081841161
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130543,7 +130021,7 @@
         121252536.74,
         195874572.73,
         342251012.4,
-        460467687.58
+        460406822.06
       ],
       "chartType": "bar",
       "scope": "category",
@@ -130576,7 +130054,7 @@
         3.065979924962714,
         61.54265963936978,
         74.72967911550732,
-        34.54092782692379
+        34.52314394381031
       ],
       "chartType": "bar",
       "scope": "category",
@@ -131961,12 +131439,12 @@
         "OH"
       ],
       "values": [
-        282801674.27,
+        282802484.65,
         261837401.97,
-        227003672.67,
-        191070593.89,
+        227010751.31,
+        191065716.4,
         98591932.26,
-        94061681.24,
+        94061308.24,
         87878953.13,
         85991487.28,
         82526475.22,
@@ -132241,13 +131719,13 @@
         "IA"
       ],
       "values": [
-        260017299.88,
+        260020836.11,
         239392032.66,
-        222440563.75,
-        188177074.76,
+        224205333.84,
+        188177097.27,
         97721583.52,
         95053905.84,
-        94140926.48,
+        94140791.23,
         87258357.17,
         81983025.69,
         75640125.23,
@@ -132521,20 +131999,20 @@
         "MD"
       ],
       "values": [
-        110209516.33,
+        110206790.48,
         69927898.53,
-        40325074.07,
+        40325174.07,
         26737327.61,
-        25513397.32,
-        24303049.86,
+        25513159.57,
+        24249383.92,
         23167471.21,
         22041428.42,
         18454601.04,
-        17236172.43,
+        17232975.51,
         16931686.94,
         14565744.46,
         14466082.79,
-        14430943.87,
+        14424042.51,
         12828327.17
       ],
       "chartType": "bar",
@@ -132801,9 +132279,9 @@
         "NH"
       ],
       "values": [
-        75590061.59,
+        75528385.69,
         51354287.6,
-        41693781.2,
+        41694591.58,
         28505826.72,
         27784800.22,
         23534623.47,
@@ -179819,7 +179297,8 @@
         "2023",
         "2024",
         "2025",
-        "2026"
+        "2026",
+        "2027"
       ],
       "values": [
         4,
@@ -179865,6 +179344,7 @@
         42,
         43,
         44,
+        45,
         45
       ],
       "source": "UNESCO World Heritage Centre; current India-listed property pages (45 sites)",
@@ -179915,7 +179395,8 @@
         "2023",
         "2024",
         "2025",
-        "2026"
+        "2026",
+        "2027"
       ],
       "values": [
         4,
@@ -179961,7 +179442,8 @@
         2,
         1,
         1,
-        1
+        1,
+        0
       ],
       "source": "UNESCO World Heritage Centre; current India-listed property pages (45 sites)",
       "note": "Annual additions and cumulative totals are reconstructed from inscription dates on the current official list, not an archived yearly snapshot; site boundaries or classifications may change."
@@ -182255,7 +181737,7 @@
         "1990\u20131999",
         "2000\u20132009",
         "2010\u20132019",
-        "2020\u20132026"
+        "2020\u20132027"
       ],
       "values": [
         19.0,
@@ -182268,7 +181750,7 @@
       "scope": "category",
       "source": "UNESCO World Heritage Centre; current India-listed property pages (45 sites)",
       "unit": "sites",
-      "note": "Annual values summed into 10-year periods between 1983 and 2026; the first and last periods may be shorter.",
+      "note": "Annual values summed into 10-year periods between 1983 and 2027; the first and last periods may be shorter.",
       "meta": {
         "title": "UNESCO Inscriptions in India by Period",
         "subtitle": "New World Heritage inscriptions, ten-year totals",
@@ -182289,10 +181771,10 @@
         "North-East"
       ],
       "values": [
-        17.48,
-        17.45,
+        17.51,
+        17.47,
         9.9,
-        8.19,
+        8.2,
         3.79,
         3.05
       ],
