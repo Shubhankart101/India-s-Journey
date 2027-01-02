@@ -233,7 +233,7 @@
     "subgroup": "Receipts"
    },
    "values": [
-    9.04,
+    10.2,
     9.44,
     11.01,
     12.69,
@@ -321,7 +321,7 @@
     "subgroup": "Receipts"
    },
    "values": [
-    1.98,
+    0.81,
     2.51,
     2.73,
     2.36,
@@ -711,7 +711,7 @@
     "subgroup": "Receipts"
    },
    "values": [
-    5.11,
+    5.13,
     5.33,
     5.36,
     5.95,
@@ -799,7 +799,7 @@
     "subgroup": "Expenditure"
    },
    "values": [
-    14.67,
+    14.64,
     15.38,
     16.91,
     19.44,
@@ -843,7 +843,7 @@
     "subgroup": "Expenditure"
    },
    "values": [
-    1.97,
+    2.0,
     2.53,
     2.85,
     2.73,
@@ -1113,7 +1113,7 @@
     "subgroup": "Expenditure"
    },
    "values": [
-    11.8,
+    12.0,
     14.1,
     14.4,
     12.3,
@@ -1199,7 +1199,7 @@
      "label": "Primary deficit",
      "color": "#58a6ff",
      "values": [
-      0.9,
+      0.8,
       0.7,
       0.4,
       0.4,
@@ -1289,7 +1289,7 @@
     "subgroup": "Deficits & Capex"
    },
    "values": [
-    5.11,
+    5.13,
     5.33,
     5.36,
     5.95,
@@ -1333,7 +1333,7 @@
     "subgroup": "Deficits & Capex"
    },
    "values": [
-    3.66,
+    3.62,
     3.43,
     3.16,
     4.39,
@@ -1377,7 +1377,7 @@
     "subgroup": "Deficits & Capex"
    },
    "values": [
-    1.08,
+    1.01,
     0.91,
     0.55,
     0.64,
@@ -1421,7 +1421,7 @@
     "subgroup": "Deficits & Capex"
    },
    "values": [
-    1.97,
+    2.0,
     2.53,
     2.85,
     2.73,

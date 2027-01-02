@@ -18,7 +18,7 @@
  "items": {
   "revenue_receipts": {
    "2014-15": {
-    "value": 1101472.0,
+    "value": 1101473.0,
     "basis": "Actuals",
     "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf"
    },
@@ -85,7 +85,7 @@
   },
   "non_tax_revenue": {
    "2014-15": {
-    "value": 197857.0,
+    "value": 81258.0,
     "basis": "Actuals",
     "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf"
    },
@@ -286,9 +286,9 @@
   },
   "fiscal_deficit": {
    "2014-15": {
-    "value": 510725.0,
-    "basis": "Actuals",
-    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
+    "value": 512628.0,
+    "basis": "Revised Estimates",
+    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2015-16/bag/bag1.pdf",
     "pct_gdp": 4.1
    },
    "2015-16": {
@@ -366,9 +366,9 @@
   },
   "revenue_deficit": {
    "2014-15": {
-    "value": 365519.0,
-    "basis": "Actuals",
-    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
+    "value": 362486.0,
+    "basis": "Revised Estimates",
+    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2015-16/bag/bag1.pdf",
     "pct_gdp": 2.9
    },
    "2015-16": {
@@ -446,10 +446,10 @@
   },
   "primary_deficit": {
    "2014-15": {
-    "value": 108281.0,
-    "basis": "Actuals",
-    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
-    "pct_gdp": 0.9
+    "value": 101274.0,
+    "basis": "Revised Estimates",
+    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2015-16/bag/bag1.pdf",
+    "pct_gdp": 0.8
    },
    "2015-16": {
     "value": 91132.0,
@@ -1342,9 +1342,9 @@
   },
   "revenue_expenditure": {
    "2014-15": {
-    "value": 1466991.0,
-    "basis": "Actuals",
-    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
+    "value": 1463959.0,
+    "basis": "Revised Estimates",
+    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2015-16/bag/bag1.pdf",
     "derived": true
    },
    "2015-16": {
@@ -1422,9 +1422,9 @@
   },
   "capital_expenditure": {
    "2014-15": {
-    "value": 196682.0,
-    "basis": "Actuals",
-    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
+    "value": 199714.0,
+    "basis": "Revised Estimates",
+    "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2015-16/bag/bag1.pdf",
     "derived": true
    },
    "2015-16": {
@@ -1502,7 +1502,7 @@
   },
   "net_tax_revenue": {
    "2014-15": {
-    "value": 903615.0,
+    "value": 1020215.0,
     "basis": "Actuals",
     "source_url": "https://www.indiabudget.gov.in/budget_archive/ub2016-17/bag/bag1.pdf",
     "derived": true
